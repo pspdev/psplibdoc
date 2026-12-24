@@ -1318,7 +1318,7 @@
           <FUNCTIONS>
             <FUNCTION>
               <NID>0x04A88056</NID>
-              <NAME>sceCtrl_driver_04A88056</NAME>
+              <NAME>sceCtrlInit</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -1327,7 +1327,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x063D8197</NID>
-              <NAME>sceCtrl_driver_063D8197</NAME>
+              <NAME>sceCtrlGetButtonIntercept</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -1336,7 +1336,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0DCB5BD2</NID>
-              <NAME>sceCtrl_driver_0DCB5BD2</NAME>
+              <NAME>sceCtrlSetIdleCancelKey</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -1345,7 +1345,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1A5393EC</NID>
-              <NAME>sceCtrl_driver_1A5393EC</NAME>
+              <NAME>sceCtrlReadBufferNegative</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -1354,7 +1354,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2468E1F3</NID>
-              <NAME>sceCtrl_driver_2468E1F3</NAME>
+              <NAME>sceCtrlPeekBufferPositive</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -1363,7 +1363,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x262DD0DC</NID>
-              <NAME>sceCtrl_driver_262DD0DC</NAME>
+              <NAME>sceCtrlSetSamplingMode</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -1372,7 +1372,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x32999159</NID>
-              <NAME>sceCtrl_driver_32999159</NAME>
+              <NAME>sceCtrlSetIdleCancelThreshold</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -1381,7 +1381,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x333872B7</NID>
-              <NAME>sceCtrl_driver_333872B7</NAME>
+              <NAME>sceCtrlGetIdleCancelKey</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -1408,7 +1408,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5B2E5299</NID>
-              <NAME>sceCtrl_driver_5B2E5299</NAME>
+              <NAME>sceCtrlSetPollingMode</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -1426,7 +1426,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5E758582</NID>
-              <NAME>sceCtrl_driver_5E758582</NAME>
+              <NAME>sceCtrlPeekBufferNegative</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -1444,7 +1444,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x821F0F79</NID>
-              <NAME>sceCtrl_driver_821F0F79</NAME>
+              <NAME>sceCtrlReadLatch</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -1453,7 +1453,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8440BBFA</NID>
-              <NAME>sceCtrl_driver_8440BBFA</NAME>
+              <NAME>sceCtrlPeekLatch</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -1462,7 +1462,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x84793F3E</NID>
-              <NAME>sceCtrl_driver_84793F3E</NAME>
+              <NAME>sceCtrlEnd</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -1480,7 +1480,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA0798B29</NID>
-              <NAME>sceCtrl_driver_A0798B29</NAME>
+              <NAME>sceCtrlSuspend</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -1489,7 +1489,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA2FF2213</NID>
-              <NAME>sceCtrl_driver_A2FF2213</NAME>
+              <NAME>sceCtrlSetRapidFire</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -1516,7 +1516,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB7D6332B</NID>
-              <NAME>sceCtrl_driver_B7D6332B</NAME>
+              <NAME>sceCtrlSetSuspendingExtraSamples</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -1525,7 +1525,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC44ED01B</NID>
-              <NAME>sceCtrl_driver_C44ED01B</NAME>
+              <NAME>sceCtrlGetSamplingMode</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -1552,7 +1552,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD2EC6240</NID>
-              <NAME>sceCtrl_driver_D2EC6240</NAME>
+              <NAME>sceCtrlGetSuspendingExtraSamples</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -1561,7 +1561,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD821DF71</NID>
-              <NAME>sceCtrl_driver_D821DF71</NAME>
+              <NAME>sceCtrlGetIdleCancelThreshold</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -1579,7 +1579,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE4758982</NID>
-              <NAME>sceCtrl_driver_E4758982</NAME>
+              <NAME>sceCtrlSetSamplingCycle</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -1588,7 +1588,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE8121137</NID>
-              <NAME>sceCtrl_driver_E8121137</NAME>
+              <NAME>sceCtrlReadBufferPositive</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -1597,7 +1597,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xEB6CDD17</NID>
-              <NAME>sceCtrl_driver_EB6CDD17</NAME>
+              <NAME>sceCtrlSetSpecialButtonCallback</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -1606,7 +1606,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF3132A07</NID>
-              <NAME>sceCtrl_driver_F3132A07</NAME>
+              <NAME>sceCtrlSetButtonIntercept</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -1615,7 +1615,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF7E92CE5</NID>
-              <NAME>sceCtrl_driver_F7E92CE5</NAME>
+              <NAME>sceCtrlClearRapidFire</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -1633,7 +1633,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xFE15E7BA</NID>
-              <NAME>sceCtrl_driver_FE15E7BA</NAME>
+              <NAME>sceCtrlGetSamplingCycle</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -1642,7 +1642,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x02DD57CF</NID>
-              <NAME>sceCtrl_driver_02DD57CF</NAME>
+              <NAME>sceCtrlPeekBufferPositive</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -1669,7 +1669,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0D627B90</NID>
-              <NAME>sceCtrl_driver_0D627B90</NAME>
+              <NAME>sceCtrlSetIdleCancelKey</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -1678,7 +1678,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x16BB4085</NID>
-              <NAME>sceCtrl_driver_16BB4085</NAME>
+              <NAME>sceCtrlReadBufferNegative</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -1696,7 +1696,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x196CF2F4</NID>
-              <NAME>sceCtrl_driver_196CF2F4</NAME>
+              <NAME>sceCtrlSetPollingMode</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -1705,7 +1705,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1CDEDDBC</NID>
-              <NAME>sceCtrl_driver_1CDEDDBC</NAME>
+              <NAME>sceCtrlSuspend</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -1714,7 +1714,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1D75C1D4</NID>
-              <NAME>sceCtrl_driver_1D75C1D4</NAME>
+              <NAME>sceCtrlReadBufferPositive</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -1723,7 +1723,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x33AB5BDB</NID>
-              <NAME>sceCtrl_driver_33AB5BDB</NAME>
+              <NAME>sceCtrlGetButtonIntercept</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -1732,7 +1732,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x390D1A49</NID>
-              <NAME>sceCtrl_driver_390D1A49</NAME>
+              <NAME>sceCtrlGetIdleCancelThreshold</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -1741,7 +1741,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x410833B7</NID>
-              <NAME>sceCtrl_driver_410833B7</NAME>
+              <NAME>sceCtrlGetSamplingMode</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -1759,7 +1759,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4E972A76</NID>
-              <NAME>sceCtrl_driver_4E972A76</NAME>
+              <NAME>sceCtrlGetSamplingCycle</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -1768,7 +1768,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4FAA342D</NID>
-              <NAME>sceCtrl_driver_4FAA342D</NAME>
+              <NAME>sceCtrlInit</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -1777,7 +1777,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x525D27AC</NID>
-              <NAME>sceCtrl_driver_525D27AC</NAME>
+              <NAME>sceCtrlGetSuspendingExtraSamples</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -1786,7 +1786,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x53E67075</NID>
-              <NAME>sceCtrl_driver_53E67075</NAME>
+              <NAME>sceCtrlSetSuspendingExtraSamples</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -1795,7 +1795,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5B15473C</NID>
-              <NAME>sceCtrl_driver_5B15473C</NAME>
+              <NAME>sceCtrlSetButtonIntercept</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -1804,7 +1804,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5D8CE0B2</NID>
-              <NAME>sceCtrl_driver_5D8CE0B2</NAME>
+              <NAME>sceCtrlSetSpecialButtonCallback</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -1831,7 +1831,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6574DC7C</NID>
-              <NAME>sceCtrl_driver_6574DC7C</NAME>
+              <NAME>sceCtrlPeekLatch</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -1840,7 +1840,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6CB49301</NID>
-              <NAME>sceCtrl_driver_6CB49301</NAME>
+              <NAME>sceCtrlSetSamplingMode</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -1858,7 +1858,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x84CEAE74</NID>
-              <NAME>sceCtrl_driver_84CEAE74</NAME>
+              <NAME>sceCtrlSetIdleCancelThreshold</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -1867,7 +1867,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8543BB3B</NID>
-              <NAME>sceCtrl_driver_8543BB3B</NAME>
+              <NAME>sceCtrlEnd</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -1876,7 +1876,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x855C255D</NID>
-              <NAME>sceCtrl_driver_855C255D</NAME>
+              <NAME>sceCtrlSetSamplingCycle</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -1903,7 +1903,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xBD119FAB</NID>
-              <NAME>sceCtrl_driver_BD119FAB</NAME>
+              <NAME>sceCtrlGetIdleCancelKey</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -1921,7 +1921,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD883CAF9</NID>
-              <NAME>sceCtrl_driver_D883CAF9</NAME>
+              <NAME>sceCtrlReadLatch</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -1939,7 +1939,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE96A4D84</NID>
-              <NAME>sceCtrl_driver_E96A4D84</NAME>
+              <NAME>sceCtrlSetRapidFire</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -1948,7 +1948,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xEB5F1D7A</NID>
-              <NAME>sceCtrl_driver_EB5F1D7A</NAME>
+              <NAME>sceCtrlPeekBufferNegative</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -1957,7 +1957,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xFAF675CB</NID>
-              <NAME>sceCtrl_driver_FAF675CB</NAME>
+              <NAME>sceCtrlClearRapidFire</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -2202,7 +2202,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x33D03FD5</NID>
-              <NAME>sceCtrlResume</NAME>
+              <NAME>sceCtrlEnd</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -2379,7 +2379,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3A6A612A</NID>
-              <NAME>sceCtrlReadBufferNegative</NAME>
+              <NAME>sceCtrlPeekBufferNegative</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -2438,7 +2438,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3BD76EDE</NID>
-              <NAME>sceCtrlReadBufferPositive2</NAME>
+              <NAME>sceCtrlReadBufferNegative</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -3500,7 +3500,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD4692E77</NID>
-              <NAME>sceCtrlPeekBufferPositive2</NAME>
+              <NAME>sceCtrlReadBufferPositive</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -3795,7 +3795,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE6085C33</NID>
-              <NAME>sceCtrlPeekBufferNegative</NAME>
+              <NAME>sceCtrlPeekBufferPositive</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>

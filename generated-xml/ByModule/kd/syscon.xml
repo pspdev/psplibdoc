@@ -5263,7 +5263,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x02F86AF6</NID>
-              <NAME>sceSysconGetWlanLedCtrl</NAME>
+              <NAME>sceSysconGetBtSwitch</NAME>
               <VERSIONS>
                 <VERSION>3.70</VERSION>
                 <VERSION>3.71</VERSION>
@@ -5273,7 +5273,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0AAE5C7E</NID>
-              <NAME>sceSysconWriteGSensorReg</NAME>
+              <NAME>sceSysconGetGSensorVersion</NAME>
               <VERSIONS>
                 <VERSION>3.70</VERSION>
                 <VERSION>3.71</VERSION>
@@ -5293,7 +5293,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0D87AA65</NID>
-              <NAME>sceSysconGetHRPowerCtrl</NAME>
+              <NAME>sceSysconGetWlanSwitch</NAME>
               <VERSIONS>
                 <VERSION>3.70</VERSION>
                 <VERSION>3.71</VERSION>
@@ -5443,7 +5443,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2FBE6E8C</NID>
-              <NAME>sceSysconGetBtSwitch</NAME>
+              <NAME>sceSysconGetWlanLedCtrl</NAME>
               <VERSIONS>
                 <VERSION>3.70</VERSION>
                 <VERSION>3.71</VERSION>
@@ -5483,7 +5483,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3869AC67</NID>
-              <NAME>sceSysconGetTachyonAvcPowerCtrl</NAME>
+              <NAME>sceSysconGetLcdPowerCtrl</NAME>
               <VERSIONS>
                 <VERSION>3.70</VERSION>
                 <VERSION>3.71</VERSION>
@@ -5723,7 +5723,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x60C5CCE7</NID>
-              <NAME>sceSysconGetLcdPowerCtrl</NAME>
+              <NAME>sceSysconGetHPConnect</NAME>
               <VERSIONS>
                 <VERSION>3.70</VERSION>
                 <VERSION>3.71</VERSION>
@@ -5853,7 +5853,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x83D3C8B3</NID>
-              <NAME>sceSysconGetScvCode</NAME>
+              <NAME>sceSysconCtrlGSensor</NAME>
               <VERSIONS>
                 <VERSION>3.70</VERSION>
                 <VERSION>3.71</VERSION>
@@ -5933,7 +5933,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x96551F0B</NID>
-              <NAME>sceSysconGetHPConnect</NAME>
+              <NAME>sceSysconGetTachyonAvcPowerCtrl</NAME>
               <VERSIONS>
                 <VERSION>3.70</VERSION>
                 <VERSION>3.71</VERSION>
@@ -6103,7 +6103,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xBE5790E2</NID>
-              <NAME>sceSysconGetWlanSwitch</NAME>
+              <NAME>sceSysconGetHRPowerCtrl</NAME>
               <VERSIONS>
                 <VERSION>3.70</VERSION>
                 <VERSION>3.71</VERSION>
@@ -6243,7 +6243,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xDCB05807</NID>
-              <NAME>sceSyscon_driver_DCB05807</NAME>
+              <NAME>sceSysconWriteGSensorReg</NAME>
               <VERSIONS>
                 <VERSION>3.70</VERSION>
                 <VERSION>3.71</VERSION>
@@ -6411,7 +6411,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x072F7F9C</NID>
-              <NAME>sceSysconGetHRPowerCtrl</NAME>
+              <NAME>sceSysconGetWlanSwitch</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -6537,7 +6537,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2D33147D</NID>
-              <NAME>sceSyscon_driver_2D33147D</NAME>
+              <NAME>sceSysconWriteGSensorReg</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -6726,7 +6726,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5DB48138</NID>
-              <NAME>sceSysconGetBtSwitch</NAME>
+              <NAME>sceSysconGetWlanLedCtrl</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -6780,7 +6780,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x689984A2</NID>
-              <NAME>sceSysconGetHPConnect</NAME>
+              <NAME>sceSysconGetTachyonAvcPowerCtrl</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -6897,7 +6897,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x813F6C07</NID>
-              <NAME>sceSysconGetWlanSwitch</NAME>
+              <NAME>sceSysconGetHRPowerCtrl</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -6978,7 +6978,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9EEA3453</NID>
-              <NAME>sceSysconGetScvCode</NAME>
+              <NAME>sceSysconCtrlGSensor</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -7140,7 +7140,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC53650CC</NID>
-              <NAME>sceSysconWriteGSensorReg</NAME>
+              <NAME>sceSysconGetGSensorVersion</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -7239,7 +7239,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xDCA28E72</NID>
-              <NAME>sceSysconGetWlanLedCtrl</NAME>
+              <NAME>sceSysconGetBtSwitch</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -7320,7 +7320,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF21C6B1D</NID>
-              <NAME>sceSysconGetTachyonAvcPowerCtrl</NAME>
+              <NAME>sceSysconGetLcdPowerCtrl</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -7338,7 +7338,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF5BE21E8</NID>
-              <NAME>sceSysconGetLcdPowerCtrl</NAME>
+              <NAME>sceSysconGetHPConnect</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -7425,7 +7425,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0D25F4DA</NID>
-              <NAME>sceSysconGetWlanLedCtrl</NAME>
+              <NAME>sceSysconGetBtSwitch</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -7469,7 +7469,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x14909C63</NID>
-              <NAME>sceSysconGetBtSwitch</NAME>
+              <NAME>sceSysconGetWlanLedCtrl</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -7557,7 +7557,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1CC8491B</NID>
-              <NAME>sceSysconGetScvCode</NAME>
+              <NAME>sceSysconCtrlGSensor</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -7634,7 +7634,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x288965D6</NID>
-              <NAME>sceSysconGetLcdPowerCtrl</NAME>
+              <NAME>sceSysconGetHPConnect</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -7678,7 +7678,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2C03E53E</NID>
-              <NAME>sceSyscon_driver_2C03E53E</NAME>
+              <NAME>sceSysconWriteGSensorReg</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -7843,7 +7843,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3EC75905</NID>
-              <NAME>sceSysconWriteGSensorReg</NAME>
+              <NAME>sceSysconGetGSensorVersion</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -7854,7 +7854,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x41264341</NID>
-              <NAME>sceSysconGetTachyonAvcPowerCtrl</NAME>
+              <NAME>sceSysconGetLcdPowerCtrl</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -8107,7 +8107,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x76B8D03B</NID>
-              <NAME>sceSysconGetHPConnect</NAME>
+              <NAME>sceSysconGetTachyonAvcPowerCtrl</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -8305,7 +8305,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xBDC8DF8E</NID>
-              <NAME>sceSysconGetHRPowerCtrl</NAME>
+              <NAME>sceSysconGetWlanSwitch</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -8525,7 +8525,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xEB4CC30B</NID>
-              <NAME>sceSysconGetWlanSwitch</NAME>
+              <NAME>sceSysconGetHRPowerCtrl</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -8653,7 +8653,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0AE2B9CD</NID>
-              <NAME>sceSysconGetTachyonAwPowerCtrl</NAME>
+              <NAME>sceSysconGetDvePowerCtrl</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -8669,7 +8669,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0E152364</NID>
-              <NAME>sceSyscon_driver_0E152364</NAME>
+              <NAME>_sceSysconGetBaryonVersion</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -8685,7 +8685,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x11B36192</NID>
-              <NAME>sceSysconGetUsbPowerCtrl</NAME>
+              <NAME>sceSysconGetWlanPowerCtrl</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -8701,7 +8701,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1752C4E8</NID>
-              <NAME>sceSysconGetHRPowerStatus</NAME>
+              <NAME>sceSysconGetHRWakeupStatus</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -8757,7 +8757,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2D890115</NID>
-              <NAME>sceSysconGetTachyonAvcPowerCtrl</NAME>
+              <NAME>sceSysconGetHPConnect</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -8773,7 +8773,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2FA4AC7B</NID>
-              <NAME>sceSysconGetLcdPowerCtrl</NAME>
+              <NAME>sceSysconGetUsbPowerCtrl</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -8829,7 +8829,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x40FFDF1B</NID>
-              <NAME>sceSysconGetBaryonStatus</NAME>
+              <NAME>sceSysconGetHoldSwitch</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -8853,7 +8853,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x43597A77</NID>
-              <NAME>sceSysconGetBtPowerCtrl</NAME>
+              <NAME>sceSysconGetMsPowerCtrl</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -8861,7 +8861,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x43ECB33B</NID>
-              <NAME>sceSyscon_driver_43ECB33B</NAME>
+              <NAME>sceSysconSetPollingMode</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -8885,7 +8885,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x49746B2F</NID>
-              <NAME>sceSysconGetWlanPowerStatus</NAME>
+              <NAME>sceSysconGetBtPowerStatus</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -8893,7 +8893,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4D4FEC24</NID>
-              <NAME>sceSyscon_driver_4D4FEC24</NAME>
+              <NAME>sceSysconGetWlanLedCtrl</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -8901,7 +8901,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4E41A7F0</NID>
-              <NAME>sceSysconGetScvCode</NAME>
+              <NAME>sceSysconCtrlGSensor</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -8909,7 +8909,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4FE99B19</NID>
-              <NAME>sceSysconGetHPConnect</NAME>
+              <NAME>sceSysconGetBtPowerCtrl</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -8925,7 +8925,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x536563D4</NID>
-              <NAME>sceSysconGetHRWakeupStatus</NAME>
+              <NAME>sceSysconGetWlanPowerStatus</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -9125,7 +9125,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x82755504</NID>
-              <NAME>sceSysconWriteGSensorReg</NAME>
+              <NAME>sceSysconGetGSensorVersion</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -9149,7 +9149,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8EC598F5</NID>
-              <NAME>sceSysconGetBtPowerStatus</NAME>
+              <NAME>sceSysconGetHRPowerStatus</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -9165,7 +9165,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8FB5FF62</NID>
-              <NAME>sceSyscon_driver_8FB5FF62</NAME>
+              <NAME>sceSysconGetHRPowerCtrl</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -9269,7 +9269,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA192FAA8</NID>
-              <NAME>sceSysconGetWlanLedCtrl</NAME>
+              <NAME>sceSysconGetTachyonAwPowerCtrl</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -9285,7 +9285,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xAB24D4A5</NID>
-              <NAME>sceSysconGetDvePowerCtrl</NAME>
+              <NAME>sceSysconGetLeptonPowerCtrl</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -9381,7 +9381,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xBAFF34E7</NID>
-              <NAME>sceSyscon_driver_BAFF34E7</NAME>
+              <NAME>sceSysconWriteGSensorReg</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -9397,7 +9397,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC1D99071</NID>
-              <NAME>sceSysconGetTachyonVmePowerCtrl</NAME>
+              <NAME>sceSysconGetHddPowerCtrl</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -9501,7 +9501,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD95955EF</NID>
-              <NAME>sceSysconGetWlanPowerCtrl</NAME>
+              <NAME>sceSysconGetLcdPowerCtrl</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -9533,7 +9533,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xDF0C2D98</NID>
-              <NAME>sceSysconGetHoldSwitch</NAME>
+              <NAME>sceSysconGetTachyonAvcPowerCtrl</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -9613,7 +9613,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xFFD92BCD</NID>
-              <NAME>sceSysconGetHRPowerCtrl</NAME>
+              <NAME>sceSysconGetTachyonVmePowerCtrl</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -9699,7 +9699,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1280AEBF</NID>
-              <NAME>sceSyscon_driver_1280AEBF</NAME>
+              <NAME>sceSysconSetPollingMode</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -9937,7 +9937,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x37CE5FEB</NID>
-              <NAME>sceSysconGetBtPowerCtrl</NAME>
+              <NAME>sceSysconGetMsPowerCtrl</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -9965,7 +9965,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x42E443D6</NID>
-              <NAME>sceSysconGetUsbPowerCtrl</NAME>
+              <NAME>sceSysconGetWlanPowerCtrl</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -10021,7 +10021,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4B8F3502</NID>
-              <NAME>sceSysconGetHPConnect</NAME>
+              <NAME>sceSysconGetBtPowerCtrl</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -10049,7 +10049,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4F21C001</NID>
-              <NAME>sceSyscon_driver_4F21C001</NAME>
+              <NAME>sceSysconGetHRPowerCtrl</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -10105,7 +10105,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5D70F116</NID>
-              <NAME>sceSysconGetDvePowerCtrl</NAME>
+              <NAME>sceSysconGetLeptonPowerCtrl</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -10133,7 +10133,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5ED3A71A</NID>
-              <NAME>sceSysconGetBtPowerStatus</NAME>
+              <NAME>sceSysconGetHRPowerStatus</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -10161,7 +10161,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x65DAC545</NID>
-              <NAME>sceSysconGetLcdPowerCtrl</NAME>
+              <NAME>sceSysconGetUsbPowerCtrl</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -10259,7 +10259,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7607C9C5</NID>
-              <NAME>sceSysconGetHRPowerStatus</NAME>
+              <NAME>sceSysconGetHRWakeupStatus</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -10357,7 +10357,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x82CA3CD9</NID>
-              <NAME>sceSysconGetTachyonAwPowerCtrl</NAME>
+              <NAME>sceSysconGetDvePowerCtrl</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -10371,7 +10371,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x836BBA20</NID>
-              <NAME>sceSysconGetWlanPowerCtrl</NAME>
+              <NAME>sceSysconGetLcdPowerCtrl</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -10413,7 +10413,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x85C5316C</NID>
-              <NAME>sceSyscon_driver_85C5316C</NAME>
+              <NAME>sceSysconGetWlanLedCtrl</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -10427,7 +10427,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x887F031F</NID>
-              <NAME>sceSyscon_driver_887F031F</NAME>
+              <NAME>sceSysconWriteGSensorReg</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -10441,7 +10441,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8A65C819</NID>
-              <NAME>sceSyscon_driver_8A65C819</NAME>
+              <NAME>_sceSysconGetBaryonVersion</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -10567,7 +10567,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA301CAC5</NID>
-              <NAME>sceSysconGetHRPowerCtrl</NAME>
+              <NAME>sceSysconGetTachyonVmePowerCtrl</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -10721,7 +10721,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB970355C</NID>
-              <NAME>sceSysconGetWlanPowerStatus</NAME>
+              <NAME>sceSysconGetBtPowerStatus</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -10791,7 +10791,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xBEDA2264</NID>
-              <NAME>sceSysconGetHRWakeupStatus</NAME>
+              <NAME>sceSysconGetWlanPowerStatus</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -10945,7 +10945,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD4E3CF0D</NID>
-              <NAME>sceSysconGetTachyonAvcPowerCtrl</NAME>
+              <NAME>sceSysconGetHPConnect</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -10959,7 +10959,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD6F15460</NID>
-              <NAME>sceSysconGetTachyonVmePowerCtrl</NAME>
+              <NAME>sceSysconGetHddPowerCtrl</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -10987,7 +10987,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xDAAB2914</NID>
-              <NAME>sceSysconGetBaryonStatus</NAME>
+              <NAME>sceSysconGetHoldSwitch</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -11015,7 +11015,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xDE5E554F</NID>
-              <NAME>sceSysconGetScvCode</NAME>
+              <NAME>sceSysconCtrlGSensor</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -11183,7 +11183,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF6B047AE</NID>
-              <NAME>sceSysconWriteGSensorReg</NAME>
+              <NAME>sceSysconGetGSensorVersion</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -11225,7 +11225,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xFB6E38AF</NID>
-              <NAME>sceSysconGetHoldSwitch</NAME>
+              <NAME>sceSysconGetTachyonAvcPowerCtrl</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -11267,7 +11267,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xFCEC47B0</NID>
-              <NAME>sceSysconGetWlanLedCtrl</NAME>
+              <NAME>sceSysconGetTachyonAwPowerCtrl</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -11323,7 +11323,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0A39E600</NID>
-              <NAME>sceSysconGetBtPowerCtrl</NAME>
+              <NAME>sceSysconGetMsPowerCtrl</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -11386,7 +11386,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x141CA4F8</NID>
-              <NAME>sceSyscon_driver_141CA4F8</NAME>
+              <NAME>sceSysconGetHRPowerCtrl</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -11414,7 +11414,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x20B4BEA0</NID>
-              <NAME>sceSyscon_driver_20B4BEA0</NAME>
+              <NAME>sceSysconWriteGSensorReg</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -11442,7 +11442,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x38B2B1FF</NID>
-              <NAME>sceSysconGetHPConnect</NAME>
+              <NAME>sceSysconGetBtPowerCtrl</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -11456,7 +11456,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3A8F366A</NID>
-              <NAME>sceSysconWriteGSensorReg</NAME>
+              <NAME>sceSysconGetGSensorVersion</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -11484,7 +11484,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x40FB2BEC</NID>
-              <NAME>sceSysconGetHRPowerCtrl</NAME>
+              <NAME>sceSysconGetTachyonVmePowerCtrl</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -11498,7 +11498,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4474882B</NID>
-              <NAME>sceSysconGetBtSwitch</NAME>
+              <NAME>sceSysconGetTachyonAwPowerCtrl</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -11519,7 +11519,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4EBB6AF4</NID>
-              <NAME>sceSyscon_driver_4EBB6AF4</NAME>
+              <NAME>sceSysconSetPollingMode</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -11540,7 +11540,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x538A01FF</NID>
-              <NAME>sceSysconGetDvePowerCtrl</NAME>
+              <NAME>sceSysconGetLeptonPowerCtrl</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -11561,14 +11561,14 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x54312C75</NID>
-              <NAME>sceSysconGetHRWakeupStatus</NAME>
+              <NAME>sceSysconGetWlanPowerStatus</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
             </FUNCTION>
             <FUNCTION>
               <NID>0x54C64E0F</NID>
-              <NAME>sceSysconGetBtPowerStatus</NAME>
+              <NAME>sceSysconGetHRPowerStatus</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -11624,7 +11624,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7208FF18</NID>
-              <NAME>sceSysconPowerStandby</NAME>
+              <NAME>sceSysconCtrlBtPower</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -11638,7 +11638,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x73B8182B</NID>
-              <NAME>sceSysconGetBaryonStatus</NAME>
+              <NAME>sceSysconGetHoldSwitch</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -11667,7 +11667,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x774183BA</NID>
-              <NAME>sceSysconGetUsbPowerCtrl</NAME>
+              <NAME>sceSysconGetWlanPowerCtrl</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -11709,14 +11709,14 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7FC128CD</NID>
-              <NAME>sceSysconGetWlanPowerCtrl</NAME>
+              <NAME>sceSysconGetLcdPowerCtrl</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
             </FUNCTION>
             <FUNCTION>
               <NID>0x80D2F136</NID>
-              <NAME>sceSyscon_driver_80D2F136</NAME>
+              <NAME>_sceSysconGetBaryonVersion</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -11737,7 +11737,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x83C9AFF5</NID>
-              <NAME>sceSysconGetTachyonVmePowerCtrl</NAME>
+              <NAME>sceSysconGetHddPowerCtrl</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -11793,7 +11793,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x951F4D9C</NID>
-              <NAME>sceSysconGetHoldSwitch</NAME>
+              <NAME>sceSysconGetTachyonAvcPowerCtrl</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -11807,7 +11807,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9B674F18</NID>
-              <NAME>sceSysconGetLcdPowerCtrl</NAME>
+              <NAME>sceSysconGetUsbPowerCtrl</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -11842,7 +11842,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA477232B</NID>
-              <NAME>sceSysconGetTachyonAwPowerCtrl</NAME>
+              <NAME>sceSysconGetDvePowerCtrl</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -11884,7 +11884,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xACD439FA</NID>
-              <NAME>sceSysconGetHRPowerStatus</NAME>
+              <NAME>sceSysconGetHRWakeupStatus</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -11919,7 +11919,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB8D36509</NID>
-              <NAME>sceSysconGetWlanPowerStatus</NAME>
+              <NAME>sceSysconGetBtPowerStatus</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -11940,7 +11940,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xBADF1260</NID>
-              <NAME>sceSysconIsLowBattery</NAME>
+              <NAME>sceSysconGetBtSwitch</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
                 <VERSION>6.00</VERSION>
@@ -11976,7 +11976,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC2509C75</NID>
-              <NAME>sceSysconGetTachyonAvcPowerCtrl</NAME>
+              <NAME>sceSysconGetHPConnect</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -12032,7 +12032,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD18F960F</NID>
-              <NAME>sceSyscon_driver_D18F960F</NAME>
+              <NAME>sceSysconIsLowBattery</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -12053,7 +12053,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD458C4BE</NID>
-              <NAME>sceSysconGetScvCode</NAME>
+              <NAME>sceSysconCtrlGSensor</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -12102,7 +12102,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE5D900E3</NID>
-              <NAME>sceSyscon_driver_E5D900E3</NAME>
+              <NAME>sceSysconGetWlanLedCtrl</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -12246,7 +12246,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x12AFA8CB</NID>
-              <NAME>sceSysconGetScvCode</NAME>
+              <NAME>sceSysconCtrlGSensor</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -12294,7 +12294,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1970F81B</NID>
-              <NAME>sceSyscon_driver_1970F81B</NAME>
+              <NAME>sceSysconIsLowBattery</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -12390,7 +12390,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2CE5E02E</NID>
-              <NAME>sceSysconGetWlanSwitch</NAME>
+              <NAME>sceSysconGetTachyonVmePowerCtrl</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -12414,7 +12414,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x33F0AEDF</NID>
-              <NAME>sceSysconGetLcdPowerCtrl</NAME>
+              <NAME>sceSysconGetUsbPowerCtrl</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -12486,7 +12486,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x475743E5</NID>
-              <NAME>sceSysconGetBaryonStatus</NAME>
+              <NAME>sceSysconGetHoldSwitch</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -12570,7 +12570,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x53CB4AAB</NID>
-              <NAME>sceSysconPowerStandby</NAME>
+              <NAME>sceSysconCtrlBtPower</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -12606,7 +12606,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5DED813F</NID>
-              <NAME>sceSysconGetTachyonAvcPowerCtrl</NAME>
+              <NAME>sceSysconGetHPConnect</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -12618,7 +12618,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5FD04874</NID>
-              <NAME>sceSyscon_driver_5FD04874</NAME>
+              <NAME>_sceSysconGetBaryonVersion</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -12630,7 +12630,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x62012EAF</NID>
-              <NAME>sceSyscon_driver_62012EAF</NAME>
+              <NAME>sceSysconSetAffirmativeRertyMode</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -12726,7 +12726,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x71C7E788</NID>
-              <NAME>sceSysconGetTachyonVmePowerCtrl</NAME>
+              <NAME>sceSysconGetHddPowerCtrl</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -12822,7 +12822,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x801A15E4</NID>
-              <NAME>sceSyscon_driver_801A15E4</NAME>
+              <NAME>sceSysconGetWlanSwitch</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -12834,7 +12834,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8203D89D</NID>
-              <NAME>sceSysconGetBtPowerStatus</NAME>
+              <NAME>sceSysconGetHRPowerStatus</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -12846,7 +12846,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8356229C</NID>
-              <NAME>sceSysconGetDvePowerCtrl</NAME>
+              <NAME>sceSysconGetLeptonPowerCtrl</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -12870,7 +12870,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8844B5EE</NID>
-              <NAME>sceSysconGetHRPowerStatus</NAME>
+              <NAME>sceSysconGetHRWakeupStatus</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -12882,7 +12882,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x89C87536</NID>
-              <NAME>sceSyscon_driver_89C87536</NAME>
+              <NAME>sceSysconGetHRPowerCtrl</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -12906,7 +12906,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x90DDB37B</NID>
-              <NAME>sceSysconWriteGSensorReg</NAME>
+              <NAME>sceSysconGetGSensorVersion</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -12930,7 +12930,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9141E498</NID>
-              <NAME>sceSysconGetBtPowerCtrl</NAME>
+              <NAME>sceSysconGetMsPowerCtrl</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -12942,7 +12942,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9301E1B1</NID>
-              <NAME>sceSysconGetBtSwitch</NAME>
+              <NAME>sceSysconGetTachyonAwPowerCtrl</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -13014,7 +13014,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA04358DD</NID>
-              <NAME>sceSysconGetWlanPowerStatus</NAME>
+              <NAME>sceSysconGetBtPowerStatus</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -13038,7 +13038,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA2840D70</NID>
-              <NAME>sceSysconGetHRWakeupStatus</NAME>
+              <NAME>sceSysconGetWlanPowerStatus</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -13074,7 +13074,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA75E169B</NID>
-              <NAME>sceSyscon_driver_A75E169B</NAME>
+              <NAME>sceSysconWriteGSensorReg</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -13086,7 +13086,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA85C2DA9</NID>
-              <NAME>sceSysconGetTachyonAwPowerCtrl</NAME>
+              <NAME>sceSysconGetDvePowerCtrl</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -13194,7 +13194,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xBB56F7CD</NID>
-              <NAME>sceSysconGetUsbPowerCtrl</NAME>
+              <NAME>sceSysconGetWlanPowerCtrl</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -13314,7 +13314,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xCD4741CB</NID>
-              <NAME>sceSysconGetHPConnect</NAME>
+              <NAME>sceSysconGetBtPowerCtrl</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -13386,7 +13386,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xDC37B6FF</NID>
-              <NAME>sceSysconSetAffirmativeRertyMode</NAME>
+              <NAME>sceSysconSetPollingMode</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -13410,7 +13410,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xDF5E7FA8</NID>
-              <NAME>sceSysconGetHoldSwitch</NAME>
+              <NAME>sceSysconGetTachyonAvcPowerCtrl</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -13506,7 +13506,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF09C2BF3</NID>
-              <NAME>sceSysconGetWlanPowerCtrl</NAME>
+              <NAME>sceSysconGetLcdPowerCtrl</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -13554,7 +13554,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xFB155B49</NID>
-              <NAME>sceSyscon_driver_FB155B49</NAME>
+              <NAME>sceSysconGetWlanLedCtrl</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -13630,7 +13630,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x064CBEFA</NID>
-              <NAME>sceSyscon_driver_064CBEFA</NAME>
+              <NAME>sceSysconIsLowBattery</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -13708,7 +13708,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x14887DD6</NID>
-              <NAME>sceSysconGetTachyonAvcPowerCtrl</NAME>
+              <NAME>sceSysconGetHPConnect</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -13721,7 +13721,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1516FEBC</NID>
-              <NAME>sceSysconPowerStandby</NAME>
+              <NAME>sceSysconCtrlBtPower</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -13812,7 +13812,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3029639F</NID>
-              <NAME>sceSyscon_driver_3029639F</NAME>
+              <NAME>_sceSysconGetBaryonVersion</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -13825,7 +13825,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x315CABD2</NID>
-              <NAME>sceSysconGetScvCode</NAME>
+              <NAME>sceSysconCtrlGSensor</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -13851,7 +13851,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3A67BD9B</NID>
-              <NAME>sceSysconGetBtPowerCtrl</NAME>
+              <NAME>sceSysconGetMsPowerCtrl</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -13890,7 +13890,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x43A7052A</NID>
-              <NAME>sceSyscon_driver_43A7052A</NAME>
+              <NAME>sceSysconGetWlanLedCtrl</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -13929,7 +13929,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4792EFF0</NID>
-              <NAME>sceSysconGetBtSwitch</NAME>
+              <NAME>sceSysconGetTachyonAwPowerCtrl</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -14046,7 +14046,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x61EB0F0D</NID>
-              <NAME>sceSysconGetLcdPowerCtrl</NAME>
+              <NAME>sceSysconGetUsbPowerCtrl</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -14124,7 +14124,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6E2C46EC</NID>
-              <NAME>sceSysconGetHPConnect</NAME>
+              <NAME>sceSysconGetBtPowerCtrl</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -14163,7 +14163,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x725DEB89</NID>
-              <NAME>sceSysconGetHoldSwitch</NAME>
+              <NAME>sceSysconGetTachyonAvcPowerCtrl</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -14228,7 +14228,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x78E0EEAC</NID>
-              <NAME>sceSysconSetAffirmativeRertyMode</NAME>
+              <NAME>sceSysconSetPollingMode</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -14423,7 +14423,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x986F0E02</NID>
-              <NAME>sceSyscon_driver_986F0E02</NAME>
+              <NAME>sceSysconWriteGSensorReg</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -14462,7 +14462,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA33EA207</NID>
-              <NAME>sceSysconWriteGSensorReg</NAME>
+              <NAME>sceSysconGetGSensorVersion</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -14488,7 +14488,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB0151DFD</NID>
-              <NAME>sceSysconGetUsbPowerCtrl</NAME>
+              <NAME>sceSysconGetWlanPowerCtrl</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -14540,7 +14540,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB2C3A628</NID>
-              <NAME>sceSysconGetBaryonStatus</NAME>
+              <NAME>sceSysconGetHoldSwitch</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -14553,7 +14553,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB4F2E7AB</NID>
-              <NAME>sceSysconGetWlanSwitch</NAME>
+              <NAME>sceSysconGetTachyonVmePowerCtrl</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -14631,7 +14631,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC05FEEA3</NID>
-              <NAME>sceSysconGetTachyonAwPowerCtrl</NAME>
+              <NAME>sceSysconGetDvePowerCtrl</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -14644,7 +14644,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC146C4CF</NID>
-              <NAME>sceSyscon_driver_C146C4CF</NAME>
+              <NAME>sceSysconGetHRPowerCtrl</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -14683,7 +14683,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC325BF4B</NID>
-              <NAME>sceSyscon_driver_C325BF4B</NAME>
+              <NAME>sceSysconSetAffirmativeRertyMode</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -14696,7 +14696,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC38B6F9B</NID>
-              <NAME>sceSysconGetBtPowerStatus</NAME>
+              <NAME>sceSysconGetHRPowerStatus</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -14735,7 +14735,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC783AEFA</NID>
-              <NAME>sceSysconGetWlanPowerCtrl</NAME>
+              <NAME>sceSysconGetLcdPowerCtrl</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -14761,7 +14761,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xCCE484C6</NID>
-              <NAME>sceSysconGetDvePowerCtrl</NAME>
+              <NAME>sceSysconGetLeptonPowerCtrl</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -14826,7 +14826,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD3BAD761</NID>
-              <NAME>sceSysconGetHRPowerStatus</NAME>
+              <NAME>sceSysconGetHRWakeupStatus</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -14930,7 +14930,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xDD182ADD</NID>
-              <NAME>sceSysconGetTachyonVmePowerCtrl</NAME>
+              <NAME>sceSysconGetHddPowerCtrl</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -14956,7 +14956,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE42768B0</NID>
-              <NAME>sceSysconGetHRWakeupStatus</NAME>
+              <NAME>sceSysconGetWlanPowerStatus</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -15008,7 +15008,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xEC6915C2</NID>
-              <NAME>sceSysconGetWlanPowerStatus</NAME>
+              <NAME>sceSysconGetBtPowerStatus</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -15060,7 +15060,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF3186284</NID>
-              <NAME>sceSyscon_driver_F3186284</NAME>
+              <NAME>sceSysconGetWlanSwitch</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -15910,7 +15910,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE58B9388</NID>
-              <NAME>sceSysconGetHRPowerStatus</NAME>
+              <NAME>sceSysconGetHRWakeupStatus</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -15942,7 +15942,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xEF31EF4E</NID>
-              <NAME>sceSysconGetHRWakeupStatus</NAME>
+              <NAME>sceSysconGetHRPowerStatus</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>

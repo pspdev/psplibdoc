@@ -339,7 +339,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5419F363</NID>
-              <NAME>sceDdr_driver_5419F363</NAME>
+              <NAME>sceDdrReadDllDelay</NAME>
               <VERSIONS>
                 <VERSION>3.70</VERSION>
                 <VERSION>3.71</VERSION>
@@ -539,7 +539,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xDB06606D</NID>
-              <NAME>sceDdr_driver_DB06606D</NAME>
+              <NAME>sceDdrReadDllDelay</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -632,7 +632,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x922E68D8</NID>
-              <NAME>sceDdr_driver_922E68D8</NAME>
+              <NAME>sceDdrReadDllDelay</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -733,7 +733,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x74594037</NID>
-              <NAME>sceDdr_driver_74594037</NAME>
+              <NAME>sceDdrReadDllDelay</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -939,7 +939,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC6B7CCDE</NID>
-              <NAME>sceDdr_driver_C6B7CCDE</NAME>
+              <NAME>sceDdrReadDllDelay</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -1037,7 +1037,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x67F9658E</NID>
-              <NAME>sceDdr_driver_67F9658E</NAME>
+              <NAME>sceDdrReadDllDelay</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -1176,7 +1176,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xEF5E4465</NID>
-              <NAME>sceDdr_driver_EF5E4465</NAME>
+              <NAME>sceDdrReadDllDelay</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -1216,7 +1216,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1970E996</NID>
-              <NAME>sceDdr_driver_1970E996</NAME>
+              <NAME>sceDdrReadDllDelay</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -1436,7 +1436,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x95B9A692</NID>
-              <NAME>sceDdr_driver_95B9A692</NAME>
+              <NAME>sceDdrReadDllDelay</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -5172,7 +5172,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4E875FE8</NID>
-              <NAME>sceDmacplusAcquireIntr</NAME>
+              <NAME>sceDmacplusAvcDoVME</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -5199,7 +5199,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7CD63CBE</NID>
-              <NAME>sceDmacplusAvcDoVME</NAME>
+              <NAME>sceDmacplusAvcDoAVCdec</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -5462,7 +5462,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xAF5B0967</NID>
-              <NAME>sceDmacplusAvcDoVME</NAME>
+              <NAME>sceDmacplusAvcDoAVCdec</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -5514,7 +5514,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF634154D</NID>
-              <NAME>sceDmacplusAcquireIntr</NAME>
+              <NAME>sceDmacplusAvcDoVME</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -5583,7 +5583,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9C492B9B</NID>
-              <NAME>sceDmacplusAcquireIntr</NAME>
+              <NAME>sceDmacplusAvcDoVME</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -5639,7 +5639,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD126494B</NID>
-              <NAME>sceDmacplusAvcDoVME</NAME>
+              <NAME>sceDmacplusAvcDoAVCdec</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -6268,7 +6268,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x429346E2</NID>
-              <NAME>sceGpioDisableIntr</NAME>
+              <NAME>sceGpioEnableIntr</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -6479,7 +6479,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF49D700F</NID>
-              <NAME>sceGpioDisableIntr</NAME>
+              <NAME>sceGpioEnableIntr</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -6570,7 +6570,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD92F888E</NID>
-              <NAME>sceGpioDisableIntr</NAME>
+              <NAME>sceGpioEnableIntr</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -6642,7 +6642,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x66995E31</NID>
-              <NAME>sceGpioDisableIntr</NAME>
+              <NAME>sceGpioEnableIntr</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -6768,7 +6768,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x55ED9561</NID>
-              <NAME>sceGpioDisableIntr</NAME>
+              <NAME>sceGpioEnableIntr</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -6858,7 +6858,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB0D23234</NID>
-              <NAME>sceGpioDisableIntr</NAME>
+              <NAME>sceGpioEnableIntr</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -7034,7 +7034,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xDDAFD05C</NID>
-              <NAME>sceGpioDisableIntr</NAME>
+              <NAME>sceGpioEnableIntr</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -7396,7 +7396,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4D11B5AC</NID>
-              <NAME>sceI2cSetDebugHandlers</NAME>
+              <NAME>sceI2cSetPollingMode</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -7414,7 +7414,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7D69F3D2</NID>
-              <NAME>sceI2cSetPollingMode</NAME>
+              <NAME>sceI2cSetDebugHandlers</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -7486,7 +7486,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x07529D1C</NID>
-              <NAME>sceI2cSetDebugHandlers</NAME>
+              <NAME>sceI2cSetPollingMode</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -7530,7 +7530,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x793A9D11</NID>
-              <NAME>sceI2cSetPollingMode</NAME>
+              <NAME>sceI2cSetDebugHandlers</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -9403,7 +9403,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x328169E2</NID>
-              <NAME>sceLcdcReset</NAME>
+              <NAME>sceLcdcReadUnderflow</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -9424,7 +9424,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x390BC804</NID>
-              <NAME>sceLcdc_driver_390BC804</NAME>
+              <NAME>sceLcdcSetMode</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -9438,7 +9438,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x50569347</NID>
-              <NAME>sceLcdcInit</NAME>
+              <NAME>sceLcdcResume</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -9480,7 +9480,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8C5F1431</NID>
-              <NAME>sceLcdcReadUnderflow</NAME>
+              <NAME>sceLcdcReset</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -9529,7 +9529,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xDB9894F6</NID>
-              <NAME>sceLcdcResume</NAME>
+              <NAME>sceLcdcInit</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -9550,7 +9550,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x01F72D52</NID>
-              <NAME>sceLcdcReset</NAME>
+              <NAME>sceLcdcReadUnderflow</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -9568,7 +9568,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x069F1235</NID>
-              <NAME>sceLcdc_driver_069F1235</NAME>
+              <NAME>sceLcdcSetMode</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -9622,7 +9622,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3505CFF1</NID>
-              <NAME>sceLcdcReadUnderflow</NAME>
+              <NAME>sceLcdcReset</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -9795,7 +9795,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x362939F0</NID>
-              <NAME>sceLcdcReadUnderflow</NAME>
+              <NAME>sceLcdcReset</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -9821,7 +9821,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x42BA9D50</NID>
-              <NAME>sceLcdc_driver_42BA9D50</NAME>
+              <NAME>sceLcdcSetMode</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -9886,7 +9886,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x92A62D9B</NID>
-              <NAME>sceLcdcReset</NAME>
+              <NAME>sceLcdcReadUnderflow</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -10062,7 +10062,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x75C4DA9A</NID>
-              <NAME>sceLcdcReset</NAME>
+              <NAME>sceLcdcReadUnderflow</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -10126,7 +10126,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC004BBE0</NID>
-              <NAME>sceLcdcReadUnderflow</NAME>
+              <NAME>sceLcdcReset</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -10142,7 +10142,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE9DBD35F</NID>
-              <NAME>sceLcdc_driver_E9DBD35F</NAME>
+              <NAME>sceLcdcSetMode</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -16671,7 +16671,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE385D8C3</NID>
-              <NAME>sceSysreg_driver_E385D8C3</NAME>
+              <NAME>sceSysregSramAtomicRead</NAME>
               <VERSIONS>
                 <VERSION>3.70</VERSION>
                 <VERSION>3.71</VERSION>
@@ -17119,7 +17119,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3C881141</NID>
-              <NAME>sceSysreg_driver_3C881141</NAME>
+              <NAME>sceSysregSramAtomicRead</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -18227,7 +18227,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x08B83778</NID>
-              <NAME>sceSysregApbBusClockEnable</NAME>
+              <NAME>sceSysregAtahddIoEnable</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -18238,7 +18238,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x09F206C7</NID>
-              <NAME>sceSysregTopResetEnable</NAME>
+              <NAME>sceSysregAtaClkEnable</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -18249,7 +18249,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0CD656E4</NID>
-              <NAME>sceSysregEmcsmBusClockEnable</NAME>
+              <NAME>sceSysregPwmIoEnable</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -18260,7 +18260,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0E2F7BD3</NID>
-              <NAME>sceSysregAtaIoEnable</NAME>
+              <NAME>sceSysregAwEdramBusClockEnable</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -18282,7 +18282,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0FB35B18</NID>
-              <NAME>sceSysregAwEdramBusClockEnable</NAME>
+              <NAME>sceSysregAtaIoEnable</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -18403,7 +18403,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1FA5CE08</NID>
-              <NAME>sceSysregMsifClkEnable</NAME>
+              <NAME>sceSysregMsifResetEnable</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -18469,7 +18469,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2B82EBF2</NID>
-              <NAME>sceSysregScResetEnable</NAME>
+              <NAME>sceSysregAtahddClkEnable</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -18502,7 +18502,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2DC04B54</NID>
-              <NAME>sceSysregMsifResetEnable</NAME>
+              <NAME>sceSysregMsifClkEnable</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -18546,7 +18546,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x32F3A38B</NID>
-              <NAME>sceSysregAtahddIoDisable</NAME>
+              <NAME>sceSysregApbBusClockDisable</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -18557,7 +18557,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x33E775F1</NID>
-              <NAME>sceSysregAwRegBBusClockDisable</NAME>
+              <NAME>sceSysregUsbIoDisable</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -18568,7 +18568,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x342A75DD</NID>
-              <NAME>sceSysregAwRegBBusClockEnable</NAME>
+              <NAME>sceSysregUsbIoEnable</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -18612,7 +18612,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3F676E44</NID>
-              <NAME>sceSysregIicIoEnable</NAME>
+              <NAME>sceSysregUsbBusClockEnable</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -18656,7 +18656,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4256855A</NID>
-              <NAME>sceSysregIicIoDisable</NAME>
+              <NAME>sceSysregUsbBusClockDisable</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -18667,7 +18667,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x432D800C</NID>
-              <NAME>sceSysregEmcsmBusClockDisable</NAME>
+              <NAME>sceSysregPwmIoDisable</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -18700,7 +18700,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x473A991C</NID>
-              <NAME>sceSysreg_driver_473A991C</NAME>
+              <NAME>sceSysregSramAtomicRead</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -18843,7 +18843,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6A22D226</NID>
-              <NAME>sceSysregAtahddClkDisable</NAME>
+              <NAME>sceSysregAwRegABusClockDisable</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -18920,7 +18920,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6FB0BEA4</NID>
-              <NAME>sceSysreg_driver_6FB0BEA4</NAME>
+              <NAME>sceSysregAtahddClkDisable</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -18964,7 +18964,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x78F18554</NID>
-              <NAME>sceSysregUsbBusClockDisable</NAME>
+              <NAME>sceSysregIicIoDisable</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -19008,7 +19008,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7C2C0870</NID>
-              <NAME>sceSysreg_driver_7C2C0870</NAME>
+              <NAME>sceSysregAwRegABusClockEnable</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -19019,7 +19019,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7D26ED77</NID>
-              <NAME>sceSysregAtahddClkEnable</NAME>
+              <NAME>sceSysregScResetEnable</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -19118,7 +19118,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8C33B180</NID>
-              <NAME>sceSysregUsbIoDisable</NAME>
+              <NAME>sceSysregAwRegBBusClockDisable</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -19184,7 +19184,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9BDE3D5F</NID>
-              <NAME>sceSysregMeBusClockEnable</NAME>
+              <NAME>sceSysregTopResetEnable</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -19327,7 +19327,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB5594C66</NID>
-              <NAME>sceSysregMsifClkDisable</NAME>
+              <NAME>sceSysregMsifResetDisable</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -19338,7 +19338,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB60FBA15</NID>
-              <NAME>sceSysregAtaClkEnable</NAME>
+              <NAME>sceSysregMeBusClockEnable</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -19459,7 +19459,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC168E080</NID>
-              <NAME>sceSysregApbBusClockDisable</NAME>
+              <NAME>sceSysregAtahddIoDisable</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -19503,7 +19503,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC9E80385</NID>
-              <NAME>sceSysregAtaIoDisable</NAME>
+              <NAME>sceSysregAwEdramBusClockDisable</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -19525,7 +19525,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xCC847976</NID>
-              <NAME>sceSysregUsbBusClockEnable</NAME>
+              <NAME>sceSysregIicIoEnable</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -19547,7 +19547,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xCEF89730</NID>
-              <NAME>sceSysregAwEdramBusClockDisable</NAME>
+              <NAME>sceSysregAtaIoDisable</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -19569,7 +19569,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD5F516B2</NID>
-              <NAME>sceSysregUsbIoEnable</NAME>
+              <NAME>sceSysregAwRegBBusClockEnable</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -19657,7 +19657,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE6B973CA</NID>
-              <NAME>sceSysregMsifResetDisable</NAME>
+              <NAME>sceSysregMsifClkDisable</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -19679,7 +19679,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xECF7B8A6</NID>
-              <NAME>sceSysregAtahddIoEnable</NAME>
+              <NAME>sceSysregApbBusClockEnable</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -19859,7 +19859,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x06943D7E</NID>
-              <NAME>sceSysregUsbIoDisable</NAME>
+              <NAME>sceSysregAwRegBBusClockDisable</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -19867,7 +19867,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x091B935F</NID>
-              <NAME>sceSysregAtahddIoDisable</NAME>
+              <NAME>sceSysregApbBusClockDisable</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -19955,7 +19955,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1AAA53F8</NID>
-              <NAME>sceSysreg_driver_1AAA53F8</NAME>
+              <NAME>sceSysregAwRegABusClockEnable</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -19963,7 +19963,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1D70AFDA</NID>
-              <NAME>sceSysregUsbBusClockEnable</NAME>
+              <NAME>sceSysregIicIoEnable</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -19995,7 +19995,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x20BA7071</NID>
-              <NAME>sceSysregAwRegBBusClockEnable</NAME>
+              <NAME>sceSysregUsbIoEnable</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -20043,7 +20043,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2D9CDB49</NID>
-              <NAME>sceSysregUsbIoEnable</NAME>
+              <NAME>sceSysregAwRegBBusClockEnable</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -20083,7 +20083,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x32988C0F</NID>
-              <NAME>sceSysregScResetEnable</NAME>
+              <NAME>sceSysregAtahddClkEnable</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -20147,7 +20147,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x43099F52</NID>
-              <NAME>sceSysregMsifClkDisable</NAME>
+              <NAME>sceSysregMsifResetDisable</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -20163,7 +20163,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x43DA8CDA</NID>
-              <NAME>sceSysregAtahddClkDisable</NAME>
+              <NAME>sceSysregAwRegABusClockDisable</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -20195,7 +20195,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x47286170</NID>
-              <NAME>sceSysregEmcsmBusClockEnable</NAME>
+              <NAME>sceSysregPwmIoEnable</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -20219,7 +20219,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4B5431C9</NID>
-              <NAME>sceSysregEmcsmBusClockDisable</NAME>
+              <NAME>sceSysregPwmIoDisable</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -20235,7 +20235,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4D264BF5</NID>
-              <NAME>sceSysregApbBusClockEnable</NAME>
+              <NAME>sceSysregAtahddIoEnable</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -20243,7 +20243,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4D823977</NID>
-              <NAME>sceSysregMeBusClockEnable</NAME>
+              <NAME>sceSysregTopResetEnable</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -20259,7 +20259,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x51747F51</NID>
-              <NAME>sceSysregMsifResetDisable</NAME>
+              <NAME>sceSysregMsifClkDisable</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -20267,7 +20267,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5267C545</NID>
-              <NAME>sceSysregUsbBusClockDisable</NAME>
+              <NAME>sceSysregIicIoDisable</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -20283,7 +20283,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5897F1E7</NID>
-              <NAME>sceSysregAwEdramBusClockEnable</NAME>
+              <NAME>sceSysregAtaIoEnable</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -20355,7 +20355,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x66176EC2</NID>
-              <NAME>sceSysregAtaIoEnable</NAME>
+              <NAME>sceSysregAwEdramBusClockEnable</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -20379,7 +20379,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x693BFD93</NID>
-              <NAME>sceSysreg_driver_693BFD93</NAME>
+              <NAME>sceSysregAtahddClkDisable</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -20427,7 +20427,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x73E26775</NID>
-              <NAME>sceSysregIicIoDisable</NAME>
+              <NAME>sceSysregUsbBusClockDisable</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -20435,7 +20435,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x74B266E3</NID>
-              <NAME>sceSysregApbBusClockDisable</NAME>
+              <NAME>sceSysregAtahddIoDisable</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -20483,7 +20483,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7F343EE1</NID>
-              <NAME>sceSysregMsifClkEnable</NAME>
+              <NAME>sceSysregMsifResetEnable</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -20491,7 +20491,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x80F3148C</NID>
-              <NAME>sceSysregAwRegBBusClockDisable</NAME>
+              <NAME>sceSysregUsbIoDisable</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -20499,7 +20499,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8192CC3E</NID>
-              <NAME>sceSysregTopResetEnable</NAME>
+              <NAME>sceSysregAtaClkEnable</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -20563,7 +20563,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8EC32929</NID>
-              <NAME>sceSysreg_driver_8EC32929</NAME>
+              <NAME>sceSysregSramAtomicRead</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -20595,7 +20595,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA1F31D68</NID>
-              <NAME>sceSysregIicIoEnable</NAME>
+              <NAME>sceSysregUsbBusClockEnable</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -20619,7 +20619,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xADEA4B36</NID>
-              <NAME>sceSysregAtaIoDisable</NAME>
+              <NAME>sceSysregAwEdramBusClockDisable</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -20643,7 +20643,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xAFDDBAFB</NID>
-              <NAME>sceSysregAtaClkEnable</NAME>
+              <NAME>sceSysregMeBusClockEnable</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -20675,7 +20675,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC127390C</NID>
-              <NAME>sceSysregMsifResetEnable</NAME>
+              <NAME>sceSysregMsifClkEnable</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -20787,7 +20787,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD6783B37</NID>
-              <NAME>sceSysregAtahddClkEnable</NAME>
+              <NAME>sceSysregScResetEnable</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -20883,7 +20883,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE97DDD67</NID>
-              <NAME>sceSysregAwEdramBusClockDisable</NAME>
+              <NAME>sceSysregAtaIoDisable</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -20947,7 +20947,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF973CA10</NID>
-              <NAME>sceSysregAtahddIoEnable</NAME>
+              <NAME>sceSysregApbBusClockEnable</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -21003,7 +21003,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x00CEA69D</NID>
-              <NAME>sceSysregIicIoEnable</NAME>
+              <NAME>sceSysregUsbBusClockEnable</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -21073,7 +21073,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x03E84901</NID>
-              <NAME>sceSysregAwRegBBusClockEnable</NAME>
+              <NAME>sceSysregUsbIoEnable</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -21101,7 +21101,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x04FA5F9F</NID>
-              <NAME>sceSysregIicIoDisable</NAME>
+              <NAME>sceSysregUsbBusClockDisable</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -21115,7 +21115,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x05A0D371</NID>
-              <NAME>sceSysregAtaIoEnable</NAME>
+              <NAME>sceSysregAwEdramBusClockEnable</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -21143,7 +21143,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x08E0EE7E</NID>
-              <NAME>sceSysregAtaClkEnable</NAME>
+              <NAME>sceSysregMeBusClockEnable</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -21227,7 +21227,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x126F5946</NID>
-              <NAME>sceSysregAtahddClkDisable</NAME>
+              <NAME>sceSysregAwRegABusClockDisable</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -21353,7 +21353,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x23944179</NID>
-              <NAME>sceSysregUsbBusClockEnable</NAME>
+              <NAME>sceSysregIicIoEnable</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -21395,7 +21395,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x26D97F66</NID>
-              <NAME>sceSysregMeBusClockEnable</NAME>
+              <NAME>sceSysregTopResetEnable</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -21507,7 +21507,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3616B538</NID>
-              <NAME>sceSysregScResetEnable</NAME>
+              <NAME>sceSysregAtahddClkEnable</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -21535,7 +21535,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x36DA035E</NID>
-              <NAME>sceSysregAtahddClkEnable</NAME>
+              <NAME>sceSysregScResetEnable</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -21591,7 +21591,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3AAE2AE9</NID>
-              <NAME>sceSysregMsifResetDisable</NAME>
+              <NAME>sceSysregMsifClkDisable</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -21605,7 +21605,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3C5806AF</NID>
-              <NAME>sceSysreg_driver_3C5806AF</NAME>
+              <NAME>sceSysregAwRegABusClockEnable</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -21633,7 +21633,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3F0DF46D</NID>
-              <NAME>sceSysregApbBusClockDisable</NAME>
+              <NAME>sceSysregAtahddIoDisable</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -21661,7 +21661,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x421E5DCF</NID>
-              <NAME>sceSysregAwEdramBusClockDisable</NAME>
+              <NAME>sceSysregAtaIoDisable</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -21703,7 +21703,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x463B488C</NID>
-              <NAME>sceSysregAwEdramBusClockEnable</NAME>
+              <NAME>sceSysregAtaIoEnable</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -21829,7 +21829,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x63FBF749</NID>
-              <NAME>sceSysregMsifClkDisable</NAME>
+              <NAME>sceSysregMsifResetDisable</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -21871,7 +21871,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6B5C5FD0</NID>
-              <NAME>sceSysregEmcsmBusClockEnable</NAME>
+              <NAME>sceSysregPwmIoEnable</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -21885,7 +21885,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6CD41073</NID>
-              <NAME>sceSysregMsifResetEnable</NAME>
+              <NAME>sceSysregMsifClkEnable</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -21899,7 +21899,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6D204F2A</NID>
-              <NAME>sceSysregUsbBusClockDisable</NAME>
+              <NAME>sceSysregIicIoDisable</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -21913,7 +21913,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x70DB03B3</NID>
-              <NAME>sceSysregAtahddIoEnable</NAME>
+              <NAME>sceSysregApbBusClockEnable</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -21927,7 +21927,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x73F75CF8</NID>
-              <NAME>sceSysregAtahddIoDisable</NAME>
+              <NAME>sceSysregApbBusClockDisable</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -22039,7 +22039,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x80995BB5</NID>
-              <NAME>sceSysregEmcsmBusClockDisable</NAME>
+              <NAME>sceSysregPwmIoDisable</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -22053,7 +22053,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x819ACEB6</NID>
-              <NAME>sceSysregUsbIoEnable</NAME>
+              <NAME>sceSysregAwRegBBusClockEnable</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -22235,7 +22235,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9AFD029D</NID>
-              <NAME>sceSysregPllGetBaseFrequency</NAME>
+              <NAME>sceSysregPllGetFrequency</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -22375,7 +22375,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xAE663FC3</NID>
-              <NAME>sceSysregMsifClkEnable</NAME>
+              <NAME>sceSysregMsifResetEnable</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -22389,7 +22389,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xAFD7C10B</NID>
-              <NAME>sceSysregTopResetEnable</NAME>
+              <NAME>sceSysregAtaClkEnable</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -22445,7 +22445,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB5CD678F</NID>
-              <NAME>sceSysregAwRegBBusClockDisable</NAME>
+              <NAME>sceSysregUsbIoDisable</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -22543,7 +22543,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xBE63A2B9</NID>
-              <NAME>sceSysregAtaIoDisable</NAME>
+              <NAME>sceSysregAwEdramBusClockDisable</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -22935,7 +22935,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF03852E0</NID>
-              <NAME>sceSysreg_driver_F03852E0</NAME>
+              <NAME>sceSysregSramAtomicRead</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -23019,7 +23019,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xFB40B1AA</NID>
-              <NAME>sceSysregApbBusClockEnable</NAME>
+              <NAME>sceSysregAtahddIoEnable</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -23033,7 +23033,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xFC42CD72</NID>
-              <NAME>sceSysreg_driver_FC42CD72</NAME>
+              <NAME>sceSysregAtahddClkDisable</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -23047,7 +23047,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xFE32C7C1</NID>
-              <NAME>sceSysregUsbIoDisable</NAME>
+              <NAME>sceSysregAwRegBBusClockDisable</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -23061,7 +23061,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xFF39996C</NID>
-              <NAME>sceSysregPllGetFrequency</NAME>
+              <NAME>sceSysregPllGetBaseFrequency</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -23089,14 +23089,14 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x06919CC4</NID>
-              <NAME>sceSysregSpiIoDisable</NAME>
+              <NAME>sceSysregUsbhostBusClockDisable</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
             </FUNCTION>
             <FUNCTION>
               <NID>0x07A19714</NID>
-              <NAME>sceSysregUsbIoEnable</NAME>
+              <NAME>sceSysregAwRegBBusClockEnable</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -23145,7 +23145,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0C353EDB</NID>
-              <NAME>sceSysregPwmClkEnable</NAME>
+              <NAME>sceSysregAtahddBusClockEnable</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -23215,14 +23215,14 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x19C3F18A</NID>
-              <NAME>sceSysreg_driver_19C3F18A</NAME>
+              <NAME>sceSysregAwRegABusClockDisable</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
             </FUNCTION>
             <FUNCTION>
               <NID>0x1AD898BB</NID>
-              <NAME>sceSysregUsbBusClockEnable</NAME>
+              <NAME>sceSysregIicIoEnable</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -23313,7 +23313,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2ADC3BA2</NID>
-              <NAME>sceSysregAwRegBBusClockEnable</NAME>
+              <NAME>sceSysregUsbIoEnable</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -23341,7 +23341,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x306A2CFD</NID>
-              <NAME>sceSysreg_driver_306A2CFD</NAME>
+              <NAME>sceSysregPwmClkDisable</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -23362,14 +23362,14 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x31AD03AF</NID>
-              <NAME>sceSysregAtahddClkEnable</NAME>
+              <NAME>sceSysregScResetEnable</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
             </FUNCTION>
             <FUNCTION>
               <NID>0x34405E64</NID>
-              <NAME>sceSysregApbBusClockDisable</NAME>
+              <NAME>sceSysregAtahddIoDisable</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -23411,14 +23411,14 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x397C4943</NID>
-              <NAME>sceSysreg_driver_397C4943</NAME>
+              <NAME>sceSysregPwmIoDisable</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
             </FUNCTION>
             <FUNCTION>
               <NID>0x3AAC52BD</NID>
-              <NAME>sceSysregAtaIoDisable</NAME>
+              <NAME>sceSysregAwEdramBusClockDisable</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -23432,7 +23432,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x420894C0</NID>
-              <NAME>sceSysregMsifClkDisable</NAME>
+              <NAME>sceSysregMsifResetDisable</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -23446,7 +23446,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x49D4C5EC</NID>
-              <NAME>sceSysregMeBusClockDisable</NAME>
+              <NAME>sceSysregAtaClkDisable</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -23460,7 +23460,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5301E676</NID>
-              <NAME>sceSysregIicIoDisable</NAME>
+              <NAME>sceSysregUsbBusClockDisable</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -23474,7 +23474,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x57795E38</NID>
-              <NAME>sceSysregAwEdramBusClockEnable</NAME>
+              <NAME>sceSysregAtaIoEnable</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -23488,7 +23488,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x586CD3CF</NID>
-              <NAME>sceSysregAtahddIoDisable</NAME>
+              <NAME>sceSysregApbBusClockDisable</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -23523,7 +23523,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5D2A64A9</NID>
-              <NAME>sceSysregUsbhostBusClockEnable</NAME>
+              <NAME>sceSysregLcdcClkEnable</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -23558,14 +23558,14 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x68D6E41E</NID>
-              <NAME>sceSysregAtahddBusClockDisable</NAME>
+              <NAME>sceSysregLcdcClkDisable</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
             </FUNCTION>
             <FUNCTION>
               <NID>0x69A08927</NID>
-              <NAME>sceSysregUsbIoDisable</NAME>
+              <NAME>sceSysregAwRegBBusClockDisable</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -23607,7 +23607,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6FC86344</NID>
-              <NAME>sceSysregScResetEnable</NAME>
+              <NAME>sceSysregAwRegABusClockEnable</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -23628,7 +23628,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7226A942</NID>
-              <NAME>sceSysregAwEdramBusClockDisable</NAME>
+              <NAME>sceSysregAtaIoDisable</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -23649,14 +23649,14 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x745F7BFC</NID>
-              <NAME>sceSysregMsifResetEnable</NAME>
+              <NAME>sceSysregMsifClkEnable</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
             </FUNCTION>
             <FUNCTION>
               <NID>0x7461AAA6</NID>
-              <NAME>sceSysreg_driver_7461AAA6</NAME>
+              <NAME>sceSysregSramAtomicRead</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -23684,7 +23684,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x78CB0228</NID>
-              <NAME>sceSysregUartIoEnable</NAME>
+              <NAME>sceSysregAudioClkEnable</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -23705,7 +23705,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x802796AD</NID>
-              <NAME>sceSysregAtahddIoEnable</NAME>
+              <NAME>sceSysregApbBusClockEnable</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -23719,7 +23719,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x88FCE009</NID>
-              <NAME>sceSysregPwmClkDisable</NAME>
+              <NAME>sceSysregAtahddBusClockDisable</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -23775,7 +23775,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x936B2F6E</NID>
-              <NAME>sceSysreg_driver_936B2F6E</NAME>
+              <NAME>sceSysregPwmClkEnable</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -23922,7 +23922,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB079998B</NID>
-              <NAME>sceSysregApbBusClockEnable</NAME>
+              <NAME>sceSysregAtahddIoEnable</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -23936,7 +23936,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB14B1F1A</NID>
-              <NAME>sceSysregIicIoEnable</NAME>
+              <NAME>sceSysregUsbBusClockEnable</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -24013,7 +24013,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xBE996EFE</NID>
-              <NAME>sceSysregUsbBusClockDisable</NAME>
+              <NAME>sceSysregIicIoDisable</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -24055,21 +24055,21 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC5473D57</NID>
-              <NAME>sceSysregMeBusClockEnable</NAME>
+              <NAME>sceSysregTopResetEnable</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
             </FUNCTION>
             <FUNCTION>
               <NID>0xC62FAB3F</NID>
-              <NAME>sceSysregAwRegBBusClockDisable</NAME>
+              <NAME>sceSysregUsbIoDisable</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
             </FUNCTION>
             <FUNCTION>
               <NID>0xC8E7D04C</NID>
-              <NAME>sceSysregMsifClkEnable</NAME>
+              <NAME>sceSysregMsifResetEnable</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -24090,14 +24090,14 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xCCAD917C</NID>
-              <NAME>sceSysregEmcsmIoEnable</NAME>
+              <NAME>sceSysregAtahddClkEnable</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
             </FUNCTION>
             <FUNCTION>
               <NID>0xCD5BFEA3</NID>
-              <NAME>sceSysregTopResetEnable</NAME>
+              <NAME>sceSysregMeBusClockEnable</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -24132,7 +24132,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD178B568</NID>
-              <NAME>sceSysregMsifResetDisable</NAME>
+              <NAME>sceSysregMsifClkDisable</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -24160,7 +24160,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD867A26F</NID>
-              <NAME>sceSysregEmcsmBusClockEnable</NAME>
+              <NAME>sceSysregPwmIoEnable</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -24251,14 +24251,14 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF3A210CE</NID>
-              <NAME>sceSysregAtaIoEnable</NAME>
+              <NAME>sceSysregAwEdramBusClockEnable</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
             </FUNCTION>
             <FUNCTION>
               <NID>0xF4897EE2</NID>
-              <NAME>sceSysregLcdcClkEnable</NAME>
+              <NAME>sceSysregUsbhostBusClockEnable</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -24279,7 +24279,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF6595A1C</NID>
-              <NAME>sceSysregEmcsmIoDisable</NAME>
+              <NAME>sceSysregAtahddClkDisable</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -24314,7 +24314,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xFF03262B</NID>
-              <NAME>sceSysregAtaClkDisable</NAME>
+              <NAME>sceSysregMeBusClockDisable</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -24330,7 +24330,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x046FE30E</NID>
-              <NAME>sceSysregMsifResetDisable</NAME>
+              <NAME>sceSysregMsifClkDisable</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -24375,7 +24375,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0E441BEB</NID>
-              <NAME>sceSysregEmcsmIoEnable</NAME>
+              <NAME>sceSysregAtahddClkEnable</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -24429,7 +24429,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x14E314B0</NID>
-              <NAME>sceSysregAwRegBBusClockDisable</NAME>
+              <NAME>sceSysregUsbIoDisable</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -24438,7 +24438,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1663DA05</NID>
-              <NAME>sceSysregAtahddIoDisable</NAME>
+              <NAME>sceSysregApbBusClockDisable</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -24519,7 +24519,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x25EA91E5</NID>
-              <NAME>sceSysregAwEdramBusClockDisable</NAME>
+              <NAME>sceSysregAtaIoDisable</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -24600,7 +24600,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2B3BE2C8</NID>
-              <NAME>sceSysregTopResetEnable</NAME>
+              <NAME>sceSysregMeBusClockEnable</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -24609,7 +24609,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2C0E5FA5</NID>
-              <NAME>sceSysregAwEdramBusClockEnable</NAME>
+              <NAME>sceSysregAtaIoEnable</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -24645,7 +24645,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x313DD64A</NID>
-              <NAME>sceSysregIicIoDisable</NAME>
+              <NAME>sceSysregUsbBusClockDisable</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -24663,7 +24663,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x32239008</NID>
-              <NAME>sceSysregSpiIoDisable</NAME>
+              <NAME>sceSysregUsbhostBusClockDisable</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -24726,7 +24726,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3B286D7A</NID>
-              <NAME>sceSysregAtahddClkEnable</NAME>
+              <NAME>sceSysregScResetEnable</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -24843,7 +24843,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5178FB81</NID>
-              <NAME>sceSysreg_driver_5178FB81</NAME>
+              <NAME>sceSysregSramAtomicRead</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -24906,7 +24906,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5AB2CF90</NID>
-              <NAME>sceSysregUsbIoDisable</NAME>
+              <NAME>sceSysregAwRegBBusClockDisable</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -24951,7 +24951,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6637667D</NID>
-              <NAME>sceSysregUsbIoEnable</NAME>
+              <NAME>sceSysregAwRegBBusClockEnable</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -24996,7 +24996,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x739A33F0</NID>
-              <NAME>sceSysregAtaIoEnable</NAME>
+              <NAME>sceSysregAwEdramBusClockEnable</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -25041,7 +25041,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x774775CA</NID>
-              <NAME>sceSysregAtaClkDisable</NAME>
+              <NAME>sceSysregMeBusClockDisable</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -25050,7 +25050,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x77831D41</NID>
-              <NAME>sceSysregPwmClkEnable</NAME>
+              <NAME>sceSysregAtahddBusClockEnable</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -25113,7 +25113,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x87176F00</NID>
-              <NAME>sceSysregApbBusClockEnable</NAME>
+              <NAME>sceSysregAtahddIoEnable</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -25167,7 +25167,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x91616908</NID>
-              <NAME>sceSysregEmcsmIoDisable</NAME>
+              <NAME>sceSysregAtahddClkDisable</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -25239,7 +25239,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9EBD0CD2</NID>
-              <NAME>sceSysreg_driver_9EBD0CD2</NAME>
+              <NAME>sceSysregAwRegABusClockDisable</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -25248,7 +25248,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9EF98522</NID>
-              <NAME>sceSysregMeBusClockEnable</NAME>
+              <NAME>sceSysregTopResetEnable</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -25266,7 +25266,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA25740B8</NID>
-              <NAME>sceSysregDmacBusClockDisable</NAME>
+              <NAME>sceSysregAudioClkoutIoDisable</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -25275,7 +25275,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA3C7B0C1</NID>
-              <NAME>sceSysregAtaIoDisable</NAME>
+              <NAME>sceSysregAwEdramBusClockDisable</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -25302,7 +25302,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA8235369</NID>
-              <NAME>sceSysregAtahddIoEnable</NAME>
+              <NAME>sceSysregApbBusClockEnable</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -25338,7 +25338,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB2B17B0F</NID>
-              <NAME>sceSysregPwmClkDisable</NAME>
+              <NAME>sceSysregAtahddBusClockDisable</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -25356,7 +25356,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB50B1767</NID>
-              <NAME>sceSysregApbBusClockDisable</NAME>
+              <NAME>sceSysregAtahddIoDisable</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -25365,7 +25365,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB733A263</NID>
-              <NAME>sceSysregUartIoEnable</NAME>
+              <NAME>sceSysregAudioClkEnable</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -25374,7 +25374,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB85674BC</NID>
-              <NAME>sceSysregLcdcClkEnable</NAME>
+              <NAME>sceSysregUsbhostBusClockEnable</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -25383,7 +25383,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xBA3FADB4</NID>
-              <NAME>sceSysregIicIoEnable</NAME>
+              <NAME>sceSysregUsbBusClockEnable</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -25473,7 +25473,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xCA901512</NID>
-              <NAME>sceSysregMsifResetEnable</NAME>
+              <NAME>sceSysregMsifClkEnable</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -25527,7 +25527,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xDF06373E</NID>
-              <NAME>sceSysregScResetEnable</NAME>
+              <NAME>sceSysregAwRegABusClockEnable</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -25590,7 +25590,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE6A812AA</NID>
-              <NAME>sceSysregMsifClkEnable</NAME>
+              <NAME>sceSysregMsifResetEnable</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -25689,7 +25689,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF5509B44</NID>
-              <NAME>sceSysregAwRegBBusClockEnable</NAME>
+              <NAME>sceSysregUsbIoEnable</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -25698,7 +25698,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF6922705</NID>
-              <NAME>sceSysregMeBusClockDisable</NAME>
+              <NAME>sceSysregAtaClkDisable</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -25716,7 +25716,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF81EC5B9</NID>
-              <NAME>sceSysregMsifClkDisable</NAME>
+              <NAME>sceSysregMsifResetDisable</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -25725,7 +25725,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x021D76FC</NID>
-              <NAME>sceSysregApbBusClockEnable</NAME>
+              <NAME>sceSysregAtahddIoEnable</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -25790,7 +25790,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x096A438F</NID>
-              <NAME>sceSysregUsbIoEnable</NAME>
+              <NAME>sceSysregAwRegBBusClockEnable</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -25868,7 +25868,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x16859359</NID>
-              <NAME>sceSysregAwRegBBusClockDisable</NAME>
+              <NAME>sceSysregUsbIoDisable</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -25894,7 +25894,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x16B660BF</NID>
-              <NAME>sceSysregLcdcClkEnable</NAME>
+              <NAME>sceSysregUsbhostBusClockEnable</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -25933,7 +25933,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1BF3B5F7</NID>
-              <NAME>sceSysregPwmClkDisable</NAME>
+              <NAME>sceSysregAtahddBusClockDisable</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -26037,7 +26037,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x296B0011</NID>
-              <NAME>sceSysregAtaIoDisable</NAME>
+              <NAME>sceSysregAwEdramBusClockDisable</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -26063,7 +26063,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2A19E0D8</NID>
-              <NAME>sceSysregEmcsmIoDisable</NAME>
+              <NAME>sceSysregAtahddClkDisable</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -26089,7 +26089,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2B987503</NID>
-              <NAME>sceSysregAtahddClkEnable</NAME>
+              <NAME>sceSysregScResetEnable</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -26128,7 +26128,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2E52DA22</NID>
-              <NAME>sceSysregSpiIoDisable</NAME>
+              <NAME>sceSysregUsbhostBusClockDisable</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -26206,7 +26206,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3835F9D9</NID>
-              <NAME>sceSysregDmacBusClockDisable</NAME>
+              <NAME>sceSysregAudioClkoutIoDisable</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -26284,7 +26284,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3CF9F018</NID>
-              <NAME>sceSysregMsifResetDisable</NAME>
+              <NAME>sceSysregMsifClkDisable</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -26310,7 +26310,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4554E89E</NID>
-              <NAME>sceSysregApbBusClockDisable</NAME>
+              <NAME>sceSysregAtahddIoDisable</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -26336,7 +26336,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x460B35AD</NID>
-              <NAME>sceSysregUsbIoDisable</NAME>
+              <NAME>sceSysregAwRegBBusClockDisable</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -26388,7 +26388,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4978EA7F</NID>
-              <NAME>sceSysreg_driver_4978EA7F</NAME>
+              <NAME>sceSysregSramAtomicRead</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -26401,7 +26401,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4B9663E0</NID>
-              <NAME>sceSysregAtahddIoEnable</NAME>
+              <NAME>sceSysregApbBusClockEnable</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -26466,7 +26466,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5972F148</NID>
-              <NAME>sceSysregAwEdramBusClockEnable</NAME>
+              <NAME>sceSysregAtaIoEnable</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -26479,7 +26479,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5A2F2873</NID>
-              <NAME>sceSysregIicIoEnable</NAME>
+              <NAME>sceSysregUsbBusClockEnable</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -26557,7 +26557,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5E118FA3</NID>
-              <NAME>sceSysregAwRegBBusClockEnable</NAME>
+              <NAME>sceSysregUsbIoEnable</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -26583,7 +26583,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x64F213C0</NID>
-              <NAME>sceSysregAtahddIoDisable</NAME>
+              <NAME>sceSysregApbBusClockDisable</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -26596,7 +26596,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x64FA9D42</NID>
-              <NAME>sceSysregAtaClkDisable</NAME>
+              <NAME>sceSysregMeBusClockDisable</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -26609,7 +26609,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x68F37D82</NID>
-              <NAME>sceSysregMeBusClockDisable</NAME>
+              <NAME>sceSysregAtaClkDisable</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -26674,7 +26674,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x780DA912</NID>
-              <NAME>sceSysreg_driver_780DA912</NAME>
+              <NAME>sceSysregAwRegABusClockDisable</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -26700,7 +26700,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x78C77639</NID>
-              <NAME>sceSysregScResetEnable</NAME>
+              <NAME>sceSysregAwRegABusClockEnable</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -26869,7 +26869,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x89CDC923</NID>
-              <NAME>sceSysregEmcsmIoEnable</NAME>
+              <NAME>sceSysregAtahddClkEnable</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -26934,7 +26934,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8E9E76AE</NID>
-              <NAME>sceSysregUartIoEnable</NAME>
+              <NAME>sceSysregAudioClkEnable</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -26947,7 +26947,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x90DD91C7</NID>
-              <NAME>sceSysregAtaIoEnable</NAME>
+              <NAME>sceSysregAwEdramBusClockEnable</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -27025,7 +27025,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9BBB19AE</NID>
-              <NAME>sceSysregMsifResetEnable</NAME>
+              <NAME>sceSysregMsifClkEnable</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -27064,7 +27064,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA5ADA1B9</NID>
-              <NAME>sceSysregMsifClkEnable</NAME>
+              <NAME>sceSysregMsifResetEnable</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -27077,7 +27077,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA7050245</NID>
-              <NAME>sceSysregPwmClkEnable</NAME>
+              <NAME>sceSysregAtahddBusClockEnable</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -27194,7 +27194,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB1654EF2</NID>
-              <NAME>sceSysregIicIoDisable</NAME>
+              <NAME>sceSysregUsbBusClockDisable</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -27220,7 +27220,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB457532C</NID>
-              <NAME>sceSysregMsifClkDisable</NAME>
+              <NAME>sceSysregMsifResetDisable</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -27454,7 +27454,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD74D9041</NID>
-              <NAME>sceSysregTopResetEnable</NAME>
+              <NAME>sceSysregMeBusClockEnable</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -27493,7 +27493,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xDD81E650</NID>
-              <NAME>sceSysregMeBusClockEnable</NAME>
+              <NAME>sceSysregTopResetEnable</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -27740,7 +27740,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xFEC035A0</NID>
-              <NAME>sceSysregAwEdramBusClockDisable</NAME>
+              <NAME>sceSysregAtaIoDisable</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -27913,7 +27913,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1E62714E</NID>
-              <NAME>sceSysreg_driver_1E62714E</NAME>
+              <NAME>sceSysregSramAtomicRead</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -28409,7 +28409,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x76E57DC6</NID>
-              <NAME>sceSysregSpiIoDisable</NAME>
+              <NAME>sceSysregUsbhostBusClockDisable</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>

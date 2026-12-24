@@ -3074,7 +3074,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x82E217DD</NID>
-              <NAME>sceKernelLoadModuleForLoadExecVSHDisc</NAME>
+              <NAME>sceKernelLoadModuleForLoadExecVSHMs3</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -3110,7 +3110,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x984F84F4</NID>
-              <NAME>sceKernelLoadModuleBufferForExitVSHVSH</NAME>
+              <NAME>sceKernelLoadModuleBufferForExitGame</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -3173,15 +3173,6 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC2EBF6EC</NID>
-              <NAME>sceKernelLoadModuleForLoadExecVSHMs1</NAME>
-              <VERSIONS>
-                <VERSION>3.80</VERSION>
-                <VERSION>3.90</VERSION>
-                <VERSION>3.93</VERSION>
-              </VERSIONS>
-            </FUNCTION>
-            <FUNCTION>
-              <NID>0xC8F0090D</NID>
               <NAME>sceKernelLoadModuleForLoadExecVSHDiscDebug</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
@@ -3190,8 +3181,17 @@
               </VERSIONS>
             </FUNCTION>
             <FUNCTION>
+              <NID>0xC8F0090D</NID>
+              <NAME>sceKernelLoadModuleForLoadExecVSHDisc</NAME>
+              <VERSIONS>
+                <VERSION>3.80</VERSION>
+                <VERSION>3.90</VERSION>
+                <VERSION>3.93</VERSION>
+              </VERSIONS>
+            </FUNCTION>
+            <FUNCTION>
               <NID>0xD543FAEB</NID>
-              <NAME>sceKernelLoadModuleBufferForExitGame</NAME>
+              <NAME>sceKernelLoadModuleBufferForExitVSHKernel</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -3218,7 +3218,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE4860ED1</NID>
-              <NAME>sceKernelLoadModuleForLoadExecVSHMs3</NAME>
+              <NAME>sceKernelLoadModuleForLoadExecVSHMs1</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -3254,7 +3254,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF5FCCE17</NID>
-              <NAME>sceKernelLoadModuleBufferForExitVSHKernel</NAME>
+              <NAME>sceKernelLoadModuleBufferForExitVSHVSH</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -3281,7 +3281,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x02CC86DC</NID>
-              <NAME>sceKernelLoadModuleForLoadExecVSHMs3</NAME>
+              <NAME>sceKernelLoadModuleForLoadExecVSHMs1</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -3325,7 +3325,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1104E6EC</NID>
-              <NAME>sceKernelLoadModuleBufferForExitVSHKernel</NAME>
+              <NAME>sceKernelLoadModuleBufferForExitVSHVSH</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -3380,7 +3380,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3B90EC6C</NID>
-              <NAME>sceKernelLoadModuleForLoadExecVSHDisc</NAME>
+              <NAME>sceKernelLoadModuleForLoadExecVSHMs3</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -3490,7 +3490,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6690F730</NID>
-              <NAME>sceKernelLoadModuleForLoadExecVSHMs1</NAME>
+              <NAME>sceKernelLoadModuleForLoadExecVSHDiscDebug</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -3534,7 +3534,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x83B28C87</NID>
-              <NAME>sceKernelLoadModuleForLoadExecVSHDiscDebug</NAME>
+              <NAME>sceKernelLoadModuleForLoadExecVSHDisc</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -3567,7 +3567,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9BEE5167</NID>
-              <NAME>sceKernelLoadModuleBufferForExitVSHVSH</NAME>
+              <NAME>sceKernelLoadModuleBufferForExitGame</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -3633,7 +3633,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB363FDAD</NID>
-              <NAME>sceKernelLoadModuleBufferForExitGame</NAME>
+              <NAME>sceKernelLoadModuleBufferForExitVSHKernel</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -3857,7 +3857,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0C51CC76</NID>
-              <NAME>sceKernelLoadModuleBufferForExitGame</NAME>
+              <NAME>sceKernelLoadModuleBufferForExitVSHKernel</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -3921,7 +3921,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x46238664</NID>
-              <NAME>sceKernelLoadModuleForLoadExecVSHMs3</NAME>
+              <NAME>sceKernelLoadModuleForLoadExecVSHMs1</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -4025,7 +4025,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8560815C</NID>
-              <NAME>sceKernelLoadModuleBufferForExitVSHVSH</NAME>
+              <NAME>sceKernelLoadModuleBufferForExitGame</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -4033,7 +4033,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x88BF06A3</NID>
-              <NAME>sceKernelLoadModuleForLoadExecVSHDisc</NAME>
+              <NAME>sceKernelLoadModuleForLoadExecVSHMs3</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -4113,7 +4113,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC6269FEE</NID>
-              <NAME>sceKernelLoadModuleForLoadExecVSHDiscDebug</NAME>
+              <NAME>sceKernelLoadModuleForLoadExecVSHDisc</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -4129,7 +4129,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD7C08831</NID>
-              <NAME>sceKernelLoadModuleForLoadExecVSHMs1</NAME>
+              <NAME>sceKernelLoadModuleForLoadExecVSHDiscDebug</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -4137,7 +4137,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xDD2ECFE1</NID>
-              <NAME>sceKernelLoadModuleBufferForExitVSHKernel</NAME>
+              <NAME>sceKernelLoadModuleBufferForExitVSHVSH</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -4277,7 +4277,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x226EC35E</NID>
-              <NAME>sceKernelLoadModuleBufferForExitVSHKernel</NAME>
+              <NAME>sceKernelLoadModuleBufferForExitVSHVSH</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -4375,7 +4375,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x67FAF901</NID>
-              <NAME>sceKernelLoadModuleBufferForExitVSHVSH</NAME>
+              <NAME>sceKernelLoadModuleBufferForExitGame</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -4403,7 +4403,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x77EFBC3D</NID>
-              <NAME>sceKernelLoadModuleForLoadExecVSHMs3</NAME>
+              <NAME>sceKernelLoadModuleForLoadExecVSHMs1</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -4417,7 +4417,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7C8A2B62</NID>
-              <NAME>sceKernelLoadModuleForLoadExecVSHDiscDebug</NAME>
+              <NAME>sceKernelLoadModuleForLoadExecVSHDisc</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -4445,7 +4445,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x84DE067E</NID>
-              <NAME>sceKernelLoadModuleForLoadExecVSHMs1</NAME>
+              <NAME>sceKernelLoadModuleForLoadExecVSHDiscDebug</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -4683,7 +4683,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC7A4EA94</NID>
-              <NAME>sceKernelLoadModuleForLoadExecVSHDisc</NAME>
+              <NAME>sceKernelLoadModuleForLoadExecVSHMs3</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -4851,7 +4851,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xFF635B09</NID>
-              <NAME>sceKernelLoadModuleBufferForExitGame</NAME>
+              <NAME>sceKernelLoadModuleBufferForExitVSHKernel</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -4881,7 +4881,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x01FBAB70</NID>
-              <NAME>sceKernelLoadModuleForLoadExecVSHMs4</NAME>
+              <NAME>sceKernelLoadModuleForLoadExecVSHMs5</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -4951,14 +4951,14 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2B13EED5</NID>
-              <NAME>sceKernelLoadModuleBufferForExitVSHVSH</NAME>
+              <NAME>sceKernelLoadModuleBuffer</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
             </FUNCTION>
             <FUNCTION>
               <NID>0x2E91E896</NID>
-              <NAME>sceKernelLoadModuleForLoadExecVSHDiscDebug</NAME>
+              <NAME>sceKernelLoadModuleForLoadExecVSHDisc</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -4979,7 +4979,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4AD41431</NID>
-              <NAME>sceKernelLoadModuleDeci</NAME>
+              <NAME>sceKernelLoadModuleBootInitConfig</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -4993,7 +4993,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x51644689</NID>
-              <NAME>sceKernelLoadModuleForLoadExecVSHDisc</NAME>
+              <NAME>sceKernelLoadModuleForLoadExecVSHMs3</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -5035,35 +5035,35 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6DE87BE1</NID>
-              <NAME>sceKernelLoadModuleBufferForExitVSHKernel</NAME>
+              <NAME>sceKernelLoadModuleBufferBootInitBtcnf</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
             </FUNCTION>
             <FUNCTION>
               <NID>0x71EE26C6</NID>
-              <NAME>sceKernelLoadModuleBufferForExitGame</NAME>
+              <NAME>sceKernelLoadModuleBufferForRebootKernel</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
             </FUNCTION>
             <FUNCTION>
               <NID>0x752C1F7C</NID>
-              <NAME>sceKernelLoadModuleBufferForLoadExecBufferVSHUsbWlanDebug</NAME>
+              <NAME>sceKernelLoadModuleBufferForExitVSHKernel</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
             </FUNCTION>
             <FUNCTION>
               <NID>0x8339AD7A</NID>
-              <NAME>sceKernelLoadModuleBuffer</NAME>
+              <NAME>sceKernelLoadModuleBufferForLoadExecBufferVSHUsbWlan</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
             </FUNCTION>
             <FUNCTION>
               <NID>0x85BDF7C0</NID>
-              <NAME>sceKernelLoadModuleBootInitConfig</NAME>
+              <NAME>sceKernelLoadModuleDeci</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -5091,7 +5091,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9976E1DB</NID>
-              <NAME>sceKernelLoadModuleBufferForLoadExecBufferVSHUsbWlan</NAME>
+              <NAME>sceKernelLoadModuleBufferForExitVSHVSH</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -5105,7 +5105,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA6674AD3</NID>
-              <NAME>sceKernelLoadModuleForLoadExecVSHMs1</NAME>
+              <NAME>sceKernelLoadModuleForLoadExecVSHDiscDebug</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -5126,7 +5126,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC5ED8B7F</NID>
-              <NAME>ModuleMgrForKernel_C5ED8B7F</NAME>
+              <NAME>sceKernelLoadModuleForLoadExecVSHMs1</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -5182,7 +5182,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xECCF1A38</NID>
-              <NAME>sceKernelLoadModuleForLoadExecVSHMs5</NAME>
+              <NAME>sceKernelLoadModuleForLoadExecVSHMs4</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -5203,14 +5203,14 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF479EFD8</NID>
-              <NAME>sceKernelLoadModuleBufferForRebootKernel</NAME>
+              <NAME>sceKernelLoadModuleBufferForExitGame</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
             </FUNCTION>
             <FUNCTION>
               <NID>0xFEA867E4</NID>
-              <NAME>sceKernelLoadModuleBufferBootInitBtcnf</NAME>
+              <NAME>sceKernelLoadModuleBufferForLoadExecBufferVSHUsbWlanDebug</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -5253,7 +5253,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2124FEC7</NID>
-              <NAME>sceKernelLoadModuleBootInitConfig</NAME>
+              <NAME>sceKernelLoadModuleDeci</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -5289,7 +5289,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x42C48848</NID>
-              <NAME>ModuleMgrForKernel_42C48848</NAME>
+              <NAME>sceKernelLoadModuleForLoadExecVSHMs2</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -5325,7 +5325,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5226F362</NID>
-              <NAME>sceKernelLoadModuleBufferBootInitBtcnf</NAME>
+              <NAME>sceKernelLoadModuleBufferForLoadExecBufferVSHUsbWlan</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -5337,7 +5337,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5352C26C</NID>
-              <NAME>sceKernelLoadModuleBufferForExitVSHVSH</NAME>
+              <NAME>sceKernelLoadModuleBuffer</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -5349,7 +5349,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5EBE54F1</NID>
-              <NAME>sceKernelLoadModuleBufferForLoadExecBufferVSHUsbWlan</NAME>
+              <NAME>sceKernelLoadModuleBufferForExitVSHVSH</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -5409,7 +5409,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x76D0B981</NID>
-              <NAME>sceKernelLoadModuleBufferForExitVSHKernel</NAME>
+              <NAME>sceKernelLoadModuleBufferBootInitBtcnf</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -5433,7 +5433,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7F9670CF</NID>
-              <NAME>sceKernelLoadModuleForLoadExecVSHDiscDebug</NAME>
+              <NAME>sceKernelLoadModuleForLoadExecVSHDisc</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -5445,7 +5445,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8E9C873C</NID>
-              <NAME>sceKernelLoadModuleBufferForRebootKernel</NAME>
+              <NAME>sceKernelLoadModuleBufferForExitGame</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -5469,7 +5469,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x90F5533C</NID>
-              <NAME>sceKernelLoadModuleBufferForExitGame</NAME>
+              <NAME>sceKernelLoadModuleBufferForRebootKernel</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -5493,7 +5493,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9D790CD9</NID>
-              <NAME>sceKernelLoadModuleForLoadExecVSHMs2</NAME>
+              <NAME>sceKernelLoadModuleForLoadExecVSHMs1</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -5505,7 +5505,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9E4C362D</NID>
-              <NAME>sceKernelLoadModuleBufferForLoadExecBufferVSHUsbWlanDebug</NAME>
+              <NAME>sceKernelLoadModuleBufferForExitVSHKernel</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -5517,7 +5517,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA035AADA</NID>
-              <NAME>sceKernelLoadModuleDeci</NAME>
+              <NAME>sceKernelLoadModuleBootInitConfig</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -5577,7 +5577,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB029065E</NID>
-              <NAME>sceKernelLoadModuleForLoadExecVSHMs1</NAME>
+              <NAME>sceKernelLoadModuleForLoadExecVSHDiscDebug</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -5697,7 +5697,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD293E707</NID>
-              <NAME>sceKernelLoadModuleForLoadExecVSHDisc</NAME>
+              <NAME>sceKernelLoadModuleForLoadExecVSHMs3</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -5757,7 +5757,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xDEE14448</NID>
-              <NAME>sceKernelLoadModuleBuffer</NAME>
+              <NAME>sceKernelLoadModuleBufferForLoadExecBufferVSHUsbWlanDebug</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -5845,7 +5845,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x057BEB8E</NID>
-              <NAME>sceKernelLoadModuleForLoadExecVSHMs1</NAME>
+              <NAME>sceKernelLoadModuleForLoadExecVSHDiscDebug</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -5861,7 +5861,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0CD9ED84</NID>
-              <NAME>sceKernelLoadModuleBufferForExitVSHKernel</NAME>
+              <NAME>sceKernelLoadModuleBufferBootInitBtcnf</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -5893,7 +5893,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x10FBC063</NID>
-              <NAME>sceKernelLoadModuleBootInitConfig</NAME>
+              <NAME>sceKernelLoadModuleDeci</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -5941,7 +5941,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x15544725</NID>
-              <NAME>sceKernelLoadModuleBufferForRebootKernel</NAME>
+              <NAME>sceKernelLoadModuleBufferForExitGame</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -5973,7 +5973,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1FB2C01C</NID>
-              <NAME>sceKernelLoadModuleBufferForLoadExecBufferVSHUsbWlanDebug</NAME>
+              <NAME>sceKernelLoadModuleBufferForExitVSHKernel</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -5989,7 +5989,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x207EDD42</NID>
-              <NAME>sceKernelLoadModuleBuffer</NAME>
+              <NAME>sceKernelLoadModuleBufferForLoadExecBufferVSHUsbWlanDebug</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -6085,7 +6085,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x412D6ECC</NID>
-              <NAME>sceKernelLoadModuleBufferForExitVSHVSH</NAME>
+              <NAME>sceKernelLoadModuleBuffer</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -6133,7 +6133,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4535F1C2</NID>
-              <NAME>ModuleMgrForKernel_4535F1C2</NAME>
+              <NAME>sceKernelLoadModuleForLoadExecVSHMs2</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -6181,7 +6181,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4986499C</NID>
-              <NAME>sceKernelLoadModuleForLoadExecVSHDiscDebug</NAME>
+              <NAME>sceKernelLoadModuleForLoadExecVSHDisc</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -6197,7 +6197,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x511DAF88</NID>
-              <NAME>sceKernelLoadModuleBufferForLoadExecBufferVSHUsbWlan</NAME>
+              <NAME>sceKernelLoadModuleBufferForExitVSHVSH</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -6229,7 +6229,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6EF2EC4B</NID>
-              <NAME>sceKernelLoadModuleForLoadExecVSHDisc</NAME>
+              <NAME>sceKernelLoadModuleForLoadExecVSHMs3</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -6245,7 +6245,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7CBD9F9B</NID>
-              <NAME>sceKernelLoadModuleDeci</NAME>
+              <NAME>sceKernelLoadModuleBootInitConfig</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -6405,7 +6405,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB39242D0</NID>
-              <NAME>sceKernelLoadModuleBufferBootInitBtcnf</NAME>
+              <NAME>sceKernelLoadModuleBufferForLoadExecBufferVSHUsbWlan</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -6437,7 +6437,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC350D8D6</NID>
-              <NAME>sceKernelLoadModuleForLoadExecVSHMs2</NAME>
+              <NAME>sceKernelLoadModuleForLoadExecVSHMs1</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -6501,7 +6501,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD4A6A37F</NID>
-              <NAME>sceKernelLoadModuleBufferForExitGame</NAME>
+              <NAME>sceKernelLoadModuleBufferForRebootKernel</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -7560,7 +7560,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4E62C48A</NID>
-              <NAME>sceKernelLoadModuleBufferForKernel</NAME>
+              <NAME>sceKernelLoadModuleBuffer</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -7621,7 +7621,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4E8A2C9D</NID>
-              <NAME>sceKernelLoadModuleForLoadExecVSHMs5</NAME>
+              <NAME>sceKernelLoadModuleForLoadExecVSHMs4</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -7926,7 +7926,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x76F0E956</NID>
-              <NAME>sceKernelLoadModuleForLoadExecVSHMs4</NAME>
+              <NAME>sceKernelLoadModuleForLoadExecVSHMs3</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -8231,7 +8231,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x939E4270</NID>
-              <NAME>sceKernelLoadModuleForKernel</NAME>
+              <NAME>sceKernelLoadModule</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -9329,7 +9329,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE8422026</NID>
-              <NAME>sceKernelLoadModuleForLoadExecVSHMs6</NAME>
+              <NAME>sceKernelLoadModuleForLoadExecVSHMs5</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>

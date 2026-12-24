@@ -3390,7 +3390,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6592E954</NID>
-              <NAME>sceUmdWaitDriveStatCB</NAME>
+              <NAME>sceUmdWaitDriveStatWithTimer</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -3435,7 +3435,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x74145046</NID>
-              <NAME>sceUmdWaitDriveStatWithTimer</NAME>
+              <NAME>sceUmdWaitDriveStatCB</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -3903,7 +3903,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF0E95430</NID>
-              <NAME>sceUmdWaitDriveStatCB</NAME>
+              <NAME>sceUmdWaitDriveStatWithTimer</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -3942,7 +3942,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xFAAA2DC6</NID>
-              <NAME>sceUmdWaitDriveStatWithTimer</NAME>
+              <NAME>sceUmdWaitDriveStatCB</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -4104,7 +4104,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x76D356F9</NID>
-              <NAME>sceUmd_76D356F9</NAME>
+              <NAME>sceUmdRegisterReplaceCallBack</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>

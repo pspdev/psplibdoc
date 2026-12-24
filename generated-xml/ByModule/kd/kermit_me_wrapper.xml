@@ -412,7 +412,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3A2E60BB</NID>
-              <NAME>sceMeCore_driver_3A2E60BB</NAME>
+              <NAME>sceMeBootStart</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -448,7 +448,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x99E4DBFA</NID>
-              <NAME>sceMeCore_driver_99E4DBFA</NAME>
+              <NAME>sceMeBootStart</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -1020,7 +1020,7 @@
           <FUNCTIONS>
             <FUNCTION>
               <NID>0x5331B4E8</NID>
-              <NAME>sceMeMemory_driver_5331B4E8</NAME>
+              <NAME>sceMeCalloc</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -1029,7 +1029,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x90F1F5C1</NID>
-              <NAME>sceMeMemory_driver_90F1F5C1</NAME>
+              <NAME>sceMeMalloc</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -1038,7 +1038,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xAAA5CFDB</NID>
-              <NAME>sceMeMemory_driver_AAA5CFDB</NAME>
+              <NAME>sceMeFree</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -1047,7 +1047,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x124BB71E</NID>
-              <NAME>sceMeMemory_driver_124BB71E</NAME>
+              <NAME>sceMeFree</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -1056,7 +1056,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x793A1957</NID>
-              <NAME>sceMeMemory_driver_793A1957</NAME>
+              <NAME>sceMeCalloc</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -1065,7 +1065,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD645A154</NID>
-              <NAME>sceMeMemory_driver_D645A154</NAME>
+              <NAME>sceMeMalloc</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -1257,7 +1257,7 @@
           <FUNCTIONS>
             <FUNCTION>
               <NID>0x0ACC3E3E</NID>
-              <NAME>sceMePower_driver_0ACC3E3E</NAME>
+              <NAME>sceMePowerControlDmacplusClock</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -1266,7 +1266,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x84F74FD7</NID>
-              <NAME>sceMePower_driver_84F74FD7</NAME>
+              <NAME>sceMePowerSetBusClockGear</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -1275,7 +1275,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB7F19C03</NID>
-              <NAME>sceMePower_driver_B7F19C03</NAME>
+              <NAME>sceMePowerSelectAvcClock</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -1284,7 +1284,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD2DC0A81</NID>
-              <NAME>sceMePower_driver_D2DC0A81</NAME>
+              <NAME>sceMePowerSetCpuClockGear</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -1293,7 +1293,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF70FFB2E</NID>
-              <NAME>sceMePower_driver_F70FFB2E</NAME>
+              <NAME>sceMePowerControlAvcPower</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -1302,7 +1302,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2FBD0AC2</NID>
-              <NAME>sceMePower_driver_2FBD0AC2</NAME>
+              <NAME>sceMePowerControlDmacplusClock</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -1311,7 +1311,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6C557E2E</NID>
-              <NAME>sceMePower_driver_6C557E2E</NAME>
+              <NAME>sceMePowerSetBusClockGear</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -1320,7 +1320,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x882FA940</NID>
-              <NAME>sceMePower_driver_882FA940</NAME>
+              <NAME>sceMePowerSelectAvcClock</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -1329,7 +1329,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xDA79F540</NID>
-              <NAME>sceMePower_driver_DA79F540</NAME>
+              <NAME>sceMePowerSetCpuClockGear</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -1338,7 +1338,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xFA81C2CC</NID>
-              <NAME>sceMePower_driver_FA81C2CC</NAME>
+              <NAME>sceMePowerControlAvcPower</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -1406,7 +1406,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1862B784</NID>
-              <NAME>sceMePower_driver_1862B784</NAME>
+              <NAME>sceMePowerSetCpuClockGear</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -1465,7 +1465,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x984E2608</NID>
-              <NAME>sceMePower_driver_984E2608</NAME>
+              <NAME>sceMePowerControlDmacplusClock</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -1583,7 +1583,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE9F69ACF</NID>
-              <NAME>sceMePower_driver_E9F69ACF</NAME>
+              <NAME>sceMePowerSetBusClockGear</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -2193,7 +2193,7 @@
           <FUNCTIONS>
             <FUNCTION>
               <NID>0x0ACC3E3E</NID>
-              <NAME>sceMeWrapper_driver_0ACC3E3E</NAME>
+              <NAME>sceMePowerControlDmacplusClock</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -2220,7 +2220,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1F5F6D21</NID>
-              <NAME>sceMeWrapper_driver_1F5F6D21</NAME>
+              <NAME>sceMeWrapperInit</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -2238,7 +2238,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5331B4E8</NID>
-              <NAME>sceMeWrapper_driver_5331B4E8</NAME>
+              <NAME>sceMeCalloc</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -2265,7 +2265,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x84F74FD7</NID>
-              <NAME>sceMeWrapper_driver_84F74FD7</NAME>
+              <NAME>sceMePowerSetBusClockGear</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -2283,7 +2283,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x90F1F5C1</NID>
-              <NAME>sceMeWrapper_driver_90F1F5C1</NAME>
+              <NAME>sceMeMalloc</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -2310,7 +2310,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xAAA5CFDB</NID>
-              <NAME>sceMeWrapper_driver_AAA5CFDB</NAME>
+              <NAME>sceMeFree</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -2337,7 +2337,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB7F19C03</NID>
-              <NAME>sceMeWrapper_driver_B7F19C03</NAME>
+              <NAME>sceMePowerSelectAvcClock</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -2346,7 +2346,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xCDC39A3E</NID>
-              <NAME>sceMeWrapper_driver_CDC39A3E</NAME>
+              <NAME>sceMeWrapperEnd</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -2364,7 +2364,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD2DC0A81</NID>
-              <NAME>sceMeWrapper_driver_D2DC0A81</NAME>
+              <NAME>sceMePowerSetCpuClockGear</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -2391,7 +2391,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF70FFB2E</NID>
-              <NAME>sceMeWrapper_driver_F70FFB2E</NAME>
+              <NAME>sceMePowerControlAvcPower</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -2409,7 +2409,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x03CE480D</NID>
-              <NAME>sceMeWrapper_driver_03CE480D</NAME>
+              <NAME>sceMeWrapperEnd</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -2418,7 +2418,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x124BB71E</NID>
-              <NAME>sceMeWrapper_driver_124BB71E</NAME>
+              <NAME>sceMeFree</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -2436,7 +2436,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2FBD0AC2</NID>
-              <NAME>sceMeWrapper_driver_2FBD0AC2</NAME>
+              <NAME>sceMePowerControlDmacplusClock</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -2490,7 +2490,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6C557E2E</NID>
-              <NAME>sceMeWrapper_driver_6C557E2E</NAME>
+              <NAME>sceMePowerSetBusClockGear</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -2499,7 +2499,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x793A1957</NID>
-              <NAME>sceMeWrapper_driver_793A1957</NAME>
+              <NAME>sceMeCalloc</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -2508,7 +2508,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x882FA940</NID>
-              <NAME>sceMeWrapper_driver_882FA940</NAME>
+              <NAME>sceMePowerSelectAvcClock</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -2553,7 +2553,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD645A154</NID>
-              <NAME>sceMeWrapper_driver_D645A154</NAME>
+              <NAME>sceMeMalloc</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -2562,7 +2562,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xDA79F540</NID>
-              <NAME>sceMeWrapper_driver_DA79F540</NAME>
+              <NAME>sceMePowerSetCpuClockGear</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -2589,7 +2589,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF1EE9A4B</NID>
-              <NAME>sceMeWrapper_driver_F1EE9A4B</NAME>
+              <NAME>sceMeWrapperInit</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -2598,7 +2598,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xFA81C2CC</NID>
-              <NAME>sceMeWrapper_driver_FA81C2CC</NAME>
+              <NAME>sceMePowerControlAvcPower</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -2666,7 +2666,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1862B784</NID>
-              <NAME>sceMeWrapper_driver_1862B784</NAME>
+              <NAME>sceMePowerSetCpuClockGear</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -3433,7 +3433,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x984E2608</NID>
-              <NAME>sceMeWrapper_driver_984E2608</NAME>
+              <NAME>sceMePowerControlDmacplusClock</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -3846,7 +3846,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE9F69ACF</NID>
-              <NAME>sceMeWrapper_driver_E9F69ACF</NAME>
+              <NAME>sceMePowerSetBusClockGear</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>

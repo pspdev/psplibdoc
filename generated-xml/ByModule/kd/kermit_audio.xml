@@ -1782,7 +1782,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0C4213E3</NID>
-              <NAME>sceAudio_driver_0C4213E3</NAME>
+              <NAME>sceAudioInit</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -1791,7 +1791,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x23F19798</NID>
-              <NAME>sceAudio_driver_23F19798</NAME>
+              <NAME>sceAudioOutputPannedBlocking</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -1800,7 +1800,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2FD643D0</NID>
-              <NAME>sceAudio_driver_2FD643D0</NAME>
+              <NAME>sceAudioOutputBlocking</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -1809,7 +1809,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3076A373</NID>
-              <NAME>sceAudio_driver_3076A373</NAME>
+              <NAME>sceAudioPollInputEnd</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -1818,7 +1818,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3C20F1F3</NID>
-              <NAME>sceAudio_driver_3C20F1F3</NAME>
+              <NAME>sceAudioEnd</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -1827,7 +1827,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x45457EE5</NID>
-              <NAME>sceAudio_driver_45457EE5</NAME>
+              <NAME>sceAudioOneshotOutput</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -1836,7 +1836,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x45543440</NID>
-              <NAME>sceAudio_driver_45543440</NAME>
+              <NAME>sceAudioSetFrequency</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -1845,7 +1845,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x548EEFD1</NID>
-              <NAME>sceAudio_driver_548EEFD1</NAME>
+              <NAME>sceAudioOutputPanned</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -1854,7 +1854,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x57AB835D</NID>
-              <NAME>sceAudio_driver_57AB835D</NAME>
+              <NAME>sceAudioChangeChannelVolume</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -1863,7 +1863,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6354634C</NID>
-              <NAME>sceAudio_driver_6354634C</NAME>
+              <NAME>sceAudioLoopbackTest</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -1872,7 +1872,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x64B9E089</NID>
-              <NAME>sceAudio_driver_64B9E089</NAME>
+              <NAME>sceAudioChReserve</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -1881,7 +1881,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6B9C59FE</NID>
-              <NAME>sceAudio_driver_6B9C59FE</NAME>
+              <NAME>sceAudioWaitInputEnd</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -1890,7 +1890,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6F968893</NID>
-              <NAME>sceAudio_driver_6F968893</NAME>
+              <NAME>sceAudioSetChannelDataLen</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -1899,7 +1899,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x77EBE4A2</NID>
-              <NAME>sceAudio_driver_77EBE4A2</NAME>
+              <NAME>sceAudioGetChannelRestLength</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -1908,7 +1908,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x79AF2DA3</NID>
-              <NAME>sceAudio_driver_79AF2DA3</NAME>
+              <NAME>sceAudioGetChannelRestLen</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -1917,7 +1917,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7F93FE1C</NID>
-              <NAME>sceAudio_driver_7F93FE1C</NAME>
+              <NAME>sceAudioInputBlocking</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -1926,7 +1926,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x86CBB0B9</NID>
-              <NAME>sceAudio_driver_86CBB0B9</NAME>
+              <NAME>sceAudioInputInit</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -1935,7 +1935,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA05BAA21</NID>
-              <NAME>sceAudio_driver_A05BAA21</NAME>
+              <NAME>sceAudioChRelease</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -1953,7 +1953,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA502088E</NID>
-              <NAME>sceAudio_driver_A502088E</NAME>
+              <NAME>sceAudioSRCChReserve</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -1962,7 +1962,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA5C0603B</NID>
-              <NAME>sceAudio_driver_A5C0603B</NAME>
+              <NAME>sceAudioOutput</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -1980,7 +1980,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB82D416A</NID>
-              <NAME>sceAudio_driver_B82D416A</NAME>
+              <NAME>sceAudioInputInitEx</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -1989,7 +1989,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xBF1E8C42</NID>
-              <NAME>sceAudio_driver_BF1E8C42</NAME>
+              <NAME>sceAudioSetVolumeOffset</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -1998,7 +1998,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xCD62C216</NID>
-              <NAME>sceAudio_driver_CD62C216</NAME>
+              <NAME>sceAudioChangeChannelConfig</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -2007,7 +2007,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE26E49E7</NID>
-              <NAME>sceAudio_driver_E26E49E7</NAME>
+              <NAME>sceAudioSRCOutputBlocking</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -2016,7 +2016,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xEC8B87CD</NID>
-              <NAME>sceAudio_driver_EC8B87CD</NAME>
+              <NAME>sceAudioInput</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -2025,7 +2025,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF462A7B9</NID>
-              <NAME>sceAudio_driver_F462A7B9</NAME>
+              <NAME>sceAudioSRCChRelease</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -2034,7 +2034,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xFA700131</NID>
-              <NAME>sceAudio_driver_FA700131</NAME>
+              <NAME>sceAudioGetInputLength</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -2043,7 +2043,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0399579B</NID>
-              <NAME>sceAudio_driver_0399579B</NAME>
+              <NAME>sceAudioSRCChRelease</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -2052,7 +2052,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0BF0FA03</NID>
-              <NAME>sceAudio_driver_0BF0FA03</NAME>
+              <NAME>sceAudioSetFrequency</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -2070,7 +2070,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2E5E3227</NID>
-              <NAME>sceAudio_driver_2E5E3227</NAME>
+              <NAME>sceAudioInputInitEx</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -2097,7 +2097,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3F4D81C1</NID>
-              <NAME>sceAudio_driver_3F4D81C1</NAME>
+              <NAME>sceAudioSetChannelDataLen</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -2106,7 +2106,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x459D3B55</NID>
-              <NAME>sceAudio_driver_459D3B55</NAME>
+              <NAME>sceAudioInputBlocking</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -2115,7 +2115,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x475F41FE</NID>
-              <NAME>sceAudio_driver_475F41FE</NAME>
+              <NAME>sceAudioSRCOutputBlocking</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -2124,7 +2124,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4FFADD67</NID>
-              <NAME>sceAudio_driver_4FFADD67</NAME>
+              <NAME>sceAudioLoopbackTest</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -2133,7 +2133,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x52F5804E</NID>
-              <NAME>sceAudio_driver_52F5804E</NAME>
+              <NAME>sceAudioGetChannelRestLen</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -2142,7 +2142,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5A0397C5</NID>
-              <NAME>sceAudio_driver_5A0397C5</NAME>
+              <NAME>sceAudioChangeChannelConfig</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -2151,7 +2151,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x65BED4D9</NID>
-              <NAME>sceAudio_driver_65BED4D9</NAME>
+              <NAME>sceAudioInit</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -2160,7 +2160,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x686AC4F4</NID>
-              <NAME>sceAudio_driver_686AC4F4</NAME>
+              <NAME>sceAudioOneshotOutput</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -2169,7 +2169,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x83C00002</NID>
-              <NAME>sceAudio_driver_83C00002</NAME>
+              <NAME>sceAudioPollInputEnd</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -2178,7 +2178,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x84FA80C4</NID>
-              <NAME>sceAudio_driver_84FA80C4</NAME>
+              <NAME>sceAudioInput</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -2187,7 +2187,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8FB1537B</NID>
-              <NAME>sceAudio_driver_8FB1537B</NAME>
+              <NAME>sceAudioWaitInputEnd</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -2196,7 +2196,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA25A3346</NID>
-              <NAME>sceAudio_driver_A25A3346</NAME>
+              <NAME>sceAudioChangeChannelVolume</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -2205,7 +2205,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA388ABDB</NID>
-              <NAME>sceAudio_driver_A388ABDB</NAME>
+              <NAME>sceAudioGetChannelRestLength</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -2214,7 +2214,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA6FD1A21</NID>
-              <NAME>sceAudio_driver_A6FD1A21</NAME>
+              <NAME>sceAudioChRelease</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -2223,7 +2223,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA906D208</NID>
-              <NAME>sceAudio_driver_A906D208</NAME>
+              <NAME>sceAudioOutputBlocking</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -2232,7 +2232,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB29D727F</NID>
-              <NAME>sceAudio_driver_B29D727F</NAME>
+              <NAME>sceAudioOutputPannedBlocking</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -2241,7 +2241,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC847973E</NID>
-              <NAME>sceAudio_driver_C847973E</NAME>
+              <NAME>sceAudioOutputPanned</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -2250,7 +2250,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD35EFCD9</NID>
-              <NAME>sceAudio_driver_D35EFCD9</NAME>
+              <NAME>sceAudioOutput</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -2259,7 +2259,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE071AB41</NID>
-              <NAME>sceAudio_driver_E071AB41</NAME>
+              <NAME>sceAudioGetInputLength</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -2268,7 +2268,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE9BCD519</NID>
-              <NAME>sceAudio_driver_E9BCD519</NAME>
+              <NAME>sceAudioSRCChReserve</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -2277,7 +2277,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xED4A5679</NID>
-              <NAME>sceAudio_driver_ED4A5679</NAME>
+              <NAME>sceAudioSetVolumeOffset</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -2286,7 +2286,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF84226FB</NID>
-              <NAME>sceAudio_driver_F84226FB</NAME>
+              <NAME>sceAudioChReserve</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -2295,7 +2295,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xFADC7CBB</NID>
-              <NAME>sceAudio_driver_FADC7CBB</NAME>
+              <NAME>sceAudioEnd</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -2304,7 +2304,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xFE5A8DD1</NID>
-              <NAME>sceAudio_driver_FE5A8DD1</NAME>
+              <NAME>sceAudioInputInit</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>

@@ -203,6 +203,7 @@ def make_stats(module, lib, version, cur_nids, nid_names, obfuscation_pairs):
                 if oldername in cycle_detect:
                     print("cycle detected with", fullname)
                     exit(1)
+                cycle_detect.append(oldername)
             oldest_nid = oldername.split('_')[-1]
             if oldername in nid_names:
                 if not nid_names[oldername][0].endswith(oldername.split('_')[-1]): # check if name ends with NID (ie default name, no guess or match)

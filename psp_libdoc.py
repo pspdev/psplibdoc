@@ -44,7 +44,18 @@ def loadPSPLibdoc(xmlFile):
 
 	return entries
 
-def updatePSPLibdoc(nidEntries, xmlFile, version=None):
+def loadObfuscationPairs(pairsFile):
+	pairs = {}
+	with open(pairsFile, 'r') as f:
+		for line in f:
+			line = line.strip()
+			if not line:
+				continue
+			old_k, new_k = line.split(',')
+			pairs[new_k] = old_k
+	return pairs
+
+def updatePSPLibdoc(nidEntries, xmlFile, version=None, obfPairs=None):
 	xmlParser = ET.XMLParser(strip_cdata=False, remove_blank_text=True)
 	tree = ET.parse(xmlFile, xmlParser)
 	root = tree.getroot()
@@ -53,9 +64,28 @@ def updatePSPLibdoc(nidEntries, xmlFile, version=None):
 	numUnkFunctions = 0
 	numUpdatedFunctions = 0
 
+	entries_by_lib = {}
 	entries = {}
 	for entry in nidEntries:
+		if entry.libraryName and entry.libraryName.strip():
+			entries_by_lib[(entry.libraryName, entry.nid)] = entry
 		entries[entry.nid] = entry
+
+	def resolve_obf_entry(libraryName, nid):
+		if not obfPairs:
+			return None
+		cur = f"{libraryName}_{nid}"
+		seen = {cur}
+		while cur in obfPairs:
+			cur = obfPairs[cur]
+			if cur in seen:
+				return None
+			seen.add(cur)
+			root_nid = cur.rsplit('_', 1)[-1]
+			ent = entries_by_lib.get((libraryName, root_nid))
+			if ent is not None:
+				return ent
+		return None
 
 	for prx in root.findall("PRXFILES/PRXFILE"):
 		prxFile = prx.find("PRX").text
@@ -68,26 +98,39 @@ def updatePSPLibdoc(nidEntries, xmlFile, version=None):
 				funvarNID = funvar.find("NID").text.upper().removeprefix('0X')
 				funvarName = funvar.find("NAME").text
 				libDocNidNameUnk = funvarName.upper().endswith(funvarNID)
+				libDocNidHashMatches = (compute_nid(funvarName) == funvarNID)
 
 				if libDocNidNameUnk:
 					numUnkFunctions = numUnkFunctions + 1
 
-				if funvarNID in entries:# and entries[funvarNID].libraryName == libraryName:
-					nidEntry = entries[funvarNID]
-					dictNidNameUnk = nidEntry.name.upper().endswith(funvarNID)
+				nidEntry = entries_by_lib.get((libraryName, funvarNID))
+				if nidEntry is None and not obfPairs:
+					nidEntry = entries.get(funvarNID)
+				from_obf = False
+				if nidEntry is None and obfPairs:
+					nidEntry = resolve_obf_entry(libraryName, funvarNID)
+					from_obf = (nidEntry is not None)
 
-					if libDocNidNameUnk and not dictNidNameUnk:
-						print("Updating {} -> {}".format(funvarName, nidEntry.name))
-						numUpdatedFunctions = numUpdatedFunctions + 1
-						funvar.find("NAME").text = nidEntry.name
+				if nidEntry is not None:
+					dictNidNameUnk = nidEntry.name.upper().endswith(nidEntry.nid)
+					if not dictNidNameUnk:
+						if libDocNidNameUnk:
+							print("Updating {} -> {}".format(funvarName, nidEntry.name))
+							numUpdatedFunctions = numUpdatedFunctions + 1
+							funvar.find("NAME").text = nidEntry.name
+						elif funvarName != nidEntry.name and not libDocNidHashMatches:
+							# Fix outdated/misaligned guesses (or wrong obfuscated names) without overwriting valid SHA-1 matches
+							if from_obf or compute_nid(nidEntry.name) == funvarNID:
+								print("Fixing {} -> {}".format(funvarName, nidEntry.name))
+								funvar.find("NAME").text = nidEntry.name
 
-					if version is not None:
-						newver = sorted(set([x.text for x in funvar.findall("VERSIONS/VERSION")] + [version]))
-						versions = funvar.find("VERSIONS")
-						for v in versions.findall("VERSION"):
-							versions.remove(v)
-						for v in newver:
-							ET.SubElement(versions, "VERSION").text = v
+				if version is not None and (libraryName, funvarNID) in entries_by_lib:
+					newver = sorted(set([x.text for x in funvar.findall("VERSIONS/VERSION")] + [version]))
+					versions = funvar.find("VERSIONS")
+					for v in versions.findall("VERSION"):
+						versions.remove(v)
+					for v in newver:
+						ET.SubElement(versions, "VERSION").text = v
 
 		for nid in entries:
 			if entries[nid].prx == prxFile and entries[nid].libraryName not in libraryList:
@@ -346,6 +389,18 @@ def exportPSPLibdocModules(nidEntries, outFolder):
 		outfile = outFolder + "/" + key.split('.')[0] + ".xml"
 		exportPSPLibdocCombined(prxDict[key], outfile)
 
+def exportPSPLibdocByVersion(nidEntries, outFolder, firmwareVersions):
+	os.makedirs(outFolder, exist_ok=True)
+	by_ver = {v: [] for v in firmwareVersions}
+	for entry in nidEntries:
+		for v in entry.versions:
+			if v in by_ver:
+				by_ver[v].append(entry)
+	for fw in firmwareVersions:
+		outFile = os.path.join(outFolder, f"PSPLibDoc-{fw}.xml")
+		print(f"Saving combined PSP-Libdoc file PSPLibDoc-{fw}.xml")
+		exportPSPLibdocCombined(by_ver[fw], outFile, firmwareVersion=fw)
+
 def exportCSV(nidEntries):
 	writer = csv.writer(sys.stdout)
 	for entry in nidEntries:
@@ -386,8 +441,14 @@ if __name__ == '__main__':
 
 	parser.add_argument('-u', '--updateLibdoc',
 						required=False,
+						nargs='+',
 						type=str,
-						help='Update specified PSP-Libdoc XML file with loaded NID names.')
+						help='Update specified PSP-Libdoc XML file(s) with loaded NID names.')
+
+	parser.add_argument('-O', '--obfuscationPairs',
+						required=False,
+						type=str,
+						help='Load obfuscation_pairs.csv to propagate names to obfuscated NIDs when updating XMLs.')
 
 	parser.add_argument('-U', '--updateCsv',
 						required=False,
@@ -429,6 +490,12 @@ if __name__ == '__main__':
 						type=str,
 						help='Extract only the NIDs from a given firmware version')
 
+	parser.add_argument('-V', '--writeLibdocByVersion',
+						required=False,
+						nargs='+',
+						type=str,
+						help='Write per-firmware XMLs into OUT_FOLDER: -V OUT_FOLDER VER1 VER2 ...')
+
 	parser.add_argument('-C', '--csv',
 						required=False,
 						action='store_true',
@@ -462,8 +529,11 @@ if __name__ == '__main__':
 			csvEntries = loadCSVFile(csvFile)
 			nidEntries.extend(csvEntries)
 
+	obfPairs = loadObfuscationPairs(args.obfuscationPairs) if args.obfuscationPairs else None
+
 	if(args.updateLibdoc):
-		updatePSPLibdoc(nidEntries, args.updateLibdoc, args.firmwareVersion)
+		for xmlPath in args.updateLibdoc:
+			updatePSPLibdoc(nidEntries, xmlPath, args.firmwareVersion, obfPairs=obfPairs)
 
 	if(args.updateCsv):
 		updateCSVFile(nidEntries, args.updateCsv)
@@ -485,6 +555,9 @@ if __name__ == '__main__':
 
 	if(args.writeLibdocSplit):
 		exportPSPLibdocModules(nidEntries, args.writeLibdocSplit)
+
+	if(args.writeLibdocByVersion):
+		exportPSPLibdocByVersion(nidEntries, args.writeLibdocByVersion[0], args.writeLibdocByVersion[1:])
 
 	if(args.csv):
 		exportCSV(nidEntries)

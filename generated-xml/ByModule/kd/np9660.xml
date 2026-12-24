@@ -1542,14 +1542,14 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x53887B02</NID>
-              <NAME>sceUmdReplaceProhibit</NAME>
+              <NAME>sceUmdCheckMedium</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
             </FUNCTION>
             <FUNCTION>
               <NID>0x5F6A779D</NID>
-              <NAME>sceUmdGetErrorStatus</NAME>
+              <NAME>sceUmdGetDriveStatus</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -1577,21 +1577,21 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xCCF78098</NID>
-              <NAME>sceUmdReplacePermit</NAME>
+              <NAME>sceUmdReplaceProhibit</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
             </FUNCTION>
             <FUNCTION>
               <NID>0xCD3F1DA1</NID>
-              <NAME>sceUmdCheckMedium</NAME>
+              <NAME>sceUmdReplacePermit</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
             </FUNCTION>
             <FUNCTION>
               <NID>0xDC6EF13B</NID>
-              <NAME>sceUmdGetDriveStatus</NAME>
+              <NAME>sceUmdGetErrorStatus</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -1703,7 +1703,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x70D9B731</NID>
-              <NAME>sceUmdCheckMedium</NAME>
+              <NAME>sceUmdReplacePermit</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -1751,7 +1751,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB1641203</NID>
-              <NAME>sceUmdReplacePermit</NAME>
+              <NAME>sceUmdReplaceProhibit</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -1775,7 +1775,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE70E8FFB</NID>
-              <NAME>sceUmdReplaceProhibit</NAME>
+              <NAME>sceUmdCheckMedium</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -1959,7 +1959,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8213F674</NID>
-              <NAME>sceUmdReplaceProhibit</NAME>
+              <NAME>sceUmdCheckMedium</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -1975,7 +1975,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB1E889EB</NID>
-              <NAME>sceUmdReplacePermit</NAME>
+              <NAME>sceUmdReplaceProhibit</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -1991,7 +1991,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE34F613F</NID>
-              <NAME>sceUmdCheckMedium</NAME>
+              <NAME>sceUmdReplacePermit</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -2161,7 +2161,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0B14CE61</NID>
-              <NAME>sceUmdCheckMedium</NAME>
+              <NAME>sceUmdReplacePermit</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -2283,7 +2283,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4F017CDE</NID>
-              <NAME>sceUmdReplacePermit</NAME>
+              <NAME>sceUmdReplaceProhibit</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -2771,7 +2771,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA9B5B972</NID>
-              <NAME>sceUmdReplaceProhibit</NAME>
+              <NAME>sceUmdCheckMedium</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>

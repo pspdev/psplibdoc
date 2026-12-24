@@ -2450,7 +2450,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0D76C75C</NID>
-              <NAME>sceAta_driver_0D76C75C</NAME>
+              <NAME>sceAtaIsReadableDriveStat</NAME>
               <VERSIONS>
                 <VERSION>3.70</VERSION>
                 <VERSION>3.71</VERSION>
@@ -2480,7 +2480,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2531D8DB</NID>
-              <NAME>sceAta_driver_2531D8DB</NAME>
+              <NAME>sceAtaDisplayReqSense</NAME>
               <VERSIONS>
                 <VERSION>3.70</VERSION>
                 <VERSION>3.71</VERSION>
@@ -2490,7 +2490,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x36373DA5</NID>
-              <NAME>sceAta_driver_36373DA5</NAME>
+              <NAME>sceAtaCheckXferReadyIE</NAME>
               <VERSIONS>
                 <VERSION>3.70</VERSION>
                 <VERSION>3.71</VERSION>
@@ -2540,7 +2540,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4F1454E9</NID>
-              <NAME>sceAta_driver_4F1454E9</NAME>
+              <NAME>sceAtaGetByteLimitCount</NAME>
               <VERSIONS>
                 <VERSION>3.70</VERSION>
                 <VERSION>3.71</VERSION>
@@ -2610,7 +2610,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x71CA9006</NID>
-              <NAME>sceAta_driver_71CA9006</NAME>
+              <NAME>sceAtaSetDescriptorTableIntr</NAME>
               <VERSIONS>
                 <VERSION>3.70</VERSION>
                 <VERSION>3.71</VERSION>
@@ -2630,7 +2630,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x783B75C5</NID>
-              <NAME>sceAta_driver_783B75C5</NAME>
+              <NAME>sceAtaDoSoftResetBit</NAME>
               <VERSIONS>
                 <VERSION>3.70</VERSION>
                 <VERSION>3.71</VERSION>
@@ -2750,7 +2750,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA7410B35</NID>
-              <NAME>sceAta_driver_A7410B35</NAME>
+              <NAME>sceAtaExecPacketCmdTS</NAME>
               <VERSIONS>
                 <VERSION>3.70</VERSION>
                 <VERSION>3.71</VERSION>
@@ -2790,7 +2790,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xBFD557B6</NID>
-              <NAME>sceAta_driver_BFD557B6</NAME>
+              <NAME>sceAtaCheckPacketCmdCompleteIE</NAME>
               <VERSIONS>
                 <VERSION>3.70</VERSION>
                 <VERSION>3.71</VERSION>
@@ -2830,7 +2830,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xDF88CF06</NID>
-              <NAME>sceAta_driver_DF88CF06</NAME>
+              <NAME>sceAtaAccessDataPortTS</NAME>
               <VERSIONS>
                 <VERSION>3.70</VERSION>
                 <VERSION>3.71</VERSION>
@@ -2890,7 +2890,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0A333FB5</NID>
-              <NAME>sceAta_driver_0A333FB5</NAME>
+              <NAME>sceAtaIsReadableDriveStat</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -2926,7 +2926,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1EFC5BA9</NID>
-              <NAME>sceAta_driver_1EFC5BA9</NAME>
+              <NAME>sceAtaDisplayReqSense</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -2944,7 +2944,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2E02BCE7</NID>
-              <NAME>sceAta_driver_2E02BCE7</NAME>
+              <NAME>sceAtaCheckPacketCmdCompleteIE</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -2971,7 +2971,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x40A99114</NID>
-              <NAME>sceAta_driver_40A99114</NAME>
+              <NAME>sceAtaCheckXferReadyIE</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -3007,7 +3007,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x48A2A3BF</NID>
-              <NAME>sceAta_driver_48A2A3BF</NAME>
+              <NAME>sceAtaExecPacketCmdTS</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -3052,7 +3052,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5BDD1EC3</NID>
-              <NAME>sceAta_driver_5BDD1EC3</NAME>
+              <NAME>sceAtaDoSoftResetBit</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -3097,7 +3097,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x72C7860D</NID>
-              <NAME>sceAta_driver_72C7860D</NAME>
+              <NAME>sceAtaSetDescriptorTableIntr</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -3115,7 +3115,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7495E192</NID>
-              <NAME>sceAta_driver_7495E192</NAME>
+              <NAME>sceAtaGetByteLimitCount</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -3223,7 +3223,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC8F5D6B5</NID>
-              <NAME>sceAta_driver_C8F5D6B5</NAME>
+              <NAME>sceAtaAccessDataPortTS</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -3286,7 +3286,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x019D24E9</NID>
-              <NAME>sceAta_driver_019D24E9</NAME>
+              <NAME>sceAtaAccessDataPortTS</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -3297,7 +3297,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0BECEEF5</NID>
-              <NAME>sceAta_driver_0BECEEF5</NAME>
+              <NAME>sceAtaGetByteLimitCount</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -3396,7 +3396,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x45AD64AD</NID>
-              <NAME>sceAtaGetIntrFlag</NAME>
+              <NAME>sceAtaGetIntrStateFlag</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -3418,7 +3418,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x50D68477</NID>
-              <NAME>sceAta_driver_50D68477</NAME>
+              <NAME>sceAtaDisplayReqSense</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -3429,7 +3429,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x532482C3</NID>
-              <NAME>sceAta_driver_532482C3</NAME>
+              <NAME>sceAtaCheckPacketCmdCompleteIE</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -3440,7 +3440,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5326E251</NID>
-              <NAME>sceAtaGetIntrStateFlag</NAME>
+              <NAME>sceAtaGetIntrFlag</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -3451,7 +3451,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x544DB13F</NID>
-              <NAME>sceAta_driver_544DB13F</NAME>
+              <NAME>sceAtaDoSoftResetBit</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -3473,7 +3473,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x68B01FA6</NID>
-              <NAME>sceAtaExecPacketCmdIE</NAME>
+              <NAME>sceAtaExecPacketCmdTS</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -3539,7 +3539,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x83ECA06B</NID>
-              <NAME>sceAta_driver_83ECA06B</NAME>
+              <NAME>sceAtaExecPacketCmdIE</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -3605,7 +3605,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC1CE752C</NID>
-              <NAME>sceAta_driver_C1CE752C</NAME>
+              <NAME>sceAtaIsReadableDriveStat</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -3616,7 +3616,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC64C3A86</NID>
-              <NAME>sceAta_driver_C64C3A86</NAME>
+              <NAME>sceAtaCheckXferReadyIE</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -3649,7 +3649,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD1522128</NID>
-              <NAME>sceAta_driver_D1522128</NAME>
+              <NAME>sceAtaAhbEnableIntr</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -3693,7 +3693,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xDB2E9B45</NID>
-              <NAME>sceAta_driver_DB2E9B45</NAME>
+              <NAME>sceAtaSetDescriptorTableIntr</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -3778,7 +3778,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1020A0E6</NID>
-              <NAME>sceAtaExecPacketCmdIE</NAME>
+              <NAME>sceAtaExecPacketCmdTS</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -3842,7 +3842,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x558437CB</NID>
-              <NAME>sceAta_driver_558437CB</NAME>
+              <NAME>sceAtaDisplayReqSense</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -3858,7 +3858,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5B6274E4</NID>
-              <NAME>sceAta_driver_5B6274E4</NAME>
+              <NAME>sceAtaExecPacketCmdIE</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -3890,7 +3890,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x675E747C</NID>
-              <NAME>sceAta_driver_675E747C</NAME>
+              <NAME>sceAtaIsReadableDriveStat</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -3898,7 +3898,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6ED62826</NID>
-              <NAME>sceAta_driver_6ED62826</NAME>
+              <NAME>sceAtaCheckPacketCmdCompleteIE</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -3906,7 +3906,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x724ACA03</NID>
-              <NAME>sceAta_driver_724ACA03</NAME>
+              <NAME>sceAtaSetDescriptorTableIntr</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -3914,7 +3914,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x767B3B0D</NID>
-              <NAME>sceAta_driver_767B3B0D</NAME>
+              <NAME>sceAtaAhbEnableIntr</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -3954,7 +3954,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA36086BF</NID>
-              <NAME>sceAta_driver_A36086BF</NAME>
+              <NAME>sceAtaDoSoftResetBit</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -3978,7 +3978,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB270F2B5</NID>
-              <NAME>sceAta_driver_B270F2B5</NAME>
+              <NAME>sceAtaAccessDataPortTS</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -4010,7 +4010,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD4D319C5</NID>
-              <NAME>sceAta_driver_D4D319C5</NAME>
+              <NAME>sceAtaGetByteLimitCount</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -4066,7 +4066,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xEFA06E3F</NID>
-              <NAME>sceAtaGetIntrStateFlag</NAME>
+              <NAME>sceAtaGetIntrFlag</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -4074,7 +4074,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF01532C6</NID>
-              <NAME>sceAtaGetIntrFlag</NAME>
+              <NAME>sceAtaGetIntrStateFlag</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -4090,7 +4090,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xFAAE8357</NID>
-              <NAME>sceAta_driver_FAAE8357</NAME>
+              <NAME>sceAtaCheckXferReadyIE</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -4122,7 +4122,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0092958D</NID>
-              <NAME>sceAta_driver_0092958D</NAME>
+              <NAME>sceAtaIsReadableDriveStat</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -4206,7 +4206,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x33ADDDB5</NID>
-              <NAME>sceAtaGetIntrFlag</NAME>
+              <NAME>sceAtaGetIntrStateFlag</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -4220,7 +4220,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x372F6826</NID>
-              <NAME>sceAta_driver_372F6826</NAME>
+              <NAME>sceAtaSetDescriptorTableIntr</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -4318,7 +4318,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6BC8735F</NID>
-              <NAME>sceAta_driver_6BC8735F</NAME>
+              <NAME>sceAtaGetByteLimitCount</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -4374,7 +4374,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x790CA1AA</NID>
-              <NAME>sceAta_driver_790CA1AA</NAME>
+              <NAME>sceAtaExecPacketCmdIE</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -4416,7 +4416,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7EAAF3DE</NID>
-              <NAME>sceAta_driver_7EAAF3DE</NAME>
+              <NAME>sceAtaCheckPacketCmdCompleteIE</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -4486,7 +4486,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9C57F0F4</NID>
-              <NAME>sceAta_driver_9C57F0F4</NAME>
+              <NAME>sceAtaDoSoftResetBit</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -4514,7 +4514,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xAA2E6A18</NID>
-              <NAME>sceAta_driver_AA2E6A18</NAME>
+              <NAME>sceAtaCheckXferReadyIE</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -4542,7 +4542,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB750550D</NID>
-              <NAME>sceAta_driver_B750550D</NAME>
+              <NAME>sceAtaDisplayReqSense</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -4598,7 +4598,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC68EDAA4</NID>
-              <NAME>sceAtaGetIntrStateFlag</NAME>
+              <NAME>sceAtaGetIntrFlag</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -4654,7 +4654,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD3AB80C2</NID>
-              <NAME>sceAta_driver_D3AB80C2</NAME>
+              <NAME>sceAtaAccessDataPortTS</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -4668,7 +4668,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD9CB3246</NID>
-              <NAME>sceAtaExecPacketCmdIE</NAME>
+              <NAME>sceAtaExecPacketCmdTS</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -4710,7 +4710,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xEBAEAAE8</NID>
-              <NAME>sceAta_driver_EBAEAAE8</NAME>
+              <NAME>sceAtaAhbEnableIntr</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -4752,7 +4752,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x13167CCC</NID>
-              <NAME>sceAta_driver_13167CCC</NAME>
+              <NAME>sceAtaAccessDataPortTS</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -4766,14 +4766,14 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1A591F33</NID>
-              <NAME>sceAtaGetIntrFlag</NAME>
+              <NAME>sceAtaGetIntrStateFlag</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
             </FUNCTION>
             <FUNCTION>
               <NID>0x2DCC0D3F</NID>
-              <NAME>sceAta_driver_2DCC0D3F</NAME>
+              <NAME>sceAtaSetDescriptorTableIntr</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -4794,7 +4794,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x37BC9AA8</NID>
-              <NAME>sceAta_driver_37BC9AA8</NAME>
+              <NAME>sceAtaCheckPacketCmdCompleteIE</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -4857,7 +4857,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7DA165ED</NID>
-              <NAME>sceAta_driver_7DA165ED</NAME>
+              <NAME>sceAtaCheckXferReadyIE</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -4871,21 +4871,21 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x84A86DC9</NID>
-              <NAME>sceAta_driver_84A86DC9</NAME>
+              <NAME>sceAtaExecPacketCmdIE</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
             </FUNCTION>
             <FUNCTION>
               <NID>0x8A243074</NID>
-              <NAME>sceAta_driver_8A243074</NAME>
+              <NAME>sceAtaDisplayReqSense</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
             </FUNCTION>
             <FUNCTION>
               <NID>0x8A4A9DB4</NID>
-              <NAME>sceAtaGetIntrStateFlag</NAME>
+              <NAME>sceAtaGetIntrFlag</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -4913,7 +4913,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9C13933A</NID>
-              <NAME>sceAtaExecPacketCmdIE</NAME>
+              <NAME>sceAtaExecPacketCmdTS</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -4927,7 +4927,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA305D1D0</NID>
-              <NAME>sceAta_driver_A305D1D0</NAME>
+              <NAME>sceAtaGetByteLimitCount</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -4955,7 +4955,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xAC3AA8C4</NID>
-              <NAME>sceAta_driver_AC3AA8C4</NAME>
+              <NAME>sceAtaIsReadableDriveStat</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -4969,7 +4969,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC5F915DA</NID>
-              <NAME>sceAta_driver_C5F915DA</NAME>
+              <NAME>sceAtaAhbEnableIntr</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -5032,7 +5032,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF472ADA4</NID>
-              <NAME>sceAta_driver_F472ADA4</NAME>
+              <NAME>sceAtaDoSoftResetBit</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -5055,7 +5055,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0F9CA583</NID>
-              <NAME>sceAtaGetIntrFlag</NAME>
+              <NAME>sceAtaGetIntrStateFlag</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -5064,7 +5064,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1067E676</NID>
-              <NAME>sceAta_driver_1067E676</NAME>
+              <NAME>sceAtaCheckPacketCmdCompleteIE</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -5091,7 +5091,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x20B7FDAA</NID>
-              <NAME>sceAta_driver_20B7FDAA</NAME>
+              <NAME>sceAtaAhbEnableIntr</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -5118,7 +5118,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2B576DCB</NID>
-              <NAME>sceAtaGetIntrStateFlag</NAME>
+              <NAME>sceAtaGetIntrFlag</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -5145,7 +5145,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x37C20C1A</NID>
-              <NAME>sceAta_driver_37C20C1A</NAME>
+              <NAME>sceAtaCheckXferReadyIE</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -5154,7 +5154,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x384AA055</NID>
-              <NAME>sceAta_driver_384AA055</NAME>
+              <NAME>sceAtaExecPacketCmdIE</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -5208,7 +5208,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5EAFB72A</NID>
-              <NAME>sceAtaExecPacketCmdIE</NAME>
+              <NAME>sceAtaExecPacketCmdTS</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -5217,7 +5217,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5F2CCC92</NID>
-              <NAME>sceAta_driver_5F2CCC92</NAME>
+              <NAME>sceAtaDisplayReqSense</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -5244,7 +5244,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x730B0E00</NID>
-              <NAME>sceAta_driver_730B0E00</NAME>
+              <NAME>sceAtaDoSoftResetBit</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -5280,7 +5280,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7C4F8016</NID>
-              <NAME>sceAta_driver_7C4F8016</NAME>
+              <NAME>sceAtaAccessDataPortTS</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -5307,7 +5307,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA60B2D4C</NID>
-              <NAME>sceAta_driver_A60B2D4C</NAME>
+              <NAME>sceAtaSetDescriptorTableIntr</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -5406,7 +5406,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xFCE2F862</NID>
-              <NAME>sceAta_driver_FCE2F862</NAME>
+              <NAME>sceAtaGetByteLimitCount</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -5433,7 +5433,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xFEB1DFA0</NID>
-              <NAME>sceAta_driver_FEB1DFA0</NAME>
+              <NAME>sceAtaIsReadableDriveStat</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -5442,7 +5442,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x019EAA8A</NID>
-              <NAME>sceAtaGetIntrFlag</NAME>
+              <NAME>sceAtaGetIntrStateFlag</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -5455,7 +5455,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0F86AFD1</NID>
-              <NAME>sceAtaGetIntrStateFlag</NAME>
+              <NAME>sceAtaGetIntrFlag</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -5494,7 +5494,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x219F2237</NID>
-              <NAME>sceAtaExecPacketCmdIE</NAME>
+              <NAME>sceAtaExecPacketCmdTS</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -5559,7 +5559,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3B198B26</NID>
-              <NAME>sceAta_driver_3B198B26</NAME>
+              <NAME>sceAtaIsReadableDriveStat</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -5611,7 +5611,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x50AA3197</NID>
-              <NAME>sceAta_driver_50AA3197</NAME>
+              <NAME>sceAtaExecPacketCmdIE</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -5663,7 +5663,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6404C38D</NID>
-              <NAME>sceAta_driver_6404C38D</NAME>
+              <NAME>sceAtaSetDescriptorTableIntr</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -5676,7 +5676,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6709F07B</NID>
-              <NAME>sceAta_driver_6709F07B</NAME>
+              <NAME>sceAtaDoSoftResetBit</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -5767,7 +5767,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9E95C9A5</NID>
-              <NAME>sceAta_driver_9E95C9A5</NAME>
+              <NAME>sceAtaCheckXferReadyIE</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -5819,7 +5819,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB4E73EB1</NID>
-              <NAME>sceAta_driver_B4E73EB1</NAME>
+              <NAME>sceAtaDisplayReqSense</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -5871,7 +5871,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC06906D0</NID>
-              <NAME>sceAta_driver_C06906D0</NAME>
+              <NAME>sceAtaCheckPacketCmdCompleteIE</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -5923,7 +5923,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD12966E9</NID>
-              <NAME>sceAta_driver_D12966E9</NAME>
+              <NAME>sceAtaAhbEnableIntr</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -5949,7 +5949,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xDD62D353</NID>
-              <NAME>sceAta_driver_DD62D353</NAME>
+              <NAME>sceAtaAccessDataPortTS</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -5962,7 +5962,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE299462A</NID>
-              <NAME>sceAta_driver_E299462A</NAME>
+              <NAME>sceAtaGetByteLimitCount</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -6038,7 +6038,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x137694B8</NID>
-              <NAME>sceAta_driver_137694B8</NAME>
+              <NAME>sceAtaGetByteLimitCount</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -6054,7 +6054,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x24AD2A7A</NID>
-              <NAME>sceAtaGetIntrStateFlag</NAME>
+              <NAME>sceAtaGetIntrFlag</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -6062,7 +6062,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x250C0EAE</NID>
-              <NAME>sceAta_driver_250C0EAE</NAME>
+              <NAME>sceAtaDisplayReqSense</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -6070,7 +6070,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2F774AE3</NID>
-              <NAME>sceAta_driver_2F774AE3</NAME>
+              <NAME>sceAtaCheckPacketCmdCompleteIE</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -6102,7 +6102,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x33E53775</NID>
-              <NAME>sceAta_driver_33E53775</NAME>
+              <NAME>sceAtaExecPacketCmdIE</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -6110,7 +6110,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3F4388F8</NID>
-              <NAME>sceAtaGetIntrFlag</NAME>
+              <NAME>sceAtaGetIntrStateFlag</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -6166,7 +6166,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5DBACD0F</NID>
-              <NAME>sceAtaExecPacketCmdIE</NAME>
+              <NAME>sceAtaExecPacketCmdTS</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -6174,7 +6174,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5E3C6F4E</NID>
-              <NAME>sceAta_driver_5E3C6F4E</NAME>
+              <NAME>sceAtaSetDescriptorTableIntr</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -6270,7 +6270,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xAAAE466C</NID>
-              <NAME>sceAta_driver_AAAE466C</NAME>
+              <NAME>sceAtaCheckXferReadyIE</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -6278,7 +6278,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xAC5755D8</NID>
-              <NAME>sceAta_driver_AC5755D8</NAME>
+              <NAME>sceAtaIsReadableDriveStat</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -6302,7 +6302,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB624B950</NID>
-              <NAME>sceAta_driver_B624B950</NAME>
+              <NAME>sceAtaAccessDataPortTS</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -6310,7 +6310,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xBE6261DA</NID>
-              <NAME>sceAta_driver_BE6261DA</NAME>
+              <NAME>sceAtaAhbEnableIntr</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -6350,7 +6350,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xEE230A74</NID>
-              <NAME>sceAta_driver_EE230A74</NAME>
+              <NAME>sceAtaDoSoftResetBit</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>

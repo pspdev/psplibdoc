@@ -12,7 +12,7 @@
           <FUNCTIONS>
             <FUNCTION>
               <NID>0x04B53579</NID>
-              <NAME>sceGe_driver_04B53579</NAME>
+              <NAME>sceGeSaveContext</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -21,7 +21,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0BC8BCED</NID>
-              <NAME>sceGe_driver_0BC8BCED</NAME>
+              <NAME>sceGeListDeQueue</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -30,7 +30,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1709686F</NID>
-              <NAME>sceGe_driver_1709686F</NAME>
+              <NAME>sceGeSetCallback</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -39,7 +39,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1DA54C86</NID>
-              <NAME>sceGe_driver_1DA54C86</NAME>
+              <NAME>sceGeSetCmd</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -48,7 +48,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x20EF3AC2</NID>
-              <NAME>sceGe_driver_20EF3AC2</NAME>
+              <NAME>sceGeGetListIdList</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -57,7 +57,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2444EC4D</NID>
-              <NAME>sceGe_driver_2444EC4D</NAME>
+              <NAME>sceGeEdramSetSize</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -66,7 +66,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2994C7F0</NID>
-              <NAME>sceGe_driver_2994C7F0</NAME>
+              <NAME>sceGeUnsetCallback</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -75,7 +75,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x34A061D2</NID>
-              <NAME>sceGe_driver_34A061D2</NAME>
+              <NAME>sceGeBreak</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -84,7 +84,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x35AF4E6C</NID>
-              <NAME>sceGe_driver_35AF4E6C</NAME>
+              <NAME>sceGeEdramGetHwSize</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -93,7 +93,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x39F15186</NID>
-              <NAME>sceGe_driver_39F15186</NAME>
+              <NAME>sceGePutBreakpoint</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -102,7 +102,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x40F72852</NID>
-              <NAME>sceGe_driver_40F72852</NAME>
+              <NAME>sceGeEdramGetAddr</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -111,7 +111,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4508BF79</NID>
-              <NAME>sceGe_driver_4508BF79</NAME>
+              <NAME>sceGeGetBreakpoint</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -120,7 +120,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4C89C4A7</NID>
-              <NAME>sceGe_driver_4C89C4A7</NAME>
+              <NAME>sceGeGetList</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -129,7 +129,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x632DD78F</NID>
-              <NAME>sceGe_driver_632DD78F</NAME>
+              <NAME>sceGeInit</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -138,7 +138,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6338386D</NID>
-              <NAME>sceGe_driver_6338386D</NAME>
+              <NAME>sceGeEdramSetRefreshParam</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -147,7 +147,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x670F15ED</NID>
-              <NAME>sceGe_driver_670F15ED</NAME>
+              <NAME>sceGeEdramGetSize</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -156,7 +156,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7FDFE7D4</NID>
-              <NAME>sceGe_driver_7FDFE7D4</NAME>
+              <NAME>sceGeGetMtx</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -165,7 +165,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8083DAFC</NID>
-              <NAME>sceGe_driver_8083DAFC</NAME>
+              <NAME>sceGeSetMtx</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -174,7 +174,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x86551EBA</NID>
-              <NAME>sceGe_driver_86551EBA</NAME>
+              <NAME>sceGeSetGeometryClock</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -183,7 +183,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x97CA08A2</NID>
-              <NAME>sceGe_driver_97CA08A2</NAME>
+              <NAME>sceGeGetStack</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -192,7 +192,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA462A747</NID>
-              <NAME>sceGe_driver_A462A747</NAME>
+              <NAME>sceGeContinue</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -201,7 +201,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB4E22A53</NID>
-              <NAME>sceGe_driver_B4E22A53</NAME>
+              <NAME>sceGeRestoreContext</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -210,7 +210,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB85BCB96</NID>
-              <NAME>sceGe_driver_B85BCB96</NAME>
+              <NAME>sceGeEnd</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -219,7 +219,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xBB302D0B</NID>
-              <NAME>sceGe_driver_BB302D0B</NAME>
+              <NAME>sceGeListEnQueueHead</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -228,7 +228,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xBDA9D2F5</NID>
-              <NAME>sceGe_driver_BDA9D2F5</NAME>
+              <NAME>sceGeEdramInit</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -237,7 +237,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xBF3A8761</NID>
-              <NAME>sceGe_driver_BF3A8761</NAME>
+              <NAME>sceGeRegisterLogHandler</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -246,7 +246,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xCD3DA558</NID>
-              <NAME>sceGe_driver_CD3DA558</NAME>
+              <NAME>sceGeSetReg</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -255,7 +255,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD8A53104</NID>
-              <NAME>sceGe_driver_D8A53104</NAME>
+              <NAME>sceGeListEnQueue</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -264,7 +264,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD8E03A2B</NID>
-              <NAME>sceGe_driver_D8E03A2B</NAME>
+              <NAME>sceGeEdramSetAddrTranslation</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -273,7 +273,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE0E43511</NID>
-              <NAME>sceGe_driver_E0E43511</NAME>
+              <NAME>sceGeGetReg</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -282,7 +282,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xED34CF92</NID>
-              <NAME>sceGe_driver_ED34CF92</NAME>
+              <NAME>sceGeGetCmd</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -300,7 +300,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF490E8A0</NID>
-              <NAME>sceGe_driver_F490E8A0</NAME>
+              <NAME>sceGeDrawSync</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -309,7 +309,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xFEEC36F7</NID>
-              <NAME>sceGe_driver_FEEC36F7</NAME>
+              <NAME>sceGeListSync</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>

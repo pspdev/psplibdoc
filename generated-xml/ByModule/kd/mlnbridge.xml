@@ -978,66 +978,6 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x08EDD3A3</NID>
-              <NAME>sceMlnBridgeAesCbcEncrypt</NAME>
-              <VERSIONS>
-                <VERSION>3.70</VERSION>
-                <VERSION>3.71</VERSION>
-                <VERSION>3.72</VERSION>
-                <VERSION>3.73</VERSION>
-              </VERSIONS>
-            </FUNCTION>
-            <FUNCTION>
-              <NID>0x0A5DED44</NID>
-              <NAME>sceMlnBridgeAesEcbEncrypt</NAME>
-              <VERSIONS>
-                <VERSION>3.70</VERSION>
-                <VERSION>3.71</VERSION>
-                <VERSION>3.72</VERSION>
-                <VERSION>3.73</VERSION>
-              </VERSIONS>
-            </FUNCTION>
-            <FUNCTION>
-              <NID>0x0E40C824</NID>
-              <NAME>sceMlnBridgeHMAC</NAME>
-              <VERSIONS>
-                <VERSION>3.70</VERSION>
-                <VERSION>3.71</VERSION>
-                <VERSION>3.72</VERSION>
-                <VERSION>3.73</VERSION>
-              </VERSIONS>
-            </FUNCTION>
-            <FUNCTION>
-              <NID>0x321FA5C2</NID>
-              <NAME>sceMlnBridgeSHA1</NAME>
-              <VERSIONS>
-                <VERSION>3.70</VERSION>
-                <VERSION>3.71</VERSION>
-                <VERSION>3.72</VERSION>
-                <VERSION>3.73</VERSION>
-              </VERSIONS>
-            </FUNCTION>
-            <FUNCTION>
-              <NID>0x4F8E50A0</NID>
-              <NAME>sceMlnBridgeAesEcbDecrypt</NAME>
-              <VERSIONS>
-                <VERSION>3.70</VERSION>
-                <VERSION>3.71</VERSION>
-                <VERSION>3.72</VERSION>
-                <VERSION>3.73</VERSION>
-              </VERSIONS>
-            </FUNCTION>
-            <FUNCTION>
-              <NID>0x860D4896</NID>
-              <NAME>sceMlnBridgeSetDKS</NAME>
-              <VERSIONS>
-                <VERSION>3.70</VERSION>
-                <VERSION>3.71</VERSION>
-                <VERSION>3.72</VERSION>
-                <VERSION>3.73</VERSION>
-              </VERSIONS>
-            </FUNCTION>
-            <FUNCTION>
-              <NID>0xF887C757</NID>
               <NAME>sceMlnBridgeAesCbcDecrypt</NAME>
               <VERSIONS>
                 <VERSION>3.70</VERSION>
@@ -1047,8 +987,68 @@
               </VERSIONS>
             </FUNCTION>
             <FUNCTION>
-              <NID>0x1C7C2550</NID>
+              <NID>0x0A5DED44</NID>
+              <NAME>sceMlnBridgeAesEcbDecrypt</NAME>
+              <VERSIONS>
+                <VERSION>3.70</VERSION>
+                <VERSION>3.71</VERSION>
+                <VERSION>3.72</VERSION>
+                <VERSION>3.73</VERSION>
+              </VERSIONS>
+            </FUNCTION>
+            <FUNCTION>
+              <NID>0x0E40C824</NID>
+              <NAME>sceMlnBridgeSetDKS</NAME>
+              <VERSIONS>
+                <VERSION>3.70</VERSION>
+                <VERSION>3.71</VERSION>
+                <VERSION>3.72</VERSION>
+                <VERSION>3.73</VERSION>
+              </VERSIONS>
+            </FUNCTION>
+            <FUNCTION>
+              <NID>0x321FA5C2</NID>
+              <NAME>sceMlnBridgeAesEcbEncrypt</NAME>
+              <VERSIONS>
+                <VERSION>3.70</VERSION>
+                <VERSION>3.71</VERSION>
+                <VERSION>3.72</VERSION>
+                <VERSION>3.73</VERSION>
+              </VERSIONS>
+            </FUNCTION>
+            <FUNCTION>
+              <NID>0x4F8E50A0</NID>
+              <NAME>sceMlnBridgeAesCbcEncrypt</NAME>
+              <VERSIONS>
+                <VERSION>3.70</VERSION>
+                <VERSION>3.71</VERSION>
+                <VERSION>3.72</VERSION>
+                <VERSION>3.73</VERSION>
+              </VERSIONS>
+            </FUNCTION>
+            <FUNCTION>
+              <NID>0x860D4896</NID>
               <NAME>sceMlnBridgeSHA1</NAME>
+              <VERSIONS>
+                <VERSION>3.70</VERSION>
+                <VERSION>3.71</VERSION>
+                <VERSION>3.72</VERSION>
+                <VERSION>3.73</VERSION>
+              </VERSIONS>
+            </FUNCTION>
+            <FUNCTION>
+              <NID>0xF887C757</NID>
+              <NAME>sceMlnBridgeHMAC</NAME>
+              <VERSIONS>
+                <VERSION>3.70</VERSION>
+                <VERSION>3.71</VERSION>
+                <VERSION>3.72</VERSION>
+                <VERSION>3.73</VERSION>
+              </VERSIONS>
+            </FUNCTION>
+            <FUNCTION>
+              <NID>0x1C7C2550</NID>
+              <NAME>sceMlnBridgeAesEcbEncrypt</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -1057,7 +1057,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x65F83E12</NID>
-              <NAME>sceMlnBridgeHMAC</NAME>
+              <NAME>sceMlnBridgeAesEcbDecrypt</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -1075,7 +1075,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA23C73D3</NID>
-              <NAME>sceMlnBridgeAesEcbDecrypt</NAME>
+              <NAME>sceMlnBridgeAesCbcDecrypt</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -1093,7 +1093,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB19D2B38</NID>
-              <NAME>sceMlnBridgeAesCbcEncrypt</NAME>
+              <NAME>sceMlnBridgeSHA1</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -1102,7 +1102,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xCD2E1C88</NID>
-              <NAME>sceMlnBridgeAesCbcDecrypt</NAME>
+              <NAME>sceMlnBridgeAesCbcEncrypt</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -1111,7 +1111,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x05934B9D</NID>
-              <NAME>sceMlnBridgeAesEcbDecrypt</NAME>
+              <NAME>sceMlnBridgeAesCbcDecrypt</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -1133,7 +1133,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6320046D</NID>
-              <NAME>sceMlnBridgeHMAC</NAME>
+              <NAME>sceMlnBridgeAesEcbDecrypt</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -1144,7 +1144,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7C64FD84</NID>
-              <NAME>sceMlnBridgeAesCbcEncrypt</NAME>
+              <NAME>sceMlnBridgeSHA1</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -1166,7 +1166,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD4365A81</NID>
-              <NAME>sceMlnBridgeSHA1</NAME>
+              <NAME>sceMlnBridgeAesEcbEncrypt</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -1177,7 +1177,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xDC5A2ADA</NID>
-              <NAME>sceMlnBridgeAesCbcDecrypt</NAME>
+              <NAME>sceMlnBridgeAesCbcEncrypt</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -1188,7 +1188,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x00B15EB4</NID>
-              <NAME>sceMlnBridgeAesCbcDecrypt</NAME>
+              <NAME>sceMlnBridgeAesCbcEncrypt</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -1204,14 +1204,6 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8AE6B2F5</NID>
-              <NAME>sceMlnBridgeAesCbcEncrypt</NAME>
-              <VERSIONS>
-                <VERSION>4.20</VERSION>
-                <VERSION>4.21</VERSION>
-              </VERSIONS>
-            </FUNCTION>
-            <FUNCTION>
-              <NID>0x979D6FD0</NID>
               <NAME>sceMlnBridgeSHA1</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
@@ -1219,8 +1211,16 @@
               </VERSIONS>
             </FUNCTION>
             <FUNCTION>
+              <NID>0x979D6FD0</NID>
+              <NAME>sceMlnBridgeAesEcbEncrypt</NAME>
+              <VERSIONS>
+                <VERSION>4.20</VERSION>
+                <VERSION>4.21</VERSION>
+              </VERSIONS>
+            </FUNCTION>
+            <FUNCTION>
               <NID>0xAB7731EE</NID>
-              <NAME>sceMlnBridgeHMAC</NAME>
+              <NAME>sceMlnBridgeAesEcbDecrypt</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -1236,7 +1236,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF4EFEB75</NID>
-              <NAME>sceMlnBridgeAesEcbDecrypt</NAME>
+              <NAME>sceMlnBridgeAesCbcDecrypt</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -1244,7 +1244,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0D55C38C</NID>
-              <NAME>sceMlnBridgeAesCbcEncrypt</NAME>
+              <NAME>sceMlnBridgeSHA1</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -1286,7 +1286,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8F3104A7</NID>
-              <NAME>sceMlnBridgeAesCbcDecrypt</NAME>
+              <NAME>sceMlnBridgeAesCbcEncrypt</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -1300,7 +1300,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB70E04FC</NID>
-              <NAME>sceMlnBridgeSHA1</NAME>
+              <NAME>sceMlnBridgeAesEcbEncrypt</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -1314,7 +1314,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC80DD292</NID>
-              <NAME>sceMlnBridgeAesEcbDecrypt</NAME>
+              <NAME>sceMlnBridgeAesCbcDecrypt</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -1328,7 +1328,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD6A8801A</NID>
-              <NAME>sceMlnBridgeHMAC</NAME>
+              <NAME>sceMlnBridgeAesEcbDecrypt</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -1342,7 +1342,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x01F4CF74</NID>
-              <NAME>sceMlnBridgeAesCbcEncrypt</NAME>
+              <NAME>sceMlnBridgeSHA1</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -1356,7 +1356,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1063DB86</NID>
-              <NAME>sceMlnBridgeSHA1</NAME>
+              <NAME>sceMlnBridgeAesEcbDecrypt</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -1370,7 +1370,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x34CF80D0</NID>
-              <NAME>sceMlnBridgeAesEcbDecrypt</NAME>
+              <NAME>sceMlnBridgeAesCbcEncrypt</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -1384,14 +1384,14 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA799E307</NID>
-              <NAME>sceMlnBridgeHMAC</NAME>
+              <NAME>sceMlnBridgeAesEcbEncrypt</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
             </FUNCTION>
             <FUNCTION>
               <NID>0x0FB44F6D</NID>
-              <NAME>sceMlnBridgeSHA1</NAME>
+              <NAME>sceMlnBridgeAesEcbEncrypt</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -1400,7 +1400,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x40D1EFCE</NID>
-              <NAME>sceMlnBridgeAesEcbDecrypt</NAME>
+              <NAME>sceMlnBridgeAesCbcDecrypt</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -1427,7 +1427,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x96C52445</NID>
-              <NAME>sceMlnBridgeHMAC</NAME>
+              <NAME>sceMlnBridgeAesEcbDecrypt</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -1436,15 +1436,6 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9D0A2E9C</NID>
-              <NAME>sceMlnBridgeAesCbcDecrypt</NAME>
-              <VERSIONS>
-                <VERSION>6.00</VERSION>
-                <VERSION>6.10</VERSION>
-                <VERSION>6.20</VERSION>
-              </VERSIONS>
-            </FUNCTION>
-            <FUNCTION>
-              <NID>0xCD998D82</NID>
               <NAME>sceMlnBridgeAesCbcEncrypt</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
@@ -1453,8 +1444,17 @@
               </VERSIONS>
             </FUNCTION>
             <FUNCTION>
+              <NID>0xCD998D82</NID>
+              <NAME>sceMlnBridgeSHA1</NAME>
+              <VERSIONS>
+                <VERSION>6.00</VERSION>
+                <VERSION>6.10</VERSION>
+                <VERSION>6.20</VERSION>
+              </VERSIONS>
+            </FUNCTION>
+            <FUNCTION>
               <NID>0x3D374B89</NID>
-              <NAME>sceMlnBridgeAesCbcDecrypt</NAME>
+              <NAME>sceMlnBridgeAesCbcEncrypt</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -1493,7 +1493,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD7750CE9</NID>
-              <NAME>sceMlnBridgeSHA1</NAME>
+              <NAME>sceMlnBridgeAesEcbEncrypt</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -1506,7 +1506,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE26B775F</NID>
-              <NAME>sceMlnBridgeAesCbcEncrypt</NAME>
+              <NAME>sceMlnBridgeSHA1</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -1519,7 +1519,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF8F68969</NID>
-              <NAME>sceMlnBridgeAesEcbDecrypt</NAME>
+              <NAME>sceMlnBridgeAesCbcDecrypt</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -1532,7 +1532,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xFEC31445</NID>
-              <NAME>sceMlnBridgeHMAC</NAME>
+              <NAME>sceMlnBridgeAesEcbDecrypt</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -1545,7 +1545,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x04FA4C38</NID>
-              <NAME>sceMlnBridgeAesEcbDecrypt</NAME>
+              <NAME>sceMlnBridgeAesCbcEncrypt</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -1553,7 +1553,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1780D326</NID>
-              <NAME>sceMlnBridgeHMAC</NAME>
+              <NAME>sceMlnBridgeAesEcbEncrypt</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -1561,7 +1561,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1B112491</NID>
-              <NAME>sceMlnBridgeSHA1</NAME>
+              <NAME>sceMlnBridgeAesEcbDecrypt</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -1569,7 +1569,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2BA8F4F3</NID>
-              <NAME>sceMlnBridgeAesCbcEncrypt</NAME>
+              <NAME>sceMlnBridgeSHA1</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>

@@ -4499,7 +4499,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x169FC5A3</NID>
-              <NAME>InterruptManagerForKernel_169FC5A3</NAME>
+              <NAME>sceKernelDisableSubIntr</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -4938,7 +4938,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x175C2DF6</NID>
-              <NAME>InterruptManagerForKernel_175C2DF6</NAME>
+              <NAME>sceKernelDisableSubIntr</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -5262,7 +5262,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0A8870FD</NID>
-              <NAME>InterruptManagerForKernel_0A8870FD</NAME>
+              <NAME>sceKernelGetSyscallRA</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -5500,7 +5500,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x668A0FF9</NID>
-              <NAME>InterruptManagerForKernel_668A0FF9</NAME>
+              <NAME>sceKernelDisableSubIntr</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -5843,7 +5843,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1C529793</NID>
-              <NAME>sceKernelIsSubInterruptOccurred</NAME>
+              <NAME>sceKernelDisableSubIntr</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -5857,7 +5857,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x207AB515</NID>
-              <NAME>sceKernelGetSyscallRA</NAME>
+              <NAME>sceKernelCallUserIntrHandler</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -5878,14 +5878,14 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3B40C569</NID>
-              <NAME>InterruptManagerForKernel_3B40C569</NAME>
+              <NAME>sceKernelIsSubInterruptOccurred</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
             </FUNCTION>
             <FUNCTION>
               <NID>0x3D5EE53F</NID>
-              <NAME>sceKernelCpuResumeIntrWithSync</NAME>
+              <NAME>sceKernelQuerySystemCall</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -5899,7 +5899,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x50109863</NID>
-              <NAME>InterruptManagerForKernel_50109863</NAME>
+              <NAME>ReleaseContextHooks</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -5941,7 +5941,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7E67BE6B</NID>
-              <NAME>sceKernelGetUserIntrStack</NAME>
+              <NAME>sceKernelGetIntrSyscallFrame</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -6025,7 +6025,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xBA515354</NID>
-              <NAME>sceKernelGetIntrSyscallFrame</NAME>
+              <NAME>_sceKernelGetCpuClockCounterLow</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -6060,14 +6060,14 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xDC338F7B</NID>
-              <NAME>_sceKernelGetCpuClockCounterLow</NAME>
+              <NAME>sceKernelGetUserIntrStack</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
             </FUNCTION>
             <FUNCTION>
               <NID>0xE6CE1E5A</NID>
-              <NAME>SaveThreadContext</NAME>
+              <NAME>ReturnToThread</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -6165,7 +6165,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2D70650B</NID>
-              <NAME>InterruptManagerForKernel_2D70650B</NAME>
+              <NAME>sceKernelIsSubInterruptOccurred</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -6225,7 +6225,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x53F5A3F8</NID>
-              <NAME>sceKernelGetIntrSyscallFrame</NAME>
+              <NAME>_sceKernelGetCpuClockCounterLow</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -6369,7 +6369,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xAC9306F0</NID>
-              <NAME>sceKernelCpuResumeIntrWithSync</NAME>
+              <NAME>sceKernelQuerySystemCall</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -6393,7 +6393,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xBBE3C1A7</NID>
-              <NAME>SaveThreadContext</NAME>
+              <NAME>ReturnToThread</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -6405,7 +6405,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC03C8D51</NID>
-              <NAME>sceKernelIsSubInterruptOccurred</NAME>
+              <NAME>sceKernelDisableSubIntr</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -6429,7 +6429,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD157AF51</NID>
-              <NAME>sceKernelGetSyscallRA</NAME>
+              <NAME>sceKernelCallUserIntrHandler</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -6441,7 +6441,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD16BF06B</NID>
-              <NAME>sceKernelGetUserIntrStack</NAME>
+              <NAME>sceKernelGetIntrSyscallFrame</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -6489,7 +6489,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE3CDA797</NID>
-              <NAME>InterruptManagerForKernel_E3CDA797</NAME>
+              <NAME>ReleaseContextHooks</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -6537,7 +6537,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xFEE218CE</NID>
-              <NAME>_sceKernelGetCpuClockCounterLow</NAME>
+              <NAME>sceKernelGetUserIntrStack</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -6613,7 +6613,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1302C512</NID>
-              <NAME>SaveThreadContext</NAME>
+              <NAME>ReturnToThread</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -6661,7 +6661,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x352FB341</NID>
-              <NAME>_sceKernelGetCpuClockCounterLow</NAME>
+              <NAME>sceKernelGetUserIntrStack</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -6677,7 +6677,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x359F6F5C</NID>
-              <NAME>sceKernelIsSubInterruptOccurred</NAME>
+              <NAME>sceKernelDisableSubIntr</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -6709,7 +6709,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x399FF74C</NID>
-              <NAME>sceKernelCpuResumeIntrWithSync</NAME>
+              <NAME>sceKernelQuerySystemCall</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -6773,7 +6773,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7539543F</NID>
-              <NAME>sceKernelGetUserIntrStack</NAME>
+              <NAME>sceKernelGetIntrSyscallFrame</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -6789,7 +6789,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x78D8F74D</NID>
-              <NAME>sceKernelGetIntrSyscallFrame</NAME>
+              <NAME>_sceKernelGetCpuClockCounterLow</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -6853,7 +6853,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x978DDCCD</NID>
-              <NAME>sceKernelGetSyscallRA</NAME>
+              <NAME>sceKernelCallUserIntrHandler</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -6933,7 +6933,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA811BAF2</NID>
-              <NAME>InterruptManagerForKernel_A811BAF2</NAME>
+              <NAME>sceKernelIsSubInterruptOccurred</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -7013,7 +7013,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xCA850281</NID>
-              <NAME>InterruptManagerForKernel_CA850281</NAME>
+              <NAME>ReleaseContextHooks</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -7722,7 +7722,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4351DD4E</NID>
-              <NAME>sceKernelIsSubInterruptOccured</NAME>
+              <NAME>sceKernelIsSubInterruptOccurred</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -7783,7 +7783,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x551097F2</NID>
-              <NAME>SaveThreadContext</NAME>
+              <NAME>ReturnToThread</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -8027,7 +8027,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6DDA4D7B</NID>
-              <NAME>QueryInterruptManCB</NAME>
+              <NAME>_sceKernelGetCpuClockCounterLow</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -8210,7 +8210,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8DFBD787</NID>
-              <NAME>sceKernelGetUserIntrStack</NAME>
+              <NAME>sceKernelGetIntrSyscallFrame</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -9064,7 +9064,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE6FB16E3</NID>
-              <NAME>_sceKernelGetCpuClockCounterLow</NAME>
+              <NAME>_sceKernelGetCpuClockCounterHigh</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>

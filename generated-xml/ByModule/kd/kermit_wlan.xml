@@ -204,7 +204,7 @@
           <FUNCTIONS>
             <FUNCTION>
               <NID>0x059D5D90</NID>
-              <NAME>sceWlanDrv_driver_059D5D90</NAME>
+              <NAME>sceWlanGPUnRegisterCallback</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -213,7 +213,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1747351B</NID>
-              <NAME>sceWlanDrv_driver_1747351B</NAME>
+              <NAME>sceWlanSetFirm</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -293,7 +293,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x233AE2A1</NID>
-              <NAME>sceWlanDrv_driver_233AE2A1</NAME>
+              <NAME>sceWlanGPSend</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -320,7 +320,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x417E6DB2</NID>
-              <NAME>sceWlanDrv_driver_417E6DB2</NAME>
+              <NAME>sceWlanGetDropRate</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -365,7 +365,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x49BEAA1D</NID>
-              <NAME>sceWlanDrv_driver_49BEAA1D</NAME>
+              <NAME>sceWlanSetDropRate</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -374,7 +374,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4DA72818</NID>
-              <NAME>sceWlanDrv_driver_4DA72818</NAME>
+              <NAME>sceWlanDevInit</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -392,7 +392,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6210C394</NID>
-              <NAME>sceWlanDrv_driver_6210C394</NAME>
+              <NAME>sceWlanDropCheck</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -401,7 +401,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6956923F</NID>
-              <NAME>sceWlanDrv_driver_6956923F</NAME>
+              <NAME>sceWlanDevGetStateGPIO</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -428,7 +428,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x91653B61</NID>
-              <NAME>sceWlanDrv_driver_91653B61</NAME>
+              <NAME>sceWlanDevSetGPIO</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -437,7 +437,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x996E5994</NID>
-              <NAME>sceWlanDrv_driver_996E5994</NAME>
+              <NAME>sceWlanDevIsPowerOn</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -446,7 +446,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB747996F</NID>
-              <NAME>sceWlanDrv_driver_B747996F</NAME>
+              <NAME>sceWlanGPRegisterCallback</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -464,7 +464,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xBC9B8124</NID>
-              <NAME>sceWlanDrv_driver_BC9B8124</NAME>
+              <NAME>sceWlanGPPrevEstablishActive</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -473,7 +473,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xCE05454D</NID>
-              <NAME>sceWlanDrv_driver_CE05454D</NAME>
+              <NAME>sceWlanGPRecv</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -482,7 +482,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD187D2F8</NID>
-              <NAME>sceWlanDrv_driver_D187D2F8</NAME>
+              <NAME>sceWlanDevEnd</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -500,7 +500,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE6EC5D4A</NID>
-              <NAME>sceWlanDrv_driver_E6EC5D4A</NAME>
+              <NAME>sceWlanDevAttach</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -509,7 +509,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE7BDF808</NID>
-              <NAME>sceWlanDrv_driver_E7BDF808</NAME>
+              <NAME>sceWlanSetWakeUp</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -518,7 +518,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF529E81C</NID>
-              <NAME>sceWlanDrv_driver_F529E81C</NAME>
+              <NAME>sceWlanDevDetach</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -527,7 +527,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF716121C</NID>
-              <NAME>sceWlanDrv_driver_F716121C</NAME>
+              <NAME>sceWlanDevIsGameMode</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -536,7 +536,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF9860867</NID>
-              <NAME>sceWlanDrv_driver_F9860867</NAME>
+              <NAME>sceWlanSetHostDiscover</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -545,7 +545,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x02E66C38</NID>
-              <NAME>sceWlanDrv_driver_02E66C38</NAME>
+              <NAME>sceWlanGPRegisterCallback</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -604,7 +604,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0387523A</NID>
-              <NAME>sceWlanDrv_driver_0387523A</NAME>
+              <NAME>sceWlanDevIsPowerOn</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -722,7 +722,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x04DBA413</NID>
-              <NAME>sceWlanDrv_driver_04DBA413</NAME>
+              <NAME>sceWlanGPRecv</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -781,7 +781,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0CAB500F</NID>
-              <NAME>sceWlanDrv_driver_0CAB500F</NAME>
+              <NAME>sceWlanSetWakeUp</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -899,7 +899,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1C18F5FE</NID>
-              <NAME>sceWlanDrv_driver_1C18F5FE</NAME>
+              <NAME>sceWlanDevAttach</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -958,7 +958,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2519EAA7</NID>
-              <NAME>sceWlanDrv_driver_2519EAA7</NAME>
+              <NAME>sceWlanDropCheck</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -1017,7 +1017,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x325F7172</NID>
-              <NAME>sceWlanDrv_driver_325F7172</NAME>
+              <NAME>sceWlanSetDropRate</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -1194,7 +1194,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x54764A18</NID>
-              <NAME>sceWlanDrv_driver_54764A18</NAME>
+              <NAME>sceWlanGPUnRegisterCallback</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -1312,7 +1312,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x58EDD140</NID>
-              <NAME>sceWlanDrv_driver_58EDD140</NAME>
+              <NAME>sceWlanSetHostDiscover</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -1489,7 +1489,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x67645D5F</NID>
-              <NAME>sceWlanDrv_driver_67645D5F</NAME>
+              <NAME>sceWlanDevGetStateGPIO</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -1548,7 +1548,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7C0EC2A9</NID>
-              <NAME>sceWlanDrv_driver_7C0EC2A9</NAME>
+              <NAME>sceWlanDevIsGameMode</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -1666,7 +1666,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8DF43D4C</NID>
-              <NAME>sceWlanDrv_driver_8DF43D4C</NAME>
+              <NAME>sceWlanDevDetach</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -1725,7 +1725,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x90E5530F</NID>
-              <NAME>sceWlanDrv_driver_90E5530F</NAME>
+              <NAME>sceWlanSetFirm</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -1843,7 +1843,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA9E6A56D</NID>
-              <NAME>sceWlanDrv_driver_A9E6A56D</NAME>
+              <NAME>sceWlanDevInit</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -1961,7 +1961,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB6A9700D</NID>
-              <NAME>sceWlanDrv_driver_B6A9700D</NAME>
+              <NAME>sceWlanGetDropRate</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -2020,7 +2020,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC4BCD411</NID>
-              <NAME>sceWlanDrv_driver_C4BCD411</NAME>
+              <NAME>sceWlanDevSetGPIO</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -2079,7 +2079,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xED79DCD4</NID>
-              <NAME>sceWlanDrv_driver_ED79DCD4</NAME>
+              <NAME>sceWlanGPPrevEstablishActive</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -2197,7 +2197,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xEE744B5C</NID>
-              <NAME>sceWlanDrv_driver_EE744B5C</NAME>
+              <NAME>sceWlanDevEnd</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -2256,7 +2256,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xEEC2F8AB</NID>
-              <NAME>sceWlanDrv_driver_EEC2F8AB</NAME>
+              <NAME>sceWlanGPSend</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>

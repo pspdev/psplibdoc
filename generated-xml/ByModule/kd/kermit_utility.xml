@@ -6596,7 +6596,7 @@
           <FUNCTIONS>
             <FUNCTION>
               <NID>0x069F9E82</NID>
-              <NAME>sceUtility_netparam_internal_069F9E82</NAME>
+              <NAME>sceUtilityDeleteNetParam</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -6605,7 +6605,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x294F324E</NID>
-              <NAME>sceUtility_netparam_internal_294F324E</NAME>
+              <NAME>sceUtilityCreateNetParam</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -6623,7 +6623,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4F05E7B5</NID>
-              <NAME>sceUtility_netparam_internal_4F05E7B5</NAME>
+              <NAME>sceUtilitySetNetParamLatestID</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -6632,7 +6632,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x710C338C</NID>
-              <NAME>sceUtility_netparam_internal_710C338C</NAME>
+              <NAME>sceUtilityCopyNetParam</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -6650,7 +6650,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD2A93580</NID>
-              <NAME>sceUtility_netparam_internal_D2A93580</NAME>
+              <NAME>sceUtilitySetNetParam</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -6659,7 +6659,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE76A849A</NID>
-              <NAME>sceUtility_netparam_internal_E76A849A</NAME>
+              <NAME>sceUtilitySetNetParamInt</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -6668,7 +6668,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF2C0AAF1</NID>
-              <NAME>sceUtility_netparam_internal_F2C0AAF1</NAME>
+              <NAME>sceUtilityGetNetParamInt</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -6795,7 +6795,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x239F260D</NID>
-              <NAME>sceUtility_netparam_internal_239F260D</NAME>
+              <NAME>sceUtilitySetNetParamInt</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -6854,7 +6854,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4CB183A4</NID>
-              <NAME>sceUtility_netparam_internal_4CB183A4</NAME>
+              <NAME>sceUtilityCopyNetParam</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -6913,7 +6913,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5D63AA06</NID>
-              <NAME>sceUtility_netparam_internal_5D63AA06</NAME>
+              <NAME>sceUtilitySetNetParam</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -6972,7 +6972,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x61D0686E</NID>
-              <NAME>sceUtility_netparam_internal_61D0686E</NAME>
+              <NAME>sceUtilityDeleteNetParam</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -7031,7 +7031,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x67C2105B</NID>
-              <NAME>sceUtility_netparam_internal_67C2105B</NAME>
+              <NAME>sceUtilityGetNetParamInt</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -7090,7 +7090,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6B1BC62C</NID>
-              <NAME>sceUtility_netparam_internal_6B1BC62C</NAME>
+              <NAME>sceUtilityCreateNetParam</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -7149,7 +7149,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6D77B975</NID>
-              <NAME>sceUtility_netparam_internal_6D77B975</NAME>
+              <NAME>sceUtilitySetNetParamLatestID</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -7223,7 +7223,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x156DB2E3</NID>
-              <NAME>sceUtility_private_156DB2E3</NAME>
+              <NAME>sceUtilityDialogSetStatus</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -7241,7 +7241,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1C5F1E26</NID>
-              <NAME>sceUtility_private_1C5F1E26</NAME>
+              <NAME>sceUtilityDialogCtrlGetSamplingMode</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -7277,7 +7277,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x47AD81B5</NID>
-              <NAME>sceUtility_private_47AD81B5</NAME>
+              <NAME>sceUtilityDialogPowerLock</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -7286,7 +7286,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x47D6BC47</NID>
-              <NAME>sceUtility_private_47D6BC47</NAME>
+              <NAME>sceUtilityDialogGetType</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -7295,7 +7295,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x495795AE</NID>
-              <NAME>sceUtility_private_495795AE</NAME>
+              <NAME>sceUtilityAppletGetStructVersion</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -7313,7 +7313,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x54828EB3</NID>
-              <NAME>sceUtility_private_54828EB3</NAME>
+              <NAME>sceUtilityDialogGetGameInfo</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -7331,7 +7331,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x67E84C63</NID>
-              <NAME>sceUtility_private_67E84C63</NAME>
+              <NAME>sceUtilityDialogGetSpeed</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -7340,7 +7340,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6CE276BD</NID>
-              <NAME>sceUtility_private_6CE276BD</NAME>
+              <NAME>sceUtilityDialogGetStructVersion</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -7358,7 +7358,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x70BBDB98</NID>
-              <NAME>sceUtility_private_70BBDB98</NAME>
+              <NAME>sceUtilityAppletUnloadModule</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -7367,7 +7367,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x73E56E4F</NID>
-              <NAME>sceUtility_private_73E56E4F</NAME>
+              <NAME>sceUtilityAppletSetThreadId</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -7385,7 +7385,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x83FA140C</NID>
-              <NAME>sceUtility_private_83FA140C</NAME>
+              <NAME>sceUtilityDdHelperUpdate</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -7394,7 +7394,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x89F9FA4D</NID>
-              <NAME>sceUtility_private_89F9FA4D</NAME>
+              <NAME>sceUtilityDialogLoadModule</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -7430,7 +7430,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x97244E9A</NID>
-              <NAME>sceUtility_private_97244E9A</NAME>
+              <NAME>sceUtilityDialogPowerUnlock</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -7439,7 +7439,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9A69B956</NID>
-              <NAME>sceUtility_private_9A69B956</NAME>
+              <NAME>sceUtilityAppletGetType</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -7448,7 +7448,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9ABAFCC5</NID>
-              <NAME>sceUtility_private_9ABAFCC5</NAME>
+              <NAME>sceUtilityAppletUnregisterPowerCallback</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -7466,7 +7466,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9F1507F0</NID>
-              <NAME>sceUtility_private_9F1507F0</NAME>
+              <NAME>sceUtilityDdHelperShutdownStart</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -7475,7 +7475,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA5BB5589</NID>
-              <NAME>sceUtility_private_A5BB5589</NAME>
+              <NAME>sceUtilityDialogCtrlSetSamplingMode</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -7538,7 +7538,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xBD593503</NID>
-              <NAME>sceUtility_private_BD593503</NAME>
+              <NAME>sceUtilityDdHelperInitStart</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -7556,7 +7556,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC70BBB61</NID>
-              <NAME>sceUtility_private_C70BBB61</NAME>
+              <NAME>sceUtilityDialogGetParam</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -7565,7 +7565,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC733E3A1</NID>
-              <NAME>sceUtility_private_C733E3A1</NAME>
+              <NAME>sceUtilityDdHelperGetStatus</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -7574,7 +7574,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xCD60E0DA</NID>
-              <NAME>sceUtility_private_CD60E0DA</NAME>
+              <NAME>sceUtilityAppletGetParam</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -7592,7 +7592,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD26295CF</NID>
-              <NAME>sceUtility_private_D26295CF</NAME>
+              <NAME>sceUtilityDialogSetThreadId</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -7601,7 +7601,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD8D6320A</NID>
-              <NAME>sceUtility_private_D8D6320A</NAME>
+              <NAME>sceUtilityAppletSetStatus</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -7610,7 +7610,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xDB118856</NID>
-              <NAME>sceUtility_private_DB118856</NAME>
+              <NAME>sceUtilityAppletGetSpeed</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -7628,7 +7628,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE65F37C8</NID>
-              <NAME>sceUtility_private_E65F37C8</NAME>
+              <NAME>sceUtilityAppletRegisterPowerCallback</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -7637,7 +7637,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE7C368AC</NID>
-              <NAME>sceUtility_private_E7C368AC</NAME>
+              <NAME>sceUtilityAppletLoadModule</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -7664,7 +7664,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF709D115</NID>
-              <NAME>sceUtility_private_F709D115</NAME>
+              <NAME>sceUtilityDialogCtrlPeekBufferPositive</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -7791,7 +7791,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x031D0944</NID>
-              <NAME>sceUtility_private_031D0944</NAME>
+              <NAME>sceUtilityDialogPowerLock</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -7850,7 +7850,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x048BFC46</NID>
-              <NAME>sceUtility_private_048BFC46</NAME>
+              <NAME>sceUtilityAppletLoadModule</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -8244,7 +8244,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1E82FB49</NID>
-              <NAME>sceUtility_private_1E82FB49</NAME>
+              <NAME>sceUtilityDialogGetSpeed</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -8303,7 +8303,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x26D0B065</NID>
-              <NAME>sceUtility_private_26D0B065</NAME>
+              <NAME>sceUtilityDdHelperShutdownStart</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -8421,7 +8421,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x31516141</NID>
-              <NAME>sceUtility_private_31516141</NAME>
+              <NAME>sceUtilityDialogCtrlSetSamplingMode</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -8480,7 +8480,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x34340686</NID>
-              <NAME>sceUtility_private_34340686</NAME>
+              <NAME>sceUtilityAppletUnregisterPowerCallback</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -8598,7 +8598,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x369D25E4</NID>
-              <NAME>sceUtility_private_369D25E4</NAME>
+              <NAME>sceUtilityAppletGetParam</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -8657,7 +8657,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x39E7692B</NID>
-              <NAME>sceUtility_private_39E7692B</NAME>
+              <NAME>sceUtilityDialogSetStatus</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -8775,7 +8775,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x421E2726</NID>
-              <NAME>sceUtility_private_421E2726</NAME>
+              <NAME>sceUtilityDialogGetGameInfo</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -8834,7 +8834,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4F6FFC7C</NID>
-              <NAME>sceUtility_private_4F6FFC7C</NAME>
+              <NAME>sceUtilityAppletRegisterPowerCallback</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -8893,7 +8893,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5809B44A</NID>
-              <NAME>sceUtility_private_5809B44A</NAME>
+              <NAME>sceUtilityDialogGetStructVersion</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -9169,7 +9169,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5ED16EBA</NID>
-              <NAME>sceUtility_private_5ED16EBA</NAME>
+              <NAME>sceUtilityDialogLoadModule</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -9228,7 +9228,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x69AB28E8</NID>
-              <NAME>sceUtility_private_69AB28E8</NAME>
+              <NAME>sceUtilityAppletSetThreadId</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -9327,7 +9327,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x756A93B3</NID>
-              <NAME>sceUtility_private_756A93B3</NAME>
+              <NAME>sceUtilityDdHelperInitStart</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -9386,7 +9386,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x78A2FE0C</NID>
-              <NAME>sceUtility_private_78A2FE0C</NAME>
+              <NAME>sceUtilityAppletUnloadModule</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -9681,7 +9681,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x86AA70BC</NID>
-              <NAME>sceUtility_private_86AA70BC</NAME>
+              <NAME>sceUtilityAppletSetStatus</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -9799,7 +9799,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x966912D2</NID>
-              <NAME>sceUtility_private_966912D2</NAME>
+              <NAME>sceUtilityDialogCtrlGetSamplingMode</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -9858,7 +9858,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x981FFD72</NID>
-              <NAME>sceUtility_private_981FFD72</NAME>
+              <NAME>sceUtilityDdHelperGetStatus</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -9917,7 +9917,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA1348D82</NID>
-              <NAME>sceUtility_private_A1348D82</NAME>
+              <NAME>sceUtilityDialogSetThreadId</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -9976,7 +9976,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA25E0194</NID>
-              <NAME>sceUtility_private_A25E0194</NAME>
+              <NAME>sceUtilityDialogGetType</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -10271,7 +10271,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB9D9C78F</NID>
-              <NAME>sceUtility_private_B9D9C78F</NAME>
+              <NAME>sceUtilityDialogPowerUnlock</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -10330,7 +10330,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xBAFFB9D5</NID>
-              <NAME>sceUtility_private_BAFFB9D5</NAME>
+              <NAME>sceUtilityAppletGetSpeed</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -10625,7 +10625,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xCE484145</NID>
-              <NAME>sceUtility_private_CE484145</NAME>
+              <NAME>sceUtilityDdHelperUpdate</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -10684,7 +10684,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xDF025E50</NID>
-              <NAME>sceUtility_private_DF025E50</NAME>
+              <NAME>sceUtilityDialogGetParam</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -10802,7 +10802,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE8EE4E87</NID>
-              <NAME>sceUtility_private_E8EE4E87</NAME>
+              <NAME>sceUtilityDialogCtrlPeekBufferPositive</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -10960,7 +10960,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xED4E37CA</NID>
-              <NAME>sceUtility_private_ED4E37CA</NAME>
+              <NAME>sceUtilityAppletGetStructVersion</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -11019,7 +11019,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xFC841AC3</NID>
-              <NAME>sceUtility_private_FC841AC3</NAME>
+              <NAME>sceUtilityAppletGetType</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>

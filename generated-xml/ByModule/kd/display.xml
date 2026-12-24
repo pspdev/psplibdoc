@@ -2414,7 +2414,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x34C316C4</NID>
-              <NAME>sceDisplay_driver_34C316C4</NAME>
+              <NAME>sceDisplayGetVcount</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -2423,7 +2423,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3749CDA0</NID>
-              <NAME>sceDisplaySetFrameBuf</NAME>
+              <NAME>sceDisplayGetFrameBuf</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -2441,7 +2441,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3E954D17</NID>
-              <NAME>sceDisplayGetFrameBuf</NAME>
+              <NAME>sceDisplaySetFrameBuf</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -2513,7 +2513,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x760DBE90</NID>
-              <NAME>sceDisplayGetVblankRest</NAME>
+              <NAME>sceDisplayIsVblank</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -2540,7 +2540,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x93596B96</NID>
-              <NAME>sceDisplayIsVblank</NAME>
+              <NAME>sceDisplayGetVblankRest</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -2740,7 +2740,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8ECE75CD</NID>
-              <NAME>sceDisplayGetVblankRest</NAME>
+              <NAME>sceDisplayGetVcount</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -2751,7 +2751,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x93CA8A9B</NID>
-              <NAME>sceDisplayIsVblank</NAME>
+              <NAME>sceDisplayGetVblankRest</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -2839,7 +2839,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC28EFAA7</NID>
-              <NAME>sceDisplaySetFrameBuf</NAME>
+              <NAME>sceDisplayGetFrameBuf</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -2872,7 +2872,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xCFB91094</NID>
-              <NAME>sceDisplayGetFrameBuf</NAME>
+              <NAME>sceDisplaySetFrameBuf</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -2916,7 +2916,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE18FD694</NID>
-              <NAME>sceDisplay_driver_E18FD694</NAME>
+              <NAME>sceDisplayIsVblank</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>

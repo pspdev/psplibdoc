@@ -1379,7 +1379,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x17388886</NID>
-              <NAME>LoadCoreForKernel_17388886</NAME>
+              <NAME>sceKernelLoadRebootBin</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -1487,7 +1487,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4E8E0B3B</NID>
-              <NAME>LoadCoreForKernel_4E8E0B3B</NAME>
+              <NAME>sceKernelSegmentChecksum</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -1496,7 +1496,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4EC8AAB0</NID>
-              <NAME>LoadCoreForKernel_4EC8AAB0</NAME>
+              <NAME>sceKernelLoadCoreUnlock</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -1640,7 +1640,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xABAA275F</NID>
-              <NAME>LoadCoreForKernel_ABAA275F</NAME>
+              <NAME>sceKernelLoadCoreLock</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -1939,7 +1939,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x99B50DD7</NID>
-              <NAME>LoadCoreForKernel_99B50DD7</NAME>
+              <NAME>sceKernelLoadCoreLock</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -1994,7 +1994,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB8A0A876</NID>
-              <NAME>LoadCoreForKernel_B8A0A876</NAME>
+              <NAME>sceKernelLoadRebootBin</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -2027,7 +2027,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC82F6CC1</NID>
-              <NAME>LoadCoreForKernel_C82F6CC1</NAME>
+              <NAME>sceKernelSegmentChecksum</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -2137,7 +2137,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF5CC234D</NID>
-              <NAME>LoadCoreForKernel_F5CC234D</NAME>
+              <NAME>sceKernelLoadCoreUnlock</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -2170,7 +2170,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0A22B0B3</NID>
-              <NAME>LoadCoreForKernel_0A22B0B3</NAME>
+              <NAME>sceKernelLoadRebootBin</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -2218,7 +2218,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x33DB928D</NID>
-              <NAME>LoadCoreForKernel_33DB928D</NAME>
+              <NAME>sceKernelSegmentChecksum</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -2378,7 +2378,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB20792CF</NID>
-              <NAME>LoadCoreForKernel_B20792CF</NAME>
+              <NAME>sceKernelLoadCoreLock</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -2426,7 +2426,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE4405D81</NID>
-              <NAME>LoadCoreForKernel_E4405D81</NAME>
+              <NAME>sceKernelLoadCoreUnlock</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -2784,7 +2784,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9F5A77CB</NID>
-              <NAME>LoadCoreForKernel_9F5A77CB</NAME>
+              <NAME>sceKernelSegmentChecksum</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -2896,7 +2896,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xCA2BC850</NID>
-              <NAME>LoadCoreForKernel_CA2BC850</NAME>
+              <NAME>sceKernelLoadRebootBin</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -2924,7 +2924,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD44501A6</NID>
-              <NAME>LoadCoreForKernel_D44501A6</NAME>
+              <NAME>sceKernelLoadCoreLock</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -3022,7 +3022,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF1ACA4B2</NID>
-              <NAME>LoadCoreForKernel_F1ACA4B2</NAME>
+              <NAME>sceKernelLoadCoreUnlock</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -3078,7 +3078,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x17208F21</NID>
-              <NAME>LoadCoreForKernel_17208F21</NAME>
+              <NAME>sceKernelSegmentChecksum</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -3113,7 +3113,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2849B20C</NID>
-              <NAME>LoadCoreForKernel_2849B20C</NAME>
+              <NAME>sceKernelLoadRebootBin</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -3211,7 +3211,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7261A7AA</NID>
-              <NAME>LoadCoreForKernel_7261A7AA</NAME>
+              <NAME>sceKernelLoadCoreUnlock</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -3267,7 +3267,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA2C92E20</NID>
-              <NAME>LoadCoreForKernel_A2C92E20</NAME>
+              <NAME>sceKernelLoadCoreLock</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -3450,7 +3450,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4B4306C2</NID>
-              <NAME>LoadCoreForKernel_4B4306C2</NAME>
+              <NAME>sceKernelLoadCoreLock</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -3486,7 +3486,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x593A3FD9</NID>
-              <NAME>LoadCoreForKernel_593A3FD9</NAME>
+              <NAME>sceKernelLoadRebootBin</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -3618,7 +3618,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8409BAA8</NID>
-              <NAME>LoadCoreForKernel_8409BAA8</NAME>
+              <NAME>sceKernelLoadCoreUnlock</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -3642,7 +3642,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8F8F99D1</NID>
-              <NAME>LoadCoreForKernel_8F8F99D1</NAME>
+              <NAME>sceKernelSegmentChecksum</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -3890,7 +3890,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x12A85ED1</NID>
-              <NAME>LoadCoreForKernel_12A85ED1</NAME>
+              <NAME>sceKernelLoadCoreUnlock</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -4074,7 +4074,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x67F8DA3F</NID>
-              <NAME>LoadCoreForKernel_67F8DA3F</NAME>
+              <NAME>sceKernelLoadCoreLock</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -4106,7 +4106,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7396DD7E</NID>
-              <NAME>LoadCoreForKernel_7396DD7E</NAME>
+              <NAME>sceKernelSegmentChecksum</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -4402,7 +4402,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF871EA38</NID>
-              <NAME>LoadCoreForKernel_F871EA38</NAME>
+              <NAME>sceKernelLoadRebootBin</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -4479,7 +4479,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0295CFCE</NID>
-              <NAME>sceKernelUnlinkLibraryEntries</NAME>
+              <NAME>sceKernelUnLinkLibraryEntries</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>

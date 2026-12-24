@@ -602,7 +602,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3DD7EE1A</NID>
-              <NAME>sceAudiocodec_3DD7EE1A</NAME>
+              <NAME>sceAudiocodecInitMonoOut</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x59176A0F</NID>
@@ -677,7 +677,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3DD7EE1A</NID>
-              <NAME>sceAudiocodec_3DD7EE1A</NAME>
+              <NAME>sceAudiocodecInitMonoOut</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x59176A0F</NID>
@@ -36039,27 +36039,27 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x002381F2</NID>
-              <NAME>sceVshBridge_002381F2</NAME>
+              <NAME>vshMePowerSetCpuClockGear</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x00CD4949</NID>
-              <NAME>vshKernelLoadExecVSHDiscUpdater</NAME>
+              <NAME>vshKernelLoadExecVSHMs4</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x0556CCAE</NID>
-              <NAME>vshUmdManTerm</NAME>
+              <NAME>vshGeEdramGetHwSize</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x08858CBF</NID>
-              <NAME>sceVshBridge_08858CBF</NAME>
+              <NAME>vshKernelLoadExecBufferVSHUsbWlan</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x0E87EC0C</NID>
-              <NAME>vshAudioSRCChReserve</NAME>
+              <NAME>vshVaudioChReserve</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x12701700</NID>
-              <NAME>sceVshBridge_12701700</NAME>
+              <NAME>vshKernelIsDVDMode</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x1C4C47E5</NID>
@@ -36067,19 +36067,19 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x21FEB14D</NID>
-              <NAME>vshRtcGetAlarmTick</NAME>
+              <NAME>vshRtcSetAlarmTick</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x2403928E</NID>
-              <NAME>vshKernelLoadExecVSHMs1</NAME>
+              <NAME>vshKernelLoadExecVSHDiscDebug</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x243B7C57</NID>
-              <NAME>vshVaudioChReserve</NAME>
+              <NAME>vshDisplaySetMode</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x24B92584</NID>
-              <NAME>sceVshBridge_24B92584</NAME>
+              <NAME>vshGeEdramSetSize</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x24C921AC</NID>
@@ -36095,7 +36095,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2E273B01</NID>
-              <NAME>vshMgVideoGetDefaultEKB</NAME>
+              <NAME>vshMSAudioGetICVEKBVersion</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x2F602CB1</NID>
@@ -36103,15 +36103,15 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3007DFB3</NID>
-              <NAME>vshPowerSetWakeupCondition</NAME>
+              <NAME>vshCtrlSetSamplingMode</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x31B2D587</NID>
-              <NAME>vshAudioSRCChRelease</NAME>
+              <NAME>vshImposeGetSpecialButtonMode</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x336ACD3B</NID>
-              <NAME>vshMSAudioDecryptTrack</NAME>
+              <NAME>vshMgVideoNetBindLicense</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x35C28163</NID>
@@ -36119,7 +36119,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x38B9DCB1</NID>
-              <NAME>sceVshBridge_38B9DCB1</NAME>
+              <NAME>vshUmdManTerm</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x38D115DD</NID>
@@ -36127,15 +36127,15 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x39B499E0</NID>
-              <NAME>vshMSAudioEndFringe</NAME>
+              <NAME>vshMgVideoInit</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x3E176AD8</NID>
-              <NAME>vshKernelLoadExecVSHDisk</NAME>
+              <NAME>vshUsbstorMsNotifyEventDone</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x3EE685DE</NID>
-              <NAME>sceVshBridge_3EE685DE</NAME>
+              <NAME>vshMSAudioCalculateICVn</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x3FCFF39E</NID>
@@ -36143,15 +36143,15 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x427D6063</NID>
-              <NAME>vshKernelDipswSet</NAME>
+              <NAME>vshUsbstorMsRegisterEventFlag</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x44B266CC</NID>
-              <NAME>vshMSAudioGetInitialEKB</NAME>
+              <NAME>vshKernelLoadExecVSHMs2</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x458D27BF</NID>
-              <NAME>vshKernelLoadExecVSHMs2</NAME>
+              <NAME>vshKernelLoadExecVSHDiscUpdater</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x46586131</NID>
@@ -36163,23 +36163,23 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4CA1F6DA</NID>
-              <NAME>vshVaudioOutputBlocking</NAME>
+              <NAME>vshAudioSRCOutputBlocking</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x4DFE1669</NID>
-              <NAME>sceVshBridge_4DFE1669</NAME>
+              <NAME>vshKernelDipswSet</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x4EC06FA4</NID>
-              <NAME>sceVshBridge_4EC06FA4</NAME>
+              <NAME>vshMeBootStart</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x51CC70F5</NID>
-              <NAME>vshMgVideoEnd</NAME>
+              <NAME>vshMSAudioGetMediaType</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x5203C2A2</NID>
-              <NAME>sceVshBridge_5203C2A2</NAME>
+              <NAME>vshMgVideoGetDefaultEKB</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x520CB18D</NID>
@@ -36187,7 +36187,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5317A582</NID>
-              <NAME>sceVshBridge_5317A582</NAME>
+              <NAME>vshMgVideoEnd</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x5434B104</NID>
@@ -36199,7 +36199,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x59343B13</NID>
-              <NAME>vshMgVideoFormatICV</NAME>
+              <NAME>vshMgVideoEndTrack</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x5D76A0D7</NID>
@@ -36211,7 +36211,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x60C6E226</NID>
-              <NAME>sceVshBridge_60C6E226</NAME>
+              <NAME>vshMePowerSetBusClockGear</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x65742115</NID>
@@ -36219,27 +36219,27 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x689DC2B0</NID>
-              <NAME>vshKernelExitVSHVSH</NAME>
+              <NAME>vshUsbstorMsGetApInfo</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x69A60766</NID>
-              <NAME>sceVshBridge_69A60766</NAME>
+              <NAME>vshMgVideoUpdateICV</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x6DDF0045</NID>
-              <NAME>sceVshBridge_6DDF0045</NAME>
+              <NAME>vshDisplayIsPseudoField</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x74DB2D30</NID>
-              <NAME>vshKernelLoadExecVSHMs3</NAME>
+              <NAME>vshKernelLoadExecVSHDisk</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x75591C45</NID>
-              <NAME>sceVshBridge_75591C45</NAME>
+              <NAME>vshMSAudioInitFringe</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x758403DC</NID>
-              <NAME>sceVshBridge_758403DC</NAME>
+              <NAME>vshKernelExitVSHVSH</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x75A512CC</NID>
@@ -36247,7 +36247,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x75EFA3D4</NID>
-              <NAME>sceVshBridge_75EFA3D4</NAME>
+              <NAME>vshUsbstorMsSetNickname</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x761A11F1</NID>
@@ -36259,7 +36259,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7B85B850</NID>
-              <NAME>vshCtrlSetSamplingMode</NAME>
+              <NAME>vshDisplaySetHoldMode</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x7BB63511</NID>
@@ -36271,11 +36271,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x81FD3FF4</NID>
-              <NAME>sceVshBridge_81FD3FF4</NAME>
+              <NAME>vshAudioSRCChRelease</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x82314DEE</NID>
-              <NAME>sceVshBridge_82314DEE</NAME>
+              <NAME>vshVaudioChRelease</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x834FF53D</NID>
@@ -36283,23 +36283,23 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8EF3A0DA</NID>
-              <NAME>sceVshBridge_8EF3A0DA</NAME>
+              <NAME>vshAudioSRCChReserve</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x925EE68C</NID>
-              <NAME>vshMSAudioInvalidateICV</NAME>
+              <NAME>vshMSAudioEndFringe</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x95C9D89F</NID>
-              <NAME>sceVshBridge_95C9D89F</NAME>
+              <NAME>vshMgVideoFormatGroupID</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x96E6098F</NID>
-              <NAME>sceVshBridge_96E6098F</NAME>
+              <NAME>vshUsbstorMsSetVSHInfo</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x9BA6BE17</NID>
-              <NAME>sceVshBridge_9BA6BE17</NAME>
+              <NAME>vshMgVideoClearMACList</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x9BBA642D</NID>
@@ -36307,7 +36307,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA0A10648</NID>
-              <NAME>sceVshBridge_A0A10648</NAME>
+              <NAME>vshMgVideoFormatICV</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xA7724D4A</NID>
@@ -36319,15 +36319,15 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xABDF01CC</NID>
-              <NAME>sceVshBridge_ABDF01CC</NAME>
+              <NAME>vshAudioSetFrequency</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xB14D3E2D</NID>
-              <NAME>vshMgVideoNetBindLicense</NAME>
+              <NAME>vshMSAudioDecryptTrack</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xB1A1A24C</NID>
-              <NAME>sceVshBridge_B1A1A24C</NAME>
+              <NAME>vshKernelLoadExecVSHMs3</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xB4235201</NID>
@@ -36335,15 +36335,15 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB472AC68</NID>
-              <NAME>vshMgVideoUpdateICV</NAME>
+              <NAME>vshMSAudioEndTrack</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xB62A78F4</NID>
-              <NAME>vshKernelLoadExecVSHDiscDebug</NAME>
+              <NAME>vshKernelLoadExecVSHMs5</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xB6E618B8</NID>
-              <NAME>sceVshBridge_B6E618B8</NAME>
+              <NAME>vshMSAudioGetICVInfo</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xB840EDB2</NID>
@@ -36351,11 +36351,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB98D260C</NID>
-              <NAME>vshMSAudioInitFringe</NAME>
+              <NAME>vshMgVideoDecryptSample</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xBC8A6ACB</NID>
-              <NAME>vshMSAudioGetICVInfo</NAME>
+              <NAME>vshKernelDipswClear</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xBE38F663</NID>
@@ -36363,11 +36363,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xBF107306</NID>
-              <NAME>sceVshBridge_BF107306</NAME>
+              <NAME>vshMgVideoCheckGroupID</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xBF25C8F3</NID>
-              <NAME>vshRtcSetCurrentTick</NAME>
+              <NAME>vshRtcGetAlarmTick</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xC11F2846</NID>
@@ -36375,15 +36375,15 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC27161C0</NID>
-              <NAME>vshAudioSetFrequency</NAME>
+              <NAME>vshImposeSetSpecialButtonMode</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xC62E0B0D</NID>
-              <NAME>vshKernelDipswClear</NAME>
+              <NAME>vshUsbstorMsUnregisterEventFlag</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xC775F34A</NID>
-              <NAME>vshMgVideoInit</NAME>
+              <NAME>vshMSAudioUpdateIBD</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xC86E65DC</NID>
@@ -36391,19 +36391,19 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xCB003780</NID>
-              <NAME>vshMSAudioGetICVEKBVersion</NAME>
+              <NAME>vshMSAudioGetInitialEKB</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xCC2994C8</NID>
-              <NAME>vshAudioSRCOutputBlocking</NAME>
+              <NAME>vshVaudioOutputBlocking</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xCCF369F3</NID>
-              <NAME>sceVshBridge_CCF369F3</NAME>
+              <NAME>vshKernelLoadExecVSHMs1</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xCE32A06A</NID>
-              <NAME>sceVshBridge_CE32A06A</NAME>
+              <NAME>vshKernelGetModel</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xCE4BA2EB</NID>
@@ -36431,19 +36431,19 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xDFB85AB2</NID>
-              <NAME>sceVshBridge_DFB85AB2</NAME>
+              <NAME>vshDisplaySetPseudoVsync</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xE192FCAA</NID>
-              <NAME>vshMSAudioCalculateICVn</NAME>
+              <NAME>vshMSAudioClearMACEntry</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xE1941520</NID>
-              <NAME>vshDisplaySetHoldMode</NAME>
+              <NAME>vshMePowerControlAvcPower</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xF1267A95</NID>
-              <NAME>vshMSAudioUpdateIBD</NAME>
+              <NAME>vshMSAudioInvalidateICV</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xF35CE1C8</NID>
@@ -36451,7 +36451,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF4BD7905</NID>
-              <NAME>vshRtcSetAlarmTick</NAME>
+              <NAME>vshRtcSetCurrentTick</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xFC0975E8</NID>

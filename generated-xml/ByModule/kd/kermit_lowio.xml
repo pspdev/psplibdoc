@@ -12,7 +12,7 @@
           <FUNCTIONS>
             <FUNCTION>
               <NID>0x0B4E8A52</NID>
-              <NAME>sceDdr_driver_0B4E8A52</NAME>
+              <NAME>sceDdrSetup</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -21,7 +21,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x25AB44F3</NID>
-              <NAME>sceDdr_driver_25AB44F3</NAME>
+              <NAME>sceDdrChangePllClock</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -30,7 +30,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x37B1BD46</NID>
-              <NAME>sceDdr_driver_37B1BD46</NAME>
+              <NAME>sceDdrSetPowerDownCounter</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -113,7 +113,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9B29E314</NID>
-              <NAME>sceDdr_driver_9B29E314</NAME>
+              <NAME>sceDdrResetDevice</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -140,7 +140,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xCDBED410</NID>
-              <NAME>sceDdr_driver_CDBED410</NAME>
+              <NAME>sceDdrWriteMaxAllocate</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -167,7 +167,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xEF5E4465</NID>
-              <NAME>sceDdr_driver_EF5E4465</NAME>
+              <NAME>sceDdrReadDllDelay</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -176,7 +176,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF19FD587</NID>
-              <NAME>sceDdr_driver_F19FD587</NAME>
+              <NAME>sceDdrGetPowerDownCounter</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -185,7 +185,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xFAC28535</NID>
-              <NAME>sceDdr_driver_FAC28535</NAME>
+              <NAME>sceDdrExecSeqCmd</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -203,7 +203,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1970E996</NID>
-              <NAME>sceDdr_driver_1970E996</NAME>
+              <NAME>sceDdrReadDllDelay</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -212,7 +212,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2E025581</NID>
-              <NAME>sceDdr_driver_2E025581</NAME>
+              <NAME>sceDdrChangePllClock</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -230,7 +230,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x52C31D02</NID>
-              <NAME>sceDdr_driver_52C31D02</NAME>
+              <NAME>sceDdrExecSeqCmd</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -239,7 +239,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x64CF91A8</NID>
-              <NAME>sceDdr_driver_64CF91A8</NAME>
+              <NAME>sceDdrSetup</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -257,7 +257,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6835D115</NID>
-              <NAME>sceDdr_driver_6835D115</NAME>
+              <NAME>sceDdrSetPowerDownCounter</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -266,7 +266,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8AB4AC05</NID>
-              <NAME>sceDdr_driver_8AB4AC05</NAME>
+              <NAME>sceDdrResetDevice</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -275,7 +275,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA786CD84</NID>
-              <NAME>sceDdr_driver_A786CD84</NAME>
+              <NAME>sceDdrWriteMaxAllocate</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -302,7 +302,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xFDC569B7</NID>
-              <NAME>sceDdr_driver_FDC569B7</NAME>
+              <NAME>sceDdrGetPowerDownCounter</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -488,7 +488,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x397756C0</NID>
-              <NAME>sceDdr_driver_397756C0</NAME>
+              <NAME>sceDdrResetDevice</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -606,7 +606,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4F30BFE8</NID>
-              <NAME>sceDdr_driver_4F30BFE8</NAME>
+              <NAME>sceDdrWriteMaxAllocate</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -724,7 +724,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x77CD1FB3</NID>
-              <NAME>sceDdr_driver_77CD1FB3</NAME>
+              <NAME>sceDdrExecSeqCmd</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -783,7 +783,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x95B9A692</NID>
-              <NAME>sceDdr_driver_95B9A692</NAME>
+              <NAME>sceDdrReadDllDelay</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -842,7 +842,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9F882141</NID>
-              <NAME>sceDdr_driver_9F882141</NAME>
+              <NAME>sceDdrSetup</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -1220,7 +1220,7 @@
           <FUNCTIONS>
             <FUNCTION>
               <NID>0x1110A88F</NID>
-              <NAME>sceDmacplus_driver_1110A88F</NAME>
+              <NAME>sceDmacplusSc2MeSync</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -1229,7 +1229,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x148E1147</NID>
-              <NAME>sceDmacplus_driver_148E1147</NAME>
+              <NAME>sceDmacplusMe2ScSync</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -1238,7 +1238,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x153E82A4</NID>
-              <NAME>sceDmacplus_driver_153E82A4</NAME>
+              <NAME>sceDmacplusLcdcDisable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -1247,7 +1247,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1801A63E</NID>
-              <NAME>sceDmacplus_driver_1801A63E</NAME>
+              <NAME>sceDmacplusSc128LLI</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -1256,7 +1256,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x23452082</NID>
-              <NAME>sceDmacplus_driver_23452082</NAME>
+              <NAME>sceDmacplusAvcSetDestConf</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -1265,7 +1265,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3FD8340C</NID>
-              <NAME>sceDmacplus_driver_3FD8340C</NAME>
+              <NAME>sceDmacplusSc128TryMemcpy</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -1274,7 +1274,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4786526C</NID>
-              <NAME>sceDmacplus_driver_4786526C</NAME>
+              <NAME>sceDmacplusSc2MeLLI</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -1283,7 +1283,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4E875FE8</NID>
-              <NAME>sceDmacplus_driver_4E875FE8</NAME>
+              <NAME>sceDmacplusAvcDoVME</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -1292,7 +1292,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x558CDFAB</NID>
-              <NAME>sceDmacplus_driver_558CDFAB</NAME>
+              <NAME>sceDmacplusSc128Memcpy</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -1301,7 +1301,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6CDDF704</NID>
-              <NAME>sceDmacplus_driver_6CDDF704</NAME>
+              <NAME>sceDmacplusLcdcSetBaseAddr</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -1310,7 +1310,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7CD63CBE</NID>
-              <NAME>sceDmacplus_driver_7CD63CBE</NAME>
+              <NAME>sceDmacplusAvcDoAVCdec</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -1319,7 +1319,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x80374042</NID>
-              <NAME>sceDmacplus_driver_80374042</NAME>
+              <NAME>sceDmacplusLcdcGetFormat</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -1328,7 +1328,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x82DC94B2</NID>
-              <NAME>sceDmacplus_driver_82DC94B2</NAME>
+              <NAME>sceDmacplusLcdcSetFormat</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -1337,7 +1337,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8E39FD88</NID>
-              <NAME>sceDmacplus_driver_8E39FD88</NAME>
+              <NAME>sceDmacplusLcdcGetBaseAddr</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -1346,7 +1346,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD455CC19</NID>
-              <NAME>sceDmacplus_driver_D455CC19</NAME>
+              <NAME>sceDmacplusAvcSync</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -1355,7 +1355,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD9003581</NID>
-              <NAME>sceDmacplus_driver_D9003581</NAME>
+              <NAME>sceDmacplusLcdcEnable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -1364,7 +1364,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xDC0A1A1D</NID>
-              <NAME>sceDmacplus_driver_DC0A1A1D</NAME>
+              <NAME>sceDmacplusMe2ScLLI</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -1373,7 +1373,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE94BCE36</NID>
-              <NAME>sceDmacplus_driver_E94BCE36</NAME>
+              <NAME>sceDmacplusMe2ScNormal16</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -1382,7 +1382,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF760E230</NID>
-              <NAME>sceDmacplus_driver_F760E230</NAME>
+              <NAME>sceDmacplusSc2MeNormal16</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -1399,7 +1399,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0AB8C245</NID>
-              <NAME>sceDmacplus_driver_0AB8C245</NAME>
+              <NAME>sceDmacplusLcdcEnable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -1408,7 +1408,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1272EA9B</NID>
-              <NAME>sceDmacplus_driver_1272EA9B</NAME>
+              <NAME>sceDmacplusSc2MeSync</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -1417,7 +1417,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1D67496B</NID>
-              <NAME>sceDmacplus_driver_1D67496B</NAME>
+              <NAME>sceDmacplusMe2ScLLI</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -1426,7 +1426,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5B73607B</NID>
-              <NAME>sceDmacplus_driver_5B73607B</NAME>
+              <NAME>sceDmacplusSc2MeNormal16</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -1435,7 +1435,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x639DFB43</NID>
-              <NAME>sceDmacplus_driver_639DFB43</NAME>
+              <NAME>sceDmacplusSc2MeLLI</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -1444,7 +1444,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x70DB6434</NID>
-              <NAME>sceDmacplus_driver_70DB6434</NAME>
+              <NAME>sceDmacplusSc128Memcpy</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -1453,7 +1453,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7CE02CDC</NID>
-              <NAME>sceDmacplus_driver_7CE02CDC</NAME>
+              <NAME>sceDmacplusLcdcDisable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -1462,7 +1462,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7DD37DF5</NID>
-              <NAME>sceDmacplus_driver_7DD37DF5</NAME>
+              <NAME>sceDmacplusSc128LLI</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -1471,7 +1471,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x843241D0</NID>
-              <NAME>sceDmacplus_driver_843241D0</NAME>
+              <NAME>sceDmacplusLcdcGetFormat</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -1480,7 +1480,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8A0E1D73</NID>
-              <NAME>sceDmacplus_driver_8A0E1D73</NAME>
+              <NAME>sceDmacplusLcdcSetBaseAddr</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -1498,7 +1498,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9C38787B</NID>
-              <NAME>sceDmacplus_driver_9C38787B</NAME>
+              <NAME>sceDmacplusSc128TryMemcpy</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -1507,7 +1507,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA01D320B</NID>
-              <NAME>sceDmacplus_driver_A01D320B</NAME>
+              <NAME>sceDmacplusLcdcGetBaseAddr</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -1516,7 +1516,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA049D27E</NID>
-              <NAME>sceDmacplus_driver_A049D27E</NAME>
+              <NAME>sceDmacplusMe2ScSync</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -1525,7 +1525,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xABF36494</NID>
-              <NAME>sceDmacplus_driver_ABF36494</NAME>
+              <NAME>sceDmacplusAvcSetDestConf</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -1534,7 +1534,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xAF5B0967</NID>
-              <NAME>sceDmacplus_driver_AF5B0967</NAME>
+              <NAME>sceDmacplusAvcDoAVCdec</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -1543,7 +1543,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC9DFF0CB</NID>
-              <NAME>sceDmacplus_driver_C9DFF0CB</NAME>
+              <NAME>sceDmacplusLcdcSetFormat</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -1552,7 +1552,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xEFF77700</NID>
-              <NAME>sceDmacplus_driver_EFF77700</NAME>
+              <NAME>sceDmacplusMe2ScNormal16</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -1561,7 +1561,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF2761EEB</NID>
-              <NAME>sceDmacplus_driver_F2761EEB</NAME>
+              <NAME>sceDmacplusAvcSync</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -1570,7 +1570,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF634154D</NID>
-              <NAME>sceDmacplus_driver_F634154D</NAME>
+              <NAME>sceDmacplusAvcDoVME</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -1579,7 +1579,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x282CA0D7</NID>
-              <NAME>sceDmacplus_driver_282CA0D7</NAME>
+              <NAME>sceDmacplusSc2MeLLI</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -1638,7 +1638,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2C5FC1E3</NID>
-              <NAME>sceDmacplus_driver_2C5FC1E3</NAME>
+              <NAME>sceDmacplusSc128Memcpy</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -1697,7 +1697,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x33CD36DD</NID>
-              <NAME>sceDmacplus_driver_33CD36DD</NAME>
+              <NAME>sceDmacplusLcdcGetFormat</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -1756,7 +1756,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x47D400CB</NID>
-              <NAME>sceDmacplus_driver_47D400CB</NAME>
+              <NAME>sceDmacplusSc2MeSync</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -1815,7 +1815,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5FCF43BD</NID>
-              <NAME>sceDmacplus_driver_5FCF43BD</NAME>
+              <NAME>sceDmacplusMe2ScSync</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -1874,7 +1874,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6945F1D3</NID>
-              <NAME>sceDmacplus_driver_6945F1D3</NAME>
+              <NAME>sceDmacplusMe2ScLLI</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -1933,7 +1933,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x88ACB6F1</NID>
-              <NAME>sceDmacplus_driver_88ACB6F1</NAME>
+              <NAME>sceDmacplusLcdcSetFormat</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -1992,7 +1992,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9C492B9B</NID>
-              <NAME>sceDmacplus_driver_9C492B9B</NAME>
+              <NAME>sceDmacplusAvcDoVME</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -2051,7 +2051,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9EBF7D3E</NID>
-              <NAME>sceDmacplus_driver_9EBF7D3E</NAME>
+              <NAME>sceDmacplusSc2MeNormal16</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -2110,7 +2110,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA3AA8D00</NID>
-              <NAME>sceDmacplus_driver_A3AA8D00</NAME>
+              <NAME>sceDmacplusLcdcSetBaseAddr</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -2169,7 +2169,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB0EC610D</NID>
-              <NAME>sceDmacplus_driver_B0EC610D</NAME>
+              <NAME>sceDmacplusSc128LLI</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -2228,7 +2228,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB269EAC9</NID>
-              <NAME>sceDmacplus_driver_B269EAC9</NAME>
+              <NAME>sceDmacplusAvcSetDestConf</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -2287,7 +2287,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xBF0DB45E</NID>
-              <NAME>sceDmacplus_driver_BF0DB45E</NAME>
+              <NAME>sceDmacplusAvcSync</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -2346,7 +2346,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xCCCF6069</NID>
-              <NAME>sceDmacplus_driver_CCCF6069</NAME>
+              <NAME>sceDmacplusLcdcGetBaseAddr</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -2405,7 +2405,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD126494B</NID>
-              <NAME>sceDmacplus_driver_D126494B</NAME>
+              <NAME>sceDmacplusAvcDoAVCdec</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -2464,7 +2464,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD57D5BC2</NID>
-              <NAME>sceDmacplus_driver_D57D5BC2</NAME>
+              <NAME>sceDmacplusSc128TryMemcpy</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -2523,7 +2523,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xDBD8526F</NID>
-              <NAME>sceDmacplus_driver_DBD8526F</NAME>
+              <NAME>sceDmacplusMe2ScNormal16</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -2582,7 +2582,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE9B746F9</NID>
-              <NAME>sceDmacplus_driver_E9B746F9</NAME>
+              <NAME>sceDmacplusLcdcDisable</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -2641,7 +2641,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xED849260</NID>
-              <NAME>sceDmacplus_driver_ED849260</NAME>
+              <NAME>sceDmacplusLcdcEnable</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -2971,7 +2971,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x55241D0F</NID>
-              <NAME>sceGpio_driver_55241D0F</NAME>
+              <NAME>sceGpioSetIntrMode</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -2980,7 +2980,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7AD284FD</NID>
-              <NAME>sceGpio_driver_7AD284FD</NAME>
+              <NAME>sceGpioAcquireIntr</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -2989,7 +2989,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x856D950A</NID>
-              <NAME>sceGpio_driver_856D950A</NAME>
+              <NAME>sceGpioQueryIntr</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -3007,7 +3007,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB0D23234</NID>
-              <NAME>sceGpio_driver_B0D23234</NAME>
+              <NAME>sceGpioEnableIntr</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -3016,7 +3016,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD2A8B1B5</NID>
-              <NAME>sceGpio_driver_D2A8B1B5</NAME>
+              <NAME>sceGpioEnableTimerCapture</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -3025,7 +3025,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD5469E56</NID>
-              <NAME>sceGpio_driver_D5469E56</NAME>
+              <NAME>sceGpioGetPortMode</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -3034,7 +3034,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xDB4F5CE2</NID>
-              <NAME>sceGpio_driver_DB4F5CE2</NAME>
+              <NAME>sceGpioGetIntrMode</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -3043,7 +3043,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE7BDAF50</NID>
-              <NAME>sceGpio_driver_E7BDAF50</NAME>
+              <NAME>sceGpioPortInvert</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -3052,7 +3052,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE8A497DE</NID>
-              <NAME>sceGpio_driver_E8A497DE</NAME>
+              <NAME>sceGpioGetCapturePort</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -3061,7 +3061,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xEBF28F41</NID>
-              <NAME>sceGpio_driver_EBF28F41</NAME>
+              <NAME>sceGpioSetCapturePort</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -3070,7 +3070,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xEF344659</NID>
-              <NAME>sceGpio_driver_EF344659</NAME>
+              <NAME>sceGpioDisableTimerCapture</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -3085,7 +3085,7 @@
           <FUNCTIONS>
             <FUNCTION>
               <NID>0x8103D246</NID>
-              <NAME>sceI2c_driver_8103D246</NAME>
+              <NAME>sceI2cMasterReceive</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -3094,7 +3094,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8ABA796F</NID>
-              <NAME>sceI2c_driver_8ABA796F</NAME>
+              <NAME>sceI2cMasterTransmit</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -3103,7 +3103,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x94C45AC0</NID>
-              <NAME>sceI2c_driver_94C45AC0</NAME>
+              <NAME>sceI2cReset</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -3112,7 +3112,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9F3CBEA3</NID>
-              <NAME>sceI2c_driver_9F3CBEA3</NAME>
+              <NAME>sceI2cSetClock</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -3121,7 +3121,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB5286D22</NID>
-              <NAME>sceI2c_driver_B5286D22</NAME>
+              <NAME>sceI2cSetPollingMode</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -3130,7 +3130,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC7DF1502</NID>
-              <NAME>sceI2c_driver_C7DF1502</NAME>
+              <NAME>sceI2cMasterTransmitReceive</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -3139,7 +3139,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF9EEC9BA</NID>
-              <NAME>sceI2c_driver_F9EEC9BA</NAME>
+              <NAME>sceI2cSetDebugHandlers</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -3355,7 +3355,7 @@
           <FUNCTIONS>
             <FUNCTION>
               <NID>0x01F72D52</NID>
-              <NAME>sceLcdc_driver_01F72D52</NAME>
+              <NAME>sceLcdcReadUnderflow</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -3364,7 +3364,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0214C485</NID>
-              <NAME>sceLcdc_driver_0214C485</NAME>
+              <NAME>sceLcdcDisable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -3373,7 +3373,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x069F1235</NID>
-              <NAME>sceLcdc_driver_069F1235</NAME>
+              <NAME>sceLcdcSetMode</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -3382,7 +3382,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x181A79C0</NID>
-              <NAME>sceLcdc_driver_181A79C0</NAME>
+              <NAME>sceLcdcGetVsyncTimings</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -3409,7 +3409,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2D754437</NID>
-              <NAME>sceLcdc_driver_2D754437</NAME>
+              <NAME>sceLcdcReadVPC</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -3418,7 +3418,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x30F4F885</NID>
-              <NAME>sceLcdc_driver_30F4F885</NAME>
+              <NAME>sceLcdcSetHOffset</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -3427,7 +3427,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3505CFF1</NID>
-              <NAME>sceLcdc_driver_3505CFF1</NAME>
+              <NAME>sceLcdcReset</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -3436,7 +3436,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x401E37B5</NID>
-              <NAME>sceLcdc_driver_401E37B5</NAME>
+              <NAME>sceLcdcGetCyclesPerPixel</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -3454,7 +3454,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x431799CB</NID>
-              <NAME>sceLcdc_driver_431799CB</NAME>
+              <NAME>sceLcdcEnable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -3463,7 +3463,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4859FB73</NID>
-              <NAME>sceLcdc_driver_4859FB73</NAME>
+              <NAME>sceLcdcCheckMode</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -3481,7 +3481,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6B405E8F</NID>
-              <NAME>sceLcdc_driver_6B405E8F</NAME>
+              <NAME>sceLcdcReadHPC</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -3490,7 +3490,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8B828467</NID>
-              <NAME>sceLcdc_driver_8B828467</NAME>
+              <NAME>sceLcdcGetMode</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -3499,7 +3499,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA66D6D1C</NID>
-              <NAME>sceLcdc_driver_A66D6D1C</NAME>
+              <NAME>sceLcdcGetPixelClockFreq</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -3508,7 +3508,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC44044E9</NID>
-              <NAME>sceLcdc_driver_C44044E9</NAME>
+              <NAME>sceLcdcGetHsyncFreq</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -3517,7 +3517,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD963AFE5</NID>
-              <NAME>sceLcdc_driver_D963AFE5</NAME>
+              <NAME>sceLcdcGetVsyncFreq</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -3526,7 +3526,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xDE3D8FD2</NID>
-              <NAME>sceLcdc_driver_DE3D8FD2</NAME>
+              <NAME>sceLcdcGetLcdcClockFreq</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -3535,7 +3535,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x11DE58F3</NID>
-              <NAME>sceLcdc_driver_11DE58F3</NAME>
+              <NAME>sceLcdcGetCyclesPerPixel</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -3553,7 +3553,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x17C9E4D7</NID>
-              <NAME>sceLcdc_driver_17C9E4D7</NAME>
+              <NAME>sceLcdcGetVsyncTimings</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -3562,7 +3562,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x193609C8</NID>
-              <NAME>sceLcdc_driver_193609C8</NAME>
+              <NAME>sceLcdcGetLcdcClockFreq</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -3571,7 +3571,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1B7A47F5</NID>
-              <NAME>sceLcdc_driver_1B7A47F5</NAME>
+              <NAME>sceLcdcGetMode</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -3580,7 +3580,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x362939F0</NID>
-              <NAME>sceLcdc_driver_362939F0</NAME>
+              <NAME>sceLcdcReset</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -3589,7 +3589,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3652E6A4</NID>
-              <NAME>sceLcdc_driver_3652E6A4</NAME>
+              <NAME>sceLcdcEnable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -3598,7 +3598,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x42BA9D50</NID>
-              <NAME>sceLcdc_driver_42BA9D50</NAME>
+              <NAME>sceLcdcSetMode</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -3607,7 +3607,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x697BDBF2</NID>
-              <NAME>sceLcdc_driver_697BDBF2</NAME>
+              <NAME>sceLcdcReadVPC</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -3616,7 +3616,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x73E048CF</NID>
-              <NAME>sceLcdc_driver_73E048CF</NAME>
+              <NAME>sceLcdcGetPixelClockFreq</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -3625,7 +3625,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7683D978</NID>
-              <NAME>sceLcdc_driver_7683D978</NAME>
+              <NAME>sceLcdcGetHsyncFreq</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -3643,7 +3643,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x92A62D9B</NID>
-              <NAME>sceLcdc_driver_92A62D9B</NAME>
+              <NAME>sceLcdcReadUnderflow</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -3661,7 +3661,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xACD0815F</NID>
-              <NAME>sceLcdc_driver_ACD0815F</NAME>
+              <NAME>sceLcdcCheckMode</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -3679,7 +3679,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB75F6DE4</NID>
-              <NAME>sceLcdc_driver_B75F6DE4</NAME>
+              <NAME>sceLcdcDisable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -3688,7 +3688,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xCDC84CB0</NID>
-              <NAME>sceLcdc_driver_CDC84CB0</NAME>
+              <NAME>sceLcdcReadHPC</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -3697,7 +3697,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE3BD61DA</NID>
-              <NAME>sceLcdc_driver_E3BD61DA</NAME>
+              <NAME>sceLcdcSetHOffset</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -3706,7 +3706,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF9DED569</NID>
-              <NAME>sceLcdc_driver_F9DED569</NAME>
+              <NAME>sceLcdcGetVsyncFreq</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -3715,7 +3715,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0BFF31C5</NID>
-              <NAME>sceLcdc_driver_0BFF31C5</NAME>
+              <NAME>sceLcdcEnable</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -3774,7 +3774,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1F01BD08</NID>
-              <NAME>sceLcdc_driver_1F01BD08</NAME>
+              <NAME>sceLcdcGetLcdcClockFreq</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -3833,7 +3833,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2D80BB2E</NID>
-              <NAME>sceLcdc_driver_2D80BB2E</NAME>
+              <NAME>sceLcdcGetVsyncTimings</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -3892,7 +3892,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x35F45B50</NID>
-              <NAME>sceLcdc_driver_35F45B50</NAME>
+              <NAME>sceLcdcReadVPC</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -3951,7 +3951,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3EDBFCB9</NID>
-              <NAME>sceLcdc_driver_3EDBFCB9</NAME>
+              <NAME>sceLcdcDisable</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -4069,7 +4069,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x525E7EB1</NID>
-              <NAME>sceLcdc_driver_525E7EB1</NAME>
+              <NAME>sceLcdcReadHPC</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -4128,7 +4128,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x56307DBC</NID>
-              <NAME>sceLcdc_driver_56307DBC</NAME>
+              <NAME>sceLcdcGetPixelClockFreq</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -4246,7 +4246,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x75C4DA9A</NID>
-              <NAME>sceLcdc_driver_75C4DA9A</NAME>
+              <NAME>sceLcdcReadUnderflow</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -4305,7 +4305,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x88C3D167</NID>
-              <NAME>sceLcdc_driver_88C3D167</NAME>
+              <NAME>sceLcdcGetMode</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -4423,7 +4423,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x94F83F74</NID>
-              <NAME>sceLcdc_driver_94F83F74</NAME>
+              <NAME>sceLcdcSetHOffset</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -4482,7 +4482,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9D4FB8B1</NID>
-              <NAME>sceLcdc_driver_9D4FB8B1</NAME>
+              <NAME>sceLcdcGetVsyncFreq</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -4600,7 +4600,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xBAF165CE</NID>
-              <NAME>sceLcdc_driver_BAF165CE</NAME>
+              <NAME>sceLcdcCheckMode</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -4659,7 +4659,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xBB839185</NID>
-              <NAME>sceLcdc_driver_BB839185</NAME>
+              <NAME>sceLcdcGetCyclesPerPixel</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -4718,7 +4718,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC004BBE0</NID>
-              <NAME>sceLcdc_driver_C004BBE0</NAME>
+              <NAME>sceLcdcReset</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -4777,7 +4777,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC943B9A2</NID>
-              <NAME>sceLcdc_driver_C943B9A2</NAME>
+              <NAME>sceLcdcGetHsyncFreq</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -4836,7 +4836,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE9DBD35F</NID>
-              <NAME>sceLcdc_driver_E9DBD35F</NAME>
+              <NAME>sceLcdcSetMode</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -5240,7 +5240,7 @@
           <FUNCTIONS>
             <FUNCTION>
               <NID>0x0D49F68F</NID>
-              <NAME>scePwm_driver_0D49F68F</NAME>
+              <NAME>scePwmStop</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -5249,7 +5249,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1864AF42</NID>
-              <NAME>scePwm_driver_1864AF42</NAME>
+              <NAME>scePwmReferDuty</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -5258,7 +5258,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3558EC21</NID>
-              <NAME>scePwm_driver_3558EC21</NAME>
+              <NAME>scePwmChangeDuty</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -5267,7 +5267,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7824CF77</NID>
-              <NAME>scePwm_driver_7824CF77</NAME>
+              <NAME>scePwmResume</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -5276,7 +5276,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB8834450</NID>
-              <NAME>scePwm_driver_B8834450</NAME>
+              <NAME>scePwmStart</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -5285,7 +5285,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF2BDF112</NID>
-              <NAME>scePwm_driver_F2BDF112</NAME>
+              <NAME>scePwmIsLoading</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -5309,7 +5309,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x046FE30E</NID>
-              <NAME>sceSysreg_driver_046FE30E</NAME>
+              <NAME>sceSysregMsifClkDisable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -5318,7 +5318,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0A492798</NID>
-              <NAME>sceSysreg_driver_0A492798</NAME>
+              <NAME>sceSysregGenerateVblankIRQ</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -5327,7 +5327,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0D0AE159</NID>
-              <NAME>sceSysreg_driver_0D0AE159</NAME>
+              <NAME>sceSysregSetAwEdramSize</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -5345,7 +5345,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0DD07A50</NID>
-              <NAME>sceSysreg_driver_0DD07A50</NAME>
+              <NAME>sceSysregAudioClkDisable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -5354,7 +5354,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0E441BEB</NID>
-              <NAME>sceSysreg_driver_0E441BEB</NAME>
+              <NAME>sceSysregAtahddClkEnable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -5363,7 +5363,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0FE3B0D7</NID>
-              <NAME>sceSysreg_driver_0FE3B0D7</NAME>
+              <NAME>sceSysregKirkBusClockEnable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -5381,7 +5381,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x119647A7</NID>
-              <NAME>sceSysreg_driver_119647A7</NAME>
+              <NAME>sceSysregAvcResetEnable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -5390,7 +5390,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x13E2ACB2</NID>
-              <NAME>sceSysreg_driver_13E2ACB2</NAME>
+              <NAME>sceSysregUsbGetConnectStatus</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -5399,7 +5399,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x14D3ACBC</NID>
-              <NAME>sceSysreg_driver_14D3ACBC</NAME>
+              <NAME>sceSysregGpioClkEnable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -5408,7 +5408,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x14E314B0</NID>
-              <NAME>sceSysreg_driver_14E314B0</NAME>
+              <NAME>sceSysregUsbIoDisable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -5417,7 +5417,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1663DA05</NID>
-              <NAME>sceSysreg_driver_1663DA05</NAME>
+              <NAME>sceSysregApbBusClockDisable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -5491,7 +5491,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x175283DF</NID>
-              <NAME>sceSysreg_driver_175283DF</NAME>
+              <NAME>sceClkcGetCpuFrequency</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -5500,7 +5500,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x181F6AFF</NID>
-              <NAME>sceSysreg_driver_181F6AFF</NAME>
+              <NAME>sceSysregPllGetFrequency</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -5518,7 +5518,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1B6F77C0</NID>
-              <NAME>sceSysreg_driver_1B6F77C0</NAME>
+              <NAME>sceSysregEmcddrBusClockEnable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -5592,7 +5592,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1CAB8282</NID>
-              <NAME>sceSysreg_driver_1CAB8282</NAME>
+              <NAME>sceSysregAtahddResetDisable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -5684,7 +5684,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x22EB25C4</NID>
-              <NAME>sceSysreg_driver_22EB25C4</NAME>
+              <NAME>sceClkcSetBusGear</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -5693,7 +5693,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x25EA91E5</NID>
-              <NAME>sceSysreg_driver_25EA91E5</NAME>
+              <NAME>sceSysregAtaIoDisable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -5711,7 +5711,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x266F1C65</NID>
-              <NAME>sceSysreg_driver_266F1C65</NAME>
+              <NAME>sceSysregAudioIoDisable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -5720,7 +5720,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x26BBB4C8</NID>
-              <NAME>sceSysreg_driver_26BBB4C8</NAME>
+              <NAME>sceSysregUsbhostAcquireIntr</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -5794,7 +5794,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2737D937</NID>
-              <NAME>sceSysreg_driver_2737D937</NAME>
+              <NAME>sceSysregDoTimerEvent</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -5821,7 +5821,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2AF6987B</NID>
-              <NAME>sceSysreg_driver_2AF6987B</NAME>
+              <NAME>sceSysregKirkBusClockDisable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -5830,7 +5830,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2B3033AD</NID>
-              <NAME>sceSysreg_driver_2B3033AD</NAME>
+              <NAME>sceSysregMsifQueryConnectIntr</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -5839,7 +5839,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2B3BE2C8</NID>
-              <NAME>sceSysreg_driver_2B3BE2C8</NAME>
+              <NAME>sceSysregMeBusClockEnable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -5848,7 +5848,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2C0E5FA5</NID>
-              <NAME>sceSysreg_driver_2C0E5FA5</NAME>
+              <NAME>sceSysregAtaIoEnable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -5922,7 +5922,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2D858336</NID>
-              <NAME>sceSysreg_driver_2D858336</NAME>
+              <NAME>sceSysregMeResetDisable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -5931,7 +5931,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2F353BF5</NID>
-              <NAME>sceSysreg_driver_2F353BF5</NAME>
+              <NAME>sceSysregAwResetDisable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -5949,7 +5949,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x313DD64A</NID>
-              <NAME>sceSysreg_driver_313DD64A</NAME>
+              <NAME>sceSysregUsbBusClockDisable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -5958,7 +5958,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x314A489C</NID>
-              <NAME>sceSysreg_driver_314A489C</NAME>
+              <NAME>sceSysregSemaUnlock</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -5967,7 +5967,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x32239008</NID>
-              <NAME>sceSysreg_driver_32239008</NAME>
+              <NAME>sceSysregUsbhostBusClockDisable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -5976,7 +5976,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x34EED467</NID>
-              <NAME>sceSysreg_driver_34EED467</NAME>
+              <NAME>sceSysregAudioClkoutClkEnable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -5985,7 +5985,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x35AF8BE3</NID>
-              <NAME>sceSysreg_driver_35AF8BE3</NAME>
+              <NAME>sceSysregApbTimerClkSelect</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -5994,7 +5994,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3620CA9E</NID>
-              <NAME>sceSysreg_driver_3620CA9E</NAME>
+              <NAME>sceSysregInterruptToOther</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -6012,7 +6012,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x39FF613D</NID>
-              <NAME>sceSysreg_driver_39FF613D</NAME>
+              <NAME>sceSysregUsbhostClkEnable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -6030,7 +6030,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3B286D7A</NID>
-              <NAME>sceSysreg_driver_3B286D7A</NAME>
+              <NAME>sceSysregScResetEnable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -6039,7 +6039,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3CC1D73F</NID>
-              <NAME>sceSysreg_driver_3CC1D73F</NAME>
+              <NAME>sceSysregAwResetEnable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -6048,7 +6048,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3F36F3B1</NID>
-              <NAME>sceSysreg_driver_3F36F3B1</NAME>
+              <NAME>sceSysregMsifBusClockEnable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -6057,7 +6057,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4100075B</NID>
-              <NAME>sceSysreg_driver_4100075B</NAME>
+              <NAME>sceSysregUsbAcquireIntr</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -6075,7 +6075,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x43EEDE50</NID>
-              <NAME>sceSysreg_driver_43EEDE50</NAME>
+              <NAME>sceSysregKirkResetDisable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -6084,7 +6084,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x44C4DA5F</NID>
-              <NAME>sceSysreg_driver_44C4DA5F</NAME>
+              <NAME>sceSysregAudioBusClockDisable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -6093,7 +6093,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4643F826</NID>
-              <NAME>sceSysreg_driver_4643F826</NAME>
+              <NAME>sceSysregSemaTryLock</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -6111,7 +6111,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x47966D28</NID>
-              <NAME>sceSysreg_driver_47966D28</NAME>
+              <NAME>sceSysregAudioClkoutClkSelect</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -6120,7 +6120,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x48546F11</NID>
-              <NAME>sceSysreg_driver_48546F11</NAME>
+              <NAME>sceSysregUsbhostResetEnable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -6194,7 +6194,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4D23058C</NID>
-              <NAME>sceSysreg_driver_4D23058C</NAME>
+              <NAME>sceSysregUsbClkDisable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -6277,7 +6277,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5178FB81</NID>
-              <NAME>sceSysreg_driver_5178FB81</NAME>
+              <NAME>sceSysregSramAtomicRead</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -6286,7 +6286,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x51938C20</NID>
-              <NAME>sceSysreg_driver_51938C20</NAME>
+              <NAME>sceClkcGetBusGear</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -6295,7 +6295,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x53F6D550</NID>
-              <NAME>sceSysreg_driver_53F6D550</NAME>
+              <NAME>sceSysregUsbhostClkDisable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -6304,7 +6304,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x55528C0B</NID>
-              <NAME>sceSysreg_driver_55528C0B</NAME>
+              <NAME>sceSysregAtaClkSelect</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -6313,7 +6313,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x565B8650</NID>
-              <NAME>sceSysreg_driver_565B8650</NAME>
+              <NAME>sceSysregApbTimerClkEnable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -6331,7 +6331,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5A4DD90E</NID>
-              <NAME>sceSysreg_driver_5A4DD90E</NAME>
+              <NAME>sceSysregLcdcClkSelect</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -6340,7 +6340,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5AB2CF90</NID>
-              <NAME>sceSysreg_driver_5AB2CF90</NAME>
+              <NAME>sceSysregAwRegBBusClockDisable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -6349,7 +6349,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5D3DD0B3</NID>
-              <NAME>sceSysreg_driver_5D3DD0B3</NAME>
+              <NAME>sceSysregAudioIoEnable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -6358,7 +6358,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5E45F850</NID>
-              <NAME>sceSysreg_driver_5E45F850</NAME>
+              <NAME>sceSysregAtahddClkSelect</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -6376,7 +6376,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5F01289B</NID>
-              <NAME>sceSysreg_driver_5F01289B</NAME>
+              <NAME>sceSysregAtaResetDisable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -6450,7 +6450,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6637667D</NID>
-              <NAME>sceSysreg_driver_6637667D</NAME>
+              <NAME>sceSysregAwRegBBusClockEnable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -6459,7 +6459,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x67557011</NID>
-              <NAME>sceSysreg_driver_67557011</NAME>
+              <NAME>sceSysregVmeResetDisable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -6468,7 +6468,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x68F3EA50</NID>
-              <NAME>sceSysreg_driver_68F3EA50</NAME>
+              <NAME>sceSysregMsifAcquireConnectIntr</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -6486,7 +6486,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6EFCF152</NID>
-              <NAME>sceSysreg_driver_6EFCF152</NAME>
+              <NAME>sceSysregMsifGetConnectStatus</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -6495,7 +6495,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x739A33F0</NID>
-              <NAME>sceSysreg_driver_739A33F0</NAME>
+              <NAME>sceSysregAwEdramBusClockEnable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -6504,7 +6504,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x73B789C9</NID>
-              <NAME>sceSysreg_driver_73B789C9</NAME>
+              <NAME>sceSysregGpioIoDisable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -6513,7 +6513,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x73CC040F</NID>
-              <NAME>sceSysreg_driver_73CC040F</NAME>
+              <NAME>sceSysregVblankIRQPolar</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -6522,7 +6522,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x73DF64ED</NID>
-              <NAME>sceSysreg_driver_73DF64ED</NAME>
+              <NAME>sceClkcSetCpuFrequency</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -6605,7 +6605,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x774775CA</NID>
-              <NAME>sceSysreg_driver_774775CA</NAME>
+              <NAME>sceSysregMeBusClockDisable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -6614,7 +6614,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x77831D41</NID>
-              <NAME>sceSysreg_driver_77831D41</NAME>
+              <NAME>sceSysregAtahddBusClockEnable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -6623,7 +6623,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x787CCE85</NID>
-              <NAME>sceSysreg_driver_787CCE85</NAME>
+              <NAME>sceSysregEnableIntr</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -6632,7 +6632,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7ADF93F1</NID>
-              <NAME>sceSysreg_driver_7ADF93F1</NAME>
+              <NAME>sceSysregIntrInit</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -6641,7 +6641,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7BFA7EEA</NID>
-              <NAME>sceSysreg_driver_7BFA7EEA</NAME>
+              <NAME>sceSysregGpioClkDisable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -6650,7 +6650,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7F2571B7</NID>
-              <NAME>sceSysreg_driver_7F2571B7</NAME>
+              <NAME>sceSysregMsifBusClockDisable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -6724,7 +6724,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x81667490</NID>
-              <NAME>sceSysreg_driver_81667490</NAME>
+              <NAME>sceSysregPllSetOutSelect</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -6733,7 +6733,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x85C424F9</NID>
-              <NAME>sceSysreg_driver_85C424F9</NAME>
+              <NAME>sceSysregAvcResetDisable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -6742,7 +6742,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x87176F00</NID>
-              <NAME>sceSysreg_driver_87176F00</NAME>
+              <NAME>sceSysregAtahddIoEnable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -6955,7 +6955,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8E51EE5A</NID>
-              <NAME>sceSysreg_driver_8E51EE5A</NAME>
+              <NAME>sceSysregUsbhostQueryIntr</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -6964,7 +6964,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8F046FDE</NID>
-              <NAME>sceSysreg_driver_8F046FDE</NAME>
+              <NAME>sceSysregMsifDelaySelect</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -6973,7 +6973,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8F224A0F</NID>
-              <NAME>sceSysreg_driver_8F224A0F</NAME>
+              <NAME>sceSysregIntrEnd</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -7047,7 +7047,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x91143B9B</NID>
-              <NAME>sceSysreg_driver_91143B9B</NAME>
+              <NAME>sceSysregAcquireIntr</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -7056,7 +7056,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x91616908</NID>
-              <NAME>sceSysreg_driver_91616908</NAME>
+              <NAME>sceSysregAtahddClkDisable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -7074,7 +7074,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x94914740</NID>
-              <NAME>sceSysreg_driver_94914740</NAME>
+              <NAME>sceSysregAudioClkoutIoEnable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -7092,7 +7092,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x97EA6913</NID>
-              <NAME>sceSysreg_driver_97EA6913</NAME>
+              <NAME>sceSysregMeResetEnable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -7101,7 +7101,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x99AAD741</NID>
-              <NAME>sceSysreg_driver_99AAD741</NAME>
+              <NAME>sceSysregAudioClkoutClkDisable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -7184,7 +7184,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9EBB3C43</NID>
-              <NAME>sceSysreg_driver_9EBB3C43</NAME>
+              <NAME>sceSysregAudioClkSelect</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -7193,7 +7193,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9EBD0CD2</NID>
-              <NAME>sceSysreg_driver_9EBD0CD2</NAME>
+              <NAME>sceSysregAwRegABusClockDisable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -7202,7 +7202,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9EF98522</NID>
-              <NAME>sceSysreg_driver_9EF98522</NAME>
+              <NAME>sceSysregTopResetEnable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -7211,7 +7211,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA0F3053B</NID>
-              <NAME>sceSysreg_driver_A0F3053B</NAME>
+              <NAME>sceSysregPllUpdateFrequency</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -7285,7 +7285,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA25740B8</NID>
-              <NAME>sceSysreg_driver_A25740B8</NAME>
+              <NAME>sceSysregAudioClkoutIoDisable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -7294,7 +7294,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA3C7B0C1</NID>
-              <NAME>sceSysreg_driver_A3C7B0C1</NAME>
+              <NAME>sceSysregAwEdramBusClockDisable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -7377,7 +7377,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA684D1B0</NID>
-              <NAME>sceSysreg_driver_A684D1B0</NAME>
+              <NAME>sceSysregPllGetBaseFrequency</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -7386,7 +7386,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA8235369</NID>
-              <NAME>sceSysreg_driver_A8235369</NAME>
+              <NAME>sceSysregApbBusClockEnable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -7395,7 +7395,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA9A2F237</NID>
-              <NAME>sceSysreg_driver_A9A2F237</NAME>
+              <NAME>sceSysregVmeResetEnable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -7413,7 +7413,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB13D48CD</NID>
-              <NAME>sceSysreg_driver_B13D48CD</NAME>
+              <NAME>sceSysregRequestIntr</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -7422,7 +7422,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB2B17B0F</NID>
-              <NAME>sceSysreg_driver_B2B17B0F</NAME>
+              <NAME>sceSysregAtahddBusClockDisable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -7440,7 +7440,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB50B1767</NID>
-              <NAME>sceSysreg_driver_B50B1767</NAME>
+              <NAME>sceSysregAtahddIoDisable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -7514,7 +7514,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB733A263</NID>
-              <NAME>sceSysreg_driver_B733A263</NAME>
+              <NAME>sceSysregAudioClkEnable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -7523,7 +7523,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB85674BC</NID>
-              <NAME>sceSysreg_driver_B85674BC</NAME>
+              <NAME>sceSysregUsbhostBusClockEnable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -7532,7 +7532,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xBA3FADB4</NID>
-              <NAME>sceSysreg_driver_BA3FADB4</NAME>
+              <NAME>sceSysregUsbBusClockEnable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -7606,7 +7606,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xBBE75ABD</NID>
-              <NAME>sceSysreg_driver_BBE75ABD</NAME>
+              <NAME>sceSysregDisableIntr</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -7615,7 +7615,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xBDB91784</NID>
-              <NAME>sceSysreg_driver_BDB91784</NAME>
+              <NAME>sceSysregMsifClkSelect</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -7642,7 +7642,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC4C1F135</NID>
-              <NAME>sceSysreg_driver_C4C1F135</NAME>
+              <NAME>sceSysregApbTimerClkDisable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -7660,7 +7660,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC5076887</NID>
-              <NAME>sceSysreg_driver_C5076887</NAME>
+              <NAME>sceClkcSetBusFrequency</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -7669,7 +7669,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC572A362</NID>
-              <NAME>sceSysreg_driver_C572A362</NAME>
+              <NAME>sceSysregAtaResetEnable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -7687,7 +7687,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xCA901512</NID>
-              <NAME>sceSysreg_driver_CA901512</NAME>
+              <NAME>sceSysregMsifClkEnable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -7696,7 +7696,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD47B7BE0</NID>
-              <NAME>sceSysreg_driver_D47B7BE0</NAME>
+              <NAME>sceSysregPllGetOutSelect</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -7770,7 +7770,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xDA2E7D06</NID>
-              <NAME>sceSysreg_driver_DA2E7D06</NAME>
+              <NAME>sceSysregUsbResetEnable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -7779,7 +7779,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xDC17E0E9</NID>
-              <NAME>sceSysreg_driver_DC17E0E9</NAME>
+              <NAME>sceClkcGetCpuGear</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -7806,7 +7806,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xDF06373E</NID>
-              <NAME>sceSysreg_driver_DF06373E</NAME>
+              <NAME>sceSysregAwRegABusClockEnable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -7824,7 +7824,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE0490613</NID>
-              <NAME>sceSysreg_driver_E0490613</NAME>
+              <NAME>sceSysregUsbhostResetDisable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -7898,7 +7898,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE40DC039</NID>
-              <NAME>sceSysreg_driver_E40DC039</NAME>
+              <NAME>sceSysregAtahddResetEnable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -7907,7 +7907,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE4CB1700</NID>
-              <NAME>sceSysreg_driver_E4CB1700</NAME>
+              <NAME>sceClkcSetCpuGear</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -7916,7 +7916,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE4D3F01F</NID>
-              <NAME>sceSysreg_driver_E4D3F01F</NAME>
+              <NAME>sceSysregMsifIoEnable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -7925,7 +7925,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE58D8630</NID>
-              <NAME>sceSysreg_driver_E58D8630</NAME>
+              <NAME>sceSysregSetMasterPriv</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -7934,7 +7934,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE6A812AA</NID>
-              <NAME>sceSysreg_driver_E6A812AA</NAME>
+              <NAME>sceSysregMsifResetEnable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -7943,7 +7943,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE7849809</NID>
-              <NAME>sceSysreg_driver_E7849809</NAME>
+              <NAME>sceSysregAudioBusClockEnable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -7952,7 +7952,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE932D752</NID>
-              <NAME>sceSysreg_driver_E932D752</NAME>
+              <NAME>sceSysregGpioIoEnable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -7961,7 +7961,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE95E59A1</NID>
-              <NAME>sceSysreg_driver_E95E59A1</NAME>
+              <NAME>sceSysregEmcddrBusClockDisable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -7970,7 +7970,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE977730A</NID>
-              <NAME>sceSysreg_driver_E977730A</NAME>
+              <NAME>sceClkcGetBusFrequency</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -7979,7 +7979,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xEB5ADBE4</NID>
-              <NAME>sceSysreg_driver_EB5ADBE4</NAME>
+              <NAME>sceSysregUsbClkEnable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -7988,7 +7988,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xEBBD8E0C</NID>
-              <NAME>sceSysreg_driver_EBBD8E0C</NAME>
+              <NAME>sceSysregMsifIoDisable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -7997,7 +7997,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xECFBBCB5</NID>
-              <NAME>sceSysreg_driver_ECFBBCB5</NAME>
+              <NAME>sceSysregUsbQueryIntr</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -8006,7 +8006,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xED6EF130</NID>
-              <NAME>sceSysreg_driver_ED6EF130</NAME>
+              <NAME>sceSysregUsbResetDisable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -8015,7 +8015,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xEF64EFDD</NID>
-              <NAME>sceSysreg_driver_EF64EFDD</NAME>
+              <NAME>sceSysregAtaClkEnable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -8033,7 +8033,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF5509B44</NID>
-              <NAME>sceSysreg_driver_F5509B44</NAME>
+              <NAME>sceSysregUsbIoEnable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -8042,7 +8042,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF6922705</NID>
-              <NAME>sceSysreg_driver_F6922705</NAME>
+              <NAME>sceSysregAtaClkDisable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -8051,7 +8051,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF7A8BFA5</NID>
-              <NAME>sceSysreg_driver_F7A8BFA5</NAME>
+              <NAME>sceSysregKirkResetEnable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -8060,7 +8060,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF81EC5B9</NID>
-              <NAME>sceSysreg_driver_F81EC5B9</NAME>
+              <NAME>sceSysregMsifResetDisable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -8134,7 +8134,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x021D76FC</NID>
-              <NAME>sceSysreg_driver_021D76FC</NAME>
+              <NAME>sceSysregAtahddIoEnable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -8143,7 +8143,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0344F228</NID>
-              <NAME>sceSysreg_driver_0344F228</NAME>
+              <NAME>sceSysregInterruptToOther</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -8152,7 +8152,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x035BD7AA</NID>
-              <NAME>sceSysreg_driver_035BD7AA</NAME>
+              <NAME>sceSysregAudioClkoutClkEnable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -8161,7 +8161,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x06E4C1A1</NID>
-              <NAME>sceSysreg_driver_06E4C1A1</NAME>
+              <NAME>sceSysregIntrInit</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -8170,7 +8170,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0776E51D</NID>
-              <NAME>sceSysreg_driver_0776E51D</NAME>
+              <NAME>sceSysregKirkResetDisable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -8179,7 +8179,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x096A438F</NID>
-              <NAME>sceSysreg_driver_096A438F</NAME>
+              <NAME>sceSysregAwRegBBusClockEnable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -8197,7 +8197,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0C207E1B</NID>
-              <NAME>sceSysreg_driver_0C207E1B</NAME>
+              <NAME>sceSysregVmeResetEnable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -8206,7 +8206,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0CBB0657</NID>
-              <NAME>sceSysreg_driver_0CBB0657</NAME>
+              <NAME>sceSysregEnableIntr</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -8215,7 +8215,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0CFD5A8A</NID>
-              <NAME>sceSysreg_driver_0CFD5A8A</NAME>
+              <NAME>sceSysregSemaUnlock</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -8224,7 +8224,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x10735602</NID>
-              <NAME>sceSysreg_driver_10735602</NAME>
+              <NAME>sceSysregUsbhostClkEnable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -8233,7 +8233,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x16859359</NID>
-              <NAME>sceSysreg_driver_16859359</NAME>
+              <NAME>sceSysregUsbIoDisable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -8251,7 +8251,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x16B660BF</NID>
-              <NAME>sceSysreg_driver_16B660BF</NAME>
+              <NAME>sceSysregUsbhostBusClockEnable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -8260,7 +8260,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x18036C7C</NID>
-              <NAME>sceSysreg_driver_18036C7C</NAME>
+              <NAME>sceSysregGpioIoDisable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -8278,7 +8278,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1BF3B5F7</NID>
-              <NAME>sceSysreg_driver_1BF3B5F7</NAME>
+              <NAME>sceSysregAtahddBusClockDisable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -8305,7 +8305,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1DDD5251</NID>
-              <NAME>sceSysreg_driver_1DDD5251</NAME>
+              <NAME>sceSysregAtaResetEnable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -8314,7 +8314,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1FF17642</NID>
-              <NAME>sceSysreg_driver_1FF17642</NAME>
+              <NAME>sceSysregPllUpdateFrequency</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -8332,7 +8332,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x24FE340D</NID>
-              <NAME>sceSysreg_driver_24FE340D</NAME>
+              <NAME>sceSysregApbTimerClkDisable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -8350,7 +8350,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x296B0011</NID>
-              <NAME>sceSysreg_driver_296B0011</NAME>
+              <NAME>sceSysregAwEdramBusClockDisable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -8359,7 +8359,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x296DC1E1</NID>
-              <NAME>sceSysreg_driver_296DC1E1</NAME>
+              <NAME>sceSysregEmcddrBusClockDisable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -8368,7 +8368,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2A19E0D8</NID>
-              <NAME>sceSysreg_driver_2A19E0D8</NAME>
+              <NAME>sceSysregAtahddClkDisable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -8377,7 +8377,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2AFB7135</NID>
-              <NAME>sceSysreg_driver_2AFB7135</NAME>
+              <NAME>sceClkcSetCpuFrequency</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -8386,7 +8386,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2B987503</NID>
-              <NAME>sceSysreg_driver_2B987503</NAME>
+              <NAME>sceSysregScResetEnable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -8395,7 +8395,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2D5A9EE1</NID>
-              <NAME>sceSysreg_driver_2D5A9EE1</NAME>
+              <NAME>sceSysregSetAwEdramSize</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -8404,7 +8404,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2DDD6900</NID>
-              <NAME>sceSysreg_driver_2DDD6900</NAME>
+              <NAME>sceSysregAwResetEnable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -8413,7 +8413,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2E52DA22</NID>
-              <NAME>sceSysreg_driver_2E52DA22</NAME>
+              <NAME>sceSysregUsbhostBusClockDisable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -8422,7 +8422,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2ECAA478</NID>
-              <NAME>sceSysreg_driver_2ECAA478</NAME>
+              <NAME>sceSysregIntrEnd</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -8431,7 +8431,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x325B9873</NID>
-              <NAME>sceSysreg_driver_325B9873</NAME>
+              <NAME>sceSysregApbTimerClkSelect</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -8458,7 +8458,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x381A7DEF</NID>
-              <NAME>sceSysreg_driver_381A7DEF</NAME>
+              <NAME>sceSysregVmeResetDisable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -8467,7 +8467,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3835F9D9</NID>
-              <NAME>sceSysreg_driver_3835F9D9</NAME>
+              <NAME>sceSysregAudioClkoutIoDisable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -8494,7 +8494,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x39BAA610</NID>
-              <NAME>sceSysreg_driver_39BAA610</NAME>
+              <NAME>sceSysregUsbGetConnectStatus</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -8503,7 +8503,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x39D70582</NID>
-              <NAME>sceSysreg_driver_39D70582</NAME>
+              <NAME>sceSysregUsbResetDisable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -8512,7 +8512,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3A98CABB</NID>
-              <NAME>sceSysreg_driver_3A98CABB</NAME>
+              <NAME>sceSysregAudioClkSelect</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -8521,7 +8521,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3CF9F018</NID>
-              <NAME>sceSysreg_driver_3CF9F018</NAME>
+              <NAME>sceSysregMsifClkDisable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -8530,7 +8530,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x40FD846E</NID>
-              <NAME>sceSysreg_driver_40FD846E</NAME>
+              <NAME>sceSysregGenerateVblankIRQ</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -8539,7 +8539,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4554E89E</NID>
-              <NAME>sceSysreg_driver_4554E89E</NAME>
+              <NAME>sceSysregAtahddIoDisable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -8548,7 +8548,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x45596E3F</NID>
-              <NAME>sceSysreg_driver_45596E3F</NAME>
+              <NAME>sceSysregSemaTryLock</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -8557,7 +8557,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x460B35AD</NID>
-              <NAME>sceSysreg_driver_460B35AD</NAME>
+              <NAME>sceSysregAwRegBBusClockDisable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -8584,7 +8584,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x495BBD59</NID>
-              <NAME>sceSysreg_driver_495BBD59</NAME>
+              <NAME>sceSysregGpioClkDisable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -8593,7 +8593,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4978EA7F</NID>
-              <NAME>sceSysreg_driver_4978EA7F</NAME>
+              <NAME>sceSysregSramAtomicRead</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -8602,7 +8602,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4B9663E0</NID>
-              <NAME>sceSysreg_driver_4B9663E0</NAME>
+              <NAME>sceSysregApbBusClockEnable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -8611,7 +8611,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5084432C</NID>
-              <NAME>sceSysreg_driver_5084432C</NAME>
+              <NAME>sceSysregAtahddResetDisable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -8620,7 +8620,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x519942D9</NID>
-              <NAME>sceSysreg_driver_519942D9</NAME>
+              <NAME>sceSysregKirkResetEnable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -8629,7 +8629,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x55B2A1F1</NID>
-              <NAME>sceSysreg_driver_55B2A1F1</NAME>
+              <NAME>sceSysregUsbhostAcquireIntr</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -8638,7 +8638,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x589C265C</NID>
-              <NAME>sceSysreg_driver_589C265C</NAME>
+              <NAME>sceSysregUsbResetEnable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -8647,7 +8647,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5972F148</NID>
-              <NAME>sceSysreg_driver_5972F148</NAME>
+              <NAME>sceSysregAtaIoEnable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -8656,7 +8656,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5A2F2873</NID>
-              <NAME>sceSysreg_driver_5A2F2873</NAME>
+              <NAME>sceSysregUsbBusClockEnable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -8665,7 +8665,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5B23A351</NID>
-              <NAME>sceSysreg_driver_5B23A351</NAME>
+              <NAME>sceSysregAudioBusClockDisable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -8674,7 +8674,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5C431485</NID>
-              <NAME>sceSysreg_driver_5C431485</NAME>
+              <NAME>sceSysregAwResetDisable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -8701,7 +8701,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5DB6670C</NID>
-              <NAME>sceSysreg_driver_5DB6670C</NAME>
+              <NAME>sceSysregPllGetOutSelect</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -8710,7 +8710,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5E118FA3</NID>
-              <NAME>sceSysreg_driver_5E118FA3</NAME>
+              <NAME>sceSysregUsbIoEnable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -8728,7 +8728,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x64F213C0</NID>
-              <NAME>sceSysreg_driver_64F213C0</NAME>
+              <NAME>sceSysregApbBusClockDisable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -8737,7 +8737,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x64FA9D42</NID>
-              <NAME>sceSysreg_driver_64FA9D42</NAME>
+              <NAME>sceSysregMeBusClockDisable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -8746,7 +8746,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x68F37D82</NID>
-              <NAME>sceSysreg_driver_68F37D82</NAME>
+              <NAME>sceSysregAtaClkDisable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -8755,7 +8755,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x69CC777F</NID>
-              <NAME>sceSysreg_driver_69CC777F</NAME>
+              <NAME>sceSysregApbTimerClkEnable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -8764,7 +8764,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6C4D9F5A</NID>
-              <NAME>sceSysreg_driver_6C4D9F5A</NAME>
+              <NAME>sceSysregUsbClkEnable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -8773,7 +8773,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6C8249A5</NID>
-              <NAME>sceSysreg_driver_6C8249A5</NAME>
+              <NAME>sceSysregPllSetOutSelect</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -8782,7 +8782,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x767D0E1A</NID>
-              <NAME>sceSysreg_driver_767D0E1A</NAME>
+              <NAME>sceSysregMsifIoDisable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -8791,7 +8791,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x780DA912</NID>
-              <NAME>sceSysreg_driver_780DA912</NAME>
+              <NAME>sceSysregAwRegABusClockDisable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -8800,7 +8800,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x789597AB</NID>
-              <NAME>sceSysreg_driver_789597AB</NAME>
+              <NAME>sceSysregAudioBusClockEnable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -8809,7 +8809,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x78C77639</NID>
-              <NAME>sceSysreg_driver_78C77639</NAME>
+              <NAME>sceSysregAwRegABusClockEnable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -8818,7 +8818,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7CE56D54</NID>
-              <NAME>sceSysreg_driver_7CE56D54</NAME>
+              <NAME>sceSysregAudioIoDisable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -8827,7 +8827,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7D40269F</NID>
-              <NAME>sceSysreg_driver_7D40269F</NAME>
+              <NAME>sceSysregAtaClkSelect</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -8836,7 +8836,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7DA92F37</NID>
-              <NAME>sceSysreg_driver_7DA92F37</NAME>
+              <NAME>sceSysregSetMasterPriv</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -8845,7 +8845,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7EC19A9A</NID>
-              <NAME>sceSysreg_driver_7EC19A9A</NAME>
+              <NAME>sceClkcGetCpuGear</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -8854,7 +8854,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x81856987</NID>
-              <NAME>sceSysreg_driver_81856987</NAME>
+              <NAME>sceSysregUsbClkDisable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -8863,7 +8863,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x818819C6</NID>
-              <NAME>sceSysreg_driver_818819C6</NAME>
+              <NAME>sceSysregAtaClkEnable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -8890,7 +8890,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x86FFE348</NID>
-              <NAME>sceSysreg_driver_86FFE348</NAME>
+              <NAME>sceSysregAvcResetEnable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -8899,7 +8899,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x88A2F907</NID>
-              <NAME>sceSysreg_driver_88A2F907</NAME>
+              <NAME>sceSysregMsifGetConnectStatus</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -8908,7 +8908,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x88BB9B70</NID>
-              <NAME>sceSysreg_driver_88BB9B70</NAME>
+              <NAME>sceSysregAtahddClkSelect</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -8917,7 +8917,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x88DB6B25</NID>
-              <NAME>sceSysreg_driver_88DB6B25</NAME>
+              <NAME>sceSysregAudioClkDisable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -8926,7 +8926,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x89CDC923</NID>
-              <NAME>sceSysreg_driver_89CDC923</NAME>
+              <NAME>sceSysregAtahddClkEnable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -8935,7 +8935,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8B0E4451</NID>
-              <NAME>sceSysreg_driver_8B0E4451</NAME>
+              <NAME>sceSysregDisableIntr</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -8944,7 +8944,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8C722FED</NID>
-              <NAME>sceSysreg_driver_8C722FED</NAME>
+              <NAME>sceSysregKirkBusClockEnable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -8971,7 +8971,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8E9E76AE</NID>
-              <NAME>sceSysreg_driver_8E9E76AE</NAME>
+              <NAME>sceSysregAudioClkEnable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -8980,7 +8980,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x90DD91C7</NID>
-              <NAME>sceSysreg_driver_90DD91C7</NAME>
+              <NAME>sceSysregAwEdramBusClockEnable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -8989,7 +8989,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x94DE6FAA</NID>
-              <NAME>sceSysreg_driver_94DE6FAA</NAME>
+              <NAME>sceSysregMsifQueryConnectIntr</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -9016,7 +9016,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9984A972</NID>
-              <NAME>sceSysreg_driver_9984A972</NAME>
+              <NAME>sceSysregAudioClkoutIoEnable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -9025,7 +9025,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x99C319F7</NID>
-              <NAME>sceSysreg_driver_99C319F7</NAME>
+              <NAME>sceClkcSetBusFrequency</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -9034,7 +9034,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9BBB19AE</NID>
-              <NAME>sceSysreg_driver_9BBB19AE</NAME>
+              <NAME>sceSysregMsifClkEnable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -9043,7 +9043,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9E80B4E2</NID>
-              <NAME>sceSysreg_driver_9E80B4E2</NAME>
+              <NAME>sceSysregAudioClkoutClkSelect</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -9061,7 +9061,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA5ADA1B9</NID>
-              <NAME>sceSysreg_driver_A5ADA1B9</NAME>
+              <NAME>sceSysregMsifResetEnable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -9070,7 +9070,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA7050245</NID>
-              <NAME>sceSysreg_driver_A7050245</NAME>
+              <NAME>sceSysregAtahddBusClockEnable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -9079,7 +9079,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA7833991</NID>
-              <NAME>sceSysreg_driver_A7833991</NAME>
+              <NAME>sceSysregMsifAcquireConnectIntr</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -9088,7 +9088,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA810DD49</NID>
-              <NAME>sceSysreg_driver_A810DD49</NAME>
+              <NAME>sceSysregPllGetFrequency</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -9097,7 +9097,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA898A421</NID>
-              <NAME>sceSysreg_driver_A898A421</NAME>
+              <NAME>sceSysregUsbhostResetEnable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -9106,7 +9106,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xAA8C6DEE</NID>
-              <NAME>sceSysreg_driver_AA8C6DEE</NAME>
+              <NAME>sceSysregDoTimerEvent</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -9115,7 +9115,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xAAF010B3</NID>
-              <NAME>sceSysreg_driver_AAF010B3</NAME>
+              <NAME>sceSysregMsifBusClockEnable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -9142,7 +9142,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xAF32F771</NID>
-              <NAME>sceSysreg_driver_AF32F771</NAME>
+              <NAME>sceClkcGetBusGear</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -9151,7 +9151,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB1654EF2</NID>
-              <NAME>sceSysreg_driver_B1654EF2</NAME>
+              <NAME>sceSysregUsbBusClockDisable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -9160,7 +9160,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB31774D7</NID>
-              <NAME>sceSysreg_driver_B31774D7</NAME>
+              <NAME>sceSysregAcquireIntr</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -9169,7 +9169,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB457532C</NID>
-              <NAME>sceSysreg_driver_B457532C</NAME>
+              <NAME>sceSysregMsifResetDisable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -9178,7 +9178,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB70793D7</NID>
-              <NAME>sceSysreg_driver_B70793D7</NAME>
+              <NAME>sceSysregMeResetEnable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -9196,7 +9196,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xBA3E983B</NID>
-              <NAME>sceSysreg_driver_BA3E983B</NAME>
+              <NAME>sceSysregMsifIoEnable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -9232,7 +9232,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC022F8DD</NID>
-              <NAME>sceSysreg_driver_C022F8DD</NAME>
+              <NAME>sceSysregUsbhostClkDisable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -9241,7 +9241,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC0D9A9E6</NID>
-              <NAME>sceSysreg_driver_C0D9A9E6</NAME>
+              <NAME>sceClkcGetBusFrequency</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -9250,7 +9250,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC19E1770</NID>
-              <NAME>sceSysreg_driver_C19E1770</NAME>
+              <NAME>sceSysregUsbhostResetDisable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -9259,7 +9259,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC244D673</NID>
-              <NAME>sceSysreg_driver_C244D673</NAME>
+              <NAME>sceSysregAvcResetDisable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -9268,7 +9268,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC86847C6</NID>
-              <NAME>sceSysreg_driver_C86847C6</NAME>
+              <NAME>sceSysregUsbhostQueryIntr</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -9286,7 +9286,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xCD852877</NID>
-              <NAME>sceSysreg_driver_CD852877</NAME>
+              <NAME>sceSysregVblankIRQPolar</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -9295,7 +9295,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD01D14CA</NID>
-              <NAME>sceSysreg_driver_D01D14CA</NAME>
+              <NAME>sceSysregAtaResetDisable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -9313,7 +9313,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD1999F94</NID>
-              <NAME>sceSysreg_driver_D1999F94</NAME>
+              <NAME>sceSysregAudioIoEnable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -9322,7 +9322,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD582B627</NID>
-              <NAME>sceSysreg_driver_D582B627</NAME>
+              <NAME>sceSysregLcdcClkSelect</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -9331,7 +9331,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD74D9041</NID>
-              <NAME>sceSysreg_driver_D74D9041</NAME>
+              <NAME>sceSysregMeBusClockEnable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -9340,7 +9340,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xDAD55B3D</NID>
-              <NAME>sceSysreg_driver_DAD55B3D</NAME>
+              <NAME>sceSysregMsifClkSelect</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -9349,7 +9349,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xDAEB80C9</NID>
-              <NAME>sceSysreg_driver_DAEB80C9</NAME>
+              <NAME>sceSysregRequestIntr</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -9358,7 +9358,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xDD81E650</NID>
-              <NAME>sceSysreg_driver_DD81E650</NAME>
+              <NAME>sceSysregTopResetEnable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -9376,7 +9376,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE0B6CBFF</NID>
-              <NAME>sceSysreg_driver_E0B6CBFF</NAME>
+              <NAME>sceClkcGetCpuFrequency</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -9394,7 +9394,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE179B80C</NID>
-              <NAME>sceSysreg_driver_E179B80C</NAME>
+              <NAME>sceSysregMsifBusClockDisable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -9403,7 +9403,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE2606FCB</NID>
-              <NAME>sceSysreg_driver_E2606FCB</NAME>
+              <NAME>sceSysregMeResetDisable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -9412,7 +9412,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE392C8AD</NID>
-              <NAME>sceSysreg_driver_E392C8AD</NAME>
+              <NAME>sceClkcSetBusGear</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -9421,7 +9421,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE7748A19</NID>
-              <NAME>sceSysreg_driver_E7748A19</NAME>
+              <NAME>sceSysregGpioIoEnable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -9430,7 +9430,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE86442A0</NID>
-              <NAME>sceSysreg_driver_E86442A0</NAME>
+              <NAME>sceSysregPllGetBaseFrequency</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -9439,7 +9439,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xEAD4AA62</NID>
-              <NAME>sceSysreg_driver_EAD4AA62</NAME>
+              <NAME>sceSysregUsbQueryIntr</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -9448,7 +9448,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xECFCCC18</NID>
-              <NAME>sceSysreg_driver_ECFCCC18</NAME>
+              <NAME>sceSysregEmcddrBusClockEnable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -9457,7 +9457,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xED38F76C</NID>
-              <NAME>sceSysreg_driver_ED38F76C</NAME>
+              <NAME>sceSysregMsifDelaySelect</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -9466,7 +9466,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF2123675</NID>
-              <NAME>sceSysreg_driver_F2123675</NAME>
+              <NAME>sceSysregKirkBusClockDisable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -9475,7 +9475,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF22C6FBB</NID>
-              <NAME>sceSysreg_driver_F22C6FBB</NAME>
+              <NAME>sceClkcSetCpuGear</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -9484,7 +9484,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF4181203</NID>
-              <NAME>sceSysreg_driver_F4181203</NAME>
+              <NAME>sceSysregAudioClkoutClkDisable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -9493,7 +9493,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF79E0DF3</NID>
-              <NAME>sceSysreg_driver_F79E0DF3</NAME>
+              <NAME>sceSysregGpioClkEnable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -9511,7 +9511,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xFAC5A294</NID>
-              <NAME>sceSysreg_driver_FAC5A294</NAME>
+              <NAME>sceSysregAtahddResetEnable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -9520,7 +9520,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xFE2A72C1</NID>
-              <NAME>sceSysreg_driver_FE2A72C1</NAME>
+              <NAME>sceSysregUsbAcquireIntr</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -9529,7 +9529,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xFEC035A0</NID>
-              <NAME>sceSysreg_driver_FEC035A0</NAME>
+              <NAME>sceSysregAtaIoDisable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -10718,7 +10718,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1E62714E</NID>
-              <NAME>sceSysreg_driver_1E62714E</NAME>
+              <NAME>sceSysregSramAtomicRead</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -10836,7 +10836,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x20B1D0A9</NID>
-              <NAME>sceSysreg_driver_20B1D0A9</NAME>
+              <NAME>sceSysregAcquireIntr</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -11308,7 +11308,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x32E02FDF</NID>
-              <NAME>sceSysreg_driver_32E02FDF</NAME>
+              <NAME>sceSysregUsbhostResetDisable</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -12370,7 +12370,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4841B2D2</NID>
-              <NAME>sceSysreg_driver_4841B2D2</NAME>
+              <NAME>sceSysregVblankIRQPolar</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -12783,7 +12783,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4E5C86AA</NID>
-              <NAME>sceSysreg_driver_4E5C86AA</NAME>
+              <NAME>sceSysregGenerateVblankIRQ</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -14376,7 +14376,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x76E57DC6</NID>
-              <NAME>sceSysreg_driver_76E57DC6</NAME>
+              <NAME>sceSysregUsbhostBusClockDisable</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -16736,7 +16736,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB6296512</NID>
-              <NAME>sceSysreg_driver_B6296512</NAME>
+              <NAME>sceSysregAudioClkoutClkDisable</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -16972,7 +16972,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xBD7B035B</NID>
-              <NAME>sceSysreg_driver_BD7B035B</NAME>
+              <NAME>sceSysregDisableIntr</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -17090,7 +17090,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xBE1FF8BD</NID>
-              <NAME>sceSysreg_driver_BE1FF8BD</NAME>
+              <NAME>sceSysregEnableIntr</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -17326,7 +17326,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC2F3061F</NID>
-              <NAME>sceSysreg_driver_C2F3061F</NAME>
+              <NAME>sceSysregLcdcClkSelect</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>

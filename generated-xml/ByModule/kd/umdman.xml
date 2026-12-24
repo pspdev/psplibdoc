@@ -3597,7 +3597,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x15D9E2CC</NID>
-              <NAME>sceUmdMan_driver_15D9E2CC</NAME>
+              <NAME>sceUmdManGetQueueingTask</NAME>
               <VERSIONS>
                 <VERSION>3.70</VERSION>
                 <VERSION>3.71</VERSION>
@@ -3757,7 +3757,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x542FB665</NID>
-              <NAME>sceUmdMan_driver_542FB665</NAME>
+              <NAME>sceUmdManGetProcessingTaskId</NAME>
               <VERSIONS>
                 <VERSION>3.70</VERSION>
                 <VERSION>3.71</VERSION>
@@ -3807,7 +3807,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5F1632C8</NID>
-              <NAME>sceUmdMan_driver_5F1632C8</NAME>
+              <NAME>sceUmdManTaskIsInQueue</NAME>
               <VERSIONS>
                 <VERSION>3.70</VERSION>
                 <VERSION>3.71</VERSION>
@@ -3897,7 +3897,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x85645EA4</NID>
-              <NAME>sceUmdMan_driver_85645EA4</NAME>
+              <NAME>sceUmdManIsDvdDrive</NAME>
               <VERSIONS>
                 <VERSION>3.70</VERSION>
                 <VERSION>3.71</VERSION>
@@ -3957,7 +3957,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x996E5CFE</NID>
-              <NAME>sceUmdManIsDvdDrive</NAME>
+              <NAME>sceUmdManSoftReset</NAME>
               <VERSIONS>
                 <VERSION>3.70</VERSION>
                 <VERSION>3.71</VERSION>
@@ -4275,7 +4275,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x09B031EC</NID>
-              <NAME>sceUmdMan_driver_09B031EC</NAME>
+              <NAME>sceUmdManGetProcessingTaskId</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -4410,7 +4410,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x36C37E88</NID>
-              <NAME>sceUmdMan_driver_36C37E88</NAME>
+              <NAME>sceUmdManSoftReset</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -4590,7 +4590,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x721CBCD6</NID>
-              <NAME>sceUmdMan_driver_721CBCD6</NAME>
+              <NAME>sceUmdManTaskIsInQueue</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -4599,7 +4599,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7C3AEDD6</NID>
-              <NAME>sceUmdManGetDiscInfo4VSH</NAME>
+              <NAME>sceUmdManGetDiscInfo</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -4617,7 +4617,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7DCFC04E</NID>
-              <NAME>sceUmdManGetDiscInfo</NAME>
+              <NAME>sceUmdManGetDiscInfo4VSH</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -4635,7 +4635,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7F3540C5</NID>
-              <NAME>sceUmdMan_driver_7F3540C5</NAME>
+              <NAME>sceUmdManGetQueueingTask</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -4851,7 +4851,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE1BD5A93</NID>
-              <NAME>sceUmdMan_driver_E1BD5A93</NAME>
+              <NAME>sceUmdManGetCommandTimerFlag</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -4927,7 +4927,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x04A7D48D</NID>
-              <NAME>sceUmdMan_driver_04A7D48D</NAME>
+              <NAME>sceUmdManIsUmdDrive</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -4960,7 +4960,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0903D77B</NID>
-              <NAME>sceUmdManIsDvdDrive</NAME>
+              <NAME>sceUmdManSoftReset</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -5092,7 +5092,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2CE9D3B6</NID>
-              <NAME>sceUmdManIsUmdDrive</NAME>
+              <NAME>sceUmdManUnRegisterImposeCallBack</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -5147,7 +5147,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x37AB9245</NID>
-              <NAME>sceUmdMan_driver_37AB9245</NAME>
+              <NAME>sceUmdManTaskIsInQueue</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -5202,7 +5202,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x47FEDCB0</NID>
-              <NAME>sceUmdManGetReadyFlag</NAME>
+              <NAME>sceUmdManGetCommandTimerFlag</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -5235,7 +5235,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x637DFDD2</NID>
-              <NAME>sceUmdMan_driver_637DFDD2</NAME>
+              <NAME>sceUmdManIsDvdDrive</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -5455,7 +5455,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB02870EB</NID>
-              <NAME>sceUmdManGetCommandTimerFlag</NAME>
+              <NAME>sceUmdManGetQueueingTask</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -5532,7 +5532,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC3B30CB6</NID>
-              <NAME>sceUmdMan_driver_C3B30CB6</NAME>
+              <NAME>sceUmdManGetReadyFlag</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -5543,7 +5543,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC4DF8251</NID>
-              <NAME>sceUmdMan_driver_C4DF8251</NAME>
+              <NAME>sceUmdManGetProcessingTaskId</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -5705,7 +5705,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x04F47507</NID>
-              <NAME>sceUmdManIsUmdDrive</NAME>
+              <NAME>sceUmdManUnRegisterImposeCallBack</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -5753,7 +5753,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1A80289C</NID>
-              <NAME>sceUmdMan_driver_1A80289C</NAME>
+              <NAME>sceUmdManGetReadyFlag</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -5769,7 +5769,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1C1AB5DF</NID>
-              <NAME>sceUmdMan_driver_1C1AB5DF</NAME>
+              <NAME>sceUmdManTaskIsInQueue</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -5801,7 +5801,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2BBD1FF3</NID>
-              <NAME>sceUmdManGetCommandTimerFlag</NAME>
+              <NAME>sceUmdManGetQueueingTask</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -5969,7 +5969,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6CAB80FB</NID>
-              <NAME>sceUmdManGetReadyFlag</NAME>
+              <NAME>sceUmdManGetCommandTimerFlag</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -6009,7 +6009,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9DB26549</NID>
-              <NAME>sceUmdMan_driver_9DB26549</NAME>
+              <NAME>sceUmdManIsDvdDrive</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -6033,7 +6033,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9E84AFA9</NID>
-              <NAME>sceUmdMan_driver_9E84AFA9</NAME>
+              <NAME>sceUmdManGetProcessingTaskId</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -6113,7 +6113,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC1F59775</NID>
-              <NAME>sceUmdManIsDvdDrive</NAME>
+              <NAME>sceUmdManSoftReset</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -6193,7 +6193,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xEED983BF</NID>
-              <NAME>sceUmdMan_driver_EED983BF</NAME>
+              <NAME>sceUmdManIsUmdDrive</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -6273,7 +6273,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x02FDC15A</NID>
-              <NAME>sceUmdMan_driver_02FDC15A</NAME>
+              <NAME>sceUmdManTaskIsInQueue</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -6301,7 +6301,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x163F82CB</NID>
-              <NAME>sceUmdMan_driver_163F82CB</NAME>
+              <NAME>sceUmdManGetReadyFlag</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -6385,7 +6385,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1DCED1B8</NID>
-              <NAME>sceUmdMan_driver_1DCED1B8</NAME>
+              <NAME>sceUmdManGetProcessingTaskId</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -6791,7 +6791,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x988597A2</NID>
-              <NAME>sceUmdMan_driver_988597A2</NAME>
+              <NAME>sceUmdManIsDvdDrive</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -6973,7 +6973,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB9B02322</NID>
-              <NAME>sceUmdManIsUmdDrive</NAME>
+              <NAME>sceUmdManUnRegisterImposeCallBack</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -7029,7 +7029,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC95F89E8</NID>
-              <NAME>sceUmdManIsDvdDrive</NAME>
+              <NAME>sceUmdManSoftReset</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -7127,7 +7127,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xDE099AB0</NID>
-              <NAME>sceUmdMan_driver_DE099AB0</NAME>
+              <NAME>sceUmdManIsUmdDrive</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -7155,7 +7155,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xECD6C91A</NID>
-              <NAME>sceUmdManGetReadyFlag</NAME>
+              <NAME>sceUmdManGetCommandTimerFlag</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -7211,7 +7211,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF8C34C4D</NID>
-              <NAME>sceUmdManGetCommandTimerFlag</NAME>
+              <NAME>sceUmdManGetQueueingTask</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -7281,7 +7281,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x052825E1</NID>
-              <NAME>sceUmdMan_driver_052825E1</NAME>
+              <NAME>sceUmdManGetProcessingTaskId</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -7309,7 +7309,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x17FA1BC2</NID>
-              <NAME>sceUmdManIsDvdDrive</NAME>
+              <NAME>sceUmdManSoftReset</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -7449,7 +7449,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x68E8F10D</NID>
-              <NAME>sceUmdMan_driver_68E8F10D</NAME>
+              <NAME>sceUmdManIsDvdDrive</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -7512,7 +7512,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x87F934CB</NID>
-              <NAME>sceUmdMan_driver_87F934CB</NAME>
+              <NAME>sceUmdManIsUmdDrive</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -7652,7 +7652,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC975523D</NID>
-              <NAME>sceUmdManGetCommandTimerFlag</NAME>
+              <NAME>sceUmdManGetQueueingTask</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -7666,7 +7666,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD3C7D932</NID>
-              <NAME>sceUmdMan_driver_D3C7D932</NAME>
+              <NAME>sceUmdManGetReadyFlag</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -7736,7 +7736,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF66AEFF1</NID>
-              <NAME>sceUmdManGetReadyFlag</NAME>
+              <NAME>sceUmdManGetCommandTimerFlag</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -7757,14 +7757,14 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xFB2F7605</NID>
-              <NAME>sceUmdMan_driver_FB2F7605</NAME>
+              <NAME>sceUmdManTaskIsInQueue</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
             </FUNCTION>
             <FUNCTION>
               <NID>0xFB6B5EC9</NID>
-              <NAME>sceUmdManIsUmdDrive</NAME>
+              <NAME>sceUmdManUnRegisterImposeCallBack</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -7920,7 +7920,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4004A862</NID>
-              <NAME>sceUmdMan_driver_4004A862</NAME>
+              <NAME>sceUmdManGetReadyFlag</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -7938,7 +7938,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4AADE3D4</NID>
-              <NAME>sceUmdMan_driver_4AADE3D4</NAME>
+              <NAME>sceUmdManIsUmdDrive</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -8037,7 +8037,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6A1FB0DD</NID>
-              <NAME>sceUmdManIsUmdDrive</NAME>
+              <NAME>sceUmdManUnRegisterImposeCallBack</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -8136,7 +8136,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x91CFAB7B</NID>
-              <NAME>sceUmdManGetIntrStateFlag</NAME>
+              <NAME>sceUmdManSoftReset</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -8181,7 +8181,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xADD7E91F</NID>
-              <NAME>sceUmdManGetReadyFlag</NAME>
+              <NAME>sceUmdManGetCommandTimerFlag</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -8199,7 +8199,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB5A914D1</NID>
-              <NAME>sceUmdMan_driver_B5A914D1</NAME>
+              <NAME>sceUmdManGetProcessingTaskId</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -8271,7 +8271,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD0847663</NID>
-              <NAME>sceUmdManGetCommandTimerFlag</NAME>
+              <NAME>sceUmdManGetQueueingTask</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -8307,7 +8307,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE1658C1D</NID>
-              <NAME>sceUmdMan_driver_E1658C1D</NAME>
+              <NAME>sceUmdManTaskIsInQueue</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -8383,7 +8383,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x02CE8F8D</NID>
-              <NAME>sceUmdManGetIntrStateFlag</NAME>
+              <NAME>sceUmdManIsUmdDrive</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -8526,7 +8526,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2E2F9F9A</NID>
-              <NAME>sceUmdMan_driver_2E2F9F9A</NAME>
+              <NAME>sceUmdManGetReadyFlag</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -8643,7 +8643,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x572B5FF7</NID>
-              <NAME>sceUmdMan_driver_572B5FF7</NAME>
+              <NAME>sceUmdManGetProcessingTaskId</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -9020,7 +9020,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB44E6B0D</NID>
-              <NAME>sceUmdManGetReadyFlag</NAME>
+              <NAME>sceUmdManGetCommandTimerFlag</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -9098,7 +9098,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xCF527DD7</NID>
-              <NAME>sceUmdMan_driver_CF527DD7</NAME>
+              <NAME>sceUmdManTaskIsInQueue</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -9137,7 +9137,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE52119E7</NID>
-              <NAME>sceUmdManIsUmdDrive</NAME>
+              <NAME>sceUmdManUnRegisterImposeCallBack</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -9150,7 +9150,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE82F9231</NID>
-              <NAME>sceUmdManGetCommandTimerFlag</NAME>
+              <NAME>sceUmdManGetQueueingTask</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -9163,7 +9163,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xEEFDE26F</NID>
-              <NAME>sceUmdMan_driver_EEFDE26F</NAME>
+              <NAME>sceUmdManSoftReset</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -9247,7 +9247,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1FE34641</NID>
-              <NAME>sceUmdManIsDvdDrive</NAME>
+              <NAME>sceUmdManSoftReset</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -9287,7 +9287,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2CE918B1</NID>
-              <NAME>sceUmdManGetReadyFlag</NAME>
+              <NAME>sceUmdManGetCommandTimerFlag</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -9303,7 +9303,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x34375DB0</NID>
-              <NAME>sceUmdManIsUmdDrive</NAME>
+              <NAME>sceUmdManUnRegisterImposeCallBack</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -9311,7 +9311,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3A05AC3C</NID>
-              <NAME>sceUmdManGetIntrStateFlag</NAME>
+              <NAME>sceUmdManIsUmdDrive</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -9407,7 +9407,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x65E2B3E0</NID>
-              <NAME>sceUmdMan_driver_65E2B3E0</NAME>
+              <NAME>sceUmdManIsDvdDrive</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -9495,7 +9495,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8FF7C13A</NID>
-              <NAME>sceUmdMan_driver_8FF7C13A</NAME>
+              <NAME>sceUmdManGetProcessingTaskId</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -9503,7 +9503,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x921E7B7D</NID>
-              <NAME>sceUmdMan_driver_921E7B7D</NAME>
+              <NAME>sceUmdManGetReadyFlag</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -9527,7 +9527,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xAD723306</NID>
-              <NAME>sceUmdMan_driver_AD723306</NAME>
+              <NAME>sceUmdManTaskIsInQueue</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -9551,7 +9551,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB89A44D1</NID>
-              <NAME>sceUmdManGetCommandTimerFlag</NAME>
+              <NAME>sceUmdManGetQueueingTask</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>

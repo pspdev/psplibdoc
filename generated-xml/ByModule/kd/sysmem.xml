@@ -1431,7 +1431,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xCD8423A2</NID>
-              <NAME>sceKernelDeci2pReferOperations</NAME>
+              <NAME>sceKernelAcceptMbogoSig</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -1496,7 +1496,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x02F1EDF0</NID>
-              <NAME>sceKernelRegisterDebugWrite</NAME>
+              <NAME>sceKernelDeci2pRegisterOperations</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -1518,7 +1518,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0F415229</NID>
-              <NAME>sceKernelRegisterDebugRead</NAME>
+              <NAME>sceKernelRegisterDebugWrite</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -1551,7 +1551,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x386DACF2</NID>
-              <NAME>sceKernelDebugRead</NAME>
+              <NAME>sceKernelDebugWrite</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -1595,7 +1595,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x51CB3445</NID>
-              <NAME>sceKernelSm1ReferOperations</NAME>
+              <NAME>sceKernelDipswLow32</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -1628,7 +1628,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x77D1BDD1</NID>
-              <NAME>sceKernelDipswLow32</NAME>
+              <NAME>sceKernelDipswCpTime</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -1683,7 +1683,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA2CF185C</NID>
-              <NAME>KDebugForKernel_A2CF185C</NAME>
+              <NAME>sceKernelDipswHigh32</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -1694,7 +1694,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xBDEFAA8E</NID>
-              <NAME>sceKernelDeci2pRegisterOperations</NAME>
+              <NAME>sceKernelRegisterDebugRead</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -1727,7 +1727,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD5A0EADB</NID>
-              <NAME>sceKernelDipswCpTime</NAME>
+              <NAME>sceKernelAcceptMbogoSig</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -1760,7 +1760,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF98E0FB0</NID>
-              <NAME>sceKernelDebugWrite</NAME>
+              <NAME>sceKernelDebugRead</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -1779,7 +1779,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x048DCD7C</NID>
-              <NAME>sceKernelRegisterDebugWrite</NAME>
+              <NAME>sceKernelDeci2pRegisterOperations</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -1787,7 +1787,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x04F3B009</NID>
-              <NAME>sceKernelDeci2pRegisterOperations</NAME>
+              <NAME>sceKernelRegisterDebugRead</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -1811,7 +1811,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2103ABBD</NID>
-              <NAME>sceKernelDebugWrite</NAME>
+              <NAME>sceKernelDebugRead</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -1827,7 +1827,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2466B8A5</NID>
-              <NAME>sceKernelDebugRead</NAME>
+              <NAME>sceKernelDebugWrite</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -1843,7 +1843,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x449D1F88</NID>
-              <NAME>sceKernelDipswLow32</NAME>
+              <NAME>sceKernelDipswCpTime</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -1851,7 +1851,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x47107A0E</NID>
-              <NAME>sceKernelDipswCpTime</NAME>
+              <NAME>sceKernelDebugEcho</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -1867,7 +1867,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x516835EF</NID>
-              <NAME>sceKernelDebugEcho</NAME>
+              <NAME>sceKernelAcceptMbogoSig</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -1891,7 +1891,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7426B184</NID>
-              <NAME>KDebugForKernel_7426B184</NAME>
+              <NAME>sceKernelDipswHigh32</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -1907,7 +1907,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xAD43E877</NID>
-              <NAME>sceKernelSm1ReferOperations</NAME>
+              <NAME>sceKernelDipswLow32</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -1939,7 +1939,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE1117BC1</NID>
-              <NAME>sceKernelRegisterDebugRead</NAME>
+              <NAME>sceKernelRegisterDebugWrite</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -2032,7 +2032,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x448C0FAE</NID>
-              <NAME>sceKernelDeci2pRegisterOperations</NAME>
+              <NAME>sceKernelRegisterDebugRead</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -2046,7 +2046,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4C3D06A8</NID>
-              <NAME>KDebugForKernel_4C3D06A8</NAME>
+              <NAME>sceKernelDipswHigh32</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -2074,7 +2074,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x69E2A44A</NID>
-              <NAME>sceKernelSm1ReferOperations</NAME>
+              <NAME>sceKernelDipswLow32</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -2102,7 +2102,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x70C827A0</NID>
-              <NAME>sceKernelRegisterDebugWrite</NAME>
+              <NAME>sceKernelDeci2pRegisterOperations</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -2116,7 +2116,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x78169D69</NID>
-              <NAME>sceKernelDipswCpTime</NAME>
+              <NAME>sceKernelDebugEcho</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -2130,7 +2130,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8589434D</NID>
-              <NAME>sceKernelDipswLow32</NAME>
+              <NAME>sceKernelDipswCpTime</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -2200,7 +2200,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xACEA7845</NID>
-              <NAME>sceKernelDebugWrite</NAME>
+              <NAME>sceKernelDebugRead</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -2214,7 +2214,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB824754C</NID>
-              <NAME>sceKernelRegisterDebugRead</NAME>
+              <NAME>sceKernelRegisterDebugWrite</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -2242,7 +2242,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xBB74144A</NID>
-              <NAME>sceKernelDebugEcho</NAME>
+              <NAME>sceKernelAcceptMbogoSig</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -2326,7 +2326,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF4789E54</NID>
-              <NAME>sceKernelDebugRead</NAME>
+              <NAME>sceKernelDebugWrite</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -2354,7 +2354,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x04454590</NID>
-              <NAME>sceKernelDeci2pRegisterOperations</NAME>
+              <NAME>sceKernelRegisterDebugWrite</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -2389,14 +2389,14 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1D902B88</NID>
-              <NAME>sceKernelDebugEcho</NAME>
+              <NAME>sceKernelAcceptMbogoSig</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
             </FUNCTION>
             <FUNCTION>
               <NID>0x2882E563</NID>
-              <NAME>sceKernelDipswAll</NAME>
+              <NAME>sceKernelDebugEcho</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -2431,7 +2431,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4F431742</NID>
-              <NAME>sceKernelSm1ReferOperations</NAME>
+              <NAME>sceKernelDipswCpTime</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -2445,7 +2445,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x683ED4B4</NID>
-              <NAME>sceKernelRegisterDebugRead</NAME>
+              <NAME>sceKernelDeci2pRegisterOperations</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -2459,7 +2459,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xAECACBD4</NID>
-              <NAME>sceKernelRegisterDebugWrite</NAME>
+              <NAME>sceKernelRegisterDebugRead</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -2473,7 +2473,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC392F45C</NID>
-              <NAME>sceKernelDipswCpTime</NAME>
+              <NAME>sceKernelDipswLow32</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -2494,7 +2494,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD0838884</NID>
-              <NAME>sceKernelDipswLow32</NAME>
+              <NAME>sceKernelDipswHigh32</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -2560,7 +2560,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2F753063</NID>
-              <NAME>sceKernelDipswCpTime</NAME>
+              <NAME>sceKernelDipswHigh32</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -2584,7 +2584,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x46750633</NID>
-              <NAME>sceKernelDebugWrite</NAME>
+              <NAME>sceKernelDebugRead</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -2608,7 +2608,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x62469B57</NID>
-              <NAME>sceKernelRegisterDebugWrite</NAME>
+              <NAME>sceKernelDeci2pRegisterOperations</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -2644,7 +2644,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x715A5348</NID>
-              <NAME>KDebugForKernel_715A5348</NAME>
+              <NAME>sceKernelAcceptMbogoSig</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -2692,7 +2692,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x93701FDB</NID>
-              <NAME>sceKernelDebugRead</NAME>
+              <NAME>sceKernelDebugWrite</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -2716,7 +2716,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x959D4C09</NID>
-              <NAME>sceKernelDebugEcho</NAME>
+              <NAME>sceKernelDipswLow32</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -2740,7 +2740,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xAA33F12F</NID>
-              <NAME>sceKernelRegisterDebugRead</NAME>
+              <NAME>sceKernelRegisterDebugWrite</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -2776,7 +2776,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC741642A</NID>
-              <NAME>sceKernelDeci2pRegisterOperations</NAME>
+              <NAME>sceKernelRegisterDebugRead</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -2788,7 +2788,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC87C49CF</NID>
-              <NAME>sceKernelDipswLow32</NAME>
+              <NAME>sceKernelDipswCpTime</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -2824,7 +2824,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xEB0759EF</NID>
-              <NAME>sceKernelDipswAll</NAME>
+              <NAME>sceKernelDebugEcho</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -2880,7 +2880,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x38D77D9A</NID>
-              <NAME>sceKernelRegisterDebugRead</NAME>
+              <NAME>sceKernelRegisterDebugWrite</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -2912,7 +2912,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3BB437F5</NID>
-              <NAME>sceKernelDebugWrite</NAME>
+              <NAME>sceKernelDebugRead</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -2976,7 +2976,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x60E0291C</NID>
-              <NAME>sceKernelDebugRead</NAME>
+              <NAME>sceKernelDebugWrite</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -3008,7 +3008,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6382FD26</NID>
-              <NAME>sceKernelDipswAll</NAME>
+              <NAME>sceKernelDebugEcho</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -3088,7 +3088,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9975EF98</NID>
-              <NAME>KDebugForKernel_9975EF98</NAME>
+              <NAME>sceKernelAcceptMbogoSig</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -3152,7 +3152,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC18084F9</NID>
-              <NAME>sceKernelDipswLow32</NAME>
+              <NAME>sceKernelDipswCpTime</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -3200,7 +3200,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD888F028</NID>
-              <NAME>sceKernelDebugEcho</NAME>
+              <NAME>sceKernelDipswLow32</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -3216,7 +3216,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xDFB64D25</NID>
-              <NAME>sceKernelRegisterDebugWrite</NAME>
+              <NAME>sceKernelDeci2pRegisterOperations</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -3232,7 +3232,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE7480386</NID>
-              <NAME>sceKernelDipswCpTime</NAME>
+              <NAME>sceKernelDipswHigh32</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -3248,7 +3248,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xED1ECA9D</NID>
-              <NAME>sceKernelDeci2pRegisterOperations</NAME>
+              <NAME>sceKernelRegisterDebugRead</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -4789,7 +4789,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF339073C</NID>
-              <NAME>sceKernelDeci2pReferOperations</NAME>
+              <NAME>sceKernelAcceptMbogoSig</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -8563,7 +8563,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x51CE91FC</NID>
-              <NAME>SysMemForKernel_51CE91FC</NAME>
+              <NAME>sceKernelSysMemRealMemorySize</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -9352,7 +9352,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x23D6BCB6</NID>
-              <NAME>sceKernelGetInitialRandomValue</NAME>
+              <NAME>sceKernelSysMemRealMemorySize</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -9385,7 +9385,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2A2E7057</NID>
-              <NAME>sceKernelGetUidmanCB</NAME>
+              <NAME>sceKernelReleaseUID</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -9495,7 +9495,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4823B9D9</NID>
-              <NAME>sceKernelGetSystemStatus</NAME>
+              <NAME>sceKernelGetModel</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -9583,7 +9583,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x538068EF</NID>
-              <NAME>sceKernelGetModel</NAME>
+              <NAME>sceKernelGetInitialRandomValue</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -9792,7 +9792,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7BB9DF3E</NID>
-              <NAME>SysMemForKernel_7BB9DF3E</NAME>
+              <NAME>sceKernelGetSystemStatus</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -10210,7 +10210,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF07A761E</NID>
-              <NAME>sceKernelReleaseUID</NAME>
+              <NAME>sceKernelGetUidmanCB</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -10308,7 +10308,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0899FBF8</NID>
-              <NAME>sceKernelGetUidmanCB</NAME>
+              <NAME>sceKernelReleaseUID</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -10476,7 +10476,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4B666E99</NID>
-              <NAME>sceKernelGetModel</NAME>
+              <NAME>sceKernelSysMemRealMemorySize</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -10604,7 +10604,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x74D7B1BF</NID>
-              <NAME>sceKernelGetSystemStatus</NAME>
+              <NAME>sceKernelGetModel</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -10700,7 +10700,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8DFC29BC</NID>
-              <NAME>SysMemForKernel_8DFC29BC</NAME>
+              <NAME>sceKernelGetSystemStatus</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -10876,7 +10876,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD05DD26F</NID>
-              <NAME>sceKernelReleaseUID</NAME>
+              <NAME>sceKernelGetUidmanCB</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -11226,7 +11226,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x213C3E27</NID>
-              <NAME>sceKernelGetUidmanCB</NAME>
+              <NAME>sceKernelReleaseUID</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -11590,7 +11590,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x599EE936</NID>
-              <NAME>SysMemForKernel_599EE936</NAME>
+              <NAME>sceKernelGetSystemStatus</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -11940,7 +11940,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x95F9F44B</NID>
-              <NAME>sceKernelReleaseUID</NAME>
+              <NAME>sceKernelGetUidmanCB</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -12136,7 +12136,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC3EB9D57</NID>
-              <NAME>sceKernelGetSystemStatus</NAME>
+              <NAME>sceKernelSysMemRealMemorySize</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -12521,7 +12521,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2358E4B1</NID>
-              <NAME>SysMemForKernel_2358E4B1</NAME>
+              <NAME>sceKernelMemset</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -12556,7 +12556,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x28FCE6A4</NID>
-              <NAME>sceKernelGetUidmanCB</NAME>
+              <NAME>sceKernelReleaseUID</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -12808,7 +12808,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x91C42642</NID>
-              <NAME>sceKernelReleaseUID</NAME>
+              <NAME>sceKernelGetUidmanCB</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -12892,7 +12892,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB8066F36</NID>
-              <NAME>SysMemForKernel_B8066F36</NAME>
+              <NAME>sceKernelGetModel</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -12913,7 +12913,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xBD444810</NID>
-              <NAME>sceKernelGetModel</NAME>
+              <NAME>sceKernelSysMemRealMemorySize</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -13291,7 +13291,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1DFFBF56</NID>
-              <NAME>sceKernelSetParamSfo</NAME>
+              <NAME>sceKernelSetUmdData</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -13339,7 +13339,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2E0F38E5</NID>
-              <NAME>sceKernelGetSystemStatus</NAME>
+              <NAME>sceKernelGetInitialRandomValue</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -13447,7 +13447,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3B560EE6</NID>
-              <NAME>sceKernelGetInitialRandomValue</NAME>
+              <NAME>sceKernelSysMemRealMemorySize</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -13687,7 +13687,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6DD87F6B</NID>
-              <NAME>sceKernelReleaseUID</NAME>
+              <NAME>sceKernelGetUidmanCB</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -13723,7 +13723,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x74F3DC82</NID>
-              <NAME>SysMemForKernel_74F3DC82</NAME>
+              <NAME>sceKernelMemset</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -13831,7 +13831,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x957A966D</NID>
-              <NAME>SysMemForKernel_957A966D</NAME>
+              <NAME>sceKernelGetSystemStatus</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -13963,7 +13963,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xAAE557BF</NID>
-              <NAME>SysMemForKernel_AAE557BF</NAME>
+              <NAME>sceKernelSetQTGP2</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -13975,7 +13975,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xAB5E85E5</NID>
-              <NAME>sceKernelSysMemRealMemorySize</NAME>
+              <NAME>sceKernelGetGameInfo</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -14179,7 +14179,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xCCD58B8B</NID>
-              <NAME>sceKernelGetUidmanCB</NAME>
+              <NAME>sceKernelReleaseUID</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -14655,7 +14655,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2CFE3B22</NID>
-              <NAME>SysMemForKernel_2CFE3B22</NAME>
+              <NAME>sceKernelMemset</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -14767,7 +14767,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3C4C5630</NID>
-              <NAME>sceKernelSysMemRealMemorySize</NAME>
+              <NAME>sceKernelGetGameInfo</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -14799,7 +14799,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x41E50FA6</NID>
-              <NAME>sceKernelGetUidmanCB</NAME>
+              <NAME>sceKernelReleaseUID</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -14847,7 +14847,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x47BEE932</NID>
-              <NAME>SysMemForKernel_47BEE932</NAME>
+              <NAME>sceKernelSetQTGP2</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -14863,7 +14863,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x48F77207</NID>
-              <NAME>sceKernelGetInitialRandomValue</NAME>
+              <NAME>sceKernelSysMemRealMemorySize</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -15231,7 +15231,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6D336C84</NID>
-              <NAME>sceKernelGetSystemStatus</NAME>
+              <NAME>sceKernelGetInitialRandomValue</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -15471,7 +15471,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9C6BBA4B</NID>
-              <NAME>sceKernelSetParamSfo</NAME>
+              <NAME>sceKernelSetUmdData</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -15727,7 +15727,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD9A4D69E</NID>
-              <NAME>SysMemForKernel_D9A4D69E</NAME>
+              <NAME>sceKernelGetSystemStatus</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -15967,7 +15967,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF3C729A6</NID>
-              <NAME>sceKernelReleaseUID</NAME>
+              <NAME>sceKernelGetUidmanCB</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -21675,7 +21675,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF3BDB718</NID>
-              <NAME>sceKernelSetParamSfo</NAME>
+              <NAME>sceKernelSetUmdData</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>

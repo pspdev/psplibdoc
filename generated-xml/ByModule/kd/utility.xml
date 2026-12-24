@@ -5957,7 +5957,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2ED98100</NID>
-              <NAME>sceUtilityDeleteNetParam</NAME>
+              <NAME>sceUtilityCreateNetParam</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -6002,7 +6002,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xFD421B8D</NID>
-              <NAME>sceUtilityCreateNetParam</NAME>
+              <NAME>sceUtilityDeleteNetParam</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -6022,7 +6022,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x157244CD</NID>
-              <NAME>sceUtilityCreateNetParam</NAME>
+              <NAME>sceUtilityDeleteNetParam</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -6077,7 +6077,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC43B42B7</NID>
-              <NAME>sceUtilityDeleteNetParam</NAME>
+              <NAME>sceUtilityCreateNetParam</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -6088,7 +6088,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x43C63E06</NID>
-              <NAME>sceUtilityDeleteNetParam</NAME>
+              <NAME>sceUtilityCreateNetParam</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -6112,7 +6112,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xCAE957D8</NID>
-              <NAME>sceUtilityCreateNetParam</NAME>
+              <NAME>sceUtilityDeleteNetParam</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -6144,7 +6144,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0BA36F3F</NID>
-              <NAME>sceUtilityCreateNetParam</NAME>
+              <NAME>sceUtilityDeleteNetParam</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -6214,7 +6214,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF547B8FC</NID>
-              <NAME>sceUtilityDeleteNetParam</NAME>
+              <NAME>sceUtilityCreateNetParam</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -6413,7 +6413,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x069F9E82</NID>
-              <NAME>sceUtilityCreateNetParam</NAME>
+              <NAME>sceUtilityDeleteNetParam</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -6426,7 +6426,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x294F324E</NID>
-              <NAME>sceUtilityDeleteNetParam</NAME>
+              <NAME>sceUtilityCreateNetParam</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -6570,7 +6570,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x61D0686E</NID>
-              <NAME>sceUtilityCreateNetParam</NAME>
+              <NAME>sceUtilityDeleteNetParam</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -6586,7 +6586,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6B1BC62C</NID>
-              <NAME>sceUtilityDeleteNetParam</NAME>
+              <NAME>sceUtilityCreateNetParam</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -7605,7 +7605,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x072E01AA</NID>
-              <NAME>sceUtility_private_072E01AA</NAME>
+              <NAME>sceUtilityDialogCtrlGetSamplingMode</NAME>
               <VERSIONS>
                 <VERSION>3.50</VERSION>
                 <VERSION>3.51</VERSION>
@@ -7625,7 +7625,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0C804C87</NID>
-              <NAME>sceUtilityAppletRegisterPowerCallback</NAME>
+              <NAME>sceUtilityDialogPowerLock</NAME>
               <VERSIONS>
                 <VERSION>3.50</VERSION>
                 <VERSION>3.51</VERSION>
@@ -7635,7 +7635,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0D7BB1A3</NID>
-              <NAME>sceUtility_private_0D7BB1A3</NAME>
+              <NAME>sceUtilityAppletUnregisterPowerCallback</NAME>
               <VERSIONS>
                 <VERSION>3.50</VERSION>
                 <VERSION>3.51</VERSION>
@@ -7675,7 +7675,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3187AC5B</NID>
-              <NAME>sceUtilityAppletUnregisterPowerCallback</NAME>
+              <NAME>sceUtilityDialogPowerUnlock</NAME>
               <VERSIONS>
                 <VERSION>3.50</VERSION>
                 <VERSION>3.51</VERSION>
@@ -7715,7 +7715,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x514541CA</NID>
-              <NAME>sceUtilityDialogGetType</NAME>
+              <NAME>sceUtilityDialogGetParam</NAME>
               <VERSIONS>
                 <VERSION>3.50</VERSION>
                 <VERSION>3.51</VERSION>
@@ -7735,7 +7735,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x57D704CB</NID>
-              <NAME>sceUtilityDialogPowerLock</NAME>
+              <NAME>sceUtilityAppletRegisterPowerCallback</NAME>
               <VERSIONS>
                 <VERSION>3.50</VERSION>
                 <VERSION>3.51</VERSION>
@@ -7825,7 +7825,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6F86F49E</NID>
-              <NAME>sceUtilityAppletGetType</NAME>
+              <NAME>sceUtilityAppletGetSpeed</NAME>
               <VERSIONS>
                 <VERSION>3.50</VERSION>
                 <VERSION>3.51</VERSION>
@@ -7885,7 +7885,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA33569F5</NID>
-              <NAME>sceUtilityAppletGetSpeed</NAME>
+              <NAME>sceUtilityAppletGetType</NAME>
               <VERSIONS>
                 <VERSION>3.50</VERSION>
                 <VERSION>3.51</VERSION>
@@ -7905,7 +7905,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB840FE8A</NID>
-              <NAME>sceUtility_private_B840FE8A</NAME>
+              <NAME>sceUtilityDialogCtrlPeekBufferPositive</NAME>
               <VERSIONS>
                 <VERSION>3.50</VERSION>
                 <VERSION>3.51</VERSION>
@@ -7985,7 +7985,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF80A06D9</NID>
-              <NAME>sceUtilityDialogPowerUnlock</NAME>
+              <NAME>sceUtilityDialogCtrlSetSamplingMode</NAME>
               <VERSIONS>
                 <VERSION>3.50</VERSION>
                 <VERSION>3.51</VERSION>
@@ -8005,7 +8005,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xFB67A5F8</NID>
-              <NAME>sceUtilityDialogGetParam</NAME>
+              <NAME>sceUtilityDialogGetType</NAME>
               <VERSIONS>
                 <VERSION>3.50</VERSION>
                 <VERSION>3.51</VERSION>
@@ -8065,7 +8065,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x439CD8C1</NID>
-              <NAME>sceUtilityAppletUnregisterPowerCallback</NAME>
+              <NAME>sceUtilityDialogPowerUnlock</NAME>
               <VERSIONS>
                 <VERSION>3.70</VERSION>
                 <VERSION>3.71</VERSION>
@@ -8145,7 +8145,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x79E6E46E</NID>
-              <NAME>sceUtility_private_79E6E46E</NAME>
+              <NAME>sceUtilityDialogCtrlGetSamplingMode</NAME>
               <VERSIONS>
                 <VERSION>3.70</VERSION>
                 <VERSION>3.71</VERSION>
@@ -8155,7 +8155,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7A9FC08D</NID>
-              <NAME>sceUtility_private_7A9FC08D</NAME>
+              <NAME>sceUtilityDialogCtrlPeekBufferPositive</NAME>
               <VERSIONS>
                 <VERSION>3.70</VERSION>
                 <VERSION>3.71</VERSION>
@@ -8185,7 +8185,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8B29318D</NID>
-              <NAME>sceUtilityDialogPowerLock</NAME>
+              <NAME>sceUtilityDialogCtrlSetSamplingMode</NAME>
               <VERSIONS>
                 <VERSION>3.70</VERSION>
                 <VERSION>3.71</VERSION>
@@ -8235,7 +8235,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xAB4541D4</NID>
-              <NAME>sceUtilityDialogPowerUnlock</NAME>
+              <NAME>sceUtilityAppletRegisterPowerCallback</NAME>
               <VERSIONS>
                 <VERSION>3.70</VERSION>
                 <VERSION>3.71</VERSION>
@@ -8245,7 +8245,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xABB4DA3F</NID>
-              <NAME>sceUtility_private_ABB4DA3F</NAME>
+              <NAME>sceUtilityAppletUnregisterPowerCallback</NAME>
               <VERSIONS>
                 <VERSION>3.70</VERSION>
                 <VERSION>3.71</VERSION>
@@ -8265,7 +8265,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xAEA296CA</NID>
-              <NAME>sceUtilityAppletRegisterPowerCallback</NAME>
+              <NAME>sceUtilityDialogPowerLock</NAME>
               <VERSIONS>
                 <VERSION>3.70</VERSION>
                 <VERSION>3.71</VERSION>
@@ -8425,7 +8425,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x063BE0EF</NID>
-              <NAME>sceUtilityAppletGetSpeed</NAME>
+              <NAME>sceUtilityAppletGetType</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -8506,7 +8506,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3059D872</NID>
-              <NAME>sceUtilityDialogGetType</NAME>
+              <NAME>sceUtilityDialogGetParam</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -8515,7 +8515,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x305D10A2</NID>
-              <NAME>sceUtilityAppletGetType</NAME>
+              <NAME>sceUtilityAppletGetParam</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -8533,7 +8533,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3A0A43E6</NID>
-              <NAME>sceUtilityAppletRegisterPowerCallback</NAME>
+              <NAME>sceUtilityAppletUnregisterPowerCallback</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -8542,7 +8542,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3B3F5BDA</NID>
-              <NAME>sceUtilityAppletSetStatus</NAME>
+              <NAME>sceUtilityAppletSetThreadId</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -8551,7 +8551,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3E313547</NID>
-              <NAME>sceUtilityDialogPowerLock</NAME>
+              <NAME>sceUtilityDialogCtrlSetSamplingMode</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -8587,7 +8587,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x51365F1F</NID>
-              <NAME>sceUtilityDialogGetParam</NAME>
+              <NAME>sceUtilityDialogGetType</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -8605,7 +8605,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5EBE3A48</NID>
-              <NAME>sceUtilityAppletSetThreadId</NAME>
+              <NAME>sceUtilityAppletSetStatus</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -8614,7 +8614,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x628E6EA7</NID>
-              <NAME>sceUtility_private_628E6EA7</NAME>
+              <NAME>sceUtilityDialogCtrlGetSamplingMode</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -8650,7 +8650,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x799D42D5</NID>
-              <NAME>sceUtilityDialogPowerUnlock</NAME>
+              <NAME>sceUtilityAppletRegisterPowerCallback</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -8686,7 +8686,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xAC316F1C</NID>
-              <NAME>sceUtilityAppletGetParam</NAME>
+              <NAME>sceUtilityAppletGetSpeed</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -8731,7 +8731,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC762BE7B</NID>
-              <NAME>sceUtility_private_C762BE7B</NAME>
+              <NAME>sceUtilityDialogCtrlPeekBufferPositive</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -8740,7 +8740,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC99CF253</NID>
-              <NAME>sceUtility_private_C99CF253</NAME>
+              <NAME>sceUtilityDialogPowerUnlock</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -8785,7 +8785,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xED52CADD</NID>
-              <NAME>sceUtilityAppletUnregisterPowerCallback</NAME>
+              <NAME>sceUtilityDialogPowerLock</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -8805,7 +8805,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1E1AD00B</NID>
-              <NAME>sceUtilityAppletRegisterPowerCallback</NAME>
+              <NAME>sceUtilityAppletUnregisterPowerCallback</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -8827,7 +8827,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3F8BC854</NID>
-              <NAME>sceUtilityAppletSetThreadId</NAME>
+              <NAME>sceUtilityAppletSetStatus</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -8860,7 +8860,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x475B36DA</NID>
-              <NAME>sceUtilityDialogPowerUnlock</NAME>
+              <NAME>sceUtilityAppletRegisterPowerCallback</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -8871,7 +8871,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x47FAB771</NID>
-              <NAME>sceUtilityDialogGetParam</NAME>
+              <NAME>sceUtilityDialogGetType</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -8893,7 +8893,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x54741501</NID>
-              <NAME>sceUtilityAppletSetStatus</NAME>
+              <NAME>sceUtilityAppletSetThreadId</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -8904,7 +8904,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x60693A88</NID>
-              <NAME>sceUtility_private_60693A88</NAME>
+              <NAME>sceUtilityDialogCtrlPeekBufferPositive</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -8937,7 +8937,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7583D9E9</NID>
-              <NAME>sceUtilityAppletGetType</NAME>
+              <NAME>sceUtilityAppletGetParam</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -8981,7 +8981,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8A1EAFE0</NID>
-              <NAME>sceUtility_private_8A1EAFE0</NAME>
+              <NAME>sceUtilityDialogCtrlGetSamplingMode</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -9025,7 +9025,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x932B7564</NID>
-              <NAME>sceUtilityAppletGetParam</NAME>
+              <NAME>sceUtilityAppletGetSpeed</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -9058,7 +9058,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9DA958A5</NID>
-              <NAME>sceUtilityAppletUnregisterPowerCallback</NAME>
+              <NAME>sceUtilityDialogPowerLock</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -9135,7 +9135,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD6EA94D8</NID>
-              <NAME>sceUtility_private_D6EA94D8</NAME>
+              <NAME>sceUtilityDialogPowerUnlock</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -9168,7 +9168,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xDB06D622</NID>
-              <NAME>sceUtilityAppletGetSpeed</NAME>
+              <NAME>sceUtilityAppletGetType</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -9223,7 +9223,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF8FBF0AC</NID>
-              <NAME>sceUtilityDialogGetType</NAME>
+              <NAME>sceUtilityDialogGetParam</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -9245,7 +9245,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xFC4074DB</NID>
-              <NAME>sceUtilityDialogPowerLock</NAME>
+              <NAME>sceUtilityDialogCtrlSetSamplingMode</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -9264,7 +9264,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1D8BCDA1</NID>
-              <NAME>sceUtility_private_1D8BCDA1</NAME>
+              <NAME>sceUtilityDialogCtrlGetSamplingMode</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -9280,7 +9280,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x23862202</NID>
-              <NAME>sceUtilityAppletRegisterPowerCallback</NAME>
+              <NAME>sceUtilityAppletUnregisterPowerCallback</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -9288,7 +9288,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x27352B93</NID>
-              <NAME>sceUtilityAppletSetThreadId</NAME>
+              <NAME>sceUtilityAppletSetStatus</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -9312,7 +9312,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3CB0D45B</NID>
-              <NAME>sceUtility_private_3CB0D45B</NAME>
+              <NAME>sceUtilityDialogCtrlPeekBufferPositive</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -9320,7 +9320,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x429B0A06</NID>
-              <NAME>sceUtilityAppletGetParam</NAME>
+              <NAME>sceUtilityAppletGetSpeed</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -9360,7 +9360,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x63AD9CA9</NID>
-              <NAME>sceUtilityAppletGetSpeed</NAME>
+              <NAME>sceUtilityAppletGetType</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -9376,7 +9376,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6DCAC6BD</NID>
-              <NAME>sceUtility_private_6DCAC6BD</NAME>
+              <NAME>sceUtilityDialogPowerUnlock</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -9384,7 +9384,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x752A1EF4</NID>
-              <NAME>sceUtilityDialogGetType</NAME>
+              <NAME>sceUtilityDialogGetParam</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -9408,7 +9408,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x83A0C87F</NID>
-              <NAME>sceUtilityAppletSetStatus</NAME>
+              <NAME>sceUtilityAppletSetThreadId</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -9416,7 +9416,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8E1A9E10</NID>
-              <NAME>sceUtilityDialogPowerLock</NAME>
+              <NAME>sceUtilityDialogCtrlSetSamplingMode</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -9448,7 +9448,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB3145368</NID>
-              <NAME>sceUtilityDialogGetParam</NAME>
+              <NAME>sceUtilityDialogGetType</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -9464,7 +9464,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC57800D3</NID>
-              <NAME>sceUtilityAppletGetType</NAME>
+              <NAME>sceUtilityAppletGetParam</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -9472,7 +9472,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC8A689E8</NID>
-              <NAME>sceUtilityDialogPowerUnlock</NAME>
+              <NAME>sceUtilityAppletRegisterPowerCallback</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -9552,7 +9552,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xED281124</NID>
-              <NAME>sceUtilityAppletUnregisterPowerCallback</NAME>
+              <NAME>sceUtilityDialogPowerLock</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -9732,7 +9732,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3B76A6D0</NID>
-              <NAME>sceUtilityAppletGetStructVersion</NAME>
+              <NAME>sceUtilityAppletGetType</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -9760,7 +9760,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x47FA0F9B</NID>
-              <NAME>sceUtility_private_47FA0F9B</NAME>
+              <NAME>sceUtilityDialogCtrlPeekBufferPositive</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -9872,7 +9872,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x84A1E70F</NID>
-              <NAME>sceUtilityAppletRegisterPowerCallback</NAME>
+              <NAME>sceUtilityDialogPowerUnlock</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -9886,7 +9886,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x84FEFEAD</NID>
-              <NAME>sceUtilityAppletGetSpeed</NAME>
+              <NAME>sceUtilityAppletGetStructVersion</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -10026,7 +10026,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xAEADFF11</NID>
-              <NAME>sceUtilityAppletGetType</NAME>
+              <NAME>sceUtilityAppletGetParam</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -10082,7 +10082,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xBF218ECC</NID>
-              <NAME>sceUtilityAppletGetParam</NAME>
+              <NAME>sceUtilityAppletGetSpeed</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -10096,7 +10096,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC5F825B6</NID>
-              <NAME>sceUtility_private_C5F825B6</NAME>
+              <NAME>sceUtilityAppletRegisterPowerCallback</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -10110,7 +10110,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC652A9B0</NID>
-              <NAME>sceUtilityDialogPowerUnlock</NAME>
+              <NAME>sceUtilityDialogCtrlSetSamplingMode</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -10138,7 +10138,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD6F31E47</NID>
-              <NAME>sceUtility_private_D6F31E47</NAME>
+              <NAME>sceUtilityDialogGetSpeed</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -10166,7 +10166,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE16F76D4</NID>
-              <NAME>sceUtility_private_E16F76D4</NAME>
+              <NAME>sceUtilityDialogCtrlGetSamplingMode</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -10236,7 +10236,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x017AC1E8</NID>
-              <NAME>sceUtilityDialogPowerLock</NAME>
+              <NAME>sceUtilityAppletUnregisterPowerCallback</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -10320,14 +10320,14 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x49AD1151</NID>
-              <NAME>sceUtility_private_49AD1151</NAME>
+              <NAME>sceUtilityDdHelperUpdate</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
             </FUNCTION>
             <FUNCTION>
               <NID>0x53ACFA1C</NID>
-              <NAME>sceUtilityDialogGetParam</NAME>
+              <NAME>sceUtilityDialogGetType</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -10341,14 +10341,14 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5CDBA48D</NID>
-              <NAME>sceUtility_private_5CDBA48D</NAME>
+              <NAME>sceUtilityDialogCtrlPeekBufferPositive</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
             </FUNCTION>
             <FUNCTION>
               <NID>0x69CCCD4F</NID>
-              <NAME>sceUtilityAppletGetSpeed</NAME>
+              <NAME>sceUtilityDialogGetStructVersion</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -10369,7 +10369,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6ED27F49</NID>
-              <NAME>sceUtility_private_6ED27F49</NAME>
+              <NAME>sceUtilityAppletGetType</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -10397,7 +10397,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7D6B73AC</NID>
-              <NAME>sceUtilityAppletGetStructVersion</NAME>
+              <NAME>sceUtilityAppletGetSpeed</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -10418,14 +10418,14 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA5D9F7AE</NID>
-              <NAME>sceUtility_private_A5D9F7AE</NAME>
+              <NAME>sceUtilityDialogPowerUnlock</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
             </FUNCTION>
             <FUNCTION>
               <NID>0xA64C74F6</NID>
-              <NAME>sceUtilityAppletGetType</NAME>
+              <NAME>sceUtilityAppletGetParam</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -10460,7 +10460,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xBD691662</NID>
-              <NAME>sceUtilityDialogPowerUnlock</NAME>
+              <NAME>sceUtilityDialogPowerLock</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -10502,21 +10502,21 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE73EFD72</NID>
-              <NAME>sceUtilityDialogGetType</NAME>
+              <NAME>sceUtilityDialogGetParam</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
             </FUNCTION>
             <FUNCTION>
               <NID>0xECC5A6F6</NID>
-              <NAME>sceUtilityAppletRegisterPowerCallback</NAME>
+              <NAME>sceUtilityDialogCtrlSetSamplingMode</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
             </FUNCTION>
             <FUNCTION>
               <NID>0xEDDB24DB</NID>
-              <NAME>sceUtilityAppletUnregisterPowerCallback</NAME>
+              <NAME>sceUtilityAppletRegisterPowerCallback</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -10544,28 +10544,28 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF62B4AE2</NID>
-              <NAME>sceUtility_private_F62B4AE2</NAME>
+              <NAME>sceUtilityDdHelperInitStart</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
             </FUNCTION>
             <FUNCTION>
               <NID>0xF941E20B</NID>
-              <NAME>sceUtility_private_F941E20B</NAME>
+              <NAME>sceUtilityDialogGetGameInfo</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
             </FUNCTION>
             <FUNCTION>
               <NID>0xFD771B27</NID>
-              <NAME>sceUtility_private_FD771B27</NAME>
+              <NAME>sceUtilityDialogCtrlGetSamplingMode</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
             </FUNCTION>
             <FUNCTION>
               <NID>0xFFB5A1EA</NID>
-              <NAME>sceUtilityDialogGetStructVersion</NAME>
+              <NAME>sceUtilityAppletGetStructVersion</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -10584,7 +10584,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0538AD8A</NID>
-              <NAME>sceUtility_private_0538AD8A</NAME>
+              <NAME>sceUtilityDialogGetSpeed</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -10632,7 +10632,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x12D2E9BD</NID>
-              <NAME>sceUtilityAppletRegisterPowerCallback</NAME>
+              <NAME>sceUtilityDialogCtrlSetSamplingMode</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -10656,7 +10656,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1E3C7C1B</NID>
-              <NAME>sceUtility_private_1E3C7C1B</NAME>
+              <NAME>sceUtilityDdHelperUpdate</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -10704,7 +10704,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x292B3DD4</NID>
-              <NAME>sceUtility_private_292B3DD4</NAME>
+              <NAME>sceUtilityDialogCtrlGetSamplingMode</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -10728,7 +10728,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2B0F0806</NID>
-              <NAME>sceUtilityAppletGetType</NAME>
+              <NAME>sceUtilityAppletGetStructVersion</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -10740,7 +10740,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2BFB7885</NID>
-              <NAME>sceUtilityAppletSetStatus</NAME>
+              <NAME>sceUtilityAppletSetThreadId</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -10824,7 +10824,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5766ED33</NID>
-              <NAME>sceUtilityDialogGetStructVersion</NAME>
+              <NAME>sceUtilityAppletGetType</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -10836,7 +10836,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5B18F186</NID>
-              <NAME>sceUtilityAppletSetThreadId</NAME>
+              <NAME>sceUtilityAppletSetStatus</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -10872,7 +10872,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x764F5A3C</NID>
-              <NAME>sceUtility_private_764F5A3C</NAME>
+              <NAME>sceUtilityAppletRegisterPowerCallback</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -10932,7 +10932,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8D4102D4</NID>
-              <NAME>sceUtilityDialogPowerLock</NAME>
+              <NAME>sceUtilityDialogPowerUnlock</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -10956,7 +10956,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x96EC6F34</NID>
-              <NAME>sceUtilityAppletGetStructVersion</NAME>
+              <NAME>sceUtilityAppletGetParam</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -10968,7 +10968,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA0A3A575</NID>
-              <NAME>sceUtility_private_A0A3A575</NAME>
+              <NAME>sceUtilityDialogCtrlPeekBufferPositive</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -10980,7 +10980,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA3D2F27A</NID>
-              <NAME>sceUtility_private_A3D2F27A</NAME>
+              <NAME>sceUtilityDialogGetGameInfo</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -11040,7 +11040,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB871F1DC</NID>
-              <NAME>sceUtilityDialogGetParam</NAME>
+              <NAME>sceUtilityDialogGetType</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -11064,7 +11064,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xCEAF5EBC</NID>
-              <NAME>sceUtilityAppletGetSpeed</NAME>
+              <NAME>sceUtilityDialogGetParam</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -11088,7 +11088,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD4C80B46</NID>
-              <NAME>sceUtilityDialogPowerUnlock</NAME>
+              <NAME>sceUtilityDialogPowerLock</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -11124,7 +11124,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD6BE1992</NID>
-              <NAME>sceUtility_private_D6BE1992</NAME>
+              <NAME>sceUtilityDdHelperInitStart</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -11136,7 +11136,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD9EE0E4E</NID>
-              <NAME>sceUtility_private_D9EE0E4E</NAME>
+              <NAME>sceUtilityAppletGetSpeed</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -11184,7 +11184,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xFA08F189</NID>
-              <NAME>sceUtilityDialogGetSpeed</NAME>
+              <NAME>sceUtilityDialogGetStructVersion</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -11259,7 +11259,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1C5F1E26</NID>
-              <NAME>sceUtility_private_1C5F1E26</NAME>
+              <NAME>sceUtilityDialogCtrlGetSamplingMode</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -11324,7 +11324,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x47D6BC47</NID>
-              <NAME>sceUtilityDialogGetParam</NAME>
+              <NAME>sceUtilityDialogGetType</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -11337,7 +11337,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x495795AE</NID>
-              <NAME>sceUtilityAppletGetType</NAME>
+              <NAME>sceUtilityAppletGetStructVersion</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -11363,7 +11363,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x54828EB3</NID>
-              <NAME>sceUtility_private_54828EB3</NAME>
+              <NAME>sceUtilityDialogGetGameInfo</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -11389,7 +11389,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x67E84C63</NID>
-              <NAME>sceUtility_private_67E84C63</NAME>
+              <NAME>sceUtilityDialogGetSpeed</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -11402,7 +11402,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6CE276BD</NID>
-              <NAME>sceUtilityDialogGetSpeed</NAME>
+              <NAME>sceUtilityDialogGetStructVersion</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -11441,7 +11441,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x73E56E4F</NID>
-              <NAME>sceUtilityAppletSetStatus</NAME>
+              <NAME>sceUtilityAppletSetThreadId</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -11467,7 +11467,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x83FA140C</NID>
-              <NAME>sceUtility_private_83FA140C</NAME>
+              <NAME>sceUtilityDdHelperUpdate</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -11532,7 +11532,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x97244E9A</NID>
-              <NAME>sceUtilityAppletRegisterPowerCallback</NAME>
+              <NAME>sceUtilityDialogPowerUnlock</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -11545,7 +11545,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9A69B956</NID>
-              <NAME>sceUtilityDialogGetStructVersion</NAME>
+              <NAME>sceUtilityAppletGetType</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -11558,7 +11558,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9ABAFCC5</NID>
-              <NAME>sceUtilityDialogPowerUnlock</NAME>
+              <NAME>sceUtilityAppletUnregisterPowerCallback</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -11597,7 +11597,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA5BB5589</NID>
-              <NAME>sceUtility_private_A5BB5589</NAME>
+              <NAME>sceUtilityDialogCtrlSetSamplingMode</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -11688,7 +11688,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xBD593503</NID>
-              <NAME>sceUtility_private_BD593503</NAME>
+              <NAME>sceUtilityDdHelperInitStart</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -11714,7 +11714,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC70BBB61</NID>
-              <NAME>sceUtilityAppletGetSpeed</NAME>
+              <NAME>sceUtilityDialogGetParam</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -11740,7 +11740,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xCD60E0DA</NID>
-              <NAME>sceUtilityAppletGetStructVersion</NAME>
+              <NAME>sceUtilityAppletGetParam</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -11779,7 +11779,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD8D6320A</NID>
-              <NAME>sceUtilityAppletSetThreadId</NAME>
+              <NAME>sceUtilityAppletSetStatus</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -11792,7 +11792,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xDB118856</NID>
-              <NAME>sceUtility_private_DB118856</NAME>
+              <NAME>sceUtilityAppletGetSpeed</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -11818,7 +11818,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE65F37C8</NID>
-              <NAME>sceUtilityAppletUnregisterPowerCallback</NAME>
+              <NAME>sceUtilityAppletRegisterPowerCallback</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -11870,7 +11870,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF709D115</NID>
-              <NAME>sceUtility_private_F709D115</NAME>
+              <NAME>sceUtilityDialogCtrlPeekBufferPositive</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -11986,7 +11986,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1E82FB49</NID>
-              <NAME>sceUtility_private_1E82FB49</NAME>
+              <NAME>sceUtilityDialogGetSpeed</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -12010,7 +12010,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x31516141</NID>
-              <NAME>sceUtility_private_31516141</NAME>
+              <NAME>sceUtilityDialogCtrlSetSamplingMode</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -12034,7 +12034,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x369D25E4</NID>
-              <NAME>sceUtilityAppletGetStructVersion</NAME>
+              <NAME>sceUtilityAppletGetParam</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -12058,7 +12058,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x421E2726</NID>
-              <NAME>sceUtility_private_421E2726</NAME>
+              <NAME>sceUtilityDialogGetGameInfo</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -12066,7 +12066,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4F6FFC7C</NID>
-              <NAME>sceUtilityDialogPowerUnlock</NAME>
+              <NAME>sceUtilityAppletRegisterPowerCallback</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -12074,7 +12074,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5809B44A</NID>
-              <NAME>sceUtilityDialogGetSpeed</NAME>
+              <NAME>sceUtilityDialogGetStructVersion</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -12114,7 +12114,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x69AB28E8</NID>
-              <NAME>sceUtilityAppletSetStatus</NAME>
+              <NAME>sceUtilityAppletSetThreadId</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -12122,7 +12122,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x756A93B3</NID>
-              <NAME>sceUtility_private_756A93B3</NAME>
+              <NAME>sceUtilityDdHelperInitStart</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -12170,7 +12170,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x86AA70BC</NID>
-              <NAME>sceUtilityAppletSetThreadId</NAME>
+              <NAME>sceUtilityAppletSetStatus</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -12186,7 +12186,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x966912D2</NID>
-              <NAME>sceUtility_private_966912D2</NAME>
+              <NAME>sceUtilityDialogCtrlGetSamplingMode</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -12210,7 +12210,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA25E0194</NID>
-              <NAME>sceUtilityDialogGetParam</NAME>
+              <NAME>sceUtilityDialogGetType</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -12250,7 +12250,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB9D9C78F</NID>
-              <NAME>sceUtilityAppletRegisterPowerCallback</NAME>
+              <NAME>sceUtilityDialogPowerUnlock</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -12258,7 +12258,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xBAFFB9D5</NID>
-              <NAME>sceUtility_private_BAFFB9D5</NAME>
+              <NAME>sceUtilityAppletGetSpeed</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -12298,7 +12298,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xCE484145</NID>
-              <NAME>sceUtility_private_CE484145</NAME>
+              <NAME>sceUtilityDdHelperUpdate</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -12306,7 +12306,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xDF025E50</NID>
-              <NAME>sceUtilityAppletGetSpeed</NAME>
+              <NAME>sceUtilityDialogGetParam</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -12322,7 +12322,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE8EE4E87</NID>
-              <NAME>sceUtility_private_E8EE4E87</NAME>
+              <NAME>sceUtilityDialogCtrlPeekBufferPositive</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -12338,7 +12338,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xED4E37CA</NID>
-              <NAME>sceUtilityAppletGetType</NAME>
+              <NAME>sceUtilityAppletGetStructVersion</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -12346,7 +12346,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xFC841AC3</NID>
-              <NAME>sceUtilityDialogGetStructVersion</NAME>
+              <NAME>sceUtilityAppletGetType</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>

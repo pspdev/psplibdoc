@@ -1059,7 +1059,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x08070143</NID>
-              <NAME>sceUtilsGetLoadModuleMLengthByPolling</NAME>
+              <NAME>sceUtilsGetLoadModuleNLengthByPolling</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -1077,7 +1077,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1AF9539C</NID>
-              <NAME>sceUtilsGetLoadModuleJLength</NAME>
+              <NAME>sceUtilsGetLoadModuleILength</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -1140,7 +1140,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x777C1527</NID>
-              <NAME>sceUtilsGetLoadModuleILengthByPolling</NAME>
+              <NAME>sceUtilsGetLoadModuleJLengthByPolling</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -1230,7 +1230,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC92CBFCB</NID>
-              <NAME>sceUtilsGetLoadModuleJLengthByPolling</NAME>
+              <NAME>sceUtilsGetLoadModuleILengthByPolling</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -1239,7 +1239,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xDB8A7CDE</NID>
-              <NAME>sceUtilsGetLoadModuleNLengthByPolling</NAME>
+              <NAME>sceUtilsGetLoadModuleMLengthByPolling</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -1248,24 +1248,6 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF7185F8C</NID>
-              <NAME>sceUtilsGetLoadModuleNLength</NAME>
-              <VERSIONS>
-                <VERSION>3.80</VERSION>
-                <VERSION>3.90</VERSION>
-                <VERSION>3.93</VERSION>
-              </VERSIONS>
-            </FUNCTION>
-            <FUNCTION>
-              <NID>0xF94E7FE5</NID>
-              <NAME>sceUtilsGetLoadModuleILength</NAME>
-              <VERSIONS>
-                <VERSION>3.80</VERSION>
-                <VERSION>3.90</VERSION>
-                <VERSION>3.93</VERSION>
-              </VERSIONS>
-            </FUNCTION>
-            <FUNCTION>
-              <NID>0xFCBD720F</NID>
               <NAME>sceUtilsGetLoadModuleMLength</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
@@ -1274,8 +1256,26 @@
               </VERSIONS>
             </FUNCTION>
             <FUNCTION>
+              <NID>0xF94E7FE5</NID>
+              <NAME>sceUtilsGetLoadModuleJLength</NAME>
+              <VERSIONS>
+                <VERSION>3.80</VERSION>
+                <VERSION>3.90</VERSION>
+                <VERSION>3.93</VERSION>
+              </VERSIONS>
+            </FUNCTION>
+            <FUNCTION>
+              <NID>0xFCBD720F</NID>
+              <NAME>sceUtilsGetLoadModuleNLength</NAME>
+              <VERSIONS>
+                <VERSION>3.80</VERSION>
+                <VERSION>3.90</VERSION>
+                <VERSION>3.93</VERSION>
+              </VERSIONS>
+            </FUNCTION>
+            <FUNCTION>
               <NID>0x01BFEF7E</NID>
-              <NAME>sceUtilsGetLoadModuleILength</NAME>
+              <NAME>sceUtilsGetLoadModuleJLength</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -1352,7 +1352,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5288FBD6</NID>
-              <NAME>sceUtilsGetLoadModuleJLength</NAME>
+              <NAME>sceUtilsGetLoadModuleILength</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -1396,7 +1396,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8ADBED04</NID>
-              <NAME>sceUtilsGetLoadModuleJLengthByPolling</NAME>
+              <NAME>sceUtilsGetLoadModuleILengthByPolling</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -1418,7 +1418,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x90755471</NID>
-              <NAME>sceUtilsGetLoadModuleMLength</NAME>
+              <NAME>sceUtilsGetLoadModuleNLength</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -1462,7 +1462,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xCA902BA0</NID>
-              <NAME>sceUtilsGetLoadModuleNLength</NAME>
+              <NAME>sceUtilsGetLoadModuleMLength</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -1473,7 +1473,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xCCAA822C</NID>
-              <NAME>sceUtilsGetLoadModuleILengthByPolling</NAME>
+              <NAME>sceUtilsGetLoadModuleJLengthByPolling</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -1506,7 +1506,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xEB656E70</NID>
-              <NAME>sceUtilsGetLoadModuleNLengthByPolling</NAME>
+              <NAME>sceUtilsGetLoadModuleMLengthByPolling</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -1517,7 +1517,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF2A49A13</NID>
-              <NAME>sceUtilsGetLoadModuleMLengthByPolling</NAME>
+              <NAME>sceUtilsGetLoadModuleNLengthByPolling</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>

@@ -481,7 +481,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x09FE4FDF</NID>
-              <NAME>sceMgVideo_driver_09FE4FDF</NAME>
+              <NAME>sceMgVideoGetLicenseInfo</NAME>
               <VERSIONS>
                 <VERSION>3.50</VERSION>
                 <VERSION>3.51</VERSION>
@@ -505,7 +505,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0AE03125</NID>
-              <NAME>sceMgVideo_driver_0AE03125</NAME>
+              <NAME>sceMgVideoDecryptSample</NAME>
               <VERSIONS>
                 <VERSION>3.50</VERSION>
                 <VERSION>3.51</VERSION>
@@ -553,7 +553,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x14186E4D</NID>
-              <NAME>sceMgVideo_driver_14186E4D</NAME>
+              <NAME>sceMgVideoInit</NAME>
               <VERSIONS>
                 <VERSION>3.50</VERSION>
                 <VERSION>3.51</VERSION>
@@ -625,7 +625,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2BF31464</NID>
-              <NAME>sceMgVideo_driver_2BF31464</NAME>
+              <NAME>sceMgVideoUpdateICV</NAME>
               <VERSIONS>
                 <VERSION>3.50</VERSION>
                 <VERSION>3.51</VERSION>
@@ -649,7 +649,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x31E2889D</NID>
-              <NAME>sceMgVideoInitTrack</NAME>
+              <NAME>sceMgVideoAuth</NAME>
               <VERSIONS>
                 <VERSION>3.50</VERSION>
                 <VERSION>3.51</VERSION>
@@ -673,7 +673,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x38A97269</NID>
-              <NAME>sceMgVideo_driver_38A97269</NAME>
+              <NAME>sceMgVideoInitTrack</NAME>
               <VERSIONS>
                 <VERSION>3.50</VERSION>
                 <VERSION>3.51</VERSION>
@@ -697,7 +697,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3A7EC1CD</NID>
-              <NAME>sceMgVideo_driver_3A7EC1CD</NAME>
+              <NAME>sceMgVideoNetBindLicense</NAME>
               <VERSIONS>
                 <VERSION>3.50</VERSION>
                 <VERSION>3.51</VERSION>
@@ -745,7 +745,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x63372201</NID>
-              <NAME>sceMgVideoEndMovie</NAME>
+              <NAME>sceMgVideoEndTrack</NAME>
               <VERSIONS>
                 <VERSION>3.50</VERSION>
                 <VERSION>3.51</VERSION>
@@ -841,7 +841,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8DDA1A10</NID>
-              <NAME>sceMgVideoAuth</NAME>
+              <NAME>sceMgVideoCheckGroupID</NAME>
               <VERSIONS>
                 <VERSION>3.50</VERSION>
                 <VERSION>3.51</VERSION>
@@ -1057,7 +1057,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xEF33F67A</NID>
-              <NAME>sceMgVideo_driver_EF33F67A</NAME>
+              <NAME>sceMgVideoFormatGroupID</NAME>
               <VERSIONS>
                 <VERSION>3.50</VERSION>
                 <VERSION>3.51</VERSION>
@@ -1221,7 +1221,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0F29E345</NID>
-              <NAME>sceMgVideo_driver_0F29E345</NAME>
+              <NAME>sceMgVideoDecryptSample</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -1305,7 +1305,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7C50BF7E</NID>
-              <NAME>sceMgVideo_driver_7C50BF7E</NAME>
+              <NAME>sceMgVideoNetBindLicense</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -1319,7 +1319,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7C7686B6</NID>
-              <NAME>sceMgVideo_driver_7C7686B6</NAME>
+              <NAME>sceMgVideoFormatGroupID</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -1333,7 +1333,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA086DBFB</NID>
-              <NAME>sceMgVideoInitTrack</NAME>
+              <NAME>sceMgVideoAuth</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -1347,7 +1347,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xAC27441F</NID>
-              <NAME>sceMgVideo_driver_AC27441F</NAME>
+              <NAME>sceMgVideoInit</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -1361,7 +1361,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xAE46075C</NID>
-              <NAME>sceMgVideo_driver_AE46075C</NAME>
+              <NAME>sceMgVideoGetLicenseInfo</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -1389,7 +1389,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB2A8714F</NID>
-              <NAME>sceMgVideo_driver_B2A8714F</NAME>
+              <NAME>sceMgVideoUpdateICV</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -1417,7 +1417,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB7AB8211</NID>
-              <NAME>sceMgVideo_driver_B7AB8211</NAME>
+              <NAME>sceMgVideoInitTrack</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -1571,7 +1571,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE0A373F7</NID>
-              <NAME>sceMgVideoEndMovie</NAME>
+              <NAME>sceMgVideoEndTrack</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -1585,7 +1585,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xEC3544DE</NID>
-              <NAME>sceMgVideoAuth</NAME>
+              <NAME>sceMgVideoCheckGroupID</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -1648,7 +1648,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1CBE6690</NID>
-              <NAME>sceMgVideo_driver_1CBE6690</NAME>
+              <NAME>sceMgVideoNetBindLicense</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -1676,14 +1676,14 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5571CD98</NID>
-              <NAME>sceMgVideo_driver_5571CD98</NAME>
+              <NAME>sceMgVideoInit</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
             </FUNCTION>
             <FUNCTION>
               <NID>0x56CC9F7F</NID>
-              <NAME>sceMgVideo_driver_56CC9F7F</NAME>
+              <NAME>sceMgVideoGetLicenseInfo</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -1704,7 +1704,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6519941E</NID>
-              <NAME>sceMgVideoAuth</NAME>
+              <NAME>sceMgVideoUpdateICV</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -1746,7 +1746,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x90BBB677</NID>
-              <NAME>sceMgVideoEnd</NAME>
+              <NAME>sceMgVideoEndTrack</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -1781,7 +1781,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xAD56E236</NID>
-              <NAME>sceMgVideo_driver_AD56E236</NAME>
+              <NAME>sceMgVideoInitTrack</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -1809,7 +1809,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC6047FBF</NID>
-              <NAME>sceMgVideo_driver_C6047FBF</NAME>
+              <NAME>sceMgVideoCheckGroupID</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -1837,14 +1837,14 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF271F2AA</NID>
-              <NAME>sceMgVideoInitTrack</NAME>
+              <NAME>sceMgVideoEnd</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
             </FUNCTION>
             <FUNCTION>
               <NID>0xF4B07B35</NID>
-              <NAME>sceMgVideo_driver_F4B07B35</NAME>
+              <NAME>sceMgVideoDecryptSample</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -1894,7 +1894,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x17AD5D9E</NID>
-              <NAME>sceMgVideo_driver_17AD5D9E</NAME>
+              <NAME>sceMgVideoCheckGroupID</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -1903,7 +1903,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x181D8783</NID>
-              <NAME>sceMgVideo_driver_181D8783</NAME>
+              <NAME>sceMgVideoInit</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -1939,7 +1939,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3DFBE070</NID>
-              <NAME>sceMgVideo_driver_3DFBE070</NAME>
+              <NAME>sceMgVideoGetLicenseInfo</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -1948,7 +1948,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5D25B501</NID>
-              <NAME>sceMgVideoInitTrack</NAME>
+              <NAME>sceMgVideoEnd</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -1993,7 +1993,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x867CD9DB</NID>
-              <NAME>sceMgVideo_driver_867CD9DB</NAME>
+              <NAME>sceMgVideoNetBindLicense</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -2011,7 +2011,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9706643B</NID>
-              <NAME>sceMgVideoEnd</NAME>
+              <NAME>sceMgVideoEndTrack</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -2092,7 +2092,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xBAC09060</NID>
-              <NAME>sceMgVideoAuth</NAME>
+              <NAME>sceMgVideoUpdateICV</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -2101,7 +2101,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xCAC98C88</NID>
-              <NAME>sceMgVideo_driver_CAC98C88</NAME>
+              <NAME>sceMgVideoDecryptSample</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -2146,7 +2146,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF9163473</NID>
-              <NAME>sceMgVideo_driver_F9163473</NAME>
+              <NAME>sceMgVideoInitTrack</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -2268,7 +2268,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x592D66D4</NID>
-              <NAME>sceMgVideo_driver_592D66D4</NAME>
+              <NAME>sceMgVideoNetBindLicense</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -2307,7 +2307,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6EECA5A0</NID>
-              <NAME>sceMgVideoInitTrack</NAME>
+              <NAME>sceMgVideoEnd</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -2320,7 +2320,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x70A09259</NID>
-              <NAME>sceMgVideo_driver_70A09259</NAME>
+              <NAME>sceMgVideoCheckGroupID</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -2411,7 +2411,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8BE49358</NID>
-              <NAME>sceMgVideoAuth</NAME>
+              <NAME>sceMgVideoUpdateICV</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -2424,7 +2424,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x91E0140D</NID>
-              <NAME>sceMgVideo_driver_91E0140D</NAME>
+              <NAME>sceMgVideoInit</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -2437,7 +2437,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA2B4942F</NID>
-              <NAME>sceMgVideo_driver_A2B4942F</NAME>
+              <NAME>sceMgVideoGetLicenseInfo</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -2528,7 +2528,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD7DF90EB</NID>
-              <NAME>sceMgVideoEnd</NAME>
+              <NAME>sceMgVideoEndTrack</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -2541,7 +2541,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE42D5A83</NID>
-              <NAME>sceMgVideo_driver_E42D5A83</NAME>
+              <NAME>sceMgVideoDecryptSample</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -2567,7 +2567,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE8EC21AE</NID>
-              <NAME>sceMgVideo_driver_E8EC21AE</NAME>
+              <NAME>sceMgVideoInitTrack</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -2663,7 +2663,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2C046DAE</NID>
-              <NAME>sceMgVideo_driver_2C046DAE</NAME>
+              <NAME>sceMgVideoGetLicenseInfo</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -2948,7 +2948,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x44B6C121</NID>
-              <NAME>sceMgVideo_driver_44B6C121</NAME>
+              <NAME>sceMgVideoInit</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -3005,7 +3005,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5BDB10E1</NID>
-              <NAME>sceMgVideo_driver_5BDB10E1</NAME>
+              <NAME>sceMgVideoInitTrack</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -3062,7 +3062,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x62FF3C70</NID>
-              <NAME>sceMgVideoAuth</NAME>
+              <NAME>sceMgVideoUpdateICV</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -3176,7 +3176,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x68E28BCE</NID>
-              <NAME>sceMgVideoEnd</NAME>
+              <NAME>sceMgVideoEndTrack</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -3233,7 +3233,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6F1D18F4</NID>
-              <NAME>sceMgVideo_driver_6F1D18F4</NAME>
+              <NAME>sceMgVideoDecryptSample</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -3917,7 +3917,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB593C4A9</NID>
-              <NAME>sceMgVideoInitTrack</NAME>
+              <NAME>sceMgVideoEnd</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -4259,7 +4259,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xDAA1AAA7</NID>
-              <NAME>sceMgVideo_driver_DAA1AAA7</NAME>
+              <NAME>sceMgVideoNetBindLicense</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -4316,7 +4316,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE7907C84</NID>
-              <NAME>sceMgVideo_driver_E7907C84</NAME>
+              <NAME>sceMgVideoCheckGroupID</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>

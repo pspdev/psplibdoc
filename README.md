@@ -64,11 +64,13 @@ psp_libdoc.py requires python3 with lxml module.
 
 ### Obfuscated NIDs
 
-In later firmware versions, most NIDs for kernel functions were "randomized" (most probably by adding an unknown string at the end of the names before being hashed), meaning for one function you can have different NIDs for 1.50, 3.30, 6.60 etc. and only the first one can be confirmed from the name. However, using heuristics, we can try to match the newer functions with the former non-obfuscated names.
-- detect_obfuscations.py detects if and when NIDs were obfuscated for each module and generates obfuscations.csv. It uses the heuristic that if >20% of the former version disappeared and >20% of the newer version just appeared, then it means they must have been obfuscated.
-- match-nids.py uses the assembly output (using prxtool) to find closer matches between functions before and after obfuscation (or re-obfuscation). It generates obfuscation_pairs.csv.
-
-Note some minor edits have been made manually to obfuscations.csv and obfuscation_pairs.csv to fix some mistakes, and there might remain a lot (mostly newer NIDs matched with the incorrect functions).
+In later firmware versions, most NIDs for kernel functions were "randomized" (most probably by adding an unknown string at the end of the names before being hashed), meaning for one function you can have different NIDs for 1.50, 3.30, 6.60 etc. and only the first one can be confirmed from the name. However, using binary analysis across decrypted firmwares, we can match newer functions and variables back to their former non-obfuscated names.
+- `prx_parser.py` parses decrypted PSP PRX binaries directly in pure Python (both pre-3.50 `0x700000A0` and stripped `>=3.50` compressed `0x700000A1` relocations, exports, imports, `.rodata` strings, and vtables) without requiring `prxtool` or `objdump`.
+- `detect_obfuscations.py` detects NID obfuscation rounds at the library level (including across PRX renames/splits and binary-verified partial obfuscations on major rounds) and writes `obfuscations.csv`:
+  - `./detect_obfuscations.py --fw-dir ../original-psp-fw-decrypted -o obfuscations.csv`
+- `match-nids.py` matches obfuscated functions and variables using relocation-normalized code, 1-hop wrapper callees, bottom-up imported NID resolution, cross-module caller witnesses, anchored `.text` address order, Hungarian assignment, and multi-model consensus, writing `obfuscation_pairs.csv`:
+  - `./match-nids.py --fw-dir ../original-psp-fw-decrypted -o obfuscation_pairs.csv`
+- `build_xml_from_csv.sh` updates `generated-xml/ByModule/` from `PSPLibDoc/` and `obfuscation_pairs.csv`, then rebuilds `generated-xml/PSPLibDoc.xml` and `generated-xml/ByVersion/`.
 
 <br>
 

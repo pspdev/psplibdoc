@@ -1626,7 +1626,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x68B42814</NID>
-              <NAME>sceMePower_driver_68B42814</NAME>
+              <NAME>sceMePowerControlDmacplusClock</NAME>
               <VERSIONS>
                 <VERSION>3.70</VERSION>
                 <VERSION>3.71</VERSION>
@@ -1636,7 +1636,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9CA459EF</NID>
-              <NAME>sceMePower_driver_9CA459EF</NAME>
+              <NAME>sceMePowerSetBusClockGear</NAME>
               <VERSIONS>
                 <VERSION>3.70</VERSION>
                 <VERSION>3.71</VERSION>
@@ -1656,7 +1656,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE66D56C4</NID>
-              <NAME>sceMePower_driver_E66D56C4</NAME>
+              <NAME>sceMePowerSetCpuClockGear</NAME>
               <VERSIONS>
                 <VERSION>3.70</VERSION>
                 <VERSION>3.71</VERSION>
@@ -1666,7 +1666,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x162EEE16</NID>
-              <NAME>sceMePower_driver_162EEE16</NAME>
+              <NAME>sceMePowerSetCpuClockGear</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -1675,7 +1675,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4CCFD36C</NID>
-              <NAME>sceMePower_driver_4CCFD36C</NAME>
+              <NAME>sceMePowerSetBusClockGear</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -1684,7 +1684,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7C15926D</NID>
-              <NAME>sceMePower_driver_7C15926D</NAME>
+              <NAME>sceMePowerControlDmacplusClock</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -1711,7 +1711,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x020BB776</NID>
-              <NAME>sceMePower_driver_020BB776</NAME>
+              <NAME>sceMePowerControlDmacplusClock</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -1733,7 +1733,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA21DBE51</NID>
-              <NAME>sceMePower_driver_A21DBE51</NAME>
+              <NAME>sceMePowerSetCpuClockGear</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -1755,7 +1755,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE2FC58E9</NID>
-              <NAME>sceMePower_driver_E2FC58E9</NAME>
+              <NAME>sceMePowerSetBusClockGear</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -1782,7 +1782,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9589663B</NID>
-              <NAME>sceMePower_driver_9589663B</NAME>
+              <NAME>sceMePowerControlDmacplusClock</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -1790,7 +1790,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB22944DC</NID>
-              <NAME>sceMePower_driver_B22944DC</NAME>
+              <NAME>sceMePowerSetCpuClockGear</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -1798,7 +1798,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF70A33D7</NID>
-              <NAME>sceMePower_driver_F70A33D7</NAME>
+              <NAME>sceMePowerSetBusClockGear</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -1806,7 +1806,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x23481212</NID>
-              <NAME>sceMePower_driver_23481212</NAME>
+              <NAME>sceMePowerSetCpuClockGear</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -1834,7 +1834,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x52E7CD99</NID>
-              <NAME>sceMePower_driver_52E7CD99</NAME>
+              <NAME>sceMePowerControlDmacplusClock</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -1862,7 +1862,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x68B70336</NID>
-              <NAME>sceMePower_driver_68B70336</NAME>
+              <NAME>sceMePowerSetBusClockGear</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -1883,21 +1883,21 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4D562F01</NID>
-              <NAME>sceMePower_driver_4D562F01</NAME>
+              <NAME>sceMePowerSetCpuClockGear</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
             </FUNCTION>
             <FUNCTION>
               <NID>0x68E39904</NID>
-              <NAME>sceMePower_driver_68E39904</NAME>
+              <NAME>sceMePowerSetBusClockGear</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
             </FUNCTION>
             <FUNCTION>
               <NID>0xBED2CAB8</NID>
-              <NAME>sceMePower_driver_BED2CAB8</NAME>
+              <NAME>sceMePowerControlDmacplusClock</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -1911,7 +1911,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0ACC3E3E</NID>
-              <NAME>sceMePower_driver_0ACC3E3E</NAME>
+              <NAME>sceMePowerControlDmacplusClock</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -1920,7 +1920,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x84F74FD7</NID>
-              <NAME>sceMePower_driver_84F74FD7</NAME>
+              <NAME>sceMePowerSetBusClockGear</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -1938,7 +1938,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD2DC0A81</NID>
-              <NAME>sceMePower_driver_D2DC0A81</NAME>
+              <NAME>sceMePowerSetCpuClockGear</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -1956,7 +1956,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2FBD0AC2</NID>
-              <NAME>sceMePower_driver_2FBD0AC2</NAME>
+              <NAME>sceMePowerControlDmacplusClock</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -1969,7 +1969,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6C557E2E</NID>
-              <NAME>sceMePower_driver_6C557E2E</NAME>
+              <NAME>sceMePowerSetBusClockGear</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -1995,7 +1995,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xDA79F540</NID>
-              <NAME>sceMePower_driver_DA79F540</NAME>
+              <NAME>sceMePowerSetCpuClockGear</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -2029,7 +2029,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1862B784</NID>
-              <NAME>sceMePower_driver_1862B784</NAME>
+              <NAME>sceMePowerSetCpuClockGear</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -2037,7 +2037,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x984E2608</NID>
-              <NAME>sceMePower_driver_984E2608</NAME>
+              <NAME>sceMePowerControlDmacplusClock</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -2053,7 +2053,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE9F69ACF</NID>
-              <NAME>sceMePower_driver_E9F69ACF</NAME>
+              <NAME>sceMePowerSetBusClockGear</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -3734,7 +3734,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x68B42814</NID>
-              <NAME>sceMeWrapper_driver_68B42814</NAME>
+              <NAME>sceMePowerControlDmacplusClock</NAME>
               <VERSIONS>
                 <VERSION>3.70</VERSION>
                 <VERSION>3.71</VERSION>
@@ -3764,7 +3764,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9CA459EF</NID>
-              <NAME>sceMeWrapper_driver_9CA459EF</NAME>
+              <NAME>sceMePowerSetBusClockGear</NAME>
               <VERSIONS>
                 <VERSION>3.70</VERSION>
                 <VERSION>3.71</VERSION>
@@ -3834,7 +3834,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE66D56C4</NID>
-              <NAME>sceMeWrapper_driver_E66D56C4</NAME>
+              <NAME>sceMePowerSetCpuClockGear</NAME>
               <VERSIONS>
                 <VERSION>3.70</VERSION>
                 <VERSION>3.71</VERSION>
@@ -3862,7 +3862,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x162EEE16</NID>
-              <NAME>sceMeWrapper_driver_162EEE16</NAME>
+              <NAME>sceMePowerSetCpuClockGear</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -3916,7 +3916,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4CCFD36C</NID>
-              <NAME>sceMeWrapper_driver_4CCFD36C</NAME>
+              <NAME>sceMePowerSetBusClockGear</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -3943,7 +3943,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7C15926D</NID>
-              <NAME>sceMeWrapper_driver_7C15926D</NAME>
+              <NAME>sceMePowerControlDmacplusClock</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -4042,7 +4042,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x020BB776</NID>
-              <NAME>sceMeWrapper_driver_020BB776</NAME>
+              <NAME>sceMePowerControlDmacplusClock</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -4185,7 +4185,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA21DBE51</NID>
-              <NAME>sceMeWrapper_driver_A21DBE51</NAME>
+              <NAME>sceMePowerSetCpuClockGear</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -4251,7 +4251,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE2FC58E9</NID>
-              <NAME>sceMeWrapper_driver_E2FC58E9</NAME>
+              <NAME>sceMePowerSetBusClockGear</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -4404,7 +4404,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9589663B</NID>
-              <NAME>sceMeWrapper_driver_9589663B</NAME>
+              <NAME>sceMePowerControlDmacplusClock</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -4436,7 +4436,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB22944DC</NID>
-              <NAME>sceMeWrapper_driver_B22944DC</NAME>
+              <NAME>sceMePowerSetCpuClockGear</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -4452,7 +4452,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF70A33D7</NID>
-              <NAME>sceMeWrapper_driver_F70A33D7</NAME>
+              <NAME>sceMePowerSetBusClockGear</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -4474,7 +4474,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x23481212</NID>
-              <NAME>sceMeWrapper_driver_23481212</NAME>
+              <NAME>sceMePowerSetCpuClockGear</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -4586,7 +4586,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x52E7CD99</NID>
-              <NAME>sceMeWrapper_driver_52E7CD99</NAME>
+              <NAME>sceMePowerControlDmacplusClock</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -4628,7 +4628,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x68B70336</NID>
-              <NAME>sceMeWrapper_driver_68B70336</NAME>
+              <NAME>sceMePowerSetBusClockGear</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -4831,7 +4831,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4D562F01</NID>
-              <NAME>sceMeWrapper_driver_4D562F01</NAME>
+              <NAME>sceMePowerSetCpuClockGear</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -4852,7 +4852,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x68E39904</NID>
-              <NAME>sceMeWrapper_driver_68E39904</NAME>
+              <NAME>sceMePowerSetBusClockGear</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -4908,7 +4908,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xBED2CAB8</NID>
-              <NAME>sceMeWrapper_driver_BED2CAB8</NAME>
+              <NAME>sceMePowerControlDmacplusClock</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -4929,7 +4929,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0ACC3E3E</NID>
-              <NAME>sceMeWrapper_driver_0ACC3E3E</NAME>
+              <NAME>sceMePowerControlDmacplusClock</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -5001,7 +5001,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x84F74FD7</NID>
-              <NAME>sceMeWrapper_driver_84F74FD7</NAME>
+              <NAME>sceMePowerSetBusClockGear</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -5100,7 +5100,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD2DC0A81</NID>
-              <NAME>sceMeWrapper_driver_D2DC0A81</NAME>
+              <NAME>sceMePowerSetCpuClockGear</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -5188,7 +5188,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2FBD0AC2</NID>
-              <NAME>sceMeWrapper_driver_2FBD0AC2</NAME>
+              <NAME>sceMePowerControlDmacplusClock</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -5266,7 +5266,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6C557E2E</NID>
-              <NAME>sceMeWrapper_driver_6C557E2E</NAME>
+              <NAME>sceMePowerSetBusClockGear</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -5370,7 +5370,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xDA79F540</NID>
-              <NAME>sceMeWrapper_driver_DA79F540</NAME>
+              <NAME>sceMePowerSetCpuClockGear</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -5443,7 +5443,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1862B784</NID>
-              <NAME>sceMeWrapper_driver_1862B784</NAME>
+              <NAME>sceMePowerSetCpuClockGear</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -5547,7 +5547,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x984E2608</NID>
-              <NAME>sceMeWrapper_driver_984E2608</NAME>
+              <NAME>sceMePowerControlDmacplusClock</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -5603,7 +5603,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE9F69ACF</NID>
-              <NAME>sceMeWrapper_driver_E9F69ACF</NAME>
+              <NAME>sceMePowerSetBusClockGear</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>

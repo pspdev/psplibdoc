@@ -370,7 +370,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x30237217</NID>
-              <NAME>sceAudioRoutingSetMode</NAME>
+              <NAME>sceAudioRoutingSetVolumeMode</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -381,7 +381,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x472E6A92</NID>
-              <NAME>sceAudioRoutingSetVolumeMode</NAME>
+              <NAME>sceAudioRoutingSetMode</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -414,7 +414,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3CF16BA0</NID>
-              <NAME>sceAudioRoutingSetVolumeMode</NAME>
+              <NAME>sceAudioRoutingSetMode</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -438,7 +438,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xEF3EA0FC</NID>
-              <NAME>sceAudioRoutingSetMode</NAME>
+              <NAME>sceAudioRoutingSetVolumeMode</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -1982,7 +1982,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7EAACCF7</NID>
-              <NAME>sceImpose_driver_7EAACCF7</NAME>
+              <NAME>sceImposeGetSpecialButtonMode</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -2036,7 +2036,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD17C33FB</NID>
-              <NAME>sceImpose_driver_D17C33FB</NAME>
+              <NAME>sceImposeSetSpecialButtonMode</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -2300,7 +2300,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xAE5DA3B8</NID>
-              <NAME>sceImpose_driver_AE5DA3B8</NAME>
+              <NAME>sceImposeGetSpecialButtonMode</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -2388,7 +2388,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xFDBE164F</NID>
-              <NAME>sceImpose_driver_FDBE164F</NAME>
+              <NAME>sceImposeSetSpecialButtonMode</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -2551,7 +2551,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD4117742</NID>
-              <NAME>sceImpose_driver_D4117742</NAME>
+              <NAME>sceImposeGetSpecialButtonMode</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -2567,7 +2567,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xDDAD54E1</NID>
-              <NAME>sceImpose_driver_DDAD54E1</NAME>
+              <NAME>sceImposeSetSpecialButtonMode</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -2871,7 +2871,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD1F5724A</NID>
-              <NAME>sceImpose_driver_D1F5724A</NAME>
+              <NAME>sceImposeSetSpecialButtonMode</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -2899,7 +2899,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE0F9D379</NID>
-              <NAME>sceImpose_driver_E0F9D379</NAME>
+              <NAME>sceImposeGetSpecialButtonMode</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>

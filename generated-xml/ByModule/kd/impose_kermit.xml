@@ -278,7 +278,7 @@
           <FUNCTIONS>
             <FUNCTION>
               <NID>0x10818334</NID>
-              <NAME>sceAudioRouting_driver_10818334</NAME>
+              <NAME>sceAudioRoutingSetVolumeMode</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -287,7 +287,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5179444F</NID>
-              <NAME>sceAudioRouting_driver_5179444F</NAME>
+              <NAME>sceAudioRoutingGetVolumeMode</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -296,7 +296,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xDE26E31E</NID>
-              <NAME>sceAudioRouting_driver_DE26E31E</NAME>
+              <NAME>sceAudioRoutingSetMode</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -305,7 +305,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xED5795F1</NID>
-              <NAME>sceAudioRouting_driver_ED5795F1</NAME>
+              <NAME>sceAudioRoutingGetMode</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -314,7 +314,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0758D3D3</NID>
-              <NAME>sceAudioRouting_driver_0758D3D3</NAME>
+              <NAME>sceAudioRoutingGetVolumeMode</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -323,7 +323,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1A61C31F</NID>
-              <NAME>sceAudioRouting_driver_1A61C31F</NAME>
+              <NAME>sceAudioRoutingGetMode</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -332,7 +332,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2EAFCDB3</NID>
-              <NAME>sceAudioRouting_driver_2EAFCDB3</NAME>
+              <NAME>sceAudioRoutingSetVolumeMode</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -341,7 +341,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xDE1B32A8</NID>
-              <NAME>sceAudioRouting_driver_DE1B32A8</NAME>
+              <NAME>sceAudioRoutingSetMode</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -350,7 +350,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x18B6F449</NID>
-              <NAME>sceAudioRouting_driver_18B6F449</NAME>
+              <NAME>sceAudioRoutingSetMode</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -409,7 +409,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x44B384EF</NID>
-              <NAME>sceAudioRouting_driver_44B384EF</NAME>
+              <NAME>sceAudioRoutingSetVolumeMode</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -468,7 +468,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x931ABEF5</NID>
-              <NAME>sceAudioRouting_driver_931ABEF5</NAME>
+              <NAME>sceAudioRoutingGetMode</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -527,7 +527,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD82D02FD</NID>
-              <NAME>sceAudioRouting_driver_D82D02FD</NAME>
+              <NAME>sceAudioRoutingGetVolumeMode</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
