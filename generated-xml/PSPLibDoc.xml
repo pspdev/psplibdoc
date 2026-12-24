@@ -3698,7 +3698,7 @@
           <FUNCTIONS>
             <FUNCTION>
               <NID>0x0530BE4E</NID>
-              <NAME>sceMpegbase_0530BE4E</NAME>
+              <NAME>sceMpegBaseCscChangePixelFormat</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x0A8847B4</NID>
@@ -3753,7 +3753,7 @@
           <FUNCTIONS>
             <FUNCTION>
               <NID>0x0530BE4E</NID>
-              <NAME>sceMpegbase_driver_0530BE4E</NAME>
+              <NAME>sceMpegBaseCscChangePixelFormat</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x0A8847B4</NID>
@@ -4014,7 +4014,7 @@
           <FUNCTIONS>
             <FUNCTION>
               <NID>0x0530BE4E</NID>
-              <NAME>sceMpegbase_0530BE4E</NAME>
+              <NAME>sceMpegBaseCscChangePixelFormat</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x304882E1</NID>
@@ -4057,7 +4057,7 @@
           <FUNCTIONS>
             <FUNCTION>
               <NID>0x0530BE4E</NID>
-              <NAME>sceMpegbase_driver_0530BE4E</NAME>
+              <NAME>sceMpegBaseCscChangePixelFormat</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x304882E1</NID>
@@ -9879,7 +9879,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x35D57A35</NID>
-              <NAME>sceVshCommonGui_35D57A35</NAME>
+              <NAME>_ZN3vsh11ContentInfoC1EPN3paf8PhWidgetEPvi</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x4016357A</NID>
@@ -12324,7 +12324,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB296D591</NID>
-              <NAME>sceVshCommonUtil_B296D591</NAME>
+              <NAME>_ZN3vsh9GetMsInfoEPjS0_S0_S0_</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xB48D135B</NID>
@@ -39784,7 +39784,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7251F5AB</NID>
-              <NAME>sceDdr_driver_7251F5AB</NAME>
+              <NAME>sceDdrSetupEmcTiming</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x8698F5DA</NID>
@@ -40336,39 +40336,39 @@
           <VARIABLES>
             <VARIABLE>
               <NID>0x8B65A2F3</NID>
-              <NAME>ExceptionManagerForKernel_8B65A2F3</NAME>
+              <NAME>ExcepManCB</NAME>
             </VARIABLE>
             <VARIABLE>
               <NID>0x966C2237</NID>
-              <NAME>ExceptionManagerForKernel_966C2237</NAME>
+              <NAME>ExcepManCB</NAME>
             </VARIABLE>
             <VARIABLE>
               <NID>0xBD06ACC4</NID>
-              <NAME>ExceptionManagerForKernel_BD06ACC4</NAME>
+              <NAME>ExcepManCB</NAME>
             </VARIABLE>
             <VARIABLE>
               <NID>0xC9247548</NID>
-              <NAME>ExceptionManagerForKernel_C9247548</NAME>
+              <NAME>ExcepManCB</NAME>
             </VARIABLE>
             <VARIABLE>
               <NID>0xB99E5418</NID>
-              <NAME>ExceptionManagerForKernel_B99E5418</NAME>
+              <NAME>ExcepManCB</NAME>
             </VARIABLE>
             <VARIABLE>
               <NID>0xC0784539</NID>
-              <NAME>ExceptionManagerForKernel_C0784539</NAME>
+              <NAME>ExcepManCB</NAME>
             </VARIABLE>
             <VARIABLE>
               <NID>0x60F202BE</NID>
-              <NAME>ExceptionManagerForKernel_60F202BE</NAME>
+              <NAME>ExcepManCB</NAME>
             </VARIABLE>
             <VARIABLE>
               <NID>0xCDB025FD</NID>
-              <NAME>ExceptionManagerForKernel_CDB025FD</NAME>
+              <NAME>ExcepManCB</NAME>
             </VARIABLE>
             <VARIABLE>
               <NID>0x6437D22A</NID>
-              <NAME>ExceptionManagerForKernel_6437D22A</NAME>
+              <NAME>ExcepManCB</NAME>
             </VARIABLE>
           </VARIABLES>
         </LIBRARY>
@@ -63429,7 +63429,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD8910A05</NID>
-              <NAME>sceDdr_driver_D8910A05</NAME>
+              <NAME>sceDdrSetupEmcTiming</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xEF5E4465</NID>
@@ -63469,7 +63469,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6627B052</NID>
-              <NAME>sceDdr_driver_6627B052</NAME>
+              <NAME>sceDdrSetupEmcTiming</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x6835D115</NID>
@@ -63521,7 +63521,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6DE74D80</NID>
-              <NAME>sceDdr_driver_6DE74D80</NAME>
+              <NAME>sceDdrSetupEmcTiming</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x77CD1FB3</NID>
@@ -64461,7 +64461,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x18D9BFAB</NID>
-              <NAME>sceSysreg_driver_18D9BFAB</NAME>
+              <NAME>sceSysregMsifInsOpen</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x1B6F77C0</NID>
@@ -64477,7 +64477,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1CB5AE24</NID>
-              <NAME>sceSysreg_driver_1CB5AE24</NAME>
+              <NAME>sceSysregMsifInsPullUp</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x20388C9E</NID>
@@ -64581,7 +64581,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x371C2599</NID>
-              <NAME>sceSysreg_driver_371C2599</NAME>
+              <NAME>sceSysregUsbDplusPullUp</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x39FF613D</NID>
@@ -64741,7 +64741,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x75857874</NID>
-              <NAME>sceSysreg_driver_75857874</NAME>
+              <NAME>sceSysregMsifD1PullDown</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x7725CA08</NID>
@@ -64957,7 +64957,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC4330C30</NID>
-              <NAME>sceSysreg_driver_C4330C30</NAME>
+              <NAME>sceSysregUsbDplusOpen</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xC4C1F135</NID>
@@ -65081,7 +65081,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF450CD9F</NID>
-              <NAME>sceSysreg_driver_F450CD9F</NAME>
+              <NAME>sceSysregMsifD1Open</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xF5509B44</NID>
@@ -65129,7 +65129,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0AE7EB33</NID>
-              <NAME>sceSysreg_driver_0AE7EB33</NAME>
+              <NAME>sceSysregMsifInsOpen</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x0C207E1B</NID>
@@ -65197,7 +65197,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2841F98A</NID>
-              <NAME>sceSysreg_driver_2841F98A</NAME>
+              <NAME>sceSysregUsbDplusPullUp</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x296B0011</NID>
@@ -65241,7 +65241,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3440E941</NID>
-              <NAME>sceSysreg_driver_3440E941</NAME>
+              <NAME>sceSysregMsifInsPullUp</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x35DFE565</NID>
@@ -65297,7 +65297,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x47E9B7BC</NID>
-              <NAME>sceSysreg_driver_47E9B7BC</NAME>
+              <NAME>sceSysregMsifD1Open</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x48C3CBAA</NID>
@@ -65513,7 +65513,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA07C29A9</NID>
-              <NAME>sceSysreg_driver_A07C29A9</NAME>
+              <NAME>sceSysregMsifD1PullDown</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xA5ADA1B9</NID>
@@ -65585,7 +65585,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xBF0A535F</NID>
-              <NAME>sceSysreg_driver_BF0A535F</NAME>
+              <NAME>sceSysregUsbDplusOpen</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xBF13C118</NID>
@@ -65765,7 +65765,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1561BCD2</NID>
-              <NAME>sceSysreg_driver_1561BCD2</NAME>
+              <NAME>sceSysregUsbDplusPullUp</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x15786501</NID>
@@ -65853,7 +65853,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x33EE43F0</NID>
-              <NAME>sceSysreg_driver_33EE43F0</NAME>
+              <NAME>sceSysregMsifD1PullDown</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x35C23493</NID>
@@ -65941,7 +65941,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4C0BED71</NID>
-              <NAME>sceSysreg_driver_4C0BED71</NAME>
+              <NAME>sceSysregMsifInsOpen</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x4DB0C55D</NID>
@@ -66029,7 +66029,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6DA9347D</NID>
-              <NAME>sceSysreg_driver_6DA9347D</NAME>
+              <NAME>sceSysregMsifD1Open</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x6F3B6D7D</NID>
@@ -66129,7 +66129,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9275DD37</NID>
-              <NAME>sceSysreg_driver_9275DD37</NAME>
+              <NAME>sceSysregUsbDplusOpen</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x9306F27B</NID>
@@ -66169,7 +66169,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9E2F8FD5</NID>
-              <NAME>sceSysreg_driver_9E2F8FD5</NAME>
+              <NAME>sceSysregMsifInsPullUp</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x9EB8C49E</NID>
@@ -67949,7 +67949,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xEBD177D6</NID>
-              <NAME>scePower_driver_EBD177D6</NAME>
+              <NAME>scePowerSetClockFrequency350</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xEDC13FE5</NID>
@@ -68308,7 +68308,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xEBD177D6</NID>
-              <NAME>scePower_driver_EBD177D6</NAME>
+              <NAME>scePowerSetClockFrequency350</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xF36E1F37</NID>
@@ -83472,7 +83472,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7251F5AB</NID>
-              <NAME>sceDdr_driver_7251F5AB</NAME>
+              <NAME>sceDdrSetupEmcTiming</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x8698F5DA</NID>
@@ -83512,7 +83512,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5171D4DA</NID>
-              <NAME>sceDdr_driver_5171D4DA</NAME>
+              <NAME>sceDdrSetupEmcTiming</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x5419F363</NID>
@@ -83560,7 +83560,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x02F72FA1</NID>
-              <NAME>sceDdr_driver_02F72FA1</NAME>
+              <NAME>sceDdrSetupEmcTiming</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x14853384</NID>
@@ -83648,7 +83648,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB79A7F13</NID>
-              <NAME>sceDdr_driver_B79A7F13</NAME>
+              <NAME>sceDdrSetupEmcTiming</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xC97A981B</NID>
@@ -83712,7 +83712,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xFEF52B1C</NID>
-              <NAME>sceDdr_driver_FEF52B1C</NAME>
+              <NAME>sceDdrSetupEmcTiming</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x19423D2C</NID>
@@ -83760,7 +83760,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD341BACD</NID>
-              <NAME>sceDdr_driver_D341BACD</NAME>
+              <NAME>sceDdrSetupEmcTiming</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xDC921C35</NID>
@@ -83808,7 +83808,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA05D189C</NID>
-              <NAME>sceDdr_driver_A05D189C</NAME>
+              <NAME>sceDdrSetupEmcTiming</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xD154ABFE</NID>
@@ -83856,7 +83856,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD8910A05</NID>
-              <NAME>sceDdr_driver_D8910A05</NAME>
+              <NAME>sceDdrSetupEmcTiming</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xEF5E4465</NID>
@@ -83896,7 +83896,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6627B052</NID>
-              <NAME>sceDdr_driver_6627B052</NAME>
+              <NAME>sceDdrSetupEmcTiming</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x6835D115</NID>
@@ -83948,7 +83948,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6DE74D80</NID>
-              <NAME>sceDdr_driver_6DE74D80</NAME>
+              <NAME>sceDdrSetupEmcTiming</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x77CD1FB3</NID>
@@ -87956,7 +87956,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2112E686</NID>
-              <NAME>sceSysreg_driver_2112E686</NAME>
+              <NAME>sceSysregMsifD1Open</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x228A73E1</NID>
@@ -88088,7 +88088,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x55B18B84</NID>
-              <NAME>sceSysreg_driver_55B18B84</NAME>
+              <NAME>sceSysregMsifD1PullDown</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x5664F8B5</NID>
@@ -88176,11 +88176,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7B9E9A53</NID>
-              <NAME>sceSysreg_driver_7B9E9A53</NAME>
+              <NAME>sceSysregMsifInsPullUp</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x7BDF0556</NID>
-              <NAME>sceSysreg_driver_7BDF0556</NAME>
+              <NAME>sceSysregMsifInsOpen</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x7C5B543C</NID>
@@ -88260,7 +88260,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8D0FED1E</NID>
-              <NAME>sceSysreg_driver_8D0FED1E</NAME>
+              <NAME>sceSysregUsbDplusPullUp</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x8E2D835D</NID>
@@ -88336,7 +88336,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA46E9CA8</NID>
-              <NAME>sceSysreg_driver_A46E9CA8</NAME>
+              <NAME>sceSysregUsbDplusOpen</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xA9CD1C1F</NID>
@@ -88656,7 +88656,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x191A0EF8</NID>
-              <NAME>sceSysreg_driver_191A0EF8</NAME>
+              <NAME>sceSysregUsbDplusPullUp</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x1B54DE50</NID>
@@ -88664,7 +88664,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1B85BA25</NID>
-              <NAME>sceSysreg_driver_1B85BA25</NAME>
+              <NAME>sceSysregUsbDplusOpen</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x1CD747DC</NID>
@@ -88692,7 +88692,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2399E8CF</NID>
-              <NAME>sceSysreg_driver_2399E8CF</NAME>
+              <NAME>sceSysregMsifD1PullDown</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x239A1CA9</NID>
@@ -88872,7 +88872,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6D971920</NID>
-              <NAME>sceSysreg_driver_6D971920</NAME>
+              <NAME>sceSysregMsifInsOpen</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x6FD6D605</NID>
@@ -88936,7 +88936,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x902E683F</NID>
-              <NAME>sceSysreg_driver_902E683F</NAME>
+              <NAME>sceSysregMsifInsPullUp</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x905E09D5</NID>
@@ -89040,7 +89040,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC3A58865</NID>
-              <NAME>sceSysreg_driver_C3A58865</NAME>
+              <NAME>sceSysregMsifD1Open</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xC7188E11</NID>
@@ -89224,7 +89224,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1CE0278E</NID>
-              <NAME>sceSysreg_driver_1CE0278E</NAME>
+              <NAME>sceSysregMsifD1Open</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x1F22A2C4</NID>
@@ -89256,7 +89256,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2BCB64B5</NID>
-              <NAME>sceSysreg_driver_2BCB64B5</NAME>
+              <NAME>sceSysregMsifInsOpen</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x2DDC732E</NID>
@@ -89316,7 +89316,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4354DDC8</NID>
-              <NAME>sceSysreg_driver_4354DDC8</NAME>
+              <NAME>sceSysregUsbDplusPullUp</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x461BA779</NID>
@@ -89324,7 +89324,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x48C552C0</NID>
-              <NAME>sceSysreg_driver_48C552C0</NAME>
+              <NAME>sceSysregMsifInsPullUp</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x48E1468C</NID>
@@ -89584,7 +89584,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB74A4700</NID>
-              <NAME>sceSysreg_driver_B74A4700</NAME>
+              <NAME>sceSysregUsbDplusOpen</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xB87B15D4</NID>
@@ -89756,7 +89756,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xFB846EA4</NID>
-              <NAME>sceSysreg_driver_FB846EA4</NAME>
+              <NAME>sceSysregMsifD1PullDown</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xFC5BF563</NID>
@@ -89992,7 +89992,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x651A78A1</NID>
-              <NAME>sceSysreg_driver_651A78A1</NAME>
+              <NAME>sceSysregMsifD1PullDown</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x67583EF1</NID>
@@ -90088,7 +90088,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8540AA02</NID>
-              <NAME>sceSysreg_driver_8540AA02</NAME>
+              <NAME>sceSysregMsifInsPullUp</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x86DF1F1A</NID>
@@ -90212,11 +90212,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xBC7CD5C0</NID>
-              <NAME>sceSysreg_driver_BC7CD5C0</NAME>
+              <NAME>sceSysregMsifInsOpen</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xBCAD6E2B</NID>
-              <NAME>sceSysreg_driver_BCAD6E2B</NAME>
+              <NAME>sceSysregMsifD1Open</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xBCB44334</NID>
@@ -90232,7 +90232,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC1611CB8</NID>
-              <NAME>sceSysreg_driver_C1611CB8</NAME>
+              <NAME>sceSysregUsbDplusOpen</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xC168E080</NID>
@@ -90340,7 +90340,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF79757CF</NID>
-              <NAME>sceSysregAtaBusClockEnable</NAME>
+              <NAME>sceSysregUsbDplusPullUp</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xF89CB41B</NID>
@@ -90528,7 +90528,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x42A0B3A0</NID>
-              <NAME>sceSysreg_driver_42A0B3A0</NAME>
+              <NAME>sceSysregMsifD1Open</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x43099F52</NID>
@@ -90632,7 +90632,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5FD6AE11</NID>
-              <NAME>sceSysreg_driver_5FD6AE11</NAME>
+              <NAME>sceSysregMsifInsOpen</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x66176EC2</NID>
@@ -90732,7 +90732,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x895B6321</NID>
-              <NAME>sceSysreg_driver_895B6321</NAME>
+              <NAME>sceSysregUsbDplusOpen</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x8A119285</NID>
@@ -90792,7 +90792,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xBDC36175</NID>
-              <NAME>sceSysregAtaBusClockEnable</NAME>
+              <NAME>sceSysregUsbDplusPullUp</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xC127390C</NID>
@@ -90812,7 +90812,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC940FE91</NID>
-              <NAME>sceSysreg_driver_C940FE91</NAME>
+              <NAME>sceSysregMsifD1PullDown</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xC97E57AD</NID>
@@ -90880,7 +90880,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xDF536D02</NID>
-              <NAME>sceSysreg_driver_DF536D02</NAME>
+              <NAME>sceSysregMsifInsPullUp</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xE21D647A</NID>
@@ -90964,7 +90964,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x02A1F862</NID>
-              <NAME>sceSysreg_driver_02A1F862</NAME>
+              <NAME>sceSysregMsifInsOpen</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x030EBAD6</NID>
@@ -91044,7 +91044,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x19DF2827</NID>
-              <NAME>sceSysreg_driver_19DF2827</NAME>
+              <NAME>sceSysregMsifInsPullUp</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x1DC62106</NID>
@@ -91088,7 +91088,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2FCFA7CD</NID>
-              <NAME>sceSysregAtaBusClockEnable</NAME>
+              <NAME>sceSysregUsbDplusPullUp</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x3160E8A2</NID>
@@ -91200,7 +91200,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x64C2D131</NID>
-              <NAME>sceSysreg_driver_64C2D131</NAME>
+              <NAME>sceSysregMsifD1PullDown</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x663D5471</NID>
@@ -91344,7 +91344,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xACA3F3A3</NID>
-              <NAME>sceSysreg_driver_ACA3F3A3</NAME>
+              <NAME>sceSysregMsifD1Open</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xAE32DCF5</NID>
@@ -91484,7 +91484,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE440DC4A</NID>
-              <NAME>sceSysreg_driver_E440DC4A</NAME>
+              <NAME>sceSysregUsbDplusOpen</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xE46031A1</NID>
@@ -91604,7 +91604,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x12307A59</NID>
-              <NAME>sceSysreg_driver_12307A59</NAME>
+              <NAME>sceSysregMsifInsPullUp</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x130FDC12</NID>
@@ -91884,7 +91884,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x754516E3</NID>
-              <NAME>sceSysreg_driver_754516E3</NAME>
+              <NAME>sceSysregUsbDplusOpen</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x7720E2F6</NID>
@@ -91932,7 +91932,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x911B1595</NID>
-              <NAME>sceSysregAtaBusClockEnable</NAME>
+              <NAME>sceSysregUsbDplusPullUp</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x914B6282</NID>
@@ -92060,7 +92060,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB6C46686</NID>
-              <NAME>sceSysreg_driver_B6C46686</NAME>
+              <NAME>sceSysregMsifD1PullDown</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xB6C4E0BC</NID>
@@ -92140,7 +92140,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD0453CDA</NID>
-              <NAME>sceSysreg_driver_D0453CDA</NAME>
+              <NAME>sceSysregMsifInsOpen</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xD0711D15</NID>
@@ -92208,7 +92208,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xEC0A5DC8</NID>
-              <NAME>sceSysreg_driver_EC0A5DC8</NAME>
+              <NAME>sceSysregMsifD1Open</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xED30CBB6</NID>
@@ -92324,7 +92324,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x18D9BFAB</NID>
-              <NAME>sceSysreg_driver_18D9BFAB</NAME>
+              <NAME>sceSysregMsifInsOpen</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x1B6F77C0</NID>
@@ -92336,7 +92336,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1CB5AE24</NID>
-              <NAME>sceSysreg_driver_1CB5AE24</NAME>
+              <NAME>sceSysregMsifInsPullUp</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x22C0CDF3</NID>
@@ -92428,7 +92428,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x371C2599</NID>
-              <NAME>sceSysregAtaBusClockEnable</NAME>
+              <NAME>sceSysregUsbDplusPullUp</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x39FF613D</NID>
@@ -92576,7 +92576,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x75857874</NID>
-              <NAME>sceSysreg_driver_75857874</NAME>
+              <NAME>sceSysregMsifD1PullDown</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x774775CA</NID>
@@ -92748,7 +92748,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC4330C30</NID>
-              <NAME>sceSysreg_driver_C4330C30</NAME>
+              <NAME>sceSysregUsbDplusOpen</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xC4C1F135</NID>
@@ -92864,7 +92864,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF450CD9F</NID>
-              <NAME>sceSysreg_driver_F450CD9F</NAME>
+              <NAME>sceSysregMsifD1Open</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xF5509B44</NID>
@@ -92908,7 +92908,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0AE7EB33</NID>
-              <NAME>sceSysreg_driver_0AE7EB33</NAME>
+              <NAME>sceSysregMsifInsOpen</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x0C207E1B</NID>
@@ -92976,7 +92976,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2841F98A</NID>
-              <NAME>sceSysregAtaBusClockEnable</NAME>
+              <NAME>sceSysregUsbDplusPullUp</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x296B0011</NID>
@@ -93020,7 +93020,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3440E941</NID>
-              <NAME>sceSysreg_driver_3440E941</NAME>
+              <NAME>sceSysregMsifInsPullUp</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x35DFE565</NID>
@@ -93076,7 +93076,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x47E9B7BC</NID>
-              <NAME>sceSysreg_driver_47E9B7BC</NAME>
+              <NAME>sceSysregMsifD1Open</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x48C3CBAA</NID>
@@ -93292,7 +93292,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA07C29A9</NID>
-              <NAME>sceSysreg_driver_A07C29A9</NAME>
+              <NAME>sceSysregMsifD1PullDown</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xA5ADA1B9</NID>
@@ -93364,7 +93364,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xBF0A535F</NID>
-              <NAME>sceSysreg_driver_BF0A535F</NAME>
+              <NAME>sceSysregUsbDplusOpen</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xBF13C118</NID>
@@ -93544,7 +93544,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1561BCD2</NID>
-              <NAME>sceSysregAtaBusClockEnable</NAME>
+              <NAME>sceSysregUsbDplusPullUp</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x15786501</NID>
@@ -93632,7 +93632,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x33EE43F0</NID>
-              <NAME>sceSysreg_driver_33EE43F0</NAME>
+              <NAME>sceSysregMsifD1PullDown</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x35C23493</NID>
@@ -93720,7 +93720,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4C0BED71</NID>
-              <NAME>sceSysreg_driver_4C0BED71</NAME>
+              <NAME>sceSysregMsifInsOpen</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x4DB0C55D</NID>
@@ -93808,7 +93808,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6DA9347D</NID>
-              <NAME>sceSysreg_driver_6DA9347D</NAME>
+              <NAME>sceSysregMsifD1Open</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x6F3B6D7D</NID>
@@ -93908,7 +93908,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9275DD37</NID>
-              <NAME>sceSysreg_driver_9275DD37</NAME>
+              <NAME>sceSysregUsbDplusOpen</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x9306F27B</NID>
@@ -93948,7 +93948,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9E2F8FD5</NID>
-              <NAME>sceSysreg_driver_9E2F8FD5</NAME>
+              <NAME>sceSysregMsifInsPullUp</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x9EB8C49E</NID>
@@ -96930,7 +96930,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0F7E578A</NID>
-              <NAME>sceUmd_0F7E578A</NAME>
+              <NAME>sceUmdGetMediaManIntrEventFlagId</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x18624052</NID>
@@ -115217,7 +115217,7 @@
           <FUNCTIONS>
             <FUNCTION>
               <NID>0x0530BE4E</NID>
-              <NAME>sceMpegbase_0530BE4E</NAME>
+              <NAME>sceMpegBaseCscChangePixelFormat</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x492B5E4B</NID>
@@ -115260,7 +115260,7 @@
           <FUNCTIONS>
             <FUNCTION>
               <NID>0x0530BE4E</NID>
-              <NAME>sceMpegbase_driver_0530BE4E</NAME>
+              <NAME>sceMpegBaseCscChangePixelFormat</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x27A2982F</NID>
@@ -115333,7 +115333,7 @@
           <FUNCTIONS>
             <FUNCTION>
               <NID>0x0530BE4E</NID>
-              <NAME>sceMpegbase_0530BE4E</NAME>
+              <NAME>sceMpegBaseCscChangePixelFormat</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x304882E1</NID>
@@ -115388,7 +115388,7 @@
           <FUNCTIONS>
             <FUNCTION>
               <NID>0x0530BE4E</NID>
-              <NAME>sceMpegbase_driver_0530BE4E</NAME>
+              <NAME>sceMpegBaseCscChangePixelFormat</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x27A2982F</NID>
@@ -145916,7 +145916,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6741C662</NID>
-              <NAME>scePaf_6741C662</NAME>
+              <NAME>_ZN3paf10MessageBox6SetPosEff</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x67C7567E</NID>
@@ -147424,7 +147424,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF577BC82</NID>
-              <NAME>scePaf_F577BC82</NAME>
+              <NAME>_ZN3paf8PhXmItem12ClearTextureEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xF609FA81</NID>
@@ -149164,7 +149164,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x13CD5095</NID>
-              <NAME>scePaf_13CD5095</NAME>
+              <NAME>_ZN3paf10MessageBox6SetPosEff</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x13DC9679</NID>
@@ -149760,7 +149760,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x39E62C88</NID>
-              <NAME>scePaf_39E62C88</NAME>
+              <NAME>_ZN3paf4View8PageOpenEPKcii</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x3A780B4A</NID>
@@ -149840,7 +149840,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x401602BF</NID>
-              <NAME>scePaf_401602BF</NAME>
+              <NAME>_ZN3paf7SurfaceC1EPNS_11SurfacePoolEii9ImageMode10ImageOrderbi</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x40D21832</NID>
@@ -150656,7 +150656,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x77738F93</NID>
-              <NAME>scePaf_77738F93</NAME>
+              <NAME>_ZN3paf7PhMiconC1EPNS_8PhWidgetEPNS_8PhAppearE</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x77A8B67D</NID>
@@ -151116,7 +151116,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x98AE8AC8</NID>
-              <NAME>scePaf_98AE8AC8</NAME>
+              <NAME>_ZN3paf7Surface4CopyEiPKv10ImageOrderi</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x98C3D167</NID>
@@ -152492,7 +152492,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF86BD417</NID>
-              <NAME>scePaf_F86BD417</NAME>
+              <NAME>_ZN3paf4View8PageOpenEPvii</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xF8E2C2C7</NID>
@@ -153036,7 +153036,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1934D97D</NID>
-              <NAME>scePaf_1934D97D</NAME>
+              <NAME>_ZN3paf7SurfaceC1EPNS_11SurfacePoolEii9ImageMode10ImageOrderbi</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x19598A34</NID>
@@ -153996,7 +153996,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x57A0BD38</NID>
-              <NAME>scePaf_57A0BD38</NAME>
+              <NAME>_ZN3paf4View8PageOpenEPKcii</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x57E3D8E3</NID>
@@ -154008,7 +154008,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x583DD4DD</NID>
-              <NAME>scePaf_583DD4DD</NAME>
+              <NAME>_ZN3paf7PhMiconC1EPNS_8PhWidgetEPNS_8PhAppearE</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x58547820</NID>
@@ -155612,7 +155612,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC42AD371</NID>
-              <NAME>scePaf_C42AD371</NAME>
+              <NAME>_ZN3paf10MessageBox6SetPosEff</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xC46CBAA6</NID>
@@ -155880,7 +155880,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD5D866B8</NID>
-              <NAME>scePaf_D5D866B8</NAME>
+              <NAME>_ZN3paf4View8PageOpenEPvii</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xD5F000BC</NID>
@@ -156104,7 +156104,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE2B718C8</NID>
-              <NAME>scePaf_E2B718C8</NAME>
+              <NAME>_ZN3paf7Surface4CopyEiPKv10ImageOrderi</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xE2E0836D</NID>
@@ -156884,7 +156884,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x159743F7</NID>
-              <NAME>scePaf_159743F7</NAME>
+              <NAME>_ZN3paf7PhMiconC1EPNS_8PhWidgetEPNS_8PhAppearE</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x15A036E0</NID>
@@ -158784,7 +158784,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8E1A7FC2</NID>
-              <NAME>scePaf_8E1A7FC2</NAME>
+              <NAME>_ZN3paf4View8PageOpenEPvii</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x8ECEC44D</NID>
@@ -159752,7 +159752,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xCEA5355F</NID>
-              <NAME>scePaf_CEA5355F</NAME>
+              <NAME>_ZN3paf7SurfaceC1EPNS_11SurfacePoolEii9ImageMode10ImageOrderbi</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xCEFE6D4B</NID>
@@ -159908,7 +159908,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD9B78738</NID>
-              <NAME>scePaf_D9B78738</NAME>
+              <NAME>_ZN3paf7Surface4CopyEiPKv10ImageOrderi</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xDA647DEA</NID>
@@ -160148,7 +160148,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE9DCC3DB</NID>
-              <NAME>scePaf_E9DCC3DB</NAME>
+              <NAME>_ZN3paf4View8PageOpenEPKcii</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xE9EE734D</NID>
@@ -160332,7 +160332,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF3786724</NID>
-              <NAME>scePaf_F3786724</NAME>
+              <NAME>_ZN3paf10MessageBox6SetPosEff</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xF37DF77C</NID>
@@ -160720,7 +160720,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0C90B564</NID>
-              <NAME>scePaf_0C90B564</NAME>
+              <NAME>_ZN3paf4View8PageOpenEPvii</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x0CAD9E8D</NID>
@@ -161096,7 +161096,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x23F3099B</NID>
-              <NAME>scePaf_23F3099B</NAME>
+              <NAME>_ZN3paf7SurfaceC1EPNS_11SurfacePoolEii9ImageMode10ImageOrderbi</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x242F5974</NID>
@@ -161628,7 +161628,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4713EFCC</NID>
-              <NAME>scePaf_4713EFCC</NAME>
+              <NAME>_ZN3paf7Surface4CopyEiPKv10ImageOrderi</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x47B1DE7E</NID>
@@ -161936,7 +161936,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5AE49993</NID>
-              <NAME>scePaf_5AE49993</NAME>
+              <NAME>_ZN3paf4View8PageOpenEPKcii</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x5B647FA6</NID>
@@ -162304,7 +162304,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x70E47847</NID>
-              <NAME>scePaf_70E47847</NAME>
+              <NAME>_ZN3paf10MessageBox6SetPosEff</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x71135025</NID>
@@ -163796,7 +163796,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xCED6FE5D</NID>
-              <NAME>scePaf_CED6FE5D</NAME>
+              <NAME>_ZN3paf7PhMiconC1EPNS_8PhWidgetEPNS_8PhAppearE</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xCEEA61B3</NID>
@@ -164668,7 +164668,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x065EE751</NID>
-              <NAME>scePaf_065EE751</NAME>
+              <NAME>_ZN3paf7PhMiconC1EPNS_8PhWidgetEPNS_8PhAppearE</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x066E88F9</NID>
@@ -164708,7 +164708,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x08016AEB</NID>
-              <NAME>scePaf_08016AEB</NAME>
+              <NAME>_ZN3paf10MessageBox6SetPosEff</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x0813CA04</NID>
@@ -166468,7 +166468,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x77047679</NID>
-              <NAME>scePaf_77047679</NAME>
+              <NAME>_ZN3paf7SurfaceC1EPNS_11SurfacePoolEii9ImageMode10ImageOrderbi</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x7706F82B</NID>
@@ -166832,7 +166832,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8A88A4D1</NID>
-              <NAME>scePaf_8A88A4D1</NAME>
+              <NAME>_ZN3paf4View8PageOpenEPKcii</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x8AA8EF37</NID>
@@ -166952,7 +166952,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9165DA3D</NID>
-              <NAME>scePaf_9165DA3D</NAME>
+              <NAME>_ZN3paf4View8PageOpenEPvii</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x91E4AFE6</NID>
@@ -168180,7 +168180,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xDF52FA41</NID>
-              <NAME>scePaf_DF52FA41</NAME>
+              <NAME>_ZN3paf7Surface4CopyEiPKv10ImageOrderi</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xDF84C9FB</NID>
@@ -169036,7 +169036,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1AE724AE</NID>
-              <NAME>scePaf_1AE724AE</NAME>
+              <NAME>_ZN3paf4View8PageOpenEPvii</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x1AF646EC</NID>
@@ -169232,7 +169232,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x27F4E35C</NID>
-              <NAME>scePaf_27F4E35C</NAME>
+              <NAME>_ZN3paf4View8PageOpenEPKcii</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x27F531FF</NID>
@@ -170412,7 +170412,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6D03433C</NID>
-              <NAME>scePaf_6D03433C</NAME>
+              <NAME>_ZN3paf7Surface4CopyEiPKv10ImageOrderi</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x6D1F25D7</NID>
@@ -171320,7 +171320,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA0E3AAE0</NID>
-              <NAME>scePaf_A0E3AAE0</NAME>
+              <NAME>_ZN3paf7SurfaceC1EPNS_11SurfacePoolEii9ImageMode10ImageOrderbi</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xA11DA28D</NID>
@@ -171344,7 +171344,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA1756BC8</NID>
-              <NAME>scePaf_A1756BC8</NAME>
+              <NAME>_ZN3paf7PhMiconC1EPNS_8PhWidgetEPNS_8PhAppearE</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xA17AE3D4</NID>
@@ -171996,7 +171996,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xCFC43228</NID>
-              <NAME>scePaf_CFC43228</NAME>
+              <NAME>_ZN3paf10MessageBox6SetPosEff</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xCFC5F330</NID>
@@ -174708,7 +174708,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6DDB0F06</NID>
-              <NAME>scePaf_6DDB0F06</NAME>
+              <NAME>_ZN3paf4View8PageOpenEPvii</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x6E04D484</NID>
@@ -175324,7 +175324,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x98BBA738</NID>
-              <NAME>scePaf_98BBA738</NAME>
+              <NAME>_ZN3paf7PhMiconC1EPNS_8PhWidgetEPNS_8PhAppearE</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x98C430DB</NID>
@@ -175660,7 +175660,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xAFA5B553</NID>
-              <NAME>scePaf_AFA5B553</NAME>
+              <NAME>_ZN3paf10MessageBox6SetPosEff</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xAFC847C0</NID>
@@ -175904,7 +175904,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xBE16F472</NID>
-              <NAME>scePaf_BE16F472</NAME>
+              <NAME>_ZN3paf4View8PageOpenEPKcii</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xBE464CF7</NID>
@@ -175988,7 +175988,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC324ADA2</NID>
-              <NAME>scePaf_C324ADA2</NAME>
+              <NAME>_ZN3paf7SurfaceC1EPNS_11SurfacePoolEii9ImageMode10ImageOrderbi</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xC3E5A302</NID>
@@ -176480,7 +176480,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE0DFE0BE</NID>
-              <NAME>scePaf_E0DFE0BE</NAME>
+              <NAME>_ZN3paf7Surface4CopyEiPKv10ImageOrderi</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xE117BC4F</NID>
@@ -177480,7 +177480,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x17684C98</NID>
-              <NAME>scePaf_17684C98</NAME>
+              <NAME>_ZN3paf4View8PageOpenEPvii</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x179E4263</NID>
@@ -177664,7 +177664,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2207921B</NID>
-              <NAME>scePaf_2207921B</NAME>
+              <NAME>_ZN3paf7Surface4CopyEiPKv10ImageOrderi</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x221CBEA3</NID>
@@ -177872,7 +177872,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2C5A0BAF</NID>
-              <NAME>scePaf_2C5A0BAF</NAME>
+              <NAME>_ZN3paf7PhMiconC1EPNS_8PhWidgetEPNS_8PhAppearE</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x2CF5806E</NID>
@@ -179868,7 +179868,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA522E19E</NID>
-              <NAME>scePaf_A522E19E</NAME>
+              <NAME>_ZN3paf7SurfaceC1EPNS_11SurfacePoolEii9ImageMode10ImageOrderbi</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xA5605108</NID>
@@ -180344,7 +180344,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC066F497</NID>
-              <NAME>scePaf_C066F497</NAME>
+              <NAME>_ZN3paf10MessageBox6SetPosEff</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xC103E611</NID>
@@ -180952,7 +180952,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE777219D</NID>
-              <NAME>scePaf_E777219D</NAME>
+              <NAME>_ZN3paf4View8PageOpenEPKcii</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xE78161F1</NID>
@@ -181772,7 +181772,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x197135D4</NID>
-              <NAME>scePaf_197135D4</NAME>
+              <NAME>_ZN3paf7Surface4CopyEiPKv10ImageOrderi</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x19921C26</NID>
@@ -182096,7 +182096,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2F0123DF</NID>
-              <NAME>scePaf_2F0123DF</NAME>
+              <NAME>_ZN3paf7PhMiconC1EPNS_8PhWidgetEPNS_8PhAppearE</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x2F11D666</NID>
@@ -182108,7 +182108,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2F900BF6</NID>
-              <NAME>scePaf_2F900BF6</NAME>
+              <NAME>_ZN3paf7SurfaceC1EPNS_11SurfacePoolEii9ImageMode10ImageOrderbi</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x2F97A555</NID>
@@ -183368,7 +183368,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x755C77C7</NID>
-              <NAME>scePaf_755C77C7</NAME>
+              <NAME>_ZN3paf4View8PageOpenEPKcii</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x755E9DFE</NID>
@@ -183980,7 +183980,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9A7CC83D</NID>
-              <NAME>scePaf_9A7CC83D</NAME>
+              <NAME>_ZN3paf4View8PageOpenEPvii</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x9AB5F53B</NID>
@@ -185096,7 +185096,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xDE91CF77</NID>
-              <NAME>scePaf_DE91CF77</NAME>
+              <NAME>_ZN3paf10MessageBox6SetPosEff</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xDEB353FF</NID>
@@ -187436,7 +187436,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x698098B9</NID>
-              <NAME>scePaf_698098B9</NAME>
+              <NAME>_ZN3paf7PhMiconC1EPNS_8PhWidgetEPNS_8PhAppearE</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x69A1E33B</NID>
@@ -188040,7 +188040,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8D4ACF04</NID>
-              <NAME>scePaf_8D4ACF04</NAME>
+              <NAME>_ZN3paf10MessageBox6SetPosEff</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x8D56550C</NID>
@@ -191158,7 +191158,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1811AD32</NID>
-              <NAME>scePaf_1811AD32</NAME>
+              <NAME>_ZN3paf4View8PageOpenEPvii</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x1943B875</NID>
@@ -191638,7 +191638,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4ADAEF94</NID>
-              <NAME>scePaf_4ADAEF94</NAME>
+              <NAME>_ZN3paf7PhMiconC1EPNS_8PhWidgetEPNS_8PhAppearE</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x4B1A374C</NID>
@@ -191950,7 +191950,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6741C662</NID>
-              <NAME>scePaf_6741C662</NAME>
+              <NAME>_ZN3paf10MessageBox6SetPosEff</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x67C7567E</NID>
@@ -192254,7 +192254,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x846E1F0A</NID>
-              <NAME>scePaf_846E1F0A</NAME>
+              <NAME>_ZN3paf7Surface4CopyEiPKv10ImageOrderi</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x84913A3A</NID>
@@ -193458,11 +193458,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF577BC82</NID>
-              <NAME>scePaf_F577BC82</NAME>
+              <NAME>_ZN3paf8PhXmItem12ClearTextureEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xF609FA81</NID>
-              <NAME>scePaf_F609FA81</NAME>
+              <NAME>_ZN3paf4View8PageOpenEPKcii</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xF6AB6655</NID>
@@ -193510,7 +193510,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xFB3A9617</NID>
-              <NAME>scePaf_FB3A9617</NAME>
+              <NAME>_ZN3paf7SurfaceC1EPNS_11SurfacePoolEii9ImageMode10ImageOrderbi</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xFB3DB2FF</NID>
@@ -195210,7 +195210,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x13CD5095</NID>
-              <NAME>scePaf_13CD5095</NAME>
+              <NAME>_ZN3paf10MessageBox6SetPosEff</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x13DC9679</NID>
@@ -195806,7 +195806,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x39E62C88</NID>
-              <NAME>scePaf_39E62C88</NAME>
+              <NAME>_ZN3paf4View8PageOpenEPKcii</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x3A780B4A</NID>
@@ -195886,7 +195886,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x401602BF</NID>
-              <NAME>scePaf_401602BF</NAME>
+              <NAME>_ZN3paf7SurfaceC1EPNS_11SurfacePoolEii9ImageMode10ImageOrderbi</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x40D21832</NID>
@@ -196702,7 +196702,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x77738F93</NID>
-              <NAME>scePaf_77738F93</NAME>
+              <NAME>_ZN3paf7PhMiconC1EPNS_8PhWidgetEPNS_8PhAppearE</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x77A8B67D</NID>
@@ -197162,7 +197162,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x98AE8AC8</NID>
-              <NAME>scePaf_98AE8AC8</NAME>
+              <NAME>_ZN3paf7Surface4CopyEiPKv10ImageOrderi</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x98C3D167</NID>
@@ -198538,7 +198538,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF86BD417</NID>
-              <NAME>scePaf_F86BD417</NAME>
+              <NAME>_ZN3paf4View8PageOpenEPvii</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xF8E2C2C7</NID>
@@ -199082,7 +199082,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1934D97D</NID>
-              <NAME>scePaf_1934D97D</NAME>
+              <NAME>_ZN3paf7SurfaceC1EPNS_11SurfacePoolEii9ImageMode10ImageOrderbi</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x19598A34</NID>
@@ -200042,7 +200042,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x57A0BD38</NID>
-              <NAME>scePaf_57A0BD38</NAME>
+              <NAME>_ZN3paf4View8PageOpenEPKcii</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x57E3D8E3</NID>
@@ -200054,7 +200054,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x583DD4DD</NID>
-              <NAME>scePaf_583DD4DD</NAME>
+              <NAME>_ZN3paf7PhMiconC1EPNS_8PhWidgetEPNS_8PhAppearE</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x58547820</NID>
@@ -201658,7 +201658,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC42AD371</NID>
-              <NAME>scePaf_C42AD371</NAME>
+              <NAME>_ZN3paf10MessageBox6SetPosEff</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xC46CBAA6</NID>
@@ -201926,7 +201926,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD5D866B8</NID>
-              <NAME>scePaf_D5D866B8</NAME>
+              <NAME>_ZN3paf4View8PageOpenEPvii</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xD5F000BC</NID>
@@ -202150,7 +202150,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE2B718C8</NID>
-              <NAME>scePaf_E2B718C8</NAME>
+              <NAME>_ZN3paf7Surface4CopyEiPKv10ImageOrderi</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xE2E0836D</NID>
@@ -202930,7 +202930,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x159743F7</NID>
-              <NAME>scePaf_159743F7</NAME>
+              <NAME>_ZN3paf7PhMiconC1EPNS_8PhWidgetEPNS_8PhAppearE</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x15A036E0</NID>
@@ -204830,7 +204830,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8E1A7FC2</NID>
-              <NAME>scePaf_8E1A7FC2</NAME>
+              <NAME>_ZN3paf4View8PageOpenEPvii</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x8ECEC44D</NID>
@@ -205798,7 +205798,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xCEA5355F</NID>
-              <NAME>scePaf_CEA5355F</NAME>
+              <NAME>_ZN3paf7SurfaceC1EPNS_11SurfacePoolEii9ImageMode10ImageOrderbi</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xCEFE6D4B</NID>
@@ -205954,7 +205954,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD9B78738</NID>
-              <NAME>scePaf_D9B78738</NAME>
+              <NAME>_ZN3paf7Surface4CopyEiPKv10ImageOrderi</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xDA647DEA</NID>
@@ -206194,7 +206194,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE9DCC3DB</NID>
-              <NAME>scePaf_E9DCC3DB</NAME>
+              <NAME>_ZN3paf4View8PageOpenEPKcii</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xE9EE734D</NID>
@@ -206378,7 +206378,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF3786724</NID>
-              <NAME>scePaf_F3786724</NAME>
+              <NAME>_ZN3paf10MessageBox6SetPosEff</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xF37DF77C</NID>
@@ -206766,7 +206766,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0C90B564</NID>
-              <NAME>scePaf_0C90B564</NAME>
+              <NAME>_ZN3paf4View8PageOpenEPvii</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x0CAD9E8D</NID>
@@ -207142,7 +207142,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x23F3099B</NID>
-              <NAME>scePaf_23F3099B</NAME>
+              <NAME>_ZN3paf7SurfaceC1EPNS_11SurfacePoolEii9ImageMode10ImageOrderbi</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x242F5974</NID>
@@ -207674,7 +207674,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4713EFCC</NID>
-              <NAME>scePaf_4713EFCC</NAME>
+              <NAME>_ZN3paf7Surface4CopyEiPKv10ImageOrderi</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x47B1DE7E</NID>
@@ -207982,7 +207982,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5AE49993</NID>
-              <NAME>scePaf_5AE49993</NAME>
+              <NAME>_ZN3paf4View8PageOpenEPKcii</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x5B647FA6</NID>
@@ -208350,7 +208350,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x70E47847</NID>
-              <NAME>scePaf_70E47847</NAME>
+              <NAME>_ZN3paf10MessageBox6SetPosEff</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x71135025</NID>
@@ -209842,7 +209842,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xCED6FE5D</NID>
-              <NAME>scePaf_CED6FE5D</NAME>
+              <NAME>_ZN3paf7PhMiconC1EPNS_8PhWidgetEPNS_8PhAppearE</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xCEEA61B3</NID>
@@ -210714,7 +210714,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x065EE751</NID>
-              <NAME>scePaf_065EE751</NAME>
+              <NAME>_ZN3paf7PhMiconC1EPNS_8PhWidgetEPNS_8PhAppearE</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x066E88F9</NID>
@@ -210754,7 +210754,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x08016AEB</NID>
-              <NAME>scePaf_08016AEB</NAME>
+              <NAME>_ZN3paf10MessageBox6SetPosEff</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x0813CA04</NID>
@@ -212502,7 +212502,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x77047679</NID>
-              <NAME>scePaf_77047679</NAME>
+              <NAME>_ZN3paf7SurfaceC1EPNS_11SurfacePoolEii9ImageMode10ImageOrderbi</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x7706F82B</NID>
@@ -212866,7 +212866,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8A88A4D1</NID>
-              <NAME>scePaf_8A88A4D1</NAME>
+              <NAME>_ZN3paf4View8PageOpenEPKcii</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x8AA8EF37</NID>
@@ -212986,7 +212986,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9165DA3D</NID>
-              <NAME>scePaf_9165DA3D</NAME>
+              <NAME>_ZN3paf4View8PageOpenEPvii</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x91E4AFE6</NID>
@@ -214210,7 +214210,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xDF52FA41</NID>
-              <NAME>scePaf_DF52FA41</NAME>
+              <NAME>_ZN3paf7Surface4CopyEiPKv10ImageOrderi</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xDF84C9FB</NID>
@@ -215066,7 +215066,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1AE724AE</NID>
-              <NAME>scePaf_1AE724AE</NAME>
+              <NAME>_ZN3paf4View8PageOpenEPvii</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x1AF646EC</NID>
@@ -215262,7 +215262,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x27F4E35C</NID>
-              <NAME>scePaf_27F4E35C</NAME>
+              <NAME>_ZN3paf4View8PageOpenEPKcii</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x27F531FF</NID>
@@ -216434,7 +216434,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6D03433C</NID>
-              <NAME>scePaf_6D03433C</NAME>
+              <NAME>_ZN3paf7Surface4CopyEiPKv10ImageOrderi</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x6D1F25D7</NID>
@@ -217338,7 +217338,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA0E3AAE0</NID>
-              <NAME>scePaf_A0E3AAE0</NAME>
+              <NAME>_ZN3paf7SurfaceC1EPNS_11SurfacePoolEii9ImageMode10ImageOrderbi</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xA11DA28D</NID>
@@ -217362,7 +217362,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA1756BC8</NID>
-              <NAME>scePaf_A1756BC8</NAME>
+              <NAME>_ZN3paf7PhMiconC1EPNS_8PhWidgetEPNS_8PhAppearE</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xA17AE3D4</NID>
@@ -218014,7 +218014,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xCFC43228</NID>
-              <NAME>scePaf_CFC43228</NAME>
+              <NAME>_ZN3paf10MessageBox6SetPosEff</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xCFC5F330</NID>
@@ -220722,7 +220722,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6DDB0F06</NID>
-              <NAME>scePaf_6DDB0F06</NAME>
+              <NAME>_ZN3paf4View8PageOpenEPvii</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x6E04D484</NID>
@@ -221338,7 +221338,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x98BBA738</NID>
-              <NAME>scePaf_98BBA738</NAME>
+              <NAME>_ZN3paf7PhMiconC1EPNS_8PhWidgetEPNS_8PhAppearE</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x98C430DB</NID>
@@ -221674,7 +221674,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xAFA5B553</NID>
-              <NAME>scePaf_AFA5B553</NAME>
+              <NAME>_ZN3paf10MessageBox6SetPosEff</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xAFC847C0</NID>
@@ -221918,7 +221918,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xBE16F472</NID>
-              <NAME>scePaf_BE16F472</NAME>
+              <NAME>_ZN3paf4View8PageOpenEPKcii</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xBE464CF7</NID>
@@ -222002,7 +222002,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC324ADA2</NID>
-              <NAME>scePaf_C324ADA2</NAME>
+              <NAME>_ZN3paf7SurfaceC1EPNS_11SurfacePoolEii9ImageMode10ImageOrderbi</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xC3E5A302</NID>
@@ -222494,7 +222494,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE0DFE0BE</NID>
-              <NAME>scePaf_E0DFE0BE</NAME>
+              <NAME>_ZN3paf7Surface4CopyEiPKv10ImageOrderi</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xE117BC4F</NID>
@@ -223494,7 +223494,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x17684C98</NID>
-              <NAME>scePaf_17684C98</NAME>
+              <NAME>_ZN3paf4View8PageOpenEPvii</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x179E4263</NID>
@@ -223678,7 +223678,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2207921B</NID>
-              <NAME>scePaf_2207921B</NAME>
+              <NAME>_ZN3paf7Surface4CopyEiPKv10ImageOrderi</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x221CBEA3</NID>
@@ -223886,7 +223886,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2C5A0BAF</NID>
-              <NAME>scePaf_2C5A0BAF</NAME>
+              <NAME>_ZN3paf7PhMiconC1EPNS_8PhWidgetEPNS_8PhAppearE</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x2CF5806E</NID>
@@ -225882,7 +225882,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA522E19E</NID>
-              <NAME>scePaf_A522E19E</NAME>
+              <NAME>_ZN3paf7SurfaceC1EPNS_11SurfacePoolEii9ImageMode10ImageOrderbi</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xA5605108</NID>
@@ -226358,7 +226358,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC066F497</NID>
-              <NAME>scePaf_C066F497</NAME>
+              <NAME>_ZN3paf10MessageBox6SetPosEff</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xC103E611</NID>
@@ -226966,7 +226966,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE777219D</NID>
-              <NAME>scePaf_E777219D</NAME>
+              <NAME>_ZN3paf4View8PageOpenEPKcii</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xE78161F1</NID>
@@ -227786,7 +227786,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x197135D4</NID>
-              <NAME>scePaf_197135D4</NAME>
+              <NAME>_ZN3paf7Surface4CopyEiPKv10ImageOrderi</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x19921C26</NID>
@@ -228110,7 +228110,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2F0123DF</NID>
-              <NAME>scePaf_2F0123DF</NAME>
+              <NAME>_ZN3paf7PhMiconC1EPNS_8PhWidgetEPNS_8PhAppearE</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x2F11D666</NID>
@@ -228122,7 +228122,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2F900BF6</NID>
-              <NAME>scePaf_2F900BF6</NAME>
+              <NAME>_ZN3paf7SurfaceC1EPNS_11SurfacePoolEii9ImageMode10ImageOrderbi</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x2F97A555</NID>
@@ -229382,7 +229382,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x755C77C7</NID>
-              <NAME>scePaf_755C77C7</NAME>
+              <NAME>_ZN3paf4View8PageOpenEPKcii</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x755E9DFE</NID>
@@ -229994,7 +229994,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9A7CC83D</NID>
-              <NAME>scePaf_9A7CC83D</NAME>
+              <NAME>_ZN3paf4View8PageOpenEPvii</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x9AB5F53B</NID>
@@ -231110,7 +231110,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xDE91CF77</NID>
-              <NAME>scePaf_DE91CF77</NAME>
+              <NAME>_ZN3paf10MessageBox6SetPosEff</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xDEB353FF</NID>
@@ -232610,7 +232610,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3876721B</NID>
-              <NAME>scePaf_3876721B</NAME>
+              <NAME>_ZN3paf4View8PageOpenEPKcii</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x3876DCDA</NID>
@@ -232734,7 +232734,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3F65FC71</NID>
-              <NAME>scePaf_3F65FC71</NAME>
+              <NAME>_ZN3paf7SurfaceC1EPNS_11SurfacePoolEii9ImageMode10ImageOrderbi</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x404A9D1E</NID>
@@ -233450,7 +233450,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x698098B9</NID>
-              <NAME>scePaf_698098B9</NAME>
+              <NAME>_ZN3paf7PhMiconC1EPNS_8PhWidgetEPNS_8PhAppearE</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x69A1E33B</NID>
@@ -233922,7 +233922,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x82B37153</NID>
-              <NAME>scePaf_82B37153</NAME>
+              <NAME>_ZN3paf4View8PageOpenEPvii</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x83D049EB</NID>
@@ -234054,7 +234054,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8D4ACF04</NID>
-              <NAME>scePaf_8D4ACF04</NAME>
+              <NAME>_ZN3paf10MessageBox6SetPosEff</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x8D56550C</NID>
@@ -235598,7 +235598,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE9570AA3</NID>
-              <NAME>scePaf_E9570AA3</NAME>
+              <NAME>_ZN3paf7Surface4CopyEiPKv10ImageOrderi</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xE95F9788</NID>
@@ -237024,7 +237024,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xFC45514B</NID>
-              <NAME>scePEQ_FC45514B</NAME>
+              <NAME>scePeqSetCoefs</NAME>
             </FUNCTION>
           </FUNCTIONS>
           <VARIABLES/>
@@ -237047,7 +237047,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xFC45514B</NID>
-              <NAME>scePEQ_driver_FC45514B</NAME>
+              <NAME>scePeqSetCoefs</NAME>
             </FUNCTION>
           </FUNCTIONS>
           <VARIABLES/>
@@ -242184,7 +242184,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x545A7F3C</NID>
-              <NAME>scePower_545A7F3C</NAME>
+              <NAME>scePowerSetClockFrequency300</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x737486F2</NID>
@@ -242232,7 +242232,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA4E93389</NID>
-              <NAME>scePower_A4E93389</NAME>
+              <NAME>scePowerSetClockFrequency280</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xA9D22232</NID>
@@ -242308,7 +242308,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xEBD177D6</NID>
-              <NAME>scePower_EBD177D6</NAME>
+              <NAME>scePowerSetClockFrequency350</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xEDC13FE5</NID>
@@ -242679,7 +242679,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xEBD177D6</NID>
-              <NAME>scePower_driver_EBD177D6</NAME>
+              <NAME>scePowerSetClockFrequency350</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xF52F66EB</NID>
@@ -243464,7 +243464,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x545A7F3C</NID>
-              <NAME>scePower_545A7F3C</NAME>
+              <NAME>scePowerSetClockFrequency300</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x737486F2</NID>
@@ -243512,7 +243512,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA4E93389</NID>
-              <NAME>scePower_A4E93389</NAME>
+              <NAME>scePowerSetClockFrequency280</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xA9D22232</NID>
@@ -243588,7 +243588,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xEBD177D6</NID>
-              <NAME>scePower_EBD177D6</NAME>
+              <NAME>scePowerSetClockFrequency350</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xEDC13FE5</NID>
@@ -243959,7 +243959,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xEBD177D6</NID>
-              <NAME>scePower_driver_EBD177D6</NAME>
+              <NAME>scePowerSetClockFrequency350</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xF52F66EB</NID>
@@ -244744,7 +244744,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x545A7F3C</NID>
-              <NAME>scePower_545A7F3C</NAME>
+              <NAME>scePowerSetClockFrequency300</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x737486F2</NID>
@@ -244792,7 +244792,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA4E93389</NID>
-              <NAME>scePower_A4E93389</NAME>
+              <NAME>scePowerSetClockFrequency280</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xA9D22232</NID>
@@ -244868,7 +244868,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xEBD177D6</NID>
-              <NAME>scePower_EBD177D6</NAME>
+              <NAME>scePowerSetClockFrequency350</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xEDC13FE5</NID>
@@ -245239,7 +245239,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xEBD177D6</NID>
-              <NAME>scePower_driver_EBD177D6</NAME>
+              <NAME>scePowerSetClockFrequency350</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xF52F66EB</NID>
@@ -246024,7 +246024,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x545A7F3C</NID>
-              <NAME>scePower_545A7F3C</NAME>
+              <NAME>scePowerSetClockFrequency300</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x737486F2</NID>
@@ -246072,7 +246072,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA4E93389</NID>
-              <NAME>scePower_A4E93389</NAME>
+              <NAME>scePowerSetClockFrequency280</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xA9D22232</NID>
@@ -246148,7 +246148,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xEBD177D6</NID>
-              <NAME>scePower_EBD177D6</NAME>
+              <NAME>scePowerSetClockFrequency350</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xEDC13FE5</NID>
@@ -246479,7 +246479,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xEBD177D6</NID>
-              <NAME>scePower_driver_EBD177D6</NAME>
+              <NAME>scePowerSetClockFrequency350</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xEBED7B0B</NID>
@@ -247620,7 +247620,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x545A7F3C</NID>
-              <NAME>scePower_545A7F3C</NAME>
+              <NAME>scePowerSetClockFrequency300</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x737486F2</NID>
@@ -247668,7 +247668,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA4E93389</NID>
-              <NAME>scePower_A4E93389</NAME>
+              <NAME>scePowerSetClockFrequency280</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xA9D22232</NID>
@@ -247744,7 +247744,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xEBD177D6</NID>
-              <NAME>scePower_EBD177D6</NAME>
+              <NAME>scePowerSetClockFrequency350</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xEDC13FE5</NID>
@@ -248075,7 +248075,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xEBD177D6</NID>
-              <NAME>scePower_driver_EBD177D6</NAME>
+              <NAME>scePowerSetClockFrequency350</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xEBED7B0B</NID>
@@ -249220,7 +249220,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x545A7F3C</NID>
-              <NAME>scePower_545A7F3C</NAME>
+              <NAME>scePowerSetClockFrequency300</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x737486F2</NID>
@@ -249268,7 +249268,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA4E93389</NID>
-              <NAME>scePower_A4E93389</NAME>
+              <NAME>scePowerSetClockFrequency280</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xA85880D0</NID>
@@ -249348,7 +249348,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xEBD177D6</NID>
-              <NAME>scePower_EBD177D6</NAME>
+              <NAME>scePowerSetClockFrequency350</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xEDC13FE5</NID>
@@ -249707,7 +249707,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xEBD177D6</NID>
-              <NAME>scePower_driver_EBD177D6</NAME>
+              <NAME>scePowerSetClockFrequency350</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xF36E1F37</NID>
@@ -250184,7 +250184,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x545A7F3C</NID>
-              <NAME>scePower_545A7F3C</NAME>
+              <NAME>scePowerSetClockFrequency300</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x737486F2</NID>
@@ -250232,7 +250232,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA4E93389</NID>
-              <NAME>scePower_A4E93389</NAME>
+              <NAME>scePowerSetClockFrequency280</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xA85880D0</NID>
@@ -250312,7 +250312,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xEBD177D6</NID>
-              <NAME>scePower_EBD177D6</NAME>
+              <NAME>scePowerSetClockFrequency350</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xEDC13FE5</NID>
@@ -250671,7 +250671,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xEBD177D6</NID>
-              <NAME>scePower_driver_EBD177D6</NAME>
+              <NAME>scePowerSetClockFrequency350</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xF36E1F37</NID>
@@ -251148,7 +251148,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x545A7F3C</NID>
-              <NAME>scePower_545A7F3C</NAME>
+              <NAME>scePowerSetClockFrequency300</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x737486F2</NID>
@@ -251196,7 +251196,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA4E93389</NID>
-              <NAME>scePower_A4E93389</NAME>
+              <NAME>scePowerSetClockFrequency280</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xA85880D0</NID>
@@ -251276,7 +251276,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xEBD177D6</NID>
-              <NAME>scePower_EBD177D6</NAME>
+              <NAME>scePowerSetClockFrequency350</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xEDC13FE5</NID>
@@ -251639,7 +251639,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xEBD177D6</NID>
-              <NAME>scePower_driver_EBD177D6</NAME>
+              <NAME>scePowerSetClockFrequency350</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xEEFB2ACF</NID>
@@ -252788,7 +252788,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2AD8C677</NID>
-              <NAME>sceNetAdhocAuth_driver_2AD8C677</NAME>
+              <NAME>_sce_pspnet_adhoc_prp_resume</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x2E6AA271</NID>
@@ -252800,7 +252800,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6CE209A3</NID>
-              <NAME>sceNetAdhocAuth_driver_6CE209A3</NAME>
+              <NAME>_sce_pspnet_adhoc_prp_suspend</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x76F26AB0</NID>
@@ -252851,7 +252851,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2AD8C677</NID>
-              <NAME>sceNetAdhocAuth_lib_2AD8C677</NAME>
+              <NAME>_sce_pspnet_adhoc_prp_resume</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x2E6AA271</NID>
@@ -252863,7 +252863,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6CE209A3</NID>
-              <NAME>sceNetAdhocAuth_lib_6CE209A3</NAME>
+              <NAME>_sce_pspnet_adhoc_prp_suspend</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x76F26AB0</NID>
@@ -254088,7 +254088,7 @@
           <FUNCTIONS>
             <FUNCTION>
               <NID>0x2595064C</NID>
-              <NAME>sceNetInet_lib_2595064C</NAME>
+              <NAME>sceNetInetInetNtoa</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x3D905F34</NID>
@@ -254152,7 +254152,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB3FF98EB</NID>
-              <NAME>sceNetInet_lib_B3FF98EB</NAME>
+              <NAME>_sce_pspnet_sysctl</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xD7928A6D</NID>
@@ -254380,7 +254380,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2595064C</NID>
-              <NAME>sceNetInet_lib_2595064C</NAME>
+              <NAME>sceNetInetInetNtoa</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x3D905F34</NID>
@@ -254448,7 +254448,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB3FF98EB</NID>
-              <NAME>sceNetInet_lib_B3FF98EB</NAME>
+              <NAME>_sce_pspnet_sysctl</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xD609AD36</NID>
@@ -276971,7 +276971,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2112E686</NID>
-              <NAME>sceSysreg_driver_2112E686</NAME>
+              <NAME>sceSysregMsifD1Open</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x25673620</NID>
@@ -277083,7 +277083,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x55B18B84</NID>
-              <NAME>sceSysreg_driver_55B18B84</NAME>
+              <NAME>sceSysregMsifD1PullDown</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x5664F8B5</NID>
@@ -277167,11 +277167,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7B9E9A53</NID>
-              <NAME>sceSysreg_driver_7B9E9A53</NAME>
+              <NAME>sceSysregMsifInsPullUp</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x7BDF0556</NID>
-              <NAME>sceSysreg_driver_7BDF0556</NAME>
+              <NAME>sceSysregMsifInsOpen</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x7C5B543C</NID>
@@ -277239,7 +277239,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8D0FED1E</NID>
-              <NAME>sceSysreg_driver_8D0FED1E</NAME>
+              <NAME>sceSysregUsbDplusPullUp</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x8E2D835D</NID>
@@ -277303,7 +277303,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA46E9CA8</NID>
-              <NAME>sceSysreg_driver_A46E9CA8</NAME>
+              <NAME>sceSysregUsbDplusOpen</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xA9CD1C1F</NID>
@@ -280584,7 +280584,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x96527E8A</NID>
-              <NAME>sceUmdMan_driver_96527E8A</NAME>
+              <NAME>sceUmdManRandTranslationReply</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x98345381</NID>
@@ -290008,7 +290008,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x71269BEF</NID>
-              <NAME>sceUtility_private_71269BEF</NAME>
+              <NAME>sceUtilityDialogWaitStartSema</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xA5168A5D</NID>
@@ -290020,7 +290020,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB96C67EC</NID>
-              <NAME>sceUtility_private_B96C67EC</NAME>
+              <NAME>sceUtilityDialogSignalEndSema</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xE01FE32A</NID>

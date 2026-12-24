@@ -148,7 +148,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7251F5AB</NID>
-              <NAME>sceDdr_driver_7251F5AB</NAME>
+              <NAME>sceDdrSetupEmcTiming</NAME>
               <VERSIONS>
                 <VERSION>3.50</VERSION>
                 <VERSION>3.51</VERSION>
@@ -329,7 +329,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5171D4DA</NID>
-              <NAME>sceDdr_driver_5171D4DA</NAME>
+              <NAME>sceDdrSetupEmcTiming</NAME>
               <VERSIONS>
                 <VERSION>3.70</VERSION>
                 <VERSION>3.71</VERSION>
@@ -449,7 +449,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x02F72FA1</NID>
-              <NAME>sceDdr_driver_02F72FA1</NAME>
+              <NAME>sceDdrSetupEmcTiming</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -665,7 +665,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB79A7F13</NID>
-              <NAME>sceDdr_driver_B79A7F13</NAME>
+              <NAME>sceDdrSetupEmcTiming</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -805,7 +805,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xFEF52B1C</NID>
-              <NAME>sceDdr_driver_FEF52B1C</NAME>
+              <NAME>sceDdrSetupEmcTiming</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -967,7 +967,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD341BACD</NID>
-              <NAME>sceDdr_driver_D341BACD</NAME>
+              <NAME>sceDdrSetupEmcTiming</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -1065,7 +1065,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA05D189C</NID>
-              <NAME>sceDdr_driver_A05D189C</NAME>
+              <NAME>sceDdrSetupEmcTiming</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -1167,7 +1167,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD8910A05</NID>
-              <NAME>sceDdr_driver_D8910A05</NAME>
+              <NAME>sceDdrSetupEmcTiming</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -1281,7 +1281,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6627B052</NID>
-              <NAME>sceDdr_driver_6627B052</NAME>
+              <NAME>sceDdrSetupEmcTiming</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -1420,7 +1420,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6DE74D80</NID>
-              <NAME>sceDdr_driver_6DE74D80</NAME>
+              <NAME>sceDdrSetupEmcTiming</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -13080,7 +13080,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2112E686</NID>
-              <NAME>sceSysreg_driver_2112E686</NAME>
+              <NAME>sceSysregMsifD1Open</NAME>
               <VERSIONS>
                 <VERSION>3.50</VERSION>
                 <VERSION>3.51</VERSION>
@@ -13550,7 +13550,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x55B18B84</NID>
-              <NAME>sceSysreg_driver_55B18B84</NAME>
+              <NAME>sceSysregMsifD1PullDown</NAME>
               <VERSIONS>
                 <VERSION>3.50</VERSION>
                 <VERSION>3.51</VERSION>
@@ -13840,7 +13840,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7B9E9A53</NID>
-              <NAME>sceSysreg_driver_7B9E9A53</NAME>
+              <NAME>sceSysregMsifInsPullUp</NAME>
               <VERSIONS>
                 <VERSION>3.50</VERSION>
                 <VERSION>3.51</VERSION>
@@ -13850,7 +13850,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7BDF0556</NID>
-              <NAME>sceSysreg_driver_7BDF0556</NAME>
+              <NAME>sceSysregMsifInsOpen</NAME>
               <VERSIONS>
                 <VERSION>3.50</VERSION>
                 <VERSION>3.51</VERSION>
@@ -14190,7 +14190,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8D0FED1E</NID>
-              <NAME>sceSysreg_driver_8D0FED1E</NAME>
+              <NAME>sceSysregUsbDplusPullUp</NAME>
               <VERSIONS>
                 <VERSION>3.50</VERSION>
                 <VERSION>3.51</VERSION>
@@ -14543,7 +14543,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA46E9CA8</NID>
-              <NAME>sceSysreg_driver_A46E9CA8</NAME>
+              <NAME>sceSysregUsbDplusOpen</NAME>
               <VERSIONS>
                 <VERSION>3.50</VERSION>
                 <VERSION>3.51</VERSION>
@@ -15541,7 +15541,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x191A0EF8</NID>
-              <NAME>sceSysreg_driver_191A0EF8</NAME>
+              <NAME>sceSysregUsbDplusPullUp</NAME>
               <VERSIONS>
                 <VERSION>3.70</VERSION>
                 <VERSION>3.71</VERSION>
@@ -15561,7 +15561,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1B85BA25</NID>
-              <NAME>sceSysreg_driver_1B85BA25</NAME>
+              <NAME>sceSysregUsbDplusOpen</NAME>
               <VERSIONS>
                 <VERSION>3.70</VERSION>
                 <VERSION>3.71</VERSION>
@@ -15631,7 +15631,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2399E8CF</NID>
-              <NAME>sceSysreg_driver_2399E8CF</NAME>
+              <NAME>sceSysregMsifD1PullDown</NAME>
               <VERSIONS>
                 <VERSION>3.70</VERSION>
                 <VERSION>3.71</VERSION>
@@ -16081,7 +16081,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6D971920</NID>
-              <NAME>sceSysreg_driver_6D971920</NAME>
+              <NAME>sceSysregMsifInsOpen</NAME>
               <VERSIONS>
                 <VERSION>3.70</VERSION>
                 <VERSION>3.71</VERSION>
@@ -16241,7 +16241,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x902E683F</NID>
-              <NAME>sceSysreg_driver_902E683F</NAME>
+              <NAME>sceSysregMsifInsPullUp</NAME>
               <VERSIONS>
                 <VERSION>3.70</VERSION>
                 <VERSION>3.71</VERSION>
@@ -16501,7 +16501,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC3A58865</NID>
-              <NAME>sceSysreg_driver_C3A58865</NAME>
+              <NAME>sceSysregMsifD1Open</NAME>
               <VERSIONS>
                 <VERSION>3.70</VERSION>
                 <VERSION>3.71</VERSION>
@@ -16948,7 +16948,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1CE0278E</NID>
-              <NAME>sceSysreg_driver_1CE0278E</NAME>
+              <NAME>sceSysregMsifD1Open</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -17020,7 +17020,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2BCB64B5</NID>
-              <NAME>sceSysreg_driver_2BCB64B5</NAME>
+              <NAME>sceSysregMsifInsOpen</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -17155,7 +17155,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4354DDC8</NID>
-              <NAME>sceSysreg_driver_4354DDC8</NAME>
+              <NAME>sceSysregUsbDplusPullUp</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -17173,7 +17173,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x48C552C0</NID>
-              <NAME>sceSysreg_driver_48C552C0</NAME>
+              <NAME>sceSysregMsifInsPullUp</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -17758,7 +17758,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB74A4700</NID>
-              <NAME>sceSysreg_driver_B74A4700</NAME>
+              <NAME>sceSysregUsbDplusOpen</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -18145,7 +18145,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xFB846EA4</NID>
-              <NAME>sceSysreg_driver_FB846EA4</NAME>
+              <NAME>sceSysregMsifD1PullDown</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -18788,7 +18788,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x651A78A1</NID>
-              <NAME>sceSysreg_driver_651A78A1</NAME>
+              <NAME>sceSysregMsifD1PullDown</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -19052,7 +19052,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8540AA02</NID>
-              <NAME>sceSysreg_driver_8540AA02</NAME>
+              <NAME>sceSysregMsifInsPullUp</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -19393,7 +19393,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xBC7CD5C0</NID>
-              <NAME>sceSysreg_driver_BC7CD5C0</NAME>
+              <NAME>sceSysregMsifInsOpen</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -19404,7 +19404,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xBCAD6E2B</NID>
-              <NAME>sceSysreg_driver_BCAD6E2B</NAME>
+              <NAME>sceSysregMsifD1Open</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -19448,7 +19448,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC1611CB8</NID>
-              <NAME>sceSysreg_driver_C1611CB8</NAME>
+              <NAME>sceSysregUsbDplusOpen</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -19745,7 +19745,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF79757CF</NID>
-              <NAME>sceSysregAtaBusClockEnable</NAME>
+              <NAME>sceSysregUsbDplusPullUp</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -20139,7 +20139,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x42A0B3A0</NID>
-              <NAME>sceSysreg_driver_42A0B3A0</NAME>
+              <NAME>sceSysregMsifD1Open</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -20347,7 +20347,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5FD6AE11</NID>
-              <NAME>sceSysreg_driver_5FD6AE11</NAME>
+              <NAME>sceSysregMsifInsOpen</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -20547,7 +20547,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x895B6321</NID>
-              <NAME>sceSysreg_driver_895B6321</NAME>
+              <NAME>sceSysregUsbDplusOpen</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -20667,7 +20667,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xBDC36175</NID>
-              <NAME>sceSysregAtaBusClockEnable</NAME>
+              <NAME>sceSysregUsbDplusPullUp</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -20707,7 +20707,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC940FE91</NID>
-              <NAME>sceSysreg_driver_C940FE91</NAME>
+              <NAME>sceSysregMsifD1PullDown</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -20843,7 +20843,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xDF536D02</NID>
-              <NAME>sceSysreg_driver_DF536D02</NAME>
+              <NAME>sceSysregMsifInsPullUp</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -21017,7 +21017,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x02A1F862</NID>
-              <NAME>sceSysreg_driver_02A1F862</NAME>
+              <NAME>sceSysregMsifInsOpen</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -21297,7 +21297,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x19DF2827</NID>
-              <NAME>sceSysreg_driver_19DF2827</NAME>
+              <NAME>sceSysregMsifInsPullUp</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -21451,7 +21451,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2FCFA7CD</NID>
-              <NAME>sceSysregAtaBusClockEnable</NAME>
+              <NAME>sceSysregUsbDplusPullUp</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -21843,7 +21843,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x64C2D131</NID>
-              <NAME>sceSysreg_driver_64C2D131</NAME>
+              <NAME>sceSysregMsifD1PullDown</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -22347,7 +22347,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xACA3F3A3</NID>
-              <NAME>sceSysreg_driver_ACA3F3A3</NAME>
+              <NAME>sceSysregMsifD1Open</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -22837,7 +22837,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE440DC4A</NID>
-              <NAME>sceSysreg_driver_E440DC4A</NAME>
+              <NAME>sceSysregUsbDplusOpen</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -23173,7 +23173,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x12307A59</NID>
-              <NAME>sceSysreg_driver_12307A59</NAME>
+              <NAME>sceSysregMsifInsPullUp</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -23663,7 +23663,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x754516E3</NID>
-              <NAME>sceSysreg_driver_754516E3</NAME>
+              <NAME>sceSysregUsbDplusOpen</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -23747,7 +23747,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x911B1595</NID>
-              <NAME>sceSysregAtaBusClockEnable</NAME>
+              <NAME>sceSysregUsbDplusPullUp</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -23971,7 +23971,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB6C46686</NID>
-              <NAME>sceSysreg_driver_B6C46686</NAME>
+              <NAME>sceSysregMsifD1PullDown</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -24111,7 +24111,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD0453CDA</NID>
-              <NAME>sceSysreg_driver_D0453CDA</NAME>
+              <NAME>sceSysregMsifInsOpen</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -24230,7 +24230,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xEC0A5DC8</NID>
-              <NAME>sceSysreg_driver_EC0A5DC8</NAME>
+              <NAME>sceSysregMsifD1Open</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -24465,7 +24465,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x18D9BFAB</NID>
-              <NAME>sceSysreg_driver_18D9BFAB</NAME>
+              <NAME>sceSysregMsifInsOpen</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -24492,7 +24492,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1CB5AE24</NID>
-              <NAME>sceSysreg_driver_1CB5AE24</NAME>
+              <NAME>sceSysregMsifInsPullUp</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -24699,7 +24699,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x371C2599</NID>
-              <NAME>sceSysregAtaBusClockEnable</NAME>
+              <NAME>sceSysregUsbDplusPullUp</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -25032,7 +25032,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x75857874</NID>
-              <NAME>sceSysreg_driver_75857874</NAME>
+              <NAME>sceSysregMsifD1PullDown</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -25419,7 +25419,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC4330C30</NID>
-              <NAME>sceSysreg_driver_C4330C30</NAME>
+              <NAME>sceSysregUsbDplusOpen</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -25680,7 +25680,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF450CD9F</NID>
-              <NAME>sceSysreg_driver_F450CD9F</NAME>
+              <NAME>sceSysregMsifD1Open</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -25803,7 +25803,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0AE7EB33</NID>
-              <NAME>sceSysreg_driver_0AE7EB33</NAME>
+              <NAME>sceSysregMsifInsOpen</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -26024,7 +26024,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2841F98A</NID>
-              <NAME>sceSysregAtaBusClockEnable</NAME>
+              <NAME>sceSysregUsbDplusPullUp</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -26167,7 +26167,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3440E941</NID>
-              <NAME>sceSysreg_driver_3440E941</NAME>
+              <NAME>sceSysregMsifInsPullUp</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -26349,7 +26349,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x47E9B7BC</NID>
-              <NAME>sceSysreg_driver_47E9B7BC</NAME>
+              <NAME>sceSysregMsifD1Open</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -27051,7 +27051,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA07C29A9</NID>
-              <NAME>sceSysreg_driver_A07C29A9</NAME>
+              <NAME>sceSysregMsifD1PullDown</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -27285,7 +27285,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xBF0A535F</NID>
-              <NAME>sceSysreg_driver_BF0A535F</NAME>
+              <NAME>sceSysregUsbDplusOpen</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -27825,7 +27825,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1561BCD2</NID>
-              <NAME>sceSysregAtaBusClockEnable</NAME>
+              <NAME>sceSysregUsbDplusPullUp</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -28001,7 +28001,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x33EE43F0</NID>
-              <NAME>sceSysreg_driver_33EE43F0</NAME>
+              <NAME>sceSysregMsifD1PullDown</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -28177,7 +28177,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4C0BED71</NID>
-              <NAME>sceSysreg_driver_4C0BED71</NAME>
+              <NAME>sceSysregMsifInsOpen</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -28353,7 +28353,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6DA9347D</NID>
-              <NAME>sceSysreg_driver_6DA9347D</NAME>
+              <NAME>sceSysregMsifD1Open</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -28553,7 +28553,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9275DD37</NID>
-              <NAME>sceSysreg_driver_9275DD37</NAME>
+              <NAME>sceSysregUsbDplusOpen</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -28633,7 +28633,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9E2F8FD5</NID>
-              <NAME>sceSysreg_driver_9E2F8FD5</NAME>
+              <NAME>sceSysregMsifInsPullUp</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>

@@ -158,7 +158,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD8910A05</NID>
-              <NAME>sceDdr_driver_D8910A05</NAME>
+              <NAME>sceDdrSetupEmcTiming</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -248,7 +248,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6627B052</NID>
-              <NAME>sceDdr_driver_6627B052</NAME>
+              <NAME>sceDdrSetupEmcTiming</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -665,7 +665,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6DE74D80</NID>
-              <NAME>sceDdr_driver_6DE74D80</NAME>
+              <NAME>sceDdrSetupEmcTiming</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -5509,7 +5509,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x18D9BFAB</NID>
-              <NAME>sceSysreg_driver_18D9BFAB</NAME>
+              <NAME>sceSysregMsifInsOpen</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -5601,7 +5601,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1CB5AE24</NID>
-              <NAME>sceSysreg_driver_1CB5AE24</NAME>
+              <NAME>sceSysregMsifInsPullUp</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -6003,7 +6003,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x371C2599</NID>
-              <NAME>sceSysreg_driver_371C2599</NAME>
+              <NAME>sceSysregUsbDplusPullUp</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -6531,7 +6531,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x75857874</NID>
-              <NAME>sceSysreg_driver_75857874</NAME>
+              <NAME>sceSysregMsifD1PullDown</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -7633,7 +7633,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC4330C30</NID>
-              <NAME>sceSysreg_driver_C4330C30</NAME>
+              <NAME>sceSysregUsbDplusOpen</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -8024,7 +8024,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF450CD9F</NID>
-              <NAME>sceSysreg_driver_F450CD9F</NAME>
+              <NAME>sceSysregMsifD1Open</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -8188,7 +8188,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0AE7EB33</NID>
-              <NAME>sceSysreg_driver_0AE7EB33</NAME>
+              <NAME>sceSysregMsifInsOpen</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -8341,7 +8341,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2841F98A</NID>
-              <NAME>sceSysreg_driver_2841F98A</NAME>
+              <NAME>sceSysregUsbDplusPullUp</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -8440,7 +8440,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3440E941</NID>
-              <NAME>sceSysreg_driver_3440E941</NAME>
+              <NAME>sceSysregMsifInsPullUp</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -8566,7 +8566,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x47E9B7BC</NID>
-              <NAME>sceSysreg_driver_47E9B7BC</NAME>
+              <NAME>sceSysregMsifD1Open</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -9052,7 +9052,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA07C29A9</NID>
-              <NAME>sceSysreg_driver_A07C29A9</NAME>
+              <NAME>sceSysregMsifD1PullDown</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -9214,7 +9214,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xBF0A535F</NID>
-              <NAME>sceSysreg_driver_BF0A535F</NAME>
+              <NAME>sceSysregUsbDplusOpen</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -10069,7 +10069,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1561BCD2</NID>
-              <NAME>sceSysreg_driver_1561BCD2</NAME>
+              <NAME>sceSysregUsbDplusPullUp</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -11367,7 +11367,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x33EE43F0</NID>
-              <NAME>sceSysreg_driver_33EE43F0</NAME>
+              <NAME>sceSysregMsifD1PullDown</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -12665,7 +12665,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4C0BED71</NID>
-              <NAME>sceSysreg_driver_4C0BED71</NAME>
+              <NAME>sceSysregMsifInsOpen</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -13963,7 +13963,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6DA9347D</NID>
-              <NAME>sceSysreg_driver_6DA9347D</NAME>
+              <NAME>sceSysregMsifD1Open</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -15438,7 +15438,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9275DD37</NID>
-              <NAME>sceSysreg_driver_9275DD37</NAME>
+              <NAME>sceSysregUsbDplusOpen</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -16028,7 +16028,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9E2F8FD5</NID>
-              <NAME>sceSysreg_driver_9E2F8FD5</NAME>
+              <NAME>sceSysregMsifInsPullUp</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>

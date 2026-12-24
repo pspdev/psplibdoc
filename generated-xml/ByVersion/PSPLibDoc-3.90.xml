@@ -820,7 +820,7 @@
           <FUNCTIONS>
             <FUNCTION>
               <NID>0x0530BE4E</NID>
-              <NAME>sceMpegbase_0530BE4E</NAME>
+              <NAME>sceMpegBaseCscChangePixelFormat</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x304882E1</NID>
@@ -863,7 +863,7 @@
           <FUNCTIONS>
             <FUNCTION>
               <NID>0x0530BE4E</NID>
-              <NAME>sceMpegbase_driver_0530BE4E</NAME>
+              <NAME>sceMpegBaseCscChangePixelFormat</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x304882E1</NID>
@@ -3908,7 +3908,7 @@
           <VARIABLES>
             <VARIABLE>
               <NID>0x966C2237</NID>
-              <NAME>ExceptionManagerForKernel_966C2237</NAME>
+              <NAME>ExcepManCB</NAME>
             </VARIABLE>
           </VARIABLES>
         </LIBRARY>
@@ -11819,7 +11819,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x02F72FA1</NID>
-              <NAME>sceDdr_driver_02F72FA1</NAME>
+              <NAME>sceDdrSetupEmcTiming</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x14853384</NID>
@@ -12699,7 +12699,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1CE0278E</NID>
-              <NAME>sceSysreg_driver_1CE0278E</NAME>
+              <NAME>sceSysregMsifD1Open</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x1F22A2C4</NID>
@@ -12731,7 +12731,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2BCB64B5</NID>
-              <NAME>sceSysreg_driver_2BCB64B5</NAME>
+              <NAME>sceSysregMsifInsOpen</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x2DDC732E</NID>
@@ -12791,7 +12791,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4354DDC8</NID>
-              <NAME>sceSysreg_driver_4354DDC8</NAME>
+              <NAME>sceSysregUsbDplusPullUp</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x461BA779</NID>
@@ -12799,7 +12799,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x48C552C0</NID>
-              <NAME>sceSysreg_driver_48C552C0</NAME>
+              <NAME>sceSysregMsifInsPullUp</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x48E1468C</NID>
@@ -13059,7 +13059,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB74A4700</NID>
-              <NAME>sceSysreg_driver_B74A4700</NAME>
+              <NAME>sceSysregUsbDplusOpen</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xB87B15D4</NID>
@@ -13231,7 +13231,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xFB846EA4</NID>
-              <NAME>sceSysreg_driver_FB846EA4</NAME>
+              <NAME>sceSysregMsifD1PullDown</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xFC5BF563</NID>
@@ -16259,7 +16259,7 @@
           <FUNCTIONS>
             <FUNCTION>
               <NID>0x0530BE4E</NID>
-              <NAME>sceMpegbase_0530BE4E</NAME>
+              <NAME>sceMpegBaseCscChangePixelFormat</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x304882E1</NID>
@@ -16302,7 +16302,7 @@
           <FUNCTIONS>
             <FUNCTION>
               <NID>0x0530BE4E</NID>
-              <NAME>sceMpegbase_driver_0530BE4E</NAME>
+              <NAME>sceMpegBaseCscChangePixelFormat</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x27A2982F</NID>
@@ -26873,7 +26873,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x159743F7</NID>
-              <NAME>scePaf_159743F7</NAME>
+              <NAME>_ZN3paf7PhMiconC1EPNS_8PhWidgetEPNS_8PhAppearE</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x15A036E0</NID>
@@ -28773,7 +28773,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8E1A7FC2</NID>
-              <NAME>scePaf_8E1A7FC2</NAME>
+              <NAME>_ZN3paf4View8PageOpenEPvii</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x8ECEC44D</NID>
@@ -29741,7 +29741,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xCEA5355F</NID>
-              <NAME>scePaf_CEA5355F</NAME>
+              <NAME>_ZN3paf7SurfaceC1EPNS_11SurfacePoolEii9ImageMode10ImageOrderbi</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xCEFE6D4B</NID>
@@ -29897,7 +29897,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD9B78738</NID>
-              <NAME>scePaf_D9B78738</NAME>
+              <NAME>_ZN3paf7Surface4CopyEiPKv10ImageOrderi</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xDA647DEA</NID>
@@ -30137,7 +30137,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE9DCC3DB</NID>
-              <NAME>scePaf_E9DCC3DB</NAME>
+              <NAME>_ZN3paf4View8PageOpenEPKcii</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xE9EE734D</NID>
@@ -30321,7 +30321,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF3786724</NID>
-              <NAME>scePaf_F3786724</NAME>
+              <NAME>_ZN3paf10MessageBox6SetPosEff</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xF37DF77C</NID>
@@ -30971,7 +30971,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x159743F7</NID>
-              <NAME>scePaf_159743F7</NAME>
+              <NAME>_ZN3paf7PhMiconC1EPNS_8PhWidgetEPNS_8PhAppearE</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x15A036E0</NID>
@@ -32871,7 +32871,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8E1A7FC2</NID>
-              <NAME>scePaf_8E1A7FC2</NAME>
+              <NAME>_ZN3paf4View8PageOpenEPvii</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x8ECEC44D</NID>
@@ -33839,7 +33839,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xCEA5355F</NID>
-              <NAME>scePaf_CEA5355F</NAME>
+              <NAME>_ZN3paf7SurfaceC1EPNS_11SurfacePoolEii9ImageMode10ImageOrderbi</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xCEFE6D4B</NID>
@@ -33995,7 +33995,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD9B78738</NID>
-              <NAME>scePaf_D9B78738</NAME>
+              <NAME>_ZN3paf7Surface4CopyEiPKv10ImageOrderi</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xDA647DEA</NID>
@@ -34235,7 +34235,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE9DCC3DB</NID>
-              <NAME>scePaf_E9DCC3DB</NAME>
+              <NAME>_ZN3paf4View8PageOpenEPKcii</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xE9EE734D</NID>
@@ -34419,7 +34419,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF3786724</NID>
-              <NAME>scePaf_F3786724</NAME>
+              <NAME>_ZN3paf10MessageBox6SetPosEff</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xF37DF77C</NID>
@@ -36757,7 +36757,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2AD8C677</NID>
-              <NAME>sceNetAdhocAuth_driver_2AD8C677</NAME>
+              <NAME>_sce_pspnet_adhoc_prp_resume</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x2E6AA271</NID>
@@ -36769,7 +36769,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6CE209A3</NID>
-              <NAME>sceNetAdhocAuth_driver_6CE209A3</NAME>
+              <NAME>_sce_pspnet_adhoc_prp_suspend</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x76F26AB0</NID>
@@ -36820,7 +36820,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2AD8C677</NID>
-              <NAME>sceNetAdhocAuth_lib_2AD8C677</NAME>
+              <NAME>_sce_pspnet_adhoc_prp_resume</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x2E6AA271</NID>
@@ -36832,7 +36832,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6CE209A3</NID>
-              <NAME>sceNetAdhocAuth_lib_6CE209A3</NAME>
+              <NAME>_sce_pspnet_adhoc_prp_suspend</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x76F26AB0</NID>
@@ -37758,7 +37758,7 @@
           <FUNCTIONS>
             <FUNCTION>
               <NID>0x2595064C</NID>
-              <NAME>sceNetInet_lib_2595064C</NAME>
+              <NAME>sceNetInetInetNtoa</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x3D905F34</NID>
@@ -37822,7 +37822,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB3FF98EB</NID>
-              <NAME>sceNetInet_lib_B3FF98EB</NAME>
+              <NAME>_sce_pspnet_sysctl</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xD7928A6D</NID>

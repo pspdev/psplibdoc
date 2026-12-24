@@ -277,7 +277,7 @@
           <VARIABLES>
             <VARIABLE>
               <NID>0xCDB025FD</NID>
-              <NAME>ExceptionManagerForKernel_CDB025FD</NAME>
+              <NAME>ExcepManCB</NAME>
             </VARIABLE>
           </VARIABLES>
         </LIBRARY>
@@ -3065,7 +3065,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6627B052</NID>
-              <NAME>sceDdr_driver_6627B052</NAME>
+              <NAME>sceDdrSetupEmcTiming</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x6835D115</NID>
@@ -3420,7 +3420,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0AE7EB33</NID>
-              <NAME>sceSysreg_driver_0AE7EB33</NAME>
+              <NAME>sceSysregMsifInsOpen</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x0C207E1B</NID>
@@ -3488,7 +3488,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2841F98A</NID>
-              <NAME>sceSysreg_driver_2841F98A</NAME>
+              <NAME>sceSysregUsbDplusPullUp</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x296B0011</NID>
@@ -3532,7 +3532,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3440E941</NID>
-              <NAME>sceSysreg_driver_3440E941</NAME>
+              <NAME>sceSysregMsifInsPullUp</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x35DFE565</NID>
@@ -3588,7 +3588,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x47E9B7BC</NID>
-              <NAME>sceSysreg_driver_47E9B7BC</NAME>
+              <NAME>sceSysregMsifD1Open</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x48C3CBAA</NID>
@@ -3804,7 +3804,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA07C29A9</NID>
-              <NAME>sceSysreg_driver_A07C29A9</NAME>
+              <NAME>sceSysregMsifD1PullDown</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xA5ADA1B9</NID>
@@ -3876,7 +3876,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xBF0A535F</NID>
-              <NAME>sceSysreg_driver_BF0A535F</NAME>
+              <NAME>sceSysregUsbDplusOpen</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xBF13C118</NID>
@@ -4644,7 +4644,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xEBD177D6</NID>
-              <NAME>scePower_driver_EBD177D6</NAME>
+              <NAME>scePowerSetClockFrequency350</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xEDC13FE5</NID>
@@ -5003,7 +5003,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xEBD177D6</NID>
-              <NAME>scePower_driver_EBD177D6</NAME>
+              <NAME>scePowerSetClockFrequency350</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xF36E1F37</NID>

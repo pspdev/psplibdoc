@@ -20,7 +20,7 @@ sceJpeg,fun,91EED83C,sceJpegDecodeMJpegYCbCr,matching
 sceJpeg,fun,9D47469C,sceJpegCreateMJpeg,matching
 sceJpeg,fun,A06A75C4,sceJpegMJpegCscWithColorOption,matching
 sceJpeg,fun,AC9E70E6,sceJpegInitMJpeg,matching
-sceMpegbase,fun,0530BE4E,sceMpegbase_0530BE4E,
+sceMpegbase,fun,0530BE4E,sceMpegBaseCscChangePixelFormat,matching
 sceMpegbase,fun,0A8847B4,sceMpegbase_0A8847B4,
 sceMpegbase,fun,304882E1,sceMpegBaseCscAvcRange,matching
 sceMpegbase,fun,492B5E4B,sceMpegBaseCscInit,matching
@@ -32,7 +32,7 @@ sceMpegbase,fun,BEA18F91,sceMpegBasePESpacketCopy,matching
 sceMpegbase,fun,CE8EB837,sceMpegBaseCscVme,matching
 sceMpegbase,fun,119D5DDA,sceMpegbase_119D5DDA,
 sceMpegbase,fun,31007FF8,sceMpegbase_31007FF8,
-sceMpegbase_driver,fun,0530BE4E,sceMpegbase_driver_0530BE4E,
+sceMpegbase_driver,fun,0530BE4E,sceMpegBaseCscChangePixelFormat,matching
 sceMpegbase_driver,fun,0A8847B4,sceMpegbase_driver_0A8847B4,
 sceMpegbase_driver,fun,304882E1,sceMpegBaseCscAvcRange,matching
 sceMpegbase_driver,fun,492B5E4B,sceMpegBaseCscInit,matching
@@ -85,7 +85,7 @@ sceJpeg,fun,8F2BB012,sceJpegGetOutputInfo,matching
 sceJpeg,fun,227662D7,sceJpegDecodeMJpegYCbCrSuccessively,matching
 sceJpeg,fun,64B6F978,sceJpegDecodeMJpegSuccessively,matching
 sceJpeg,fun,A06A75C4,sceJpegMJpegCscWithColorOption,matching
-sceMpegbase,fun,0530BE4E,sceMpegbase_0530BE4E,
+sceMpegbase,fun,0530BE4E,sceMpegBaseCscChangePixelFormat,matching
 sceMpegbase,fun,304882E1,sceMpegBaseCscAvcRange,matching
 sceMpegbase,fun,492B5E4B,sceMpegBaseCscInit,matching
 sceMpegbase,fun,7AC0321A,sceMpegBaseYCrCbCopy,matching
@@ -94,7 +94,7 @@ sceMpegbase,fun,AC9E717E,sceMpegbase_AC9E717E,
 sceMpegbase,fun,BE45C284,sceMpegBaseYCrCbCopyVme,matching
 sceMpegbase,fun,BEA18F91,sceMpegBasePESpacketCopy,matching
 sceMpegbase,fun,CE8EB837,sceMpegBaseCscVme,matching
-sceMpegbase_driver,fun,0530BE4E,sceMpegbase_driver_0530BE4E,
+sceMpegbase_driver,fun,0530BE4E,sceMpegBaseCscChangePixelFormat,matching
 sceMpegbase_driver,fun,304882E1,sceMpegBaseCscAvcRange,matching
 sceMpegbase_driver,fun,492B5E4B,sceMpegBaseCscInit,matching
 sceMpegbase_driver,fun,7AC0321A,sceMpegBaseYCrCbCopy,matching

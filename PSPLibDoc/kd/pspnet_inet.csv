@@ -32,7 +32,7 @@ sceNetInet,fun,8CA3A97E,sceNetInetGetPspError,matching
 sceNetInet,fun,1D023504,sceNetInetGetArpInfo,matching
 sceNetInet,fun,2D5868C0,sceNetInetDelArp,matching
 sceNetInet,fun,CCC18C45,sceNetInetAddArp,matching
-sceNetInet_lib,fun,2595064C,sceNetInet_lib_2595064C,
+sceNetInet_lib,fun,2595064C,sceNetInetInetNtoa,matching
 sceNetInet_lib,fun,3D905F34,sceNetConfigGetRouteInfo,matching
 sceNetInet_lib,fun,3FDDB0BA,sceNetConfigDelDefaultRoute,matching
 sceNetInet_lib,fun,4459EAAF,sceNetConfigAddRoute,matching
@@ -48,7 +48,7 @@ sceNetInet_lib,fun,8FE19FC4,sceNetConfigGetDefaultRoute,matching
 sceNetInet_lib,fun,AAF4895A,sceNetConfigSetDNS,matching
 sceNetInet_lib,fun,AC9D90A5,sceNetConfigGetDNS,matching
 sceNetInet_lib,fun,AEE60F84,_sce_pspnet_ioctl_wait,matching
-sceNetInet_lib,fun,B3FF98EB,sceNetInet_lib_B3FF98EB,
+sceNetInet_lib,fun,B3FF98EB,_sce_pspnet_sysctl,matching
 sceNetInet_lib,fun,D7928A6D,sceNetInet_lib_D7928A6D,
 sceNetInet_lib,fun,DC38FEE9,sceNetConfigDelArp,matching
 sceNetInet_lib,fun,DE9E5174,sceNetConfigFlushArp,matching

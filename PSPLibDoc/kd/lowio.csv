@@ -7,7 +7,7 @@ sceDdr_driver,fun,6078F911,sceDdrReadDllDelay,matching
 sceDdr_driver,fun,623A233F,sceDdrSuspend,matching
 sceDdr_driver,fun,655A9AB0,sceDdrWriteMaxAllocate,matching
 sceDdr_driver,fun,6955346C,sceDdr_driver_6955346C,
-sceDdr_driver,fun,7251F5AB,sceDdr_driver_7251F5AB,
+sceDdr_driver,fun,7251F5AB,sceDdrSetupEmcTiming,matching
 sceDdr_driver,fun,8698F5DA,sceDdrEnd,matching
 sceDdr_driver,fun,87D86769,sceDdrFlush,matching
 sceDdr_driver,fun,888129E8,sceDdr_driver_888129E8,
@@ -190,7 +190,7 @@ sceSysreg_driver,fun,1D382514,sceSysregMsifDelaySelect,matching
 sceSysreg_driver,fun,1E18EA43,sceSysregLcdcClkSelect,matching
 sceSysreg_driver,fun,1E9C3607,sceSysregGpioIoDisable,matching
 sceSysreg_driver,fun,20388C9E,sceSysregSircsClkDisable,matching
-sceSysreg_driver,fun,2112E686,sceSysreg_driver_2112E686,
+sceSysreg_driver,fun,2112E686,sceSysregMsifD1Open,matching
 sceSysreg_driver,fun,228A73E1,sceSysregUsbhostClkDisable,matching
 sceSysreg_driver,fun,25673620,sceSysregIntrInit,matching
 sceSysreg_driver,fun,25B0AC52,sceSysregPwmIoDisable,matching
@@ -223,7 +223,7 @@ sceSysreg_driver,fun,4EE8E2C8,sceSysregIntrEnd,matching
 sceSysreg_driver,fun,4F46EEDE,sceSysregGetFuseId,matching
 sceSysreg_driver,fun,4F5AFBBE,sceSysregKirkBusClockEnable,matching
 sceSysreg_driver,fun,53A6838B,sceSysregPllGetBaseFrequency,matching
-sceSysreg_driver,fun,55B18B84,sceSysreg_driver_55B18B84,
+sceSysreg_driver,fun,55B18B84,sceSysregMsifD1PullDown,matching
 sceSysreg_driver,fun,5664F8B5,sceClkcSetCpuGear,matching
 sceSysreg_driver,fun,584AD989,sceClkcSetBusGear,matching
 sceSysreg_driver,fun,58F47EFD,sceSysregIicIoDisable,matching
@@ -245,8 +245,8 @@ sceSysreg_driver,fun,77DED992,sceSysregKeyIoEnable,matching
 sceSysreg_driver,fun,789BD609,sceSysregAwRegABusClockDisable,matching
 sceSysreg_driver,fun,79338EA3,sceSysregAtaIoEnable,matching
 sceSysreg_driver,fun,7A5D2D15,sceSysregPwmIoEnable,matching
-sceSysreg_driver,fun,7B9E9A53,sceSysreg_driver_7B9E9A53,
-sceSysreg_driver,fun,7BDF0556,sceSysreg_driver_7BDF0556,
+sceSysreg_driver,fun,7B9E9A53,sceSysregMsifInsPullUp,matching
+sceSysreg_driver,fun,7BDF0556,sceSysregMsifInsOpen,matching
 sceSysreg_driver,fun,7C5B543C,sceSysregDisableIntr,matching
 sceSysreg_driver,fun,7CC6CBFD,sceSysregEmcddrBusClockEnable,matching
 sceSysreg_driver,fun,7DCA8302,sceSysregPwmClkEnable,matching
@@ -266,7 +266,7 @@ sceSysreg_driver,fun,8B95C17F,sceSysregAtahddIoEnable,matching
 sceSysreg_driver,fun,8BE2D520,sceSysregSemaUnlock,matching
 sceSysreg_driver,fun,8C5C53DE,sceSysregSpiIoEnable,matching
 sceSysreg_driver,fun,8CE2F97A,sceSysregAtahddClkSelect,matching
-sceSysreg_driver,fun,8D0FED1E,sceSysreg_driver_8D0FED1E,
+sceSysreg_driver,fun,8D0FED1E,sceSysregUsbDplusPullUp,matching
 sceSysreg_driver,fun,8E2D835D,sceSysregMsifClkDisable,matching
 sceSysreg_driver,fun,8E2FB536,sceSysregAudioIoDisable,matching
 sceSysreg_driver,fun,8F4F4E96,sceSysregGetFuseConfig,matching
@@ -285,7 +285,7 @@ sceSysreg_driver,fun,A374195E,sceSysregAwResetDisable,matching
 sceSysreg_driver,fun,A3C8E075,sceSysregUsbIoDisable,matching
 sceSysreg_driver,fun,A3E4154C,sceSysregUartClkDisable,matching
 sceSysreg_driver,fun,A41929DA,sceSysreg_driver_A41929DA,
-sceSysreg_driver,fun,A46E9CA8,sceSysreg_driver_A46E9CA8,
+sceSysreg_driver,fun,A46E9CA8,sceSysregUsbDplusOpen,matching
 sceSysreg_driver,fun,A9CD1C1F,sceSysregAudioClkEnable,matching
 sceSysreg_driver,fun,AA63C8BD,sceSysregAudioBusClockEnable,matching
 sceSysreg_driver,fun,AB3185FD,sceClkcSetCpuFrequency,matching
