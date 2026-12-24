@@ -131,9 +131,9 @@ sceNet_lib,fun,B5CE388A,sceNetStrncpy,matching
 sceNet_lib,fun,B755FA98,sceNetConfig80211InfraScanJoinRequest,matching
 sceNet_lib,fun,B9085A96,sceNetStrncasecmp,matching
 sceNet_lib,fun,BCBE14CF,sceNetStrchr,matching
-sceNet_lib,fun,C1D2A7FB,sceNet_lib_C1D2A7FB,
+sceNet_lib,fun,C1D2A7FB,sceNetConfigAddMulticastAddr,matching
 sceNet_lib,fun,CF705E46,sceNetSprintf,matching
-sceNet_lib,fun,CFA79880,sceNet_lib_CFA79880,
+sceNet_lib,fun,CFA79880,sceNetConfigDelMulticastAddr,matching
 sceNet_lib,fun,D8722983,sceNetStrlen,matching
 sceNet_lib,fun,E0A81C7C,sceNetMemcmp,matching
 sceNet_lib,fun,E9D457B6,sceNet_lib_E9D457B6,
@@ -141,9 +141,9 @@ sceNet_lib,fun,EB38431E,sceNet_lib_EB38431E,
 sceNet_lib,fun,EF097716,sceNetMemcpy,matching
 sceNet_lib,fun,F48963C6,sceNetStrrchr,matching
 sceNet_lib,fun,384EFE14,sceNetHmacSha1,matching
-sceNet_lib,fun,3A0668D5,sceNet_lib_3A0668D5,
-sceNet_lib,fun,4A3E75C1,sceNet_lib_4A3E75C1,
-sceNet_lib,fun,8D34E686,sceNet_lib_8D34E686,
+sceNet_lib,fun,3A0668D5,sceNetHmacSha1Transform,matching
+sceNet_lib,fun,4A3E75C1,sceNetHmacSha1Final,matching
+sceNet_lib,fun,8D34E686,sceNetHmacSha1Init,matching
 sceNet_lib,fun,43EE76EC,sceNet_lib_43EE76EC,
 sceNet_lib,fun,C13C9307,sceNetToupper,matching
 sceNet_lib,fun,303A2F80,sceNetStrtoull,matching

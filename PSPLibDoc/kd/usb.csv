@@ -20,11 +20,11 @@ sceUsbBus_driver,fun,C21645A4,sceUsbGetState,matching
 sceUsbBus_driver,fun,C5E53685,sceUsbbdReqCancelAll,matching
 sceUsbBus_driver,fun,CC57EC9D,sceUsbbdReqCancel,matching
 sceUsbBus_driver,fun,E65441C1,sceUsbbdStall,matching
-sceUsbBus_driver,fun,48CCE3C1,sceUsbBus_driver_48CCE3C1,
-sceUsbBus_driver,fun,7B87815D,sceUsbBus_driver_7B87815D,
-sceUsbBus_driver,fun,8A3EB5D2,sceUsbBus_driver_8A3EB5D2,
-sceUsbBus_driver,fun,90B82F55,sceUsbBus_driver_90B82F55,
-sceUsbBus_driver,fun,FBA2072B,sceUsbBus_driver_FBA2072B,
+sceUsbBus_driver,fun,48CCE3C1,sceUsbbdAccessoryGetHostPowerStat,matching
+sceUsbBus_driver,fun,7B87815D,sceUsbbdAccessoryUnuseHostPower,matching
+sceUsbBus_driver,fun,8A3EB5D2,sceUsbbdAccessoryGetAuthStat,matching
+sceUsbBus_driver,fun,90B82F55,sceUsbbdAccessoryUseHostPower,matching
+sceUsbBus_driver,fun,FBA2072B,sceUsbbdAccessoryAuthenticated,matching
 sceUsbBus_driver,fun,EDA8A020,sceUsbRestart,matching
 sceUsb_driver,fun,112CC951,sceUsbGetDrvState,matching
 sceUsb_driver,fun,1C360735,sceUsbWaitCancel,matching

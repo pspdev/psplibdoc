@@ -13,7 +13,7 @@ Kernel_Library,fun,D13BDE95,sceKernelCheckThreadStack,matching
 Kernel_Library,fun,FA835CDE,sceKernelGetTlsAddr,matching
 Kernel_Library,fun,1839852A,sceKernelMemcpy,matching
 Kernel_Library,fun,37431849,sceKernelTryLockLwMutex_600,matching
-Kernel_Library,fun,3AD10D4D,Kernel_Library_3AD10D4D,
+Kernel_Library,fun,3AD10D4D,sceKernelQueryLwMutexLockCount,matching
 Kernel_Library,fun,A089ECA4,sceKernelMemset,matching
 sceGe_lazy,fun,31129B95,sceGe_lazy_31129B95,
 syslib,fun,D632ACDB,module_start,matching

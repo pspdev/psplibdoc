@@ -6,7 +6,7 @@ sceDdr_driver,fun,5B5831E5,sceDdr_driver_5B5831E5,
 sceDdr_driver,fun,6078F911,sceDdrReadDllDelay,matching
 sceDdr_driver,fun,623A233F,sceDdrSuspend,matching
 sceDdr_driver,fun,655A9AB0,sceDdrWriteMaxAllocate,matching
-sceDdr_driver,fun,6955346C,sceDdr_driver_6955346C,
+sceDdr_driver,fun,6955346C,sceDdrSetupDllDelayAuto,matching
 sceDdr_driver,fun,7251F5AB,sceDdrSetupEmcTiming,matching
 sceDdr_driver,fun,8698F5DA,sceDdrEnd,matching
 sceDdr_driver,fun,87D86769,sceDdrFlush,matching
@@ -284,7 +284,7 @@ sceSysreg_driver,fun,A265C719,sceSysregDmacBusClockDisable,matching
 sceSysreg_driver,fun,A374195E,sceSysregAwResetDisable,matching
 sceSysreg_driver,fun,A3C8E075,sceSysregUsbIoDisable,matching
 sceSysreg_driver,fun,A3E4154C,sceSysregUartClkDisable,matching
-sceSysreg_driver,fun,A41929DA,sceSysreg_driver_A41929DA,
+sceSysreg_driver,fun,A41929DA,sceSysregSramAtomicRMW,matching
 sceSysreg_driver,fun,A46E9CA8,sceSysregUsbDplusOpen,matching
 sceSysreg_driver,fun,A9CD1C1F,sceSysregAudioClkEnable,matching
 sceSysreg_driver,fun,AA63C8BD,sceSysregAudioBusClockEnable,matching

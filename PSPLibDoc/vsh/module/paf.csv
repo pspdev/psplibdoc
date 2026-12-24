@@ -279,7 +279,7 @@ scePaf,fun,777635B9,_ZN3paf6PhText12SetFontStyleERKNS_11PhFontStyleE,matching
 scePaf,fun,77D981F5,sce_paf_private_strrchr,matching
 scePaf,fun,78054045,_ZN3paf8PhIPAddr8GetValueEPhi,matching
 scePaf,fun,78192717,scePaf_78192717,
-scePaf,fun,78219D10,scePaf_78219D10,
+scePaf,fun,78219D10,_ZN3paf6Module11SetLoadFuncEPFiPKciPK17SceKernelLMOptionE,matching
 scePaf,fun,7894B61F,png_error,matching
 scePaf,fun,79293604,_ZN13PSJSValueImpl11NewFromPoolERK11PSJSContextb,matching
 scePaf,fun,79493F8F,Job_Cancel2,matching
@@ -846,7 +846,7 @@ scePaf,fun,FB7846E2,sceCccJIStoUCS,matching
 scePaf,fun,FBCD6A8F,sceGuSetCallback,matching
 scePaf,fun,FBF63762,sceGuDrawBufferList,matching
 scePaf,fun,FCFAA39F,sce_paf_private_wcscasecmp,matching
-scePaf,fun,FE575092,scePaf_FE575092,
+scePaf,fun,FE575092,_ZN3paf10MessageBox19ChangeProgressValueEif,matching
 scePaf,fun,020A7084,_ZN3paf10PhMenuList8SetStyleEib,matching
 scePaf,fun,02F6DB7E,_ZN3paf10PhMenuListD2Ev,matching
 scePaf,fun,14B7F3F4,sceGumRotateY,matching
@@ -863,7 +863,7 @@ scePaf,fun,420E7DB5,sceGuDebugPrint,matching
 scePaf,fun,4ACED608,_ZN3paf10PhMenuList8SetStyleEiii,matching
 scePaf,fun,5ACFC2EC,_ZN3paf8PhXmList10InsertItemEif,matching
 scePaf,fun,677F1705,_ZNK3paf10PhMenuList9IsInheritEPKc,matching
-scePaf,fun,6C3BBB68,scePaf_6C3BBB68,
+scePaf,fun,6C3BBB68,_ZN3paf10MessageBox26RequestChangeProgressValueEif,matching
 scePaf,fun,71B4AC50,sce_paf_private_memchr,matching
 scePaf,fun,74149C02,sceGuTerm,matching
 scePaf,fun,7475E79A,_ZN3paf10PhProgress15RequestSetValueEf,matching
@@ -902,7 +902,7 @@ scePaf,fun,E131286E,sceGumSetMatrixStack,matching
 scePaf,fun,EB46C9C0,sceGumLoadIdentity,matching
 scePaf,fun,F06D84E9,_ZN3paf6PhList8GetStyleEiRi,matching
 scePaf,fun,F59525B2,_ZN3paf10PhMenuList8SetStyleEif,matching
-scePaf,fun,F89014B3,scePaf_F89014B3,
+scePaf,fun,F89014B3,_ZN3paf8PhXmItem12ClearTextureEb,matching
 scePaf,fun,14FF46A6,PAF_Resource_GetWidgetNodeByID,matching
 scePaf,fun,17BC4F41,scePaf_17BC4F41,
 scePaf,fun,41F702EA,_ZN3paf8DateTime3UTCEv,matching
@@ -917,7 +917,7 @@ scePaf,fun,12D445E1,_ZN3paf8PhScroll8SetValueEf,matching
 scePaf,fun,2D94D547,_ZN3paf8PhScroll11SetMaxValueEf,matching
 scePaf,fun,2F3C4ED2,_ZN3paf7Surface10SetFeatureENS0_7FeatureEb,matching
 scePaf,fun,3A69534B,_ZN3paf7SurfacenwEj,matching
-scePaf,fun,462E5873,scePaf_462E5873,
+scePaf,fun,462E5873,_ZN3paf6PhFont9SetLocaleE6Locale,matching
 scePaf,fun,51CF12F7,scePaf_51CF12F7,
 scePaf,fun,5EE76FC5,_ZN3paf7Surface4LockEi,matching
 scePaf,fun,6141934B,scePaf_6141934B,
@@ -928,8 +928,8 @@ scePaf,fun,FF91D139,_ZN3paf11SurfaceCLUTnwEj,matching
 scePaf,fun,02A6AA18,scePaf_02A6AA18,
 scePaf,fun,03064559,_ZN3paf10PhProgress9StopValueEi,matching
 scePaf,fun,2D0E2A03,_ZN3paf8PhXmList15ProgressLineSetEif,matching
-scePaf,fun,3CEDE012,scePaf_3CEDE012,
-scePaf,fun,4E62343D,scePaf_4E62343D,
+scePaf,fun,3CEDE012,_ZN3paf10PhProgress15RequestSetValueEfi,matching
+scePaf,fun,4E62343D,_ZN3paf10PhProgress8SetValueEfi,matching
 scePaf,fun,4EC4EEC6,scePaf_4EC4EEC6,
 scePaf,fun,5A99AE67,_ZN3paf10PhMenuList10SetItemNumEi,matching
 scePaf,fun,5F434810,PAF_Resource_LoadMem,matching
@@ -952,7 +952,7 @@ scePaf,fun,C8245E4C,scePaf_C8245E4C,
 scePaf,fun,D8E244A9,scePaf_D8E244A9,
 scePaf,fun,0A099923,scePaf_0A099923,
 scePaf,fun,0CC722C1,scePaf_0CC722C1,
-scePaf,fun,0DA608FD,scePaf_0DA608FD,
+scePaf,fun,0DA608FD,_ZN3paf10MessageBox28SetQueryScrollBarInfoHandlerEPFvPNS0_13ScrollBarInfoEE,matching
 scePaf,fun,0E106561,scePaf_0E106561,
 scePaf,fun,2058606D,scePaf_2058606D,
 scePaf,fun,2923796F,scePaf_2923796F,
@@ -970,7 +970,7 @@ scePaf,fun,BED6EA9E,_ZN3paf7PhClock9SetFormatEiii,matching
 scePaf,fun,CE7D4EDA,scePaf_CE7D4EDA,
 scePaf,fun,D0B27B06,scePaf_D0B27B06,
 scePaf,fun,E3840566,scePaf_E3840566,
-scePaf,fun,F65BF85B,scePaf_F65BF85B,
+scePaf,fun,F65BF85B,sce_paf_private_wcspbrk,matching
 scePaf,fun,39AD080B,__stack_chk_fail,matching
 scePaf,fun,69ECA576,scePaf_69ECA576,
 scePaf,fun,B5EC42B5,scePaf_B5EC42B5,

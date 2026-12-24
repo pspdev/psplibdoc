@@ -1,5 +1,5 @@
 sceUsb1Seg,fun,06330AA2,sceUsb1SegSetDebug,matching
-sceUsb1Seg,fun,13E9AD02,sceUsb1Seg_13E9AD02,
+sceUsb1Seg,fun,13E9AD02,sceUsb1SegGetPacketBufferBlocking,matching
 sceUsb1Seg,fun,19AF6734,sceUsb1Seg_19AF6734,
 sceUsb1Seg,fun,1C93552A,sceUsb1SegGetPacketBuffer,matching
 sceUsb1Seg,fun,302D80FA,sceUsb1SegDestruct,matching
@@ -29,7 +29,7 @@ sceUsb1Seg,fun,406AE298,sceUsb1Seg_406AE298,
 sceUsb1Seg,fun,8BEBA10E,sceUsb1Seg_8BEBA10E,
 sceUsb1Seg,fun,97551142,sceUsb1Seg_97551142,
 sceUsb1Seg_driver,fun,06330AA2,sceUsb1SegSetDebug,matching
-sceUsb1Seg_driver,fun,13E9AD02,sceUsb1Seg_driver_13E9AD02,
+sceUsb1Seg_driver,fun,13E9AD02,sceUsb1SegGetPacketBufferBlocking,matching
 sceUsb1Seg_driver,fun,19AF6734,sceUsb1Seg_driver_19AF6734,
 sceUsb1Seg_driver,fun,1C93552A,sceUsb1SegGetPacketBuffer,matching
 sceUsb1Seg_driver,fun,302D80FA,sceUsb1SegDestruct,matching
