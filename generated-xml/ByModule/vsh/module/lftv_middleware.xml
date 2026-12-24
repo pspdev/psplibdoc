@@ -12,7 +12,7 @@
           <FUNCTIONS>
             <FUNCTION>
               <NID>0x01CCE03C</NID>
-              <NAME>sceVshLftvMw_01CCE03C</NAME>
+              <NAME>EasyRegUtil_BaseInfo_getPrivacy</NAME>
               <VERSIONS>
                 <VERSION>1.03</VERSION>
                 <VERSION>2.50</VERSION>
@@ -134,7 +134,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0F42084B</NID>
-              <NAME>sceVshLftvMw_0F42084B</NAME>
+              <NAME>EasyRegUtil_Base_getRegion</NAME>
               <VERSIONS>
                 <VERSION>1.03</VERSION>
                 <VERSION>2.50</VERSION>
@@ -317,7 +317,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1D700DE1</NID>
-              <NAME>sceVshLftvMw_1D700DE1</NAME>
+              <NAME>EasyRegUtil_Base_getSoftVersion</NAME>
               <VERSIONS>
                 <VERSION>1.03</VERSION>
                 <VERSION>2.50</VERSION>
@@ -389,7 +389,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x21257ACD</NID>
-              <NAME>sceVshLftvMw_21257ACD</NAME>
+              <NAME>TvMgr_GetAudioBli</NAME>
               <VERSIONS>
                 <VERSION>1.03</VERSION>
                 <VERSION>2.50</VERSION>
@@ -511,7 +511,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2A7D1F76</NID>
-              <NAME>sceVshLftvMw_2A7D1F76</NAME>
+              <NAME>EasyRegUtil_Base_getVersion</NAME>
               <VERSIONS>
                 <VERSION>1.03</VERSION>
                 <VERSION>2.50</VERSION>
@@ -572,7 +572,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2B27ADF6</NID>
-              <NAME>sceVshLftvMw_2B27ADF6</NAME>
+              <NAME>EasyRegUtil_BaseInfo_getWepKeyId</NAME>
               <VERSIONS>
                 <VERSION>1.03</VERSION>
                 <VERSION>2.50</VERSION>
@@ -694,7 +694,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x314810C4</NID>
-              <NAME>sceVshLftvMw_314810C4</NAME>
+              <NAME>EasyRegUtil_BaseInfo_getWlanCh</NAME>
               <VERSIONS>
                 <VERSION>1.03</VERSION>
                 <VERSION>2.50</VERSION>
@@ -755,7 +755,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x323FA41B</NID>
-              <NAME>sceVshLftvMw_323FA41B</NAME>
+              <NAME>init_private_stdio</NAME>
               <VERSIONS>
                 <VERSION>1.03</VERSION>
                 <VERSION>2.50</VERSION>
@@ -816,7 +816,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x38CC4A9B</NID>
-              <NAME>sceVshLftvMw_38CC4A9B</NAME>
+              <NAME>EasyRegUtil_Base_getNonce</NAME>
               <VERSIONS>
                 <VERSION>1.03</VERSION>
                 <VERSION>2.50</VERSION>
@@ -938,7 +938,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3F8C07A1</NID>
-              <NAME>sceVshLftvMw_3F8C07A1</NAME>
+              <NAME>EasyRegUtil_BaseInfo_getWlanBand</NAME>
               <VERSIONS>
                 <VERSION>1.03</VERSION>
                 <VERSION>2.50</VERSION>
@@ -999,7 +999,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x43E17BF6</NID>
-              <NAME>sceVshLftvMw_43E17BF6</NAME>
+              <NAME>EasyRegUtil_Base_getCount</NAME>
               <VERSIONS>
                 <VERSION>1.03</VERSION>
                 <VERSION>2.50</VERSION>
@@ -1060,7 +1060,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x59456C6E</NID>
-              <NAME>sceVshLftvMw_59456C6E</NAME>
+              <NAME>EasyRegUtil_Base_getNetAVHost</NAME>
               <VERSIONS>
                 <VERSION>1.03</VERSION>
                 <VERSION>2.50</VERSION>
@@ -1121,7 +1121,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5C471047</NID>
-              <NAME>sceVshLftvMw_5C471047</NAME>
+              <NAME>EasyRegUtil_Base_getIPAddr</NAME>
               <VERSIONS>
                 <VERSION>1.03</VERSION>
                 <VERSION>2.50</VERSION>
@@ -1182,7 +1182,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5D47C0F2</NID>
-              <NAME>sceVshLftvMw_5D47C0F2</NAME>
+              <NAME>EasyRegUtil_Base_getIdentifier</NAME>
               <VERSIONS>
                 <VERSION>1.03</VERSION>
                 <VERSION>2.50</VERSION>
@@ -1365,7 +1365,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x657DD3BE</NID>
-              <NAME>sceVshLftvMw_657DD3BE</NAME>
+              <NAME>EasyRegUtil_BaseInfo_getPSK</NAME>
               <VERSIONS>
                 <VERSION>1.03</VERSION>
                 <VERSION>2.50</VERSION>
@@ -1487,7 +1487,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6CE85F4A</NID>
-              <NAME>sceVshLftvMw_6CE85F4A</NAME>
+              <NAME>EasyRegUtil_BaseInfo_getESSID</NAME>
               <VERSIONS>
                 <VERSION>1.03</VERSION>
                 <VERSION>2.50</VERSION>
@@ -1974,7 +1974,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8E11742C</NID>
-              <NAME>sceVshLftvMw_8E11742C</NAME>
+              <NAME>EasyRegUtil_isBaseStation</NAME>
               <VERSIONS>
                 <VERSION>1.03</VERSION>
                 <VERSION>2.50</VERSION>
@@ -2340,7 +2340,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x95745BE1</NID>
-              <NAME>sceVshLftvMw_95745BE1</NAME>
+              <NAME>EasyRegUtil_Base_getNetAVPort</NAME>
               <VERSIONS>
                 <VERSION>1.03</VERSION>
                 <VERSION>2.50</VERSION>
@@ -2523,7 +2523,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xAEAC8F33</NID>
-              <NAME>sceVshLftvMw_AEAC8F33</NAME>
+              <NAME>EasyRegUtil_BaseInfo_getWep</NAME>
               <VERSIONS>
                 <VERSION>1.03</VERSION>
                 <VERSION>2.50</VERSION>
@@ -2889,7 +2889,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xCDBD700D</NID>
-              <NAME>sceVshLftvMw_CDBD700D</NAME>
+              <NAME>EasyRegUtil_Finalize</NAME>
               <VERSIONS>
                 <VERSION>1.03</VERSION>
                 <VERSION>2.50</VERSION>
@@ -3011,7 +3011,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD65A6887</NID>
-              <NAME>sceVshLftvMw_D65A6887</NAME>
+              <NAME>TvMgr_SetAudioBli</NAME>
               <VERSIONS>
                 <VERSION>1.03</VERSION>
                 <VERSION>2.50</VERSION>
@@ -3083,7 +3083,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xDEAE9FE4</NID>
-              <NAME>sceVshLftvMw_DEAE9FE4</NAME>
+              <NAME>private_fprintf</NAME>
               <VERSIONS>
                 <VERSION>1.03</VERSION>
                 <VERSION>2.50</VERSION>
@@ -3205,7 +3205,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE34E30CE</NID>
-              <NAME>sceVshLftvMw_E34E30CE</NAME>
+              <NAME>TvMgr_InitAudioBli</NAME>
               <VERSIONS>
                 <VERSION>1.03</VERSION>
                 <VERSION>2.50</VERSION>
@@ -3507,7 +3507,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0F4C7566</NID>
-              <NAME>sceVshLftvMw_0F4C7566</NAME>
+              <NAME>EasyRegUtil_LineInfo_getExternalRange</NAME>
               <VERSIONS>
                 <VERSION>2.70</VERSION>
                 <VERSION>2.71</VERSION>
@@ -3565,7 +3565,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1286EC71</NID>
-              <NAME>sceVshLftvMw_1286EC71</NAME>
+              <NAME>EasyRegUtil_LineInfo_getAirRange</NAME>
               <VERSIONS>
                 <VERSION>2.70</VERSION>
                 <VERSION>2.71</VERSION>
@@ -3623,7 +3623,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x158A8694</NID>
-              <NAME>sceVshLftvMw_158A8694</NAME>
+              <NAME>EasyRegUtil_LineInfo_getAir</NAME>
               <VERSIONS>
                 <VERSION>2.70</VERSION>
                 <VERSION>2.71</VERSION>
@@ -3739,7 +3739,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3A97BE34</NID>
-              <NAME>sceVshLftvMw_3A97BE34</NAME>
+              <NAME>EasyRegUtil_LineInfo_getExternal</NAME>
               <VERSIONS>
                 <VERSION>2.70</VERSION>
                 <VERSION>2.71</VERSION>
@@ -3797,7 +3797,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x52534BFC</NID>
-              <NAME>sceVshLftvMw_52534BFC</NAME>
+              <NAME>EasyRegUtil_LineInfo_getType</NAME>
               <VERSIONS>
                 <VERSION>2.70</VERSION>
                 <VERSION>2.71</VERSION>
@@ -3855,7 +3855,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x52B75CA2</NID>
-              <NAME>sceVshLftvMw_52B75CA2</NAME>
+              <NAME>EasyRegUtil_LineInfo_getCableRange</NAME>
               <VERSIONS>
                 <VERSION>2.70</VERSION>
                 <VERSION>2.71</VERSION>
@@ -4037,7 +4037,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x917EBC8B</NID>
-              <NAME>sceVshLftvMw_917EBC8B</NAME>
+              <NAME>EasyRegUtil_LineInfo_getLine</NAME>
               <VERSIONS>
                 <VERSION>2.70</VERSION>
                 <VERSION>2.71</VERSION>
@@ -4211,7 +4211,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB6D84F2C</NID>
-              <NAME>sceVshLftvMw_B6D84F2C</NAME>
+              <NAME>EasyRegUtil_LineInfo_getBilingual</NAME>
               <VERSIONS>
                 <VERSION>2.70</VERSION>
                 <VERSION>2.71</VERSION>
@@ -4269,7 +4269,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB80CA89E</NID>
-              <NAME>sceVshLftvMw_B80CA89E</NAME>
+              <NAME>TvMgr_ChangeSource</NAME>
               <VERSIONS>
                 <VERSION>2.70</VERSION>
                 <VERSION>2.71</VERSION>
@@ -4327,7 +4327,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xBBFE6E75</NID>
-              <NAME>sceVshLftvMw_BBFE6E75</NAME>
+              <NAME>EasyRegUtil_LineInfo_getRcomID</NAME>
               <VERSIONS>
                 <VERSION>2.70</VERSION>
                 <VERSION>2.71</VERSION>
@@ -4376,7 +4376,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xBC2B54A1</NID>
-              <NAME>sceVshLftvMw_BC2B54A1</NAME>
+              <NAME>EasyRegUtil_LineInfo_getCable</NAME>
               <VERSIONS>
                 <VERSION>2.70</VERSION>
                 <VERSION>2.71</VERSION>
@@ -4434,7 +4434,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF094575C</NID>
-              <NAME>sceVshLftvMw_F094575C</NAME>
+              <NAME>EasyRegUtil_BaseInfo_getLineInfo</NAME>
               <VERSIONS>
                 <VERSION>2.70</VERSION>
                 <VERSION>2.71</VERSION>
@@ -4660,7 +4660,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7C57D005</NID>
-              <NAME>sceVshLftvMw_7C57D005</NAME>
+              <NAME>EasyRegUtil_Base_getModelName</NAME>
               <VERSIONS>
                 <VERSION>2.80</VERSION>
                 <VERSION>2.81</VERSION>
@@ -4716,7 +4716,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8045B618</NID>
-              <NAME>sceVshLftvMw_8045B618</NAME>
+              <NAME>EasyRegUtil_Base_getURL</NAME>
               <VERSIONS>
                 <VERSION>2.80</VERSION>
                 <VERSION>2.81</VERSION>
@@ -4828,7 +4828,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x97E26AB2</NID>
-              <NAME>sceVshLftvMw_97E26AB2</NAME>
+              <NAME>EasyRegUtil_Base_getNetInfo</NAME>
               <VERSIONS>
                 <VERSION>2.80</VERSION>
                 <VERSION>2.81</VERSION>

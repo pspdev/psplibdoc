@@ -2999,7 +2999,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x990BE92A</NID>
-              <NAME>sceVshBridge_990BE92A</NAME>
+              <NAME>vshMgVideoNetPrepareMessage</NAME>
               <VERSIONS>
                 <VERSION>2.50</VERSION>
                 <VERSION>2.60</VERSION>
@@ -3094,7 +3094,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xCE86EF4A</NID>
-              <NAME>sceVshBridge_CE86EF4A</NAME>
+              <NAME>vshMgVideoNetSetTrustedTime</NAME>
               <VERSIONS>
                 <VERSION>2.50</VERSION>
                 <VERSION>2.60</VERSION>
@@ -3304,7 +3304,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x03FD7346</NID>
-              <NAME>sceVshBridge_03FD7346</NAME>
+              <NAME>vshMgVideoNetRemoveGroupID</NAME>
               <VERSIONS>
                 <VERSION>3.00</VERSION>
                 <VERSION>3.01</VERSION>
@@ -3352,7 +3352,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6D24E79B</NID>
-              <NAME>sceVshBridge_6D24E79B</NAME>
+              <NAME>vshMgVideoNetAddGroupID</NAME>
               <VERSIONS>
                 <VERSION>3.00</VERSION>
                 <VERSION>3.01</VERSION>
@@ -3388,7 +3388,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF7AE7859</NID>
-              <NAME>sceVshBridge_F7AE7859</NAME>
+              <NAME>vshMgVideoNetUpdateGroupID</NAME>
               <VERSIONS>
                 <VERSION>3.00</VERSION>
                 <VERSION>3.01</VERSION>
@@ -3692,7 +3692,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x24C921AC</NID>
-              <NAME>sceVshBridge_24C921AC</NAME>
+              <NAME>vshMgVideoNetAddGroupID</NAME>
               <VERSIONS>
                 <VERSION>3.30</VERSION>
                 <VERSION>3.40</VERSION>
@@ -4476,7 +4476,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x834FF53D</NID>
-              <NAME>vshMSAudioCheckICVn</NAME>
+              <NAME>vshMgVideoNetRemoveGroupID</NAME>
               <VERSIONS>
                 <VERSION>3.30</VERSION>
                 <VERSION>3.40</VERSION>
@@ -4572,7 +4572,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9BBA642D</NID>
-              <NAME>sceVshBridge_9BBA642D</NAME>
+              <NAME>vshMgVideoNetPrepareMessage</NAME>
               <VERSIONS>
                 <VERSION>3.30</VERSION>
                 <VERSION>3.40</VERSION>
@@ -4748,7 +4748,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB840EDB2</NID>
-              <NAME>vshMSAudioCheckICV</NAME>
+              <NAME>vshMgVideoNetSetTrustedTime</NAME>
               <VERSIONS>
                 <VERSION>3.30</VERSION>
                 <VERSION>3.40</VERSION>
@@ -5212,7 +5212,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xFDDE5CA3</NID>
-              <NAME>vshKernelLoadExecBufferVSHUsbWlan</NAME>
+              <NAME>vshMgVideoNetUpdateGroupID</NAME>
               <VERSIONS>
                 <VERSION>3.30</VERSION>
                 <VERSION>3.40</VERSION>
@@ -5472,7 +5472,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0FD5BE90</NID>
-              <NAME>vshMSAudioCheckICV</NAME>
+              <NAME>vshMgVideoNetSetTrustedTime</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -5859,7 +5859,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x76851AB4</NID>
-              <NAME>vshMSAudioCheckICVn</NAME>
+              <NAME>vshMgVideoNetRemoveGroupID</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -6228,7 +6228,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xCEE37B67</NID>
-              <NAME>sceVshBridge_CEE37B67</NAME>
+              <NAME>vshMgVideoNetPrepareMessage</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -6372,7 +6372,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xEE3A8ECE</NID>
-              <NAME>vshKernelLoadExecBufferVSHUsbWlanDebug</NAME>
+              <NAME>vshMgVideoNetAddGroupID</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -6417,7 +6417,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF792E134</NID>
-              <NAME>vshKernelLoadExecBufferVSHUsbWlan</NAME>
+              <NAME>vshMgVideoNetUpdateGroupID</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -6519,7 +6519,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0B9F0367</NID>
-              <NAME>vshMgVideoEndMovie</NAME>
+              <NAME>vshMgVideoNetSetTrustedTime</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -7003,7 +7003,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5F5052C8</NID>
-              <NAME>vshKernelLoadExecBufferVSHUsbWlan</NAME>
+              <NAME>vshMgVideoNetPrepareMessage</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -7058,7 +7058,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6E2CD7C3</NID>
-              <NAME>sceVshBridge_6E2CD7C3</NAME>
+              <NAME>vshMgVideoNetAddGroupID</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -7102,7 +7102,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x777C16BE</NID>
-              <NAME>vshMSAudioCheckICVn</NAME>
+              <NAME>vshMgVideoNetUpdateGroupID</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -7168,7 +7168,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x87BBB261</NID>
-              <NAME>vshKernelLoadExecBufferVSHUsbWlanDebug</NAME>
+              <NAME>vshMgVideoNetRemoveGroupID</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -7814,7 +7814,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x02ED6365</NID>
-              <NAME>sceVshBridge_02ED6365</NAME>
+              <NAME>vshMgVideoNetPrepareMessage</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -8206,7 +8206,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5E787632</NID>
-              <NAME>vshMSAudioCheckICVn</NAME>
+              <NAME>vshMgVideoNetAddGroupID</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -8590,7 +8590,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC21CEF58</NID>
-              <NAME>vshKernelLoadModuleVSH</NAME>
+              <NAME>vshMgVideoNetRemoveGroupID</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -8758,7 +8758,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF2BE70A9</NID>
-              <NAME>vshKernelLoadExecBufferVSHUsbWlanDebug</NAME>
+              <NAME>vshMgVideoNetUpdateGroupID</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -8766,7 +8766,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF42EBC5C</NID>
-              <NAME>sceVshBridge_F42EBC5C</NAME>
+              <NAME>vshMgVideoNetSetTrustedTime</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -9018,7 +9018,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1DA56048</NID>
-              <NAME>sceVshBridge_1DA56048</NAME>
+              <NAME>vshMgVideoNetAddGroupID</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -9172,7 +9172,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x34FB6832</NID>
-              <NAME>vshMSAudioGetICVInfo</NAME>
+              <NAME>vshMgVideoNetSetTrustedTime</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -9690,7 +9690,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6789AD8E</NID>
-              <NAME>vshKernelLoadExecBufferVSHUsbWlan</NAME>
+              <NAME>vshMgVideoNetRemoveGroupID</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -10446,7 +10446,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xDB0DA883</NID>
-              <NAME>vshKernelLoadModuleVSH</NAME>
+              <NAME>vshMgVideoNetUpdateGroupID</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -10544,7 +10544,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF10DEC97</NID>
-              <NAME>vshMSAudioCheckICVn</NAME>
+              <NAME>vshMgVideoNetPrepareMessage</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -10702,7 +10702,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x155E71CE</NID>
-              <NAME>sceVshBridge_155E71CE</NAME>
+              <NAME>vshMgVideoNetSetTrustedTime</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -10716,7 +10716,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1B590050</NID>
-              <NAME>vshKernelLoadExecBufferVSHUsbWlan</NAME>
+              <NAME>vshMgVideoNetPrepareMessage</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -11241,7 +11241,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x87B474EB</NID>
-              <NAME>sceVshBridge_87B474EB</NAME>
+              <NAME>vshMgVideoNetUpdateGroupID</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -11332,7 +11332,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9B499495</NID>
-              <NAME>sceVshBridge_9B499495</NAME>
+              <NAME>vshMgVideoNetRemoveGroupID</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -11360,7 +11360,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9DCAEF1B</NID>
-              <NAME>vshKernelLoadModuleVSH</NAME>
+              <NAME>vshMgVideoNetAddGroupID</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -12284,7 +12284,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x50F0A8CD</NID>
-              <NAME>vshAudioSRCOutputBlocking</NAME>
+              <NAME>vshMgVideoNetAddGroupID</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -12455,7 +12455,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x731630B1</NID>
-              <NAME>vshKernelLoadModuleVSH</NAME>
+              <NAME>vshMgVideoNetRemoveGroupID</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -12581,7 +12581,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x82B3CEBC</NID>
-              <NAME>sceVshBridge_82B3CEBC</NAME>
+              <NAME>vshMgVideoNetPrepareMessage</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -13031,7 +13031,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE135E592</NID>
-              <NAME>sceVshBridge_E135E592</NAME>
+              <NAME>vshMgVideoNetUpdateGroupID</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -13040,7 +13040,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE4B0B796</NID>
-              <NAME>sceVshBridge_E4B0B796</NAME>
+              <NAME>vshMgVideoNetSetTrustedTime</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -13536,7 +13536,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x248686DA</NID>
-              <NAME>vshAudioSRCOutputBlocking</NAME>
+              <NAME>vshMgVideoNetAddGroupID</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -15005,7 +15005,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD27E9ED4</NID>
-              <NAME>sceVshBridge_D27E9ED4</NAME>
+              <NAME>vshMgVideoNetSetTrustedTime</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -15096,7 +15096,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xDD9FD0EF</NID>
-              <NAME>sceVshBridge_DD9FD0EF</NAME>
+              <NAME>vshMgVideoNetPrepareMessage</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -15161,7 +15161,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE46175CC</NID>
-              <NAME>sceVshBridge_E46175CC</NAME>
+              <NAME>vshMgVideoNetUpdateGroupID</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -15213,7 +15213,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE75B9660</NID>
-              <NAME>vshKernelLoadModuleVSH</NAME>
+              <NAME>vshMgVideoNetRemoveGroupID</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -15587,7 +15587,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x24BC5B26</NID>
-              <NAME>vshKernelLoadModuleVSH</NAME>
+              <NAME>vshMgVideoNetRemoveGroupID</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -16147,7 +16147,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x91E4E4F2</NID>
-              <NAME>sceVshBridge_91E4E4F2</NAME>
+              <NAME>vshMgVideoNetPrepareMessage</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -16307,7 +16307,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB90254A9</NID>
-              <NAME>vshMgVideoUpdateICV</NAME>
+              <NAME>vshMgVideoNetSetTrustedTime</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -16323,7 +16323,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xBF644DB6</NID>
-              <NAME>sceVshBridge_BF644DB6</NAME>
+              <NAME>vshMgVideoNetAddGroupID</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -16371,7 +16371,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC886B91B</NID>
-              <NAME>vshAudioSRCOutputBlocking</NAME>
+              <NAME>vshMgVideoNetUpdateGroupID</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>

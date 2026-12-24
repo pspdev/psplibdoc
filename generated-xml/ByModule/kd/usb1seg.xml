@@ -31,7 +31,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x13E9AD02</NID>
-              <NAME>sceUsb1Seg_13E9AD02</NAME>
+              <NAME>sceUsb1SegGetPacketBufferBlocking</NAME>
               <VERSIONS>
                 <VERSION>3.60</VERSION>
                 <VERSION>3.70</VERSION>
@@ -183,7 +183,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x557E6B41</NID>
-              <NAME>sceUsb1Seg_557E6B41</NAME>
+              <NAME>sceUsb1SegInitTuner</NAME>
               <VERSIONS>
                 <VERSION>3.60</VERSION>
                 <VERSION>3.70</VERSION>
@@ -1692,7 +1692,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x13E9AD02</NID>
-              <NAME>sceUsb1Seg_driver_13E9AD02</NAME>
+              <NAME>sceUsb1SegGetPacketBufferBlocking</NAME>
               <VERSIONS>
                 <VERSION>3.60</VERSION>
                 <VERSION>3.70</VERSION>
@@ -1844,7 +1844,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x557E6B41</NID>
-              <NAME>sceUsb1Seg_driver_557E6B41</NAME>
+              <NAME>sceUsb1SegInitTuner</NAME>
               <VERSIONS>
                 <VERSION>3.60</VERSION>
                 <VERSION>3.70</VERSION>

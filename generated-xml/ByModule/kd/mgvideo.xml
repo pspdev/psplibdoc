@@ -369,7 +369,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF7F9279A</NID>
-              <NAME>sceMgVideo_driver_F7F9279A</NAME>
+              <NAME>sceMgVideoNetPrepareMessage</NAME>
               <VERSIONS>
                 <VERSION>2.50</VERSION>
                 <VERSION>2.60</VERSION>
@@ -390,7 +390,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF80FED94</NID>
-              <NAME>sceMgVideo_driver_F80FED94</NAME>
+              <NAME>sceMgVideoNetSetTrustedTime</NAME>
               <VERSIONS>
                 <VERSION>2.50</VERSION>
                 <VERSION>2.60</VERSION>
@@ -439,7 +439,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2C3149A3</NID>
-              <NAME>sceMgVideo_driver_2C3149A3</NAME>
+              <NAME>sceMgVideoNetAddGroupID</NAME>
               <VERSIONS>
                 <VERSION>3.00</VERSION>
                 <VERSION>3.01</VERSION>
@@ -453,7 +453,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x46AF872B</NID>
-              <NAME>sceMgVideo_driver_46AF872B</NAME>
+              <NAME>sceMgVideoNetUpdateGroupID</NAME>
               <VERSIONS>
                 <VERSION>3.00</VERSION>
                 <VERSION>3.01</VERSION>
@@ -467,7 +467,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF56A60EC</NID>
-              <NAME>sceMgVideo_driver_F56A60EC</NAME>
+              <NAME>sceMgVideoNetRemoveGroupID</NAME>
               <VERSIONS>
                 <VERSION>3.00</VERSION>
                 <VERSION>3.01</VERSION>
@@ -529,7 +529,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0B34992C</NID>
-              <NAME>sceMgVideo_driver_0B34992C</NAME>
+              <NAME>sceMgVideoNetUpdateGroupID</NAME>
               <VERSIONS>
                 <VERSION>3.50</VERSION>
                 <VERSION>3.51</VERSION>
@@ -817,7 +817,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8BF2C963</NID>
-              <NAME>sceMgVideo_driver_8BF2C963</NAME>
+              <NAME>sceMgVideoNetRemoveGroupID</NAME>
               <VERSIONS>
                 <VERSION>3.50</VERSION>
                 <VERSION>3.51</VERSION>
@@ -961,7 +961,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC672B777</NID>
-              <NAME>sceMgVideo_driver_C672B777</NAME>
+              <NAME>sceMgVideoNetAddGroupID</NAME>
               <VERSIONS>
                 <VERSION>3.50</VERSION>
                 <VERSION>3.51</VERSION>
@@ -1009,7 +1009,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE5F5AB03</NID>
-              <NAME>sceMgVideoNetBindLicense</NAME>
+              <NAME>sceMgVideoNetPrepareMessage</NAME>
               <VERSIONS>
                 <VERSION>3.50</VERSION>
                 <VERSION>3.51</VERSION>
@@ -1081,7 +1081,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF5579FA8</NID>
-              <NAME>sceMgVideoGetLicenseInfo</NAME>
+              <NAME>sceMgVideoNetSetTrustedTime</NAME>
               <VERSIONS>
                 <VERSION>3.50</VERSION>
                 <VERSION>3.51</VERSION>
@@ -1249,7 +1249,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x210C813F</NID>
-              <NAME>sceMgVideo_driver_210C813F</NAME>
+              <NAME>sceMgVideoNetAddGroupID</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -1263,7 +1263,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x30BE6ED2</NID>
-              <NAME>sceMgVideoGetLicenseInfo</NAME>
+              <NAME>sceMgVideoNetSetTrustedTime</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -1515,7 +1515,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD60B94D0</NID>
-              <NAME>sceMgVideo_driver_D60B94D0</NAME>
+              <NAME>sceMgVideoNetRemoveGroupID</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -1543,7 +1543,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xDC7118EB</NID>
-              <NAME>sceMgVideo_driver_DC7118EB</NAME>
+              <NAME>sceMgVideoNetUpdateGroupID</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -1557,7 +1557,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xDD63B5BF</NID>
-              <NAME>sceMgVideoNetBindLicense</NAME>
+              <NAME>sceMgVideoNetPrepareMessage</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -1634,7 +1634,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0D1A07E7</NID>
-              <NAME>sceMgVideo_driver_0D1A07E7</NAME>
+              <NAME>sceMgVideoNetRemoveGroupID</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -1662,14 +1662,14 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4A36245D</NID>
-              <NAME>sceMgVideo_driver_4A36245D</NAME>
+              <NAME>sceMgVideoNetAddGroupID</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
             </FUNCTION>
             <FUNCTION>
               <NID>0x53484004</NID>
-              <NAME>sceMgVideoInitMovie</NAME>
+              <NAME>sceMgVideoNetUpdateGroupID</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -1774,7 +1774,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xACF488E4</NID>
-              <NAME>sceMgVideoGetLicenseInfo</NAME>
+              <NAME>sceMgVideoNetSetTrustedTime</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -1795,7 +1795,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB5AE6A69</NID>
-              <NAME>sceMgVideoNetBindLicense</NAME>
+              <NAME>sceMgVideoNetPrepareMessage</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -1876,7 +1876,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x104BDB9D</NID>
-              <NAME>sceMgVideoNetBindLicense</NAME>
+              <NAME>sceMgVideoNetPrepareMessage</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -1921,7 +1921,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2E7542D2</NID>
-              <NAME>sceMgVideo_driver_2E7542D2</NAME>
+              <NAME>sceMgVideoNetUpdateGroupID</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -2065,7 +2065,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB2CA71FF</NID>
-              <NAME>sceMgVideoInitMovie</NAME>
+              <NAME>sceMgVideoNetAddGroupID</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -2110,7 +2110,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD0CC0171</NID>
-              <NAME>sceMgVideoGetLicenseInfo</NAME>
+              <NAME>sceMgVideoNetSetTrustedTime</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -2155,7 +2155,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xFF8FD656</NID>
-              <NAME>sceMgVideo_driver_FF8FD656</NAME>
+              <NAME>sceMgVideoNetRemoveGroupID</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -2229,7 +2229,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x41160462</NID>
-              <NAME>sceMgVideo_driver_41160462</NAME>
+              <NAME>sceMgVideoNetUpdateGroupID</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -2398,7 +2398,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x82EAE1C5</NID>
-              <NAME>sceMgVideoNetBindLicense</NAME>
+              <NAME>sceMgVideoNetPrepareMessage</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -2476,7 +2476,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xBA518763</NID>
-              <NAME>sceMgVideoInitMovie</NAME>
+              <NAME>sceMgVideoNetAddGroupID</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -2489,7 +2489,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC0D4AD5C</NID>
-              <NAME>sceMgVideoGetLicenseInfo</NAME>
+              <NAME>sceMgVideoNetSetTrustedTime</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -2515,7 +2515,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD5EF38C4</NID>
-              <NAME>sceMgVideo_driver_D5EF38C4</NAME>
+              <NAME>sceMgVideoNetRemoveGroupID</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -3461,7 +3461,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8678713F</NID>
-              <NAME>sceMgVideo_driver_8678713F</NAME>
+              <NAME>sceMgVideoNetUpdateGroupID</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -3632,7 +3632,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8D02590A</NID>
-              <NAME>sceMgVideo_driver_8D02590A</NAME>
+              <NAME>sceMgVideoNetRemoveGroupID</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -3974,7 +3974,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB8304DF9</NID>
-              <NAME>sceMgVideoNetBindLicense</NAME>
+              <NAME>sceMgVideoNetPrepareMessage</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -4088,7 +4088,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xBD83E45F</NID>
-              <NAME>sceMgVideoGetLicenseInfo</NAME>
+              <NAME>sceMgVideoNetSetTrustedTime</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -4430,7 +4430,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xEC67A12D</NID>
-              <NAME>sceMgVideo_driver_EC67A12D</NAME>
+              <NAME>sceMgVideoNetAddGroupID</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>

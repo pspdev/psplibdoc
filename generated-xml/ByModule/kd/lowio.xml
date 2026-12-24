@@ -138,7 +138,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6955346C</NID>
-              <NAME>sceDdr_driver_6955346C</NAME>
+              <NAME>sceDdrSetupDllDelayAuto</NAME>
               <VERSIONS>
                 <VERSION>3.50</VERSION>
                 <VERSION>3.51</VERSION>
@@ -369,7 +369,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x776C43C6</NID>
-              <NAME>sceDdr_driver_776C43C6</NAME>
+              <NAME>sceDdrSetupDllDelayAuto</NAME>
               <VERSIONS>
                 <VERSION>3.70</VERSION>
                 <VERSION>3.71</VERSION>
@@ -557,7 +557,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xFE5C88EB</NID>
-              <NAME>sceDdr_driver_FE5C88EB</NAME>
+              <NAME>sceDdrSetupDllDelayAuto</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -588,7 +588,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x359C3C26</NID>
-              <NAME>sceDdr_driver_359C3C26</NAME>
+              <NAME>sceDdrSetupDllDelayAuto</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -765,7 +765,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC5A6D22F</NID>
-              <NAME>sceDdr_driver_C5A6D22F</NAME>
+              <NAME>sceDdrSetupDllDelayAuto</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -841,7 +841,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7271F86A</NID>
-              <NAME>sceDdr_driver_7271F86A</NAME>
+              <NAME>sceDdrSetupDllDelayAuto</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -1002,7 +1002,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x16BD7B1E</NID>
-              <NAME>sceDdr_driver_16BD7B1E</NAME>
+              <NAME>sceDdrSetupDllDelayAuto</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -1113,7 +1113,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8D5170F3</NID>
-              <NAME>sceDdr_driver_8D5170F3</NAME>
+              <NAME>sceDdrSetupDllDelayAuto</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -1333,7 +1333,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB358CAF5</NID>
-              <NAME>sceDdr_driver_B358CAF5</NAME>
+              <NAME>sceDdrSetupDllDelayAuto</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -1468,7 +1468,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF1005384</NID>
-              <NAME>sceDdr_driver_F1005384</NAME>
+              <NAME>sceDdrSetupDllDelayAuto</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -14533,7 +14533,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA41929DA</NID>
-              <NAME>sceSysreg_driver_A41929DA</NAME>
+              <NAME>sceSysregSramAtomicRMW</NAME>
               <VERSIONS>
                 <VERSION>3.50</VERSION>
                 <VERSION>3.51</VERSION>
@@ -16791,7 +16791,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xEF9E8260</NID>
-              <NAME>sceSysreg_driver_EF9E8260</NAME>
+              <NAME>sceSysregSramAtomicRMW</NAME>
               <VERSIONS>
                 <VERSION>3.70</VERSION>
                 <VERSION>3.71</VERSION>
@@ -18109,7 +18109,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF4C4C8C5</NID>
-              <NAME>sceSysreg_driver_F4C4C8C5</NAME>
+              <NAME>sceSysregSramAtomicRMW</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -18194,7 +18194,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x03FD2C8F</NID>
-              <NAME>sceSysreg_driver_03FD2C8F</NAME>
+              <NAME>sceSysregSramAtomicRMW</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -20795,7 +20795,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD70FB91D</NID>
-              <NAME>sceSysreg_driver_D70FB91D</NAME>
+              <NAME>sceSysregSramAtomicRMW</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -22277,7 +22277,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9CE69EC1</NID>
-              <NAME>sceSysreg_driver_9CE69EC1</NAME>
+              <NAME>sceSysregSramAtomicRMW</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -23481,7 +23481,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x57A23A14</NID>
-              <NAME>sceSysreg_driver_57A23A14</NAME>
+              <NAME>sceSysregSramAtomicRMW</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -24564,7 +24564,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x290BE4E7</NID>
-              <NAME>sceSysreg_driver_290BE4E7</NAME>
+              <NAME>sceSysregSramAtomicRMW</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -27532,7 +27532,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE160C581</NID>
-              <NAME>sceSysreg_driver_E160C581</NAME>
+              <NAME>sceSysregSramAtomicRMW</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -28233,7 +28233,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x554E97F7</NID>
-              <NAME>sceSysreg_driver_554E97F7</NAME>
+              <NAME>sceSysregSramAtomicRMW</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>

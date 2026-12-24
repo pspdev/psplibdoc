@@ -1120,7 +1120,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x48CCE3C1</NID>
-              <NAME>sceUsbBus_driver_48CCE3C1</NAME>
+              <NAME>sceUsbbdAccessoryGetHostPowerStat</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -1206,7 +1206,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7B87815D</NID>
-              <NAME>sceUsbBus_driver_7B87815D</NAME>
+              <NAME>sceUsbbdAccessoryUnuseHostPower</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -1249,7 +1249,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8A3EB5D2</NID>
-              <NAME>sceUsbBus_driver_8A3EB5D2</NAME>
+              <NAME>sceUsbbdAccessoryGetAuthStat</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -1292,7 +1292,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x90B82F55</NID>
-              <NAME>sceUsbBus_driver_90B82F55</NAME>
+              <NAME>sceUsbbdAccessoryUseHostPower</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -1765,7 +1765,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xFBA2072B</NID>
-              <NAME>sceUsbBus_driver_FBA2072B</NAME>
+              <NAME>sceUsbbdAccessoryAuthenticated</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>

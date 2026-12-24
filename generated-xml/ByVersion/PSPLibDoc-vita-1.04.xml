@@ -3077,7 +3077,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF1005384</NID>
-              <NAME>sceDdr_driver_F1005384</NAME>
+              <NAME>sceDdrSetupDllDelayAuto</NAME>
             </FUNCTION>
           </FUNCTIONS>
           <VARIABLES/>
@@ -3624,7 +3624,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x554E97F7</NID>
-              <NAME>sceSysreg_driver_554E97F7</NAME>
+              <NAME>sceSysregSramAtomicRMW</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x55FF02E9</NID>
@@ -5655,7 +5655,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x48CCE3C1</NID>
-              <NAME>sceUsbBus_driver_48CCE3C1</NAME>
+              <NAME>sceUsbbdAccessoryGetHostPowerStat</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x672A000E</NID>
@@ -5663,15 +5663,15 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7B87815D</NID>
-              <NAME>sceUsbBus_driver_7B87815D</NAME>
+              <NAME>sceUsbbdAccessoryUnuseHostPower</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x8A3EB5D2</NID>
-              <NAME>sceUsbBus_driver_8A3EB5D2</NAME>
+              <NAME>sceUsbbdAccessoryGetAuthStat</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x90B82F55</NID>
-              <NAME>sceUsbBus_driver_90B82F55</NAME>
+              <NAME>sceUsbbdAccessoryUseHostPower</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x913EC15D</NID>
@@ -5715,7 +5715,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xFBA2072B</NID>
-              <NAME>sceUsbBus_driver_FBA2072B</NAME>
+              <NAME>sceUsbbdAccessoryAuthenticated</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xFCFE10E5</NID>
@@ -8199,7 +8199,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x040A7090</NID>
-              <NAME>sceUmd_040A7090</NAME>
+              <NAME>sceUmdConvErrno</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x07E98AF8</NID>
@@ -10013,7 +10013,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x66463BEC</NID>
-              <NAME>UtilsForKernel_66463BEC</NAME>
+              <NAME>sceKernelDdrFlush</NAME>
             </FUNCTION>
           </FUNCTIONS>
           <VARIABLES/>
@@ -11760,7 +11760,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3AD10D4D</NID>
-              <NAME>Kernel_Library_3AD10D4D</NAME>
+              <NAME>sceKernelQueryLwMutexLockCount</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xA089ECA4</NID>

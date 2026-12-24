@@ -1018,7 +1018,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x473110B6</NID>
-              <NAME>sceVshCommonGui_473110B6</NAME>
+              <NAME>_ZN3vsh13GetString_YesE6Locale</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x54BC644C</NID>
@@ -1050,7 +1050,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x68778E5A</NID>
-              <NAME>sceVshCommonGui_68778E5A</NAME>
+              <NAME>common_gui_fini</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x6C81492F</NID>
@@ -1142,7 +1142,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xCC7BFDB1</NID>
-              <NAME>sceVshCommonGui_CC7BFDB1</NAME>
+              <NAME>_ZN3vsh12GetString_NoE6Locale</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xD27E08EE</NID>
@@ -1150,7 +1150,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD4353F96</NID>
-              <NAME>sceVshCommonGui_D4353F96</NAME>
+              <NAME>_ZN3vsh12Infobar_OpenEN3paf12SurfaceRCPtrINS0_7SurfaceEEEPKwS5_</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xE9930C29</NID>
@@ -1219,7 +1219,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x107EDCD9</NID>
-              <NAME>sceVshCommonUtil_107EDCD9</NAME>
+              <NAME>common_util_fini</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x15AF8184</NID>
@@ -1235,7 +1235,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x28B6AD3B</NID>
-              <NAME>sceVshCommonUtil_28B6AD3B</NAME>
+              <NAME>_ZN3vsh14RegistryAccess6SetIntEPKci</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x29278272</NID>
@@ -1243,7 +1243,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2ACAD845</NID>
-              <NAME>sceVshCommonUtil_2ACAD845</NAME>
+              <NAME>_ZN3vsh14RegistryAccessC1EPKc</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x2B8B7775</NID>
@@ -1291,7 +1291,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x63FFE887</NID>
-              <NAME>sceVshCommonUtil_63FFE887</NAME>
+              <NAME>_ZN3vsh14RegistryAccess6GetIntEPKcPi</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x6B332472</NID>
@@ -1327,7 +1327,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x98E57F6D</NID>
-              <NAME>sceVshCommonUtil_98E57F6D</NAME>
+              <NAME>_ZN3vsh14RegistryAccessD1Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x9A2C3824</NID>
@@ -2232,7 +2232,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6955346C</NID>
-              <NAME>sceDdr_driver_6955346C</NAME>
+              <NAME>sceDdrSetupDllDelayAuto</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x7251F5AB</NID>
@@ -6636,7 +6636,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD1023CC2</NID>
-              <NAME>sceMgr_driver_D1023CC2</NAME>
+              <NAME>sceMgrMSGetMAC1mAndRms</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xD3A061BE</NID>
@@ -6881,7 +6881,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x11CAB459</NID>
-              <NAME>sceMpeg_11CAB459</NAME>
+              <NAME>sceMpegQuerySubtitleEsSize</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x13407F13</NID>
@@ -6953,7 +6953,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x988E9E12</NID>
-              <NAME>sceMpeg_988E9E12</NAME>
+              <NAME>sceMpegYCrCbToRgba</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x9DCFB7EA</NID>
@@ -7001,7 +7001,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD4DD6E75</NID>
-              <NAME>sceMpeg_D4DD6E75</NAME>
+              <NAME>sceMpegGetSubtitleAu</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xD7A29F46</NID>
@@ -7415,7 +7415,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD6DB3199</NID>
-              <NAME>sceMScm_driver_D6DB3199</NAME>
+              <NAME>sceMScmGetHCTransferMode</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xDE188BB6</NID>
@@ -7725,7 +7725,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x04EF78CD</NID>
-              <NAME>scePaf_04EF78CD</NAME>
+              <NAME>_ZN3paf7PhXmBar11AnimIconSetEiRKNS_12SurfaceRCPtrINS_7SurfaceEEES5_RK4vec4S8_ii</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x05073826</NID>
@@ -7825,7 +7825,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1232B7A3</NID>
-              <NAME>scePaf_1232B7A3</NAME>
+              <NAME>_ZN3paf6PhText10InsertTextEjRKNS_12basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEEEE</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x12C50A9D</NID>
@@ -7849,7 +7849,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x15939BB8</NID>
-              <NAME>scePaf_15939BB8</NAME>
+              <NAME>sceCccSetJis2UcsCTable</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x15947A70</NID>
@@ -8445,7 +8445,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x515EE222</NID>
-              <NAME>scePaf_515EE222</NAME>
+              <NAME>_ZN3paf8PhXmItem11AnimIconSetERKNS_12SurfaceRCPtrINS_7SurfaceEEES5_RK4vec4S8_ii</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x51AAAAF4</NID>
@@ -8837,7 +8837,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x78219D10</NID>
-              <NAME>scePaf_78219D10</NAME>
+              <NAME>_ZN3paf6Module11SetLoadFuncEPFiPKciPK17SceKernelLMOptionE</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x7894B61F</NID>
@@ -9013,7 +9013,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8860B0FD</NID>
-              <NAME>scePaf_8860B0FD</NAME>
+              <NAME>_ZNK3paf4View8ArgumentcvNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x88D73AED</NID>
@@ -9061,15 +9061,15 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8D3EAEA3</NID>
-              <NAME>scePaf_8D3EAEA3</NAME>
+              <NAME>sceCccSetJis2UcsTable</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x8D736C8F</NID>
-              <NAME>scePaf_8D736C8F</NAME>
+              <NAME>sceCccSetUcs2JisCTable</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x8D7FC7DB</NID>
-              <NAME>scePaf_8D7FC7DB</NAME>
+              <NAME>_ZN3paf6PhText11ReplaceTextEjjRKNS_12basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEEEE</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x8DB4B066</NID>
@@ -9205,7 +9205,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x98A6C193</NID>
-              <NAME>scePaf_98A6C193</NAME>
+              <NAME>_ZN3paf8PhXmList11AnimIconSetERKNS_12SurfaceRCPtrINS_7SurfaceEEES5_RK4vec4S8_ii</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x98E1BC87</NID>
@@ -9593,7 +9593,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC2E4423A</NID>
-              <NAME>scePaf_C2E4423A</NAME>
+              <NAME>_ZNK3paf8PhWidget7GetTextERNS_12basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEEEEi</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xC4BAD564</NID>
@@ -9625,7 +9625,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC8E7B03F</NID>
-              <NAME>scePaf_C8E7B03F</NAME>
+              <NAME>sceCccSetUcs2JisTable</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xC8FD64AA</NID>
@@ -9917,7 +9917,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xDB230BE1</NID>
-              <NAME>scePaf_DB230BE1</NAME>
+              <NAME>_ZN3paf8PhWidget7SetTextERKNS_12basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEEEEi</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xDBD69B7B</NID>
@@ -10371,7 +10371,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x04EF78CD</NID>
-              <NAME>scePaf_04EF78CD</NAME>
+              <NAME>_ZN3paf7PhXmBar11AnimIconSetEiRKNS_12SurfaceRCPtrINS_7SurfaceEEES5_RK4vec4S8_ii</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x05073826</NID>
@@ -10471,7 +10471,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1232B7A3</NID>
-              <NAME>scePaf_1232B7A3</NAME>
+              <NAME>_ZN3paf6PhText10InsertTextEjRKNS_12basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEEEE</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x12C50A9D</NID>
@@ -10495,7 +10495,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x15939BB8</NID>
-              <NAME>scePaf_15939BB8</NAME>
+              <NAME>sceCccSetJis2UcsCTable</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x15947A70</NID>
@@ -11091,7 +11091,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x515EE222</NID>
-              <NAME>scePaf_515EE222</NAME>
+              <NAME>_ZN3paf8PhXmItem11AnimIconSetERKNS_12SurfaceRCPtrINS_7SurfaceEEES5_RK4vec4S8_ii</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x51AAAAF4</NID>
@@ -11483,7 +11483,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x78219D10</NID>
-              <NAME>scePaf_78219D10</NAME>
+              <NAME>_ZN3paf6Module11SetLoadFuncEPFiPKciPK17SceKernelLMOptionE</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x7894B61F</NID>
@@ -11659,7 +11659,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8860B0FD</NID>
-              <NAME>scePaf_8860B0FD</NAME>
+              <NAME>_ZNK3paf4View8ArgumentcvNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x88D73AED</NID>
@@ -11707,15 +11707,15 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8D3EAEA3</NID>
-              <NAME>scePaf_8D3EAEA3</NAME>
+              <NAME>sceCccSetJis2UcsTable</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x8D736C8F</NID>
-              <NAME>scePaf_8D736C8F</NAME>
+              <NAME>sceCccSetUcs2JisCTable</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x8D7FC7DB</NID>
-              <NAME>scePaf_8D7FC7DB</NAME>
+              <NAME>_ZN3paf6PhText11ReplaceTextEjjRKNS_12basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEEEE</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x8DB4B066</NID>
@@ -11851,7 +11851,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x98A6C193</NID>
-              <NAME>scePaf_98A6C193</NAME>
+              <NAME>_ZN3paf8PhXmList11AnimIconSetERKNS_12SurfaceRCPtrINS_7SurfaceEEES5_RK4vec4S8_ii</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x98E1BC87</NID>
@@ -12239,7 +12239,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC2E4423A</NID>
-              <NAME>scePaf_C2E4423A</NAME>
+              <NAME>_ZNK3paf8PhWidget7GetTextERNS_12basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEEEEi</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xC4BAD564</NID>
@@ -12271,7 +12271,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC8E7B03F</NID>
-              <NAME>scePaf_C8E7B03F</NAME>
+              <NAME>sceCccSetUcs2JisTable</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xC8FD64AA</NID>
@@ -12563,7 +12563,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xDB230BE1</NID>
-              <NAME>scePaf_DB230BE1</NAME>
+              <NAME>_ZN3paf8PhWidget7SetTextERKNS_12basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEEEEi</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xDBD69B7B</NID>
@@ -14856,7 +14856,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD7928A6D</NID>
-              <NAME>sceNetInet_lib_D7928A6D</NAME>
+              <NAME>_sce_pspnet_inet_ipintrq</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xDC38FEE9</NID>
@@ -19198,7 +19198,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x66F94A52</NID>
-              <NAME>sceUmdMan_driver_66F94A52</NAME>
+              <NAME>sceUmdManProbeRemainIcache</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x68577709</NID>

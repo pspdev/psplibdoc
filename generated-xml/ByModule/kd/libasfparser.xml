@@ -12,7 +12,7 @@
           <FUNCTIONS>
             <FUNCTION>
               <NID>0x24DB62B1</NID>
-              <NAME>sceAsfParser_24DB62B1</NAME>
+              <NAME>sceAsfReadUInt32LE</NAME>
               <VERSIONS>
                 <VERSION>1.03</VERSION>
                 <VERSION>2.60</VERSION>
@@ -231,7 +231,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x320202AB</NID>
-              <NAME>sceAsfParser_320202AB</NAME>
+              <NAME>sceAsfReadUShort16LE</NAME>
               <VERSIONS>
                 <VERSION>1.03</VERSION>
                 <VERSION>2.60</VERSION>
@@ -449,7 +449,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x41322F4A</NID>
-              <NAME>sceAsfParser_41322F4A</NAME>
+              <NAME>sceAsfReadULong64LE</NAME>
               <VERSIONS>
                 <VERSION>1.03</VERSION>
                 <VERSION>2.60</VERSION>
@@ -1275,7 +1275,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x002052FF</NID>
-              <NAME>sceAsfParser_002052FF</NAME>
+              <NAME>sceAsfGetStreamProperties</NAME>
               <VERSIONS>
                 <VERSION>2.50</VERSION>
               </VERSIONS>
@@ -1324,7 +1324,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF4502CB5</NID>
-              <NAME>sceAsfParser_F4502CB5</NAME>
+              <NAME>sceAsfGetFileProperties</NAME>
               <VERSIONS>
                 <VERSION>2.50</VERSION>
               </VERSIONS>
@@ -1338,7 +1338,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xBC85F4D8</NID>
-              <NAME>sceAsfParser_BC85F4D8</NAME>
+              <NAME>sceAsfInitParserWithDrm</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -1424,7 +1424,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF2306E89</NID>
-              <NAME>sceAsfParser_F2306E89</NAME>
+              <NAME>sceAsfTermParserWithDrm</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
