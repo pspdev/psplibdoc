@@ -32,7 +32,7 @@ sceNetInet,fun,E30B8C19,sceNetInetInetPton,matching
 sceNetInet,fun,EECE61D2,sceNetInetRecvmsg,matching
 sceNetInet,fun,FAABB1DD,sceNetInetPoll,matching
 sceNetInet,fun,FBABE411,sceNetInetGetErrno,matching
-sceNetInet_lib,fun,0238B6DF,sceNetInet_lib_0238B6DF,
+sceNetInet_lib,fun,0238B6DF,sceNetAesScheduleKey,matching
 sceNetInet_lib,fun,2595064C,sceNetInetInetNtoa,matching
 sceNetInet_lib,fun,3D905F34,sceNetConfigGetRouteInfo,matching
 sceNetInet_lib,fun,3FDDB0BA,sceNetConfigDelDefaultRoute,matching
@@ -51,9 +51,9 @@ sceNetInet_lib,fun,AAF4895A,sceNetConfigSetDNS,matching
 sceNetInet_lib,fun,AC9D90A5,sceNetConfigGetDNS,matching
 sceNetInet_lib,fun,AEE60F84,_sce_pspnet_ioctl_wait,matching
 sceNetInet_lib,fun,B3FF98EB,_sce_pspnet_sysctl,matching
-sceNetInet_lib,fun,D609AD36,sceNetInet_lib_D609AD36,
-sceNetInet_lib,fun,D6598787,sceNetInet_lib_D6598787,
-sceNetInet_lib,fun,D7928A6D,sceNetInet_lib_D7928A6D,
+sceNetInet_lib,fun,D609AD36,sceNetAesDecrypt,matching
+sceNetInet_lib,fun,D6598787,sceNetAesEncrypt,matching
+sceNetInet_lib,fun,D7928A6D,_sce_pspnet_inet_ipintrq,matching
 sceNetInet_lib,fun,DC38FEE9,sceNetConfigDelArp,matching
 sceNetInet_lib,fun,DE9E5174,sceNetConfigFlushArp,matching
 sceNetInet_lib,fun,E6F67D14,sceNetConfigFlushRoute,matching
