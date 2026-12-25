@@ -145,7 +145,7 @@ ThreadManForKernel,fun,F8170FBE,sceKernelDeleteMutex,matching
 ThreadManForKernel,fun,1AF94D03,sceKernelDonateWakeupThread,matching
 ThreadManForKernel,fun,C9BBE9A2,sceKernelGetThreadmanIdOwner,matching
 ThreadManForKernel,fun,4C145944,sceKernelReferLwMutexStatusByID,matching
-ThreadManForKernel,fun,8672E3D0,ThreadManForKernel_8672E3D0,
+ThreadManForKernel,fun,8672E3D0,sceKernelGetCallbackNest,matching
 ThreadManForKernel,fun,721067F3,sceKernelReferTlsplStatus,matching
 ThreadManForKernel,fun,D366D35A,ThreadManForKernel_D366D35A,
 ThreadManForKernel,var,D22EE018,ThreadManForKernel_D22EE018,
@@ -295,7 +295,7 @@ ThreadManForUser,fun,60107536,sceKernelDeleteLwMutex,matching
 ThreadManForUser,fun,71040D5C,_sceKernelTryLockLwMutex,matching
 ThreadManForUser,fun,7CFF8CF3,_sceKernelLockLwMutex,matching
 ThreadManForUser,fun,BEED3A47,_sceKernelUnlockLwMutex,matching
-ThreadManForUser,fun,8672E3D0,ThreadManForUser_8672E3D0,
+ThreadManForUser,fun,8672E3D0,sceKernelGetCallbackNest,matching
 ThreadManForUser,fun,07F527F5,ThreadManForUser_07F527F5,
 ThreadManForUser,fun,28BFD974,ThreadManForUser_28BFD974,
 ThreadManForUser,fun,32BF938E,sceKernelDeleteTlspl,matching

@@ -40,8 +40,8 @@ sceResmgr,fun,9DC14891,sceResmgr_9DC14891,
 sceResmgr,fun,8E6C62C8,sceResmgr_8E6C62C8,
 sceResmgr_driver,fun,9DC14891,sceResmgr_driver_9DC14891,
 sceResmgr_driver,fun,8E6C62C8,sceResmgr_driver_8E6C62C8,
-sceWmd_driver,fun,7A0E484C,sceWmd_driver_7A0E484C,
-sceWmd_driver,fun,B7CE9041,sceWmd_driver_B7CE9041,
+sceWmd_driver,fun,7A0E484C,sceWmdGetWmSize,matching
+sceWmd_driver,fun,B7CE9041,sceWmdGetWmSizeByPolling,matching
 syslib,fun,D632ACDB,module_start,matching
 syslib,var,F01D73A7,module_info,matching
 syslib,var,11B97506,module_sdk_version,matching

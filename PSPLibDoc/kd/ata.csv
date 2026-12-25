@@ -46,7 +46,7 @@ sceAta_driver,fun,B863FD83,sceAtaCheckDeviceReady,matching
 sceAta_driver,fun,B985F2B0,sceAtaAhbSetDDRSize,matching
 sceAta_driver,fun,B9C9F2E4,sceAtaExecSeekCmd,matching
 sceAta_driver,fun,BDEA51A5,sceAtaExecIdleStandbyCmd,matching
-sceAta_driver,fun,BE07B3A7,sceAta_driver_BE07B3A7,
+sceAta_driver,fun,BE07B3A7,sceAtaGetErrorCodeFromReqSense,matching
 sceAta_driver,fun,C10F87AB,sceAtaAhbGetEventFlag,matching
 sceAta_driver,fun,C144826E,sceAta_driver_C144826E,
 sceAta_driver,fun,C21318E6,sceAtaWaitBusBusy2,matching

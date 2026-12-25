@@ -147,8 +147,8 @@ sceNet_lib,fun,8D34E686,sceNetHmacSha1Init,matching
 sceNet_lib,fun,43EE76EC,sceNet_lib_43EE76EC,
 sceNet_lib,fun,C13C9307,sceNetToupper,matching
 sceNet_lib,fun,303A2F80,sceNetStrtoull,matching
-sceNet_lib,fun,B51452D2,sceNet_lib_B51452D2,
-sceNet_lib,fun,F6FE6D8E,sceNet_lib_F6FE6D8E,
+sceNet_lib,fun,B51452D2,_sce_pspnet_start_of_inet_module_in_if_ppp,matching
+sceNet_lib,fun,F6FE6D8E,_sce_pspnet_stop_of_inet_module_in_if_ppp,matching
 syslib,fun,D632ACDB,module_start,matching
 syslib,fun,CEE8593C,module_stop,matching
 syslib,var,F01D73A7,module_info,matching

@@ -77,8 +77,8 @@ sceHttp,fun,CC920C12,sceHttpEnableNagle,matching
 sceHttp,fun,D29163DA,sceHttpDisableNagle,matching
 sceHttp,fun,951D310E,sceHttpDisableProxyAuth,matching
 sceHttp,fun,CDB0DC58,sceHttpEnableProxyAuth,matching
-sceHttp,fun,C0E69162,sceHttp_C0E69162,
-sceHttp,fun,D80BE761,sceHttp_D80BE761,
+sceHttp,fun,C0E69162,sceHttpDisableHttp0_9,matching
+sceHttp,fun,D80BE761,sceHttpEnableHttp0_9,matching
 sceHttp,fun,3C478044,sceHttpsDisableOptionPrivate,matching
 sceHttp,fun,87F1E666,sceHttpsEnableOptionPrivate,matching
 syslib,fun,2F064FA6,module_reboot_before,matching

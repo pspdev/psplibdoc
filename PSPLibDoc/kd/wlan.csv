@@ -24,7 +24,7 @@ sceWlanDrv_driver,fun,EC9232F0,sceWlanDevEnd,matching
 sceWlanDrv_driver,fun,FE8A0B46,sceWlanSetWakeUp,matching
 sceWlanDrv_driver,fun,8D5F551B,sceWlanDrv_driver_8D5F551B,
 sceWlanDrv_driver,fun,44A99F9D,sceWlanGetDropRate,matching
-sceWlanDrv_driver,fun,6D5C839E,sceWlanDrv_driver_6D5C839E,
+sceWlanDrv_driver,fun,6D5C839E,sceWlanGPGetOptData,matching
 sceWlanDrv_driver,fun,EB3235B5,sceWlanSetDropRate,matching
 sceWlanDrv_driver,fun,FBD385FB,sceWlanDropCheck,matching
 sceWlanDrv_driver,fun,749B813A,sceWlanSetHostDiscover,matching
@@ -50,7 +50,7 @@ sceWlanDrv_lib,fun,C9A8CAB7,sceWlanDevDetach,matching
 sceWlanDrv_lib,fun,FE8A0B46,sceWlanSetWakeUp,matching
 sceWlanDrv_lib,fun,8D5F551B,sceWlanDrv_lib_8D5F551B,
 sceWlanDrv_lib,fun,44A99F9D,sceWlanGetDropRate,matching
-sceWlanDrv_lib,fun,6D5C839E,sceWlanDrv_lib_6D5C839E,
+sceWlanDrv_lib,fun,6D5C839E,sceWlanGPGetOptData,matching
 sceWlanDrv_lib,fun,EB3235B5,sceWlanSetDropRate,matching
 sceWlanDrv_lib,fun,FBD385FB,sceWlanDropCheck,matching
 sceWlanDrv_lib,fun,749B813A,sceWlanSetHostDiscover,matching

@@ -27,7 +27,7 @@ sceMpeg,fun,B27711A8,sceMpeg_B27711A8,
 sceMpeg,fun,B5F6DC87,sceMpegRingbufferAvailableSize,matching
 sceMpeg,fun,C02CF6B5,sceMpegQueryPcmEsSize,matching
 sceMpeg,fun,C132E22F,sceMpegQueryMemSize,matching
-sceMpeg,fun,C345DED2,sceMpeg_C345DED2,
+sceMpeg,fun,C345DED2,sceMpegQuerySubtitleAuPtr,matching
 sceMpeg,fun,CEB870B1,sceMpegFreeAvcEsBuf,matching
 sceMpeg,fun,CF3547A2,sceMpegAvcDecodeDetail2,matching
 sceMpeg,fun,D4DD6E75,sceMpegGetSubtitleAu,matching
@@ -53,7 +53,7 @@ sceMpeg,fun,769BEBB6,sceMpegRingbufferQueryPackNum,matching
 sceMpeg,fun,0558B075,sceMpegAvcCopyYCbCr,matching
 sceMpeg,fun,01977054,sceMpegGetUserdataAu,matching
 sceMpeg,fun,C45C99CC,sceMpegQueryUserdataEsSize,matching
-sceMpeg,fun,AE693D0B,sceMpeg_AE693D0B,
+sceMpeg,fun,AE693D0B,sceMpegAvcDecodeGetFrameCrop,matching
 sceMpeg,fun,D1CE4950,sceMpegAvcCscMode,matching
 sceMpeg,fun,E49EB257,sceMpegAvcCscInfoInit,matching
 sceMpeg,fun,E95838F6,sceMpegAvcCscInfo,matching

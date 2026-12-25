@@ -2,7 +2,7 @@ sceVshLftvMw,fun,01CCE03C,EasyRegUtil_BaseInfo_getPrivacy,matching
 sceVshLftvMw,fun,0DA3EB39,eventMgrCallbackDetach,matching
 sceVshLftvMw,fun,0F42084B,EasyRegUtil_Base_getRegion,matching
 sceVshLftvMw,fun,11EDF16F,sceVshLftvMw_11EDF16F,
-sceVshLftvMw,fun,1D3D9AE0,sceVshLftvMw_1D3D9AE0,
+sceVshLftvMw,fun,1D3D9AE0,lftvmw_fini,matching
 sceVshLftvMw,fun,1D700DE1,EasyRegUtil_Base_getSoftVersion,matching
 sceVshLftvMw,fun,1E1128CD,TvMgr_Input_Select,matching
 sceVshLftvMw,fun,21257ACD,TvMgr_GetAudioBli,matching
@@ -30,7 +30,7 @@ sceVshLftvMw,fun,7535F226,eventMgrCallbackAttach,matching
 sceVshLftvMw,fun,77C766AF,sceVshLftvMw_77C766AF,
 sceVshLftvMw,fun,7C7EE31C,TvMgr_ChangeAudioBli,matching
 sceVshLftvMw,fun,7CA858EC,sysInfoWriteUniqueId,matching
-sceVshLftvMw,fun,8C8831B5,sceVshLftvMw_8C8831B5,
+sceVshLftvMw,fun,8C8831B5,NetAVMgr_disconnect_status,matching
 sceVshLftvMw,fun,8E11742C,EasyRegUtil_isBaseStation,matching
 sceVshLftvMw,fun,8EA1D2D5,sceVshLftvMw_8EA1D2D5,
 sceVshLftvMw,fun,8F731E0A,M_lfxRegisterRendererCallback,matching
@@ -42,7 +42,7 @@ sceVshLftvMw,fun,9B6045FA,sceVshLftvMw_9B6045FA,
 sceVshLftvMw,fun,A39AF99E,EasyRegUtil_discovery,matching
 sceVshLftvMw,fun,AEAC8F33,EasyRegUtil_BaseInfo_getWep,matching
 sceVshLftvMw,fun,B45A02C2,NetAVMgr_Cleanup,matching
-sceVshLftvMw,fun,BA716E6D,sceVshLftvMw_BA716E6D,
+sceVshLftvMw,fun,BA716E6D,NetAVMgr_setDest,matching
 sceVshLftvMw,fun,C31DB15F,EasyRegUtil_registration,matching
 sceVshLftvMw,fun,C758B54C,sceVshLftvMw_C758B54C,
 sceVshLftvMw,fun,C76755BE,sceVshLftvMw_C76755BE,
@@ -64,7 +64,7 @@ sceVshLftvMw,fun,20B8749E,sceVshLftvMw_20B8749E,
 sceVshLftvMw,fun,3A97BE34,EasyRegUtil_LineInfo_getExternal,matching
 sceVshLftvMw,fun,52534BFC,EasyRegUtil_LineInfo_getType,matching
 sceVshLftvMw,fun,52B75CA2,EasyRegUtil_LineInfo_getCableRange,matching
-sceVshLftvMw,fun,7DE096E1,sceVshLftvMw_7DE096E1,
+sceVshLftvMw,fun,7DE096E1,NetAVMgr_setVideoType,matching
 sceVshLftvMw,fun,8F9696A6,sceVshLftvMw_8F9696A6,
 sceVshLftvMw,fun,90F61DE5,sceVshLftvMw_90F61DE5,
 sceVshLftvMw,fun,917EBC8B,EasyRegUtil_LineInfo_getLine,matching
