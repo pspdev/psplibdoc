@@ -2428,11 +2428,11 @@
           <FUNCTIONS>
             <FUNCTION>
               <NID>0x146CB797</NID>
-              <NAME>sceHVUI_Module_146CB797</NAME>
+              <NAME>NF_Shutdown</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x260E54A0</NID>
-              <NAME>sceHVUI_Module_260E54A0</NAME>
+              <NAME>NF_Draw</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x2797B2D1</NID>
@@ -2440,11 +2440,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3A687520</NID>
-              <NAME>sceHVUI_Module_3A687520</NAME>
+              <NAME>NF_OpenUrl</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x3ADFED08</NID>
-              <NAME>sceHVUI_Module_3ADFED08</NAME>
+              <NAME>NF_InputButton</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x3D368B11</NID>
@@ -2452,23 +2452,23 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4A7180C1</NID>
-              <NAME>sceHVUI_Module_4A7180C1</NAME>
+              <NAME>NF_AddBookmark</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x51684F2F</NID>
-              <NAME>sceHVUI_Module_51684F2F</NAME>
+              <NAME>NF_Reply</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x55C70B0A</NID>
-              <NAME>sceHVUI_Module_55C70B0A</NAME>
+              <NAME>NF_Pause</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x789FBBA8</NID>
-              <NAME>sceHVUI_Module_789FBBA8</NAME>
+              <NAME>NF_Update</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xA4C50591</NID>
-              <NAME>sceHVUI_Module_A4C50591</NAME>
+              <NAME>NF_EnableNetwork</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xB198BF1D</NID>
@@ -2476,15 +2476,15 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE19596A8</NID>
-              <NAME>sceHVUI_Module_E19596A8</NAME>
+              <NAME>NF_GetStatus</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xEBE0E82B</NID>
-              <NAME>sceHVUI_Module_EBE0E82B</NAME>
+              <NAME>NF_InputPointer</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xF7038231</NID>
-              <NAME>sceHVUI_Module_F7038231</NAME>
+              <NAME>NF_Init</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xF77A9C17</NID>
@@ -13037,7 +13037,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x62FB650D</NID>
-              <NAME>sceHVWWW_Library_62FB650D</NAME>
+              <NAME>Slim_Initialize</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x63E5C01F</NID>
@@ -13193,7 +13193,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA596909E</NID>
-              <NAME>sceHVWWW_Library_A596909E</NAME>
+              <NAME>Slim_Finalize</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xA63CACD5</NID>
@@ -16391,7 +16391,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x08AC1E83</NID>
-              <NAME>sceHVNetfront_Module_08AC1E83</NAME>
+              <NAME>JSScope_New</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x08D6708A</NID>
@@ -16611,7 +16611,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x18F4C8FC</NID>
-              <NAME>sceHVNetfront_Module_18F4C8FC</NAME>
+              <NAME>WWWImage_Initialize</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x1955409B</NID>
@@ -16751,7 +16751,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2907C1F0</NID>
-              <NAME>sceHVNetfront_Module_2907C1F0</NAME>
+              <NAME>JSObject_New</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x2918F48C</NID>
@@ -16915,7 +16915,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x34CDE779</NID>
-              <NAME>sceHVNetfront_Module_34CDE779</NAME>
+              <NAME>GIFDecoder_Initialize</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x350ABDEC</NID>
@@ -17155,7 +17155,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4B122153</NID>
-              <NAME>sceHVNetfront_Module_4B122153</NAME>
+              <NAME>MIMEInfo_Initialize</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x4B5823BF</NID>
@@ -17419,7 +17419,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x63086D26</NID>
-              <NAME>sceHVNetfront_Module_63086D26</NAME>
+              <NAME>JSGC_Collect</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x6375C58E</NID>
@@ -17631,7 +17631,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x78614BE7</NID>
-              <NAME>sceHVNetfront_Module_78614BE7</NAME>
+              <NAME>IJGJPEGDecoder_Finalize</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x78E29B62</NID>
@@ -17703,7 +17703,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7EC69C94</NID>
-              <NAME>sceHVNetfront_Module_7EC69C94</NAME>
+              <NAME>WWWImage_New</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x7F17DC79</NID>
@@ -18211,7 +18211,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xAD777988</NID>
-              <NAME>sceHVNetfront_Module_AD777988</NAME>
+              <NAME>JSContext_New</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xADCA8B1B</NID>
@@ -18255,7 +18255,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB06196EE</NID>
-              <NAME>sceHVNetfront_Module_B06196EE</NAME>
+              <NAME>JS_Initialize</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xB0FF9AC6</NID>
@@ -18299,7 +18299,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB3733A46</NID>
-              <NAME>sceHVNetfront_Module_B3733A46</NAME>
+              <NAME>MIMEInfo_Finalize</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xB3AF6022</NID>
@@ -18331,7 +18331,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB642A9C7</NID>
-              <NAME>sceHVNetfront_Module_B642A9C7</NAME>
+              <NAME>GIFDecoder_Finalize</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xB6F9B107</NID>
@@ -18363,7 +18363,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB8A3F5EA</NID>
-              <NAME>sceHVNetfront_Module_B8A3F5EA</NAME>
+              <NAME>IJGJPEGDecoder_Initialize</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xB8C1F074</NID>
@@ -18431,7 +18431,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC07EB167</NID>
-              <NAME>sceHVNetfront_Module_C07EB167</NAME>
+              <NAME>JS_Finalize</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xC0A215A2</NID>
@@ -18715,7 +18715,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xDFCBF9BC</NID>
-              <NAME>sceHVNetfront_Module_DFCBF9BC</NAME>
+              <NAME>WWWImage_Finalize</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xE0C9280E</NID>
@@ -19039,7 +19039,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xFF74C8F7</NID>
-              <NAME>sceHVNetfront_Module_FF74C8F7</NAME>
+              <NAME>JSThread_New</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xFF85936E</NID>
@@ -27454,7 +27454,7 @@
             </VARIABLE>
             <VARIABLE>
               <NID>0xB4B2D71E</NID>
-              <NAME>scePaf_B4B2D71E</NAME>
+              <NAME>_ZN3paf13PhApplication12display_infoE</NAME>
             </VARIABLE>
             <VARIABLE>
               <NID>0xB52933D3</NID>
@@ -27486,11 +27486,11 @@
             </VARIABLE>
             <VARIABLE>
               <NID>0xE04E5F6F</NID>
-              <NAME>scePaf_E04E5F6F</NAME>
+              <NAME>__stack_chk_guard</NAME>
             </VARIABLE>
             <VARIABLE>
               <NID>0xE81B01CE</NID>
-              <NAME>scePaf_E81B01CE</NAME>
+              <NAME>_ZN3paf12basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEEE12empty_stringE</NAME>
             </VARIABLE>
             <VARIABLE>
               <NID>0xE9FDE3C4</NID>

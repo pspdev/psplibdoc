@@ -12,7 +12,7 @@
           <FUNCTIONS>
             <FUNCTION>
               <NID>0x00850EAA</NID>
-              <NAME>onesegSal_00850EAA</NAME>
+              <NAME>DtvStrnCompare</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -49,7 +49,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x020B3CC6</NID>
-              <NAME>onesegSal_020B3CC6</NAME>
+              <NAME>DtvMemAlign</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -86,7 +86,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x044AD228</NID>
-              <NAME>onesegSal_044AD228</NAME>
+              <NAME>DtvSALInit</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -123,7 +123,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x071A2745</NID>
-              <NAME>onesegSal_071A2745</NAME>
+              <NAME>DtvTimerFree</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -160,7 +160,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0886DCE2</NID>
-              <NAME>onesegSal_0886DCE2</NAME>
+              <NAME>DtvTaskCreate</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -234,7 +234,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0B245371</NID>
-              <NAME>onesegSal_0B245371</NAME>
+              <NAME>DtvStrrChr</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -271,7 +271,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0F83A1AA</NID>
-              <NAME>onesegSal_0F83A1AA</NAME>
+              <NAME>DtvSysGetSystemTime</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -308,7 +308,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x12F99955</NID>
-              <NAME>onesegSal_12F99955</NAME>
+              <NAME>DtvStrCopy</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -382,7 +382,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1CBA0FB5</NID>
-              <NAME>onesegSal_1CBA0FB5</NAME>
+              <NAME>DtvStrnCaseCompare</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -419,7 +419,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1EFAB50D</NID>
-              <NAME>onesegSal_1EFAB50D</NAME>
+              <NAME>DtvEvtWait</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -456,7 +456,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x204B2E20</NID>
-              <NAME>onesegSal_204B2E20</NAME>
+              <NAME>DtvSprintf</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -530,7 +530,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2BBD4965</NID>
-              <NAME>onesegSal_2BBD4965</NAME>
+              <NAME>DtvIsXdigit</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -567,7 +567,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2C02F25C</NID>
-              <NAME>onesegSal_2C02F25C</NAME>
+              <NAME>DtvMemMove</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -641,7 +641,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x363E72DD</NID>
-              <NAME>onesegSal_363E72DD</NAME>
+              <NAME>DtvMutexUnlock</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -715,7 +715,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x39AF4F3B</NID>
-              <NAME>onesegSal_39AF4F3B</NAME>
+              <NAME>DtvSysGetTime</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -752,7 +752,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3B70E875</NID>
-              <NAME>onesegSal_3B70E875</NAME>
+              <NAME>DtvStrLength</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -789,7 +789,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3F2ADE66</NID>
-              <NAME>onesegSal_3F2ADE66</NAME>
+              <NAME>DtvEvtSet</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -826,7 +826,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x433AC527</NID>
-              <NAME>onesegSal_433AC527</NAME>
+              <NAME>DtvSnprintf</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -863,7 +863,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x456203B0</NID>
-              <NAME>onesegSal_456203B0</NAME>
+              <NAME>DtvMemAlloc</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -900,7 +900,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x467D32C3</NID>
-              <NAME>onesegSal_467D32C3</NAME>
+              <NAME>DtvStrCaseStr</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -937,7 +937,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x480152F3</NID>
-              <NAME>onesegSal_480152F3</NAME>
+              <NAME>DtvCloseDir</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -974,7 +974,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4F5AD890</NID>
-              <NAME>onesegSal_4F5AD890</NAME>
+              <NAME>DtvMutexCreate</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -1011,7 +1011,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x51C6A1FC</NID>
-              <NAME>onesegSal_51C6A1FC</NAME>
+              <NAME>DtvStrStr</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -1048,7 +1048,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x533835A6</NID>
-              <NAME>onesegSal_533835A6</NAME>
+              <NAME>DtvMutexLock</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -1085,7 +1085,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x53594A93</NID>
-              <NAME>onesegSal_53594A93</NAME>
+              <NAME>DtvRand</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -1122,7 +1122,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5565FE42</NID>
-              <NAME>onesegSal_5565FE42</NAME>
+              <NAME>DtvStrnCaseStr</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -1159,7 +1159,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5ADD182F</NID>
-              <NAME>onesegSal_5ADD182F</NAME>
+              <NAME>DtvSysIncrement</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -1196,7 +1196,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5E078A14</NID>
-              <NAME>onesegSal_5E078A14</NAME>
+              <NAME>DtvTimerSet</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -1233,7 +1233,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5FC83C98</NID>
-              <NAME>onesegSal_5FC83C98</NAME>
+              <NAME>DtvMutexFree</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -1270,7 +1270,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6086187E</NID>
-              <NAME>onesegSal_6086187E</NAME>
+              <NAME>DtvEvtFree</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -1307,7 +1307,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x653384D2</NID>
-              <NAME>onesegSal_653384D2</NAME>
+              <NAME>DtvFileUnlink</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -1344,7 +1344,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x662F12BE</NID>
-              <NAME>onesegSal_662F12BE</NAME>
+              <NAME>DtvStrToUL</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -1381,7 +1381,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6763AD27</NID>
-              <NAME>onesegSal_6763AD27</NAME>
+              <NAME>DtvSemSignal</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -1418,7 +1418,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x68ABC9F3</NID>
-              <NAME>onesegSal_68ABC9F3</NAME>
+              <NAME>DtvSrand</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -1492,7 +1492,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6DE40255</NID>
-              <NAME>onesegSal_6DE40255</NAME>
+              <NAME>DtvStrCaseCompare</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -1529,7 +1529,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6DEC6268</NID>
-              <NAME>onesegSal_6DEC6268</NAME>
+              <NAME>DtvMemCompare</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -1566,7 +1566,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x705467B2</NID>
-              <NAME>onesegSal_705467B2</NAME>
+              <NAME>DtvSysDecrement</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -1677,7 +1677,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x74AF7C06</NID>
-              <NAME>onesegSal_74AF7C06</NAME>
+              <NAME>DtvEvtCreate</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -1714,7 +1714,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x75B5A56F</NID>
-              <NAME>onesegSal_75B5A56F</NAME>
+              <NAME>DtvAtol</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -1751,7 +1751,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x78B02C08</NID>
-              <NAME>onesegSal_78B02C08</NAME>
+              <NAME>DtvTaskFree</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -1788,7 +1788,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8041F4E5</NID>
-              <NAME>onesegSal_8041F4E5</NAME>
+              <NAME>DtvLocalFileRead</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -1825,7 +1825,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x811EE965</NID>
-              <NAME>onesegSal_811EE965</NAME>
+              <NAME>DtvLocalFileFree</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -1862,7 +1862,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x81F24DCE</NID>
-              <NAME>onesegSal_81F24DCE</NAME>
+              <NAME>DtvOpenDir</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -1936,7 +1936,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x86E4543F</NID>
-              <NAME>onesegSal_86E4543F</NAME>
+              <NAME>DtvStrToL</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -2010,7 +2010,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8A6C2E69</NID>
-              <NAME>onesegSal_8A6C2E69</NAME>
+              <NAME>DtvLocalFileCreate</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -2047,7 +2047,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8B2F9A5B</NID>
-              <NAME>onesegSal_8B2F9A5B</NAME>
+              <NAME>DtvSemWait</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -2084,7 +2084,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8CCAB2F2</NID>
-              <NAME>onesegSal_8CCAB2F2</NAME>
+              <NAME>DtvSysMakeTime</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -2121,7 +2121,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8FE81670</NID>
-              <NAME>onesegSal_8FE81670</NAME>
+              <NAME>DtvSysUnlock</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -2195,7 +2195,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x96C4D784</NID>
-              <NAME>onesegSal_96C4D784</NAME>
+              <NAME>DtvIsAlnum</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -2232,7 +2232,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x96FB091A</NID>
-              <NAME>onesegSal_96FB091A</NAME>
+              <NAME>DtvStrCat</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -2306,7 +2306,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA0CD6F36</NID>
-              <NAME>onesegSal_A0CD6F36</NAME>
+              <NAME>DtvSALUninit</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -2380,7 +2380,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA2D01B96</NID>
-              <NAME>onesegSal_A2D01B96</NAME>
+              <NAME>DtvEvtReset</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -2417,7 +2417,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA74C56C6</NID>
-              <NAME>onesegSal_A74C56C6</NAME>
+              <NAME>DtvEvtTimedWait</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -2454,7 +2454,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xAA6EEB53</NID>
-              <NAME>onesegSal_AA6EEB53</NAME>
+              <NAME>DtvMemCopy</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -2491,7 +2491,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xAE1D9913</NID>
-              <NAME>onesegSal_AE1D9913</NAME>
+              <NAME>DtvSysGetLocalTime</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -2528,7 +2528,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xAE582306</NID>
-              <NAME>onesegSal_AE582306</NAME>
+              <NAME>DtvSemCreate</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -2565,7 +2565,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xAF5AEB95</NID>
-              <NAME>onesegSal_AF5AEB95</NAME>
+              <NAME>DtvIsAlpha</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -2602,7 +2602,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xAF716E3C</NID>
-              <NAME>onesegSal_AF716E3C</NAME>
+              <NAME>DtvAtoi</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -2639,7 +2639,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB46CEECD</NID>
-              <NAME>onesegSal_B46CEECD</NAME>
+              <NAME>DtvTaskRun</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -2676,7 +2676,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xBABF0A73</NID>
-              <NAME>onesegSal_BABF0A73</NAME>
+              <NAME>DtvStrCompare</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -2713,7 +2713,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xBF12FF51</NID>
-              <NAME>onesegSal_BF12FF51</NAME>
+              <NAME>DtvMemFree</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -2750,7 +2750,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xBF64A204</NID>
-              <NAME>onesegSal_BF64A204</NAME>
+              <NAME>DtvVsprintf</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -2787,7 +2787,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC26B29AD</NID>
-              <NAME>onesegSal_C26B29AD</NAME>
+              <NAME>DtvTaskGetID</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -2824,7 +2824,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD9233560</NID>
-              <NAME>onesegSal_D9233560</NAME>
+              <NAME>DtvTimerSetPeriodic</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -2861,7 +2861,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xDA889508</NID>
-              <NAME>onesegSal_DA889508</NAME>
+              <NAME>DtvTimerCancel</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -2898,7 +2898,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xDB69838E</NID>
-              <NAME>onesegSal_DB69838E</NAME>
+              <NAME>DtvSysLock</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -2935,7 +2935,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE04B919D</NID>
-              <NAME>onesegSal_E04B919D</NAME>
+              <NAME>DtvIsDigit</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -2972,7 +2972,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE14ABEAA</NID>
-              <NAME>onesegSal_E14ABEAA</NAME>
+              <NAME>DtvIsSpace</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -3009,7 +3009,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE37427BE</NID>
-              <NAME>onesegSal_E37427BE</NAME>
+              <NAME>DtvStrnCopy</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -3046,7 +3046,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE549E5A9</NID>
-              <NAME>onesegSal_E549E5A9</NAME>
+              <NAME>DtvTaskJoin</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -3120,7 +3120,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE8789A19</NID>
-              <NAME>onesegSal_E8789A19</NAME>
+              <NAME>DtvToLower</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -3157,7 +3157,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF07118E8</NID>
-              <NAME>onesegSal_F07118E8</NAME>
+              <NAME>DtvStrChr</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -3194,7 +3194,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF2DADC23</NID>
-              <NAME>onesegSal_F2DADC23</NAME>
+              <NAME>DtvSemFree</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -3268,7 +3268,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF674C269</NID>
-              <NAME>onesegSal_F674C269</NAME>
+              <NAME>DtvTimerCreate</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -3305,7 +3305,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF957C2A8</NID>
-              <NAME>onesegSal_F957C2A8</NAME>
+              <NAME>DtvStrnStr</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -3342,7 +3342,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xFB5FE576</NID>
-              <NAME>onesegSal_FB5FE576</NAME>
+              <NAME>DtvTaskSleep</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -3379,7 +3379,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xFD5C67A2</NID>
-              <NAME>onesegSal_FD5C67A2</NAME>
+              <NAME>DtvReadDir</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -3453,7 +3453,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xFDC7AC2A</NID>
-              <NAME>onesegSal_FDC7AC2A</NAME>
+              <NAME>DtvMemSet</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -3490,7 +3490,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xFE99103B</NID>
-              <NAME>onesegSal_FE99103B</NAME>
+              <NAME>DtvAbs</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>

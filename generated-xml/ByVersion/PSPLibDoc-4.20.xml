@@ -5210,11 +5210,11 @@
           <FUNCTIONS>
             <FUNCTION>
               <NID>0x146CB797</NID>
-              <NAME>sceHVUI_Module_146CB797</NAME>
+              <NAME>NF_Shutdown</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x260E54A0</NID>
-              <NAME>sceHVUI_Module_260E54A0</NAME>
+              <NAME>NF_Draw</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x2797B2D1</NID>
@@ -5222,11 +5222,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3A687520</NID>
-              <NAME>sceHVUI_Module_3A687520</NAME>
+              <NAME>NF_OpenUrl</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x3ADFED08</NID>
-              <NAME>sceHVUI_Module_3ADFED08</NAME>
+              <NAME>NF_InputButton</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x3D368B11</NID>
@@ -5234,23 +5234,23 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4A7180C1</NID>
-              <NAME>sceHVUI_Module_4A7180C1</NAME>
+              <NAME>NF_AddBookmark</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x51684F2F</NID>
-              <NAME>sceHVUI_Module_51684F2F</NAME>
+              <NAME>NF_Reply</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x55C70B0A</NID>
-              <NAME>sceHVUI_Module_55C70B0A</NAME>
+              <NAME>NF_Pause</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x789FBBA8</NID>
-              <NAME>sceHVUI_Module_789FBBA8</NAME>
+              <NAME>NF_Update</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xA4C50591</NID>
-              <NAME>sceHVUI_Module_A4C50591</NAME>
+              <NAME>NF_EnableNetwork</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xB198BF1D</NID>
@@ -5258,15 +5258,15 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE19596A8</NID>
-              <NAME>sceHVUI_Module_E19596A8</NAME>
+              <NAME>NF_GetStatus</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xEBE0E82B</NID>
-              <NAME>sceHVUI_Module_EBE0E82B</NAME>
+              <NAME>NF_InputPointer</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xF7038231</NID>
-              <NAME>sceHVUI_Module_F7038231</NAME>
+              <NAME>NF_Init</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xF77A9C17</NID>
@@ -7844,7 +7844,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB35F5B54</NID>
-              <NAME>sceVshLftvMw_B35F5B54</NAME>
+              <NAME>NetAVMgr_ReStart</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xB6D84F2C</NID>
@@ -10753,7 +10753,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x62FB650D</NID>
-              <NAME>sceHVWWW_Library_62FB650D</NAME>
+              <NAME>Slim_Initialize</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x63E5C01F</NID>
@@ -10909,7 +10909,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA596909E</NID>
-              <NAME>sceHVWWW_Library_A596909E</NAME>
+              <NAME>Slim_Finalize</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xA63CACD5</NID>
@@ -17630,7 +17630,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x08AC1E83</NID>
-              <NAME>sceHVNetfront_Module_08AC1E83</NAME>
+              <NAME>JSScope_New</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x08D6708A</NID>
@@ -17850,7 +17850,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x18F4C8FC</NID>
-              <NAME>sceHVNetfront_Module_18F4C8FC</NAME>
+              <NAME>WWWImage_Initialize</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x1955409B</NID>
@@ -17990,7 +17990,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2907C1F0</NID>
-              <NAME>sceHVNetfront_Module_2907C1F0</NAME>
+              <NAME>JSObject_New</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x2918F48C</NID>
@@ -18154,7 +18154,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x34CDE779</NID>
-              <NAME>sceHVNetfront_Module_34CDE779</NAME>
+              <NAME>GIFDecoder_Initialize</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x350ABDEC</NID>
@@ -18394,7 +18394,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4B122153</NID>
-              <NAME>sceHVNetfront_Module_4B122153</NAME>
+              <NAME>MIMEInfo_Initialize</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x4B5823BF</NID>
@@ -18658,7 +18658,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x63086D26</NID>
-              <NAME>sceHVNetfront_Module_63086D26</NAME>
+              <NAME>JSGC_Collect</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x6375C58E</NID>
@@ -18870,7 +18870,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x78614BE7</NID>
-              <NAME>sceHVNetfront_Module_78614BE7</NAME>
+              <NAME>IJGJPEGDecoder_Finalize</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x78E29B62</NID>
@@ -18942,7 +18942,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7EC69C94</NID>
-              <NAME>sceHVNetfront_Module_7EC69C94</NAME>
+              <NAME>WWWImage_New</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x7F17DC79</NID>
@@ -19450,7 +19450,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xAD777988</NID>
-              <NAME>sceHVNetfront_Module_AD777988</NAME>
+              <NAME>JSContext_New</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xADCA8B1B</NID>
@@ -19494,7 +19494,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB06196EE</NID>
-              <NAME>sceHVNetfront_Module_B06196EE</NAME>
+              <NAME>JS_Initialize</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xB0FF9AC6</NID>
@@ -19538,7 +19538,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB3733A46</NID>
-              <NAME>sceHVNetfront_Module_B3733A46</NAME>
+              <NAME>MIMEInfo_Finalize</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xB3AF6022</NID>
@@ -19570,7 +19570,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB642A9C7</NID>
-              <NAME>sceHVNetfront_Module_B642A9C7</NAME>
+              <NAME>GIFDecoder_Finalize</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xB6F9B107</NID>
@@ -19602,7 +19602,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB8A3F5EA</NID>
-              <NAME>sceHVNetfront_Module_B8A3F5EA</NAME>
+              <NAME>IJGJPEGDecoder_Initialize</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xB8C1F074</NID>
@@ -19670,7 +19670,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC07EB167</NID>
-              <NAME>sceHVNetfront_Module_C07EB167</NAME>
+              <NAME>JS_Finalize</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xC0A215A2</NID>
@@ -19954,7 +19954,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xDFCBF9BC</NID>
-              <NAME>sceHVNetfront_Module_DFCBF9BC</NAME>
+              <NAME>WWWImage_Finalize</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xE0C9280E</NID>
@@ -20278,7 +20278,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xFF74C8F7</NID>
-              <NAME>sceHVNetfront_Module_FF74C8F7</NAME>
+              <NAME>JSThread_New</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xFF85936E</NID>
@@ -21846,7 +21846,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x14794291</NID>
-              <NAME>onesegCore_14794291</NAME>
+              <NAME>AudioGetMute</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x149D4626</NID>
@@ -21866,7 +21866,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1F6E93FF</NID>
-              <NAME>onesegCore_1F6E93FF</NAME>
+              <NAME>AudioClose</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x202C1B74</NID>
@@ -21874,7 +21874,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x278B5940</NID>
-              <NAME>onesegCore_278B5940</NAME>
+              <NAME>_Z11CaptionInitv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x28035942</NID>
@@ -21934,7 +21934,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x42BB1BDC</NID>
-              <NAME>onesegCore_42BB1BDC</NAME>
+              <NAME>_Z10VideoClearv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x42C968BD</NID>
@@ -21974,7 +21974,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x52DA7BB0</NID>
-              <NAME>onesegCore_52DA7BB0</NAME>
+              <NAME>_Z9VideoOpenv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x54B4AFCB</NID>
@@ -22006,7 +22006,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5D9A7E2C</NID>
-              <NAME>onesegCore_5D9A7E2C</NAME>
+              <NAME>_Z16CaptionGetBufferPPh</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x5E203223</NID>
@@ -22082,7 +22082,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x88C6EFD9</NID>
-              <NAME>onesegCore_88C6EFD9</NAME>
+              <NAME>AudioOpen</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x8D3895CC</NID>
@@ -22102,7 +22102,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x96DFC77E</NID>
-              <NAME>onesegCore_96DFC77E</NAME>
+              <NAME>_Z10VideoClosev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x97541756</NID>
@@ -22158,7 +22158,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB58AE8B3</NID>
-              <NAME>onesegCore_B58AE8B3</NAME>
+              <NAME>_Z12CaptionClearv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xB5C3AE24</NID>
@@ -22170,7 +22170,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB949A746</NID>
-              <NAME>onesegCore_B949A746</NAME>
+              <NAME>AudioSetMute</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xBEF8E97D</NID>
@@ -22198,7 +22198,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xDBE529D9</NID>
-              <NAME>onesegCore_DBE529D9</NAME>
+              <NAME>_Z13CaptionUninitv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xDCBD8E67</NID>
@@ -22380,7 +22380,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x03A859E1</NID>
-              <NAME>onesegHalToolbox_03A859E1</NAME>
+              <NAME>_ZN18DtvGraphicsContext7GetClipEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x0A89E69A</NID>
@@ -22400,7 +22400,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1F61A379</NID>
-              <NAME>onesegHalToolbox_1F61A379</NAME>
+              <NAME>_ZN7DtvFontC1Ei</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x21E5600F</NID>
@@ -22408,7 +22408,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x26190E5A</NID>
-              <NAME>onesegHalToolbox_26190E5A</NAME>
+              <NAME>_ZN18DtvGraphicsContext8DrawRectEPviiiij</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x302DCAA4</NID>
@@ -22416,11 +22416,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x33E4AA15</NID>
-              <NAME>onesegHalToolbox_33E4AA15</NAME>
+              <NAME>_ZN18DtvGraphicsContext12GetDimensionEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x35CAA030</NID>
-              <NAME>onesegHalToolbox_35CAA030</NAME>
+              <NAME>_ZN10DtvHALLock6CreateEPPS_</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x364E118E</NID>
@@ -22428,7 +22428,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x36A48AF0</NID>
-              <NAME>onesegHalToolbox_36A48AF0</NAME>
+              <NAME>_ZN11DtvHALLock26CreateEPPS_</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x37A04D87</NID>
@@ -22448,7 +22448,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3FCF5660</NID>
-              <NAME>onesegHalToolbox_3FCF5660</NAME>
+              <NAME>_ZN12DtvHALDeviceD2Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x44D93ADE</NID>
@@ -22456,7 +22456,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x468A1039</NID>
-              <NAME>onesegHalToolbox_468A1039</NAME>
+              <NAME>_ZN18DtvGraphicsContextC1EPv14DtvPixelFormatii</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x505CC71C</NID>
@@ -22468,11 +22468,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x53B2ECDD</NID>
-              <NAME>onesegHalToolbox_53B2ECDD</NAME>
+              <NAME>_ZN12DtvHALDevice9IsStartedEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x5D026D4E</NID>
-              <NAME>onesegHalToolbox_5D026D4E</NAME>
+              <NAME>_ZN12DtvHALDevice4StopEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x5DA138DF</NID>
@@ -22508,7 +22508,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x84ED1DD7</NID>
-              <NAME>onesegHalToolbox_84ED1DD7</NAME>
+              <NAME>_ZN18DtvGraphicsContext5ClearEPvj</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x85ECA286</NID>
@@ -22524,15 +22524,15 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x896D6109</NID>
-              <NAME>onesegHalToolbox_896D6109</NAME>
+              <NAME>_ZN10DtvHALLock4FreeEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x8C50868C</NID>
-              <NAME>onesegHalToolbox_8C50868C</NAME>
+              <NAME>_ZN11DtvHALLock24FreeEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x8E323637</NID>
-              <NAME>onesegHalToolbox_8E323637</NAME>
+              <NAME>_ZN18DtvGraphicsContextD1Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x903D1FAD</NID>
@@ -22552,11 +22552,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA527211A</NID>
-              <NAME>onesegHalToolbox_A527211A</NAME>
+              <NAME>_ZN18DtvGraphicsContext7SetClipEiiii</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xA5B6534C</NID>
-              <NAME>onesegHalToolbox_A5B6534C</NAME>
+              <NAME>_ZN12DtvHALDevice5StartEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xA6508492</NID>
@@ -22564,7 +22564,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA80164CC</NID>
-              <NAME>onesegHalToolbox_A80164CC</NAME>
+              <NAME>_ZN18DtvGraphicsContext10CopyPixelsEPviiP9DtvPixmapiiiib</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xA9257A85</NID>
@@ -22584,11 +22584,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xAEBDAC6B</NID>
-              <NAME>onesegHalToolbox_AEBDAC6B</NAME>
+              <NAME>_ZN18DtvGraphicsContext9DrawFrameEPviiiij</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xB503443B</NID>
-              <NAME>onesegHalToolbox_B503443B</NAME>
+              <NAME>_ZN12DtvHALDevice15IsStreamStartedEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xB70610C9</NID>
@@ -22596,11 +22596,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xBC38915A</NID>
-              <NAME>onesegHalToolbox_BC38915A</NAME>
+              <NAME>_ZN18DtvGraphicsContext12DrawStringExEPviiPKciijb</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xC17258E3</NID>
-              <NAME>onesegHalToolbox_C17258E3</NAME>
+              <NAME>_ZN12DtvHALDevice10StopStreamEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xC18FAD3A</NID>
@@ -22608,11 +22608,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xCD57F298</NID>
-              <NAME>onesegHalToolbox_CD57F298</NAME>
+              <NAME>_ZN18DtvGraphicsContext9GetPixmapEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xDECD97D1</NID>
-              <NAME>onesegHalToolbox_DECD97D1</NAME>
+              <NAME>_ZN18DtvGraphicsContext9DrawHLineEPviiij</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xE08C6C50</NID>
@@ -22624,15 +22624,15 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE3736873</NID>
-              <NAME>onesegHalToolbox_E3736873</NAME>
+              <NAME>_ZN18DtvGraphicsContext14DrawStringSJISEPviiPKciijbb</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xE93D135F</NID>
-              <NAME>onesegHalToolbox_E93D135F</NAME>
+              <NAME>_ZN18DtvGraphicsContext9DrawVLineEPviiij</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xEAA7BE5A</NID>
-              <NAME>onesegHalToolbox_EAA7BE5A</NAME>
+              <NAME>_ZN12DtvHALDeviceC2Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xEF5C574B</NID>
@@ -22640,11 +22640,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xFA8C2376</NID>
-              <NAME>onesegHalToolbox_FA8C2376</NAME>
+              <NAME>_ZN18DtvGraphicsContext9SetPixmapEP9DtvPixmap</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xFAD1DB25</NID>
-              <NAME>onesegHalToolbox_FAD1DB25</NAME>
+              <NAME>_ZN12DtvHALDevice11StartStreamEv</NAME>
             </FUNCTION>
           </FUNCTIONS>
           <VARIABLES/>
@@ -22759,23 +22759,23 @@
           <FUNCTIONS>
             <FUNCTION>
               <NID>0x00850EAA</NID>
-              <NAME>onesegSal_00850EAA</NAME>
+              <NAME>DtvStrnCompare</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x020B3CC6</NID>
-              <NAME>onesegSal_020B3CC6</NAME>
+              <NAME>DtvMemAlign</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x044AD228</NID>
-              <NAME>onesegSal_044AD228</NAME>
+              <NAME>DtvSALInit</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x071A2745</NID>
-              <NAME>onesegSal_071A2745</NAME>
+              <NAME>DtvTimerFree</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x0886DCE2</NID>
-              <NAME>onesegSal_0886DCE2</NAME>
+              <NAME>DtvTaskCreate</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x099DBC39</NID>
@@ -22783,15 +22783,15 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0B245371</NID>
-              <NAME>onesegSal_0B245371</NAME>
+              <NAME>DtvStrrChr</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x0F83A1AA</NID>
-              <NAME>onesegSal_0F83A1AA</NAME>
+              <NAME>DtvSysGetSystemTime</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x12F99955</NID>
-              <NAME>onesegSal_12F99955</NAME>
+              <NAME>DtvStrCopy</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x193C4D2D</NID>
@@ -22799,15 +22799,15 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1CBA0FB5</NID>
-              <NAME>onesegSal_1CBA0FB5</NAME>
+              <NAME>DtvStrnCaseCompare</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x1EFAB50D</NID>
-              <NAME>onesegSal_1EFAB50D</NAME>
+              <NAME>DtvEvtWait</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x204B2E20</NID>
-              <NAME>onesegSal_204B2E20</NAME>
+              <NAME>DtvSprintf</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x265926E7</NID>
@@ -22815,11 +22815,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2BBD4965</NID>
-              <NAME>onesegSal_2BBD4965</NAME>
+              <NAME>DtvIsXdigit</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x2C02F25C</NID>
-              <NAME>onesegSal_2C02F25C</NAME>
+              <NAME>DtvMemMove</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x2D9F26C3</NID>
@@ -22827,7 +22827,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x363E72DD</NID>
-              <NAME>onesegSal_363E72DD</NAME>
+              <NAME>DtvMutexUnlock</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x382ED18D</NID>
@@ -22835,83 +22835,83 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x39AF4F3B</NID>
-              <NAME>onesegSal_39AF4F3B</NAME>
+              <NAME>DtvSysGetTime</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x3B70E875</NID>
-              <NAME>onesegSal_3B70E875</NAME>
+              <NAME>DtvStrLength</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x3F2ADE66</NID>
-              <NAME>onesegSal_3F2ADE66</NAME>
+              <NAME>DtvEvtSet</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x433AC527</NID>
-              <NAME>onesegSal_433AC527</NAME>
+              <NAME>DtvSnprintf</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x456203B0</NID>
-              <NAME>onesegSal_456203B0</NAME>
+              <NAME>DtvMemAlloc</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x467D32C3</NID>
-              <NAME>onesegSal_467D32C3</NAME>
+              <NAME>DtvStrCaseStr</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x480152F3</NID>
-              <NAME>onesegSal_480152F3</NAME>
+              <NAME>DtvCloseDir</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x4F5AD890</NID>
-              <NAME>onesegSal_4F5AD890</NAME>
+              <NAME>DtvMutexCreate</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x51C6A1FC</NID>
-              <NAME>onesegSal_51C6A1FC</NAME>
+              <NAME>DtvStrStr</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x533835A6</NID>
-              <NAME>onesegSal_533835A6</NAME>
+              <NAME>DtvMutexLock</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x53594A93</NID>
-              <NAME>onesegSal_53594A93</NAME>
+              <NAME>DtvRand</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x5565FE42</NID>
-              <NAME>onesegSal_5565FE42</NAME>
+              <NAME>DtvStrnCaseStr</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x5ADD182F</NID>
-              <NAME>onesegSal_5ADD182F</NAME>
+              <NAME>DtvSysIncrement</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x5E078A14</NID>
-              <NAME>onesegSal_5E078A14</NAME>
+              <NAME>DtvTimerSet</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x5FC83C98</NID>
-              <NAME>onesegSal_5FC83C98</NAME>
+              <NAME>DtvMutexFree</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x6086187E</NID>
-              <NAME>onesegSal_6086187E</NAME>
+              <NAME>DtvEvtFree</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x653384D2</NID>
-              <NAME>onesegSal_653384D2</NAME>
+              <NAME>DtvFileUnlink</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x662F12BE</NID>
-              <NAME>onesegSal_662F12BE</NAME>
+              <NAME>DtvStrToUL</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x6763AD27</NID>
-              <NAME>onesegSal_6763AD27</NAME>
+              <NAME>DtvSemSignal</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x68ABC9F3</NID>
-              <NAME>onesegSal_68ABC9F3</NAME>
+              <NAME>DtvSrand</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x69D4A9F4</NID>
@@ -22919,15 +22919,15 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6DE40255</NID>
-              <NAME>onesegSal_6DE40255</NAME>
+              <NAME>DtvStrCaseCompare</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x6DEC6268</NID>
-              <NAME>onesegSal_6DEC6268</NAME>
+              <NAME>DtvMemCompare</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x705467B2</NID>
-              <NAME>onesegSal_705467B2</NAME>
+              <NAME>DtvSysDecrement</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x71AED199</NID>
@@ -22939,27 +22939,27 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x74AF7C06</NID>
-              <NAME>onesegSal_74AF7C06</NAME>
+              <NAME>DtvEvtCreate</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x75B5A56F</NID>
-              <NAME>onesegSal_75B5A56F</NAME>
+              <NAME>DtvAtol</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x78B02C08</NID>
-              <NAME>onesegSal_78B02C08</NAME>
+              <NAME>DtvTaskFree</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x8041F4E5</NID>
-              <NAME>onesegSal_8041F4E5</NAME>
+              <NAME>DtvLocalFileRead</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x811EE965</NID>
-              <NAME>onesegSal_811EE965</NAME>
+              <NAME>DtvLocalFileFree</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x81F24DCE</NID>
-              <NAME>onesegSal_81F24DCE</NAME>
+              <NAME>DtvOpenDir</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x8359CCC6</NID>
@@ -22967,7 +22967,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x86E4543F</NID>
-              <NAME>onesegSal_86E4543F</NAME>
+              <NAME>DtvStrToL</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x8A14C632</NID>
@@ -22975,19 +22975,19 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8A6C2E69</NID>
-              <NAME>onesegSal_8A6C2E69</NAME>
+              <NAME>DtvLocalFileCreate</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x8B2F9A5B</NID>
-              <NAME>onesegSal_8B2F9A5B</NAME>
+              <NAME>DtvSemWait</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x8CCAB2F2</NID>
-              <NAME>onesegSal_8CCAB2F2</NAME>
+              <NAME>DtvSysMakeTime</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x8FE81670</NID>
-              <NAME>onesegSal_8FE81670</NAME>
+              <NAME>DtvSysUnlock</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x950E5178</NID>
@@ -22995,11 +22995,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x96C4D784</NID>
-              <NAME>onesegSal_96C4D784</NAME>
+              <NAME>DtvIsAlnum</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x96FB091A</NID>
-              <NAME>onesegSal_96FB091A</NAME>
+              <NAME>DtvStrCat</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x9CBB0F5D</NID>
@@ -23007,7 +23007,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA0CD6F36</NID>
-              <NAME>onesegSal_A0CD6F36</NAME>
+              <NAME>DtvSALUninit</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xA128FEA4</NID>
@@ -23015,79 +23015,79 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA2D01B96</NID>
-              <NAME>onesegSal_A2D01B96</NAME>
+              <NAME>DtvEvtReset</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xA74C56C6</NID>
-              <NAME>onesegSal_A74C56C6</NAME>
+              <NAME>DtvEvtTimedWait</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xAA6EEB53</NID>
-              <NAME>onesegSal_AA6EEB53</NAME>
+              <NAME>DtvMemCopy</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xAE1D9913</NID>
-              <NAME>onesegSal_AE1D9913</NAME>
+              <NAME>DtvSysGetLocalTime</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xAE582306</NID>
-              <NAME>onesegSal_AE582306</NAME>
+              <NAME>DtvSemCreate</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xAF5AEB95</NID>
-              <NAME>onesegSal_AF5AEB95</NAME>
+              <NAME>DtvIsAlpha</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xAF716E3C</NID>
-              <NAME>onesegSal_AF716E3C</NAME>
+              <NAME>DtvAtoi</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xB46CEECD</NID>
-              <NAME>onesegSal_B46CEECD</NAME>
+              <NAME>DtvTaskRun</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xBABF0A73</NID>
-              <NAME>onesegSal_BABF0A73</NAME>
+              <NAME>DtvStrCompare</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xBF12FF51</NID>
-              <NAME>onesegSal_BF12FF51</NAME>
+              <NAME>DtvMemFree</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xBF64A204</NID>
-              <NAME>onesegSal_BF64A204</NAME>
+              <NAME>DtvVsprintf</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xC26B29AD</NID>
-              <NAME>onesegSal_C26B29AD</NAME>
+              <NAME>DtvTaskGetID</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xD9233560</NID>
-              <NAME>onesegSal_D9233560</NAME>
+              <NAME>DtvTimerSetPeriodic</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xDA889508</NID>
-              <NAME>onesegSal_DA889508</NAME>
+              <NAME>DtvTimerCancel</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xDB69838E</NID>
-              <NAME>onesegSal_DB69838E</NAME>
+              <NAME>DtvSysLock</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xE04B919D</NID>
-              <NAME>onesegSal_E04B919D</NAME>
+              <NAME>DtvIsDigit</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xE14ABEAA</NID>
-              <NAME>onesegSal_E14ABEAA</NAME>
+              <NAME>DtvIsSpace</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xE37427BE</NID>
-              <NAME>onesegSal_E37427BE</NAME>
+              <NAME>DtvStrnCopy</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xE549E5A9</NID>
-              <NAME>onesegSal_E549E5A9</NAME>
+              <NAME>DtvTaskJoin</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xE64CF915</NID>
@@ -23095,15 +23095,15 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE8789A19</NID>
-              <NAME>onesegSal_E8789A19</NAME>
+              <NAME>DtvToLower</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xF07118E8</NID>
-              <NAME>onesegSal_F07118E8</NAME>
+              <NAME>DtvStrChr</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xF2DADC23</NID>
-              <NAME>onesegSal_F2DADC23</NAME>
+              <NAME>DtvSemFree</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xF3FC8473</NID>
@@ -23111,19 +23111,19 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF674C269</NID>
-              <NAME>onesegSal_F674C269</NAME>
+              <NAME>DtvTimerCreate</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xF957C2A8</NID>
-              <NAME>onesegSal_F957C2A8</NAME>
+              <NAME>DtvStrnStr</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xFB5FE576</NID>
-              <NAME>onesegSal_FB5FE576</NAME>
+              <NAME>DtvTaskSleep</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xFD5C67A2</NID>
-              <NAME>onesegSal_FD5C67A2</NAME>
+              <NAME>DtvReadDir</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xFDB25338</NID>
@@ -23131,11 +23131,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xFDC7AC2A</NID>
-              <NAME>onesegSal_FDC7AC2A</NAME>
+              <NAME>DtvMemSet</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xFE99103B</NID>
-              <NAME>onesegSal_FE99103B</NAME>
+              <NAME>DtvAbs</NAME>
             </FUNCTION>
           </FUNCTIONS>
           <VARIABLES/>
@@ -23176,7 +23176,7 @@
           <FUNCTIONS>
             <FUNCTION>
               <NID>0x00D147AD</NID>
-              <NAME>onesegSdk_00D147AD</NAME>
+              <NAME>IDtvSetPlaybackRate</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x02707926</NID>
@@ -23188,11 +23188,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x039B5518</NID>
-              <NAME>onesegSdk_039B5518</NAME>
+              <NAME>IDtvGetAudioMute</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x04645D22</NID>
-              <NAME>onesegSdk_04645D22</NAME>
+              <NAME>IDtvGetAudioES</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x05054099</NID>
@@ -23204,23 +23204,23 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x06DB50DB</NID>
-              <NAME>onesegSdk_06DB50DB</NAME>
+              <NAME>IDtvGetCurrentProgramInfo</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x07262945</NID>
-              <NAME>onesegSdk_07262945</NAME>
+              <NAME>IDtvSetAudioMute</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x0949CC6C</NID>
-              <NAME>onesegSdk_0949CC6C</NAME>
+              <NAME>IDtvGetChannelInfo</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x0C7B2B90</NID>
-              <NAME>onesegSdk_0C7B2B90</NAME>
+              <NAME>IDtvGetDateTime</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x0D572198</NID>
-              <NAME>onesegSdk_0D572198</NAME>
+              <NAME>IDtvReplaceString</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x0FB76870</NID>
@@ -23228,11 +23228,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x118B4370</NID>
-              <NAME>onesegSdk_118B4370</NAME>
+              <NAME>IDtvActivateBrowser</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x165C14F3</NID>
-              <NAME>onesegSdk_165C14F3</NAME>
+              <NAME>IDtvSetCaptionMute</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x18500E96</NID>
@@ -23244,15 +23244,15 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1DF6FC71</NID>
-              <NAME>onesegSdk_1DF6FC71</NAME>
+              <NAME>IDtvGetTunerStatus</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x1EB7038B</NID>
-              <NAME>onesegSdk_1EB7038B</NAME>
+              <NAME>IDtvGetAudioDualMode</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x1EDAD30C</NID>
-              <NAME>onesegSdk_1EDAD30C</NAME>
+              <NAME>IDtvGetEvent</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x1FC8DC38</NID>
@@ -23268,7 +23268,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x23DB5F6C</NID>
-              <NAME>onesegSdk_23DB5F6C</NAME>
+              <NAME>IDtvStop</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x242E6BB9</NID>
@@ -23280,11 +23280,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2678357F</NID>
-              <NAME>onesegSdk_2678357F</NAME>
+              <NAME>IDtvResumeBrowser</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x282D9324</NID>
-              <NAME>onesegSdk_282D9324</NAME>
+              <NAME>IDtvGetBookmarkList</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x2AC51445</NID>
@@ -23296,19 +23296,19 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2D0CC89C</NID>
-              <NAME>onesegSdk_2D0CC89C</NAME>
+              <NAME>IDtvLoadChannelList</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x2E848AE2</NID>
-              <NAME>onesegSdk_2E848AE2</NAME>
+              <NAME>IDtvGetTable</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x2EAACCF0</NID>
-              <NAME>onesegSdk_2EAACCF0</NAME>
+              <NAME>IDtvSetCaptionLanguage</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x2F79C4A9</NID>
-              <NAME>onesegSdk_2F79C4A9</NAME>
+              <NAME>IDtvGetTrickPlayMode</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x3001FABD</NID>
@@ -23320,19 +23320,19 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3302E7ED</NID>
-              <NAME>onesegSdk_3302E7ED</NAME>
+              <NAME>IDtvDeleteAllBookmarks</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x3691FF5A</NID>
-              <NAME>onesegSdk_3691FF5A</NAME>
+              <NAME>IDtvSetPosition</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x36A4BF12</NID>
-              <NAME>onesegSdk_36A4BF12</NAME>
+              <NAME>IDtvTuneToChannel</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x371EB289</NID>
-              <NAME>onesegSdk_371EB289</NAME>
+              <NAME>IDtvCancelTune</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x38620B83</NID>
@@ -23340,19 +23340,19 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3878C59E</NID>
-              <NAME>onesegSdk_3878C59E</NAME>
+              <NAME>IDtvInputString</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x398CCF8E</NID>
-              <NAME>onesegSdk_398CCF8E</NAME>
+              <NAME>IDtvPause</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x3A62C651</NID>
-              <NAME>onesegSdk_3A62C651</NAME>
+              <NAME>IDtvSetAudioStereoMode</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x3C860DDB</NID>
-              <NAME>onesegSdk_3C860DDB</NAME>
+              <NAME>IDtvTuneToPhysicalChannel</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x3CFE21D4</NID>
@@ -23372,11 +23372,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4431C8AD</NID>
-              <NAME>onesegSdk_4431C8AD</NAME>
+              <NAME>IDtvGetEPGInfo</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x451E3E47</NID>
-              <NAME>onesegSdk_451E3E47</NAME>
+              <NAME>IDtvDeleteBookmark</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x4B36B763</NID>
@@ -23384,7 +23384,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4E8C2D48</NID>
-              <NAME>onesegSdk_4E8C2D48</NAME>
+              <NAME>IDtvSetAudioES</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x4F1FC55D</NID>
@@ -23392,7 +23392,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x509E9F89</NID>
-              <NAME>onesegSdk_509E9F89</NAME>
+              <NAME>IDtvGetAffiliationID</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x53B5A7A6</NID>
@@ -23400,11 +23400,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x53D53D34</NID>
-              <NAME>onesegSdk_53D53D34</NAME>
+              <NAME>IDtvRegisterEventCallback</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x55ABC0E6</NID>
-              <NAME>onesegSdk_55ABC0E6</NAME>
+              <NAME>IDtvGetCaptionLanguage</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x5906E108</NID>
@@ -23424,19 +23424,19 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5CB50E49</NID>
-              <NAME>onesegSdk_5CB50E49</NAME>
+              <NAME>IDtvPrepareScan</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x5FA6B38E</NID>
-              <NAME>onesegSdk_5FA6B38E</NAME>
+              <NAME>IDtvGetCaptionInfo</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x607B0011</NID>
-              <NAME>onesegSdk_607B0011</NAME>
+              <NAME>IDtvControlVideoOutput</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x61CCD1A2</NID>
-              <NAME>onesegSdk_61CCD1A2</NAME>
+              <NAME>IDtvGetAudioStereoMode</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x61D92C0F</NID>
@@ -23444,11 +23444,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x621B9C36</NID>
-              <NAME>onesegSdk_621B9C36</NAME>
+              <NAME>IDtvPlay</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x63709689</NID>
-              <NAME>onesegSdk_63709689</NAME>
+              <NAME>IDtvGetPlaybackRate</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x699CF58F</NID>
@@ -23456,7 +23456,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6A9CDC5D</NID>
-              <NAME>onesegSdk_6A9CDC5D</NAME>
+              <NAME>IDtvUninit</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x6B1C3A98</NID>
@@ -23464,11 +23464,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6C496094</NID>
-              <NAME>onesegSdk_6C496094</NAME>
+              <NAME>IDtvSetBrowserWindowSize</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x6CC23E35</NID>
-              <NAME>onesegSdk_6CC23E35</NAME>
+              <NAME>IDtvSetVideoMute</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x6DFAED4E</NID>
@@ -23496,19 +23496,19 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x79E2C12D</NID>
-              <NAME>onesegSdk_79E2C12D</NAME>
+              <NAME>IDtvGetAudioChannelMode</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x7CBD0C45</NID>
-              <NAME>onesegSdk_7CBD0C45</NAME>
+              <NAME>IDtvFreeMem</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x7EFFE62C</NID>
-              <NAME>onesegSdk_7EFFE62C</NAME>
+              <NAME>IDtvSetAudioDualMode</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x7F7CA7C7</NID>
-              <NAME>onesegSdk_7F7CA7C7</NAME>
+              <NAME>IDtvSetCaptionDataMode</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x7FBEE2B5</NID>
@@ -23516,11 +23516,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x85338DF3</NID>
-              <NAME>onesegSdk_85338DF3</NAME>
+              <NAME>IDtvNextFrame</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x8695E2C4</NID>
-              <NAME>onesegSdk_8695E2C4</NAME>
+              <NAME>IDtvSetCaptionText</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x8D37290E</NID>
@@ -23536,11 +23536,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8FE14B7B</NID>
-              <NAME>onesegSdk_8FE14B7B</NAME>
+              <NAME>IDtvGetPosition</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x9085D5A7</NID>
-              <NAME>onesegSdk_9085D5A7</NAME>
+              <NAME>IDtvUpdateBrowser</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x912C1ABF</NID>
@@ -23548,11 +23548,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x941D6E7B</NID>
-              <NAME>onesegSdk_941D6E7B</NAME>
+              <NAME>IDtvReadBookmark</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x95F877C1</NID>
-              <NAME>onesegSdk_95F877C1</NAME>
+              <NAME>IDtvGetDuration</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x97F8FF5F</NID>
@@ -23560,7 +23560,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9C34E06C</NID>
-              <NAME>onesegSdk_9C34E06C</NAME>
+              <NAME>IDtvUnlockEPGInfo</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x9E820A14</NID>
@@ -23568,11 +23568,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9EA1FB33</NID>
-              <NAME>onesegSdk_9EA1FB33</NAME>
+              <NAME>IDtvGetEvent2</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x9FF55606</NID>
-              <NAME>onesegSdk_9FF55606</NAME>
+              <NAME>IDtvSendKeyCode</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xA4943188</NID>
@@ -23588,31 +23588,31 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA5AB5967</NID>
-              <NAME>onesegSdk_A5AB5967</NAME>
+              <NAME>IDtvGetVideoMute</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xAACC0D05</NID>
-              <NAME>onesegSdk_AACC0D05</NAME>
+              <NAME>IDtvGetEWSInfo</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xACB2D6C2</NID>
-              <NAME>onesegSdk_ACB2D6C2</NAME>
+              <NAME>IDtvSetTrickPlayRate</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xAFB28271</NID>
-              <NAME>onesegSdk_AFB28271</NAME>
+              <NAME>IDtvGetBroadcasterList</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xB4F3D18A</NID>
-              <NAME>onesegSdk_B4F3D18A</NAME>
+              <NAME>IDtvGetFullEPGInfo</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xB59F0348</NID>
-              <NAME>onesegSdk_B59F0348</NAME>
+              <NAME>IDtvGetComponentInfo</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xB613D039</NID>
-              <NAME>onesegSdk_B613D039</NAME>
+              <NAME>IDtvGetCaptionMute</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xB7095792</NID>
@@ -23624,15 +23624,15 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB8D9FF47</NID>
-              <NAME>onesegSdk_B8D9FF47</NAME>
+              <NAME>IDtvInit</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xB9E0AD07</NID>
-              <NAME>onesegSdk_B9E0AD07</NAME>
+              <NAME>IDtvGetEPGInfoCount</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xBA7540B8</NID>
-              <NAME>onesegSdk_BA7540B8</NAME>
+              <NAME>IDtvLockNVRAM</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xBC669F97</NID>
@@ -23644,11 +23644,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC3038E91</NID>
-              <NAME>onesegSdk_C3038E91</NAME>
+              <NAME>IDtvLockEPGInfo</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xC6F1B17B</NID>
-              <NAME>onesegSdk_C6F1B17B</NAME>
+              <NAME>IDtvSaveChannelList</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xC7FC49BE</NID>
@@ -23660,15 +23660,15 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xCC2D75AF</NID>
-              <NAME>onesegSdk_CC2D75AF</NAME>
+              <NAME>IDtvSetTrickPlayMode</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xCD61E399</NID>
-              <NAME>onesegSdk_CD61E399</NAME>
+              <NAME>IDtvSetDisplayParam</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xCEB7B49A</NID>
-              <NAME>onesegSdk_CEB7B49A</NAME>
+              <NAME>IDtvScan</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xCEC01472</NID>
@@ -23676,15 +23676,15 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD60D54A7</NID>
-              <NAME>onesegSdk_D60D54A7</NAME>
+              <NAME>IDtvLockBookmark</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xD63FD680</NID>
-              <NAME>onesegSdk_D63FD680</NAME>
+              <NAME>IDtvControlDevice</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xD70D7CD4</NID>
-              <NAME>onesegSdk_D70D7CD4</NAME>
+              <NAME>IDtvGetChannelCount</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xD78CF506</NID>
@@ -23696,27 +23696,27 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xDCDB64A3</NID>
-              <NAME>onesegSdk_DCDB64A3</NAME>
+              <NAME>IDtvTrickPlay</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xE09160C6</NID>
-              <NAME>onesegSdk_E09160C6</NAME>
+              <NAME>IDtvDeleteNVRAM</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xE44488BB</NID>
-              <NAME>onesegSdk_E44488BB</NAME>
+              <NAME>IDtvDeleteAllNVRAM</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xE54531FA</NID>
-              <NAME>onesegSdk_E54531FA</NAME>
+              <NAME>IDtvSetAudioDelay</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xE5520306</NID>
-              <NAME>onesegSdk_E5520306</NAME>
+              <NAME>IDtvGetTrickPlayRate</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xECBE7001</NID>
-              <NAME>onesegSdk_ECBE7001</NAME>
+              <NAME>IDtvSetDisplayMode</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xF50818E1</NID>
@@ -23728,7 +23728,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xFC2E59BA</NID>
-              <NAME>onesegSdk_FC2E59BA</NAME>
+              <NAME>IDtvControlAudioOutput</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xFE1B78C4</NID>
@@ -23777,7 +23777,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x014322DA</NID>
-              <NAME>onesegSdkCore_014322DA</NAME>
+              <NAME>_ZN9DtvObject10DeallocateEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x01CE737A</NID>
@@ -23789,63 +23789,63 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0268E652</NID>
-              <NAME>onesegSdkCore_0268E652</NAME>
+              <NAME>_ZN8DtvTableC1Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x02A82327</NID>
-              <NAME>onesegSdkCore_02A82327</NAME>
+              <NAME>_ZN9DtvDlList7IsValidEPv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x02E61696</NID>
-              <NAME>onesegSdkCore_02E61696</NAME>
+              <NAME>_ZN19DtvEventCaptionInfoD0Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x03CD6B4B</NID>
-              <NAME>onesegSdkCore_03CD6B4B</NAME>
+              <NAME>_ZN13DtvByteReader5FirstEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x03E150B5</NID>
-              <NAME>onesegSdkCore_03E150B5</NAME>
+              <NAME>_ZN15DtvEventTrackerC1Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x045A6822</NID>
-              <NAME>onesegSdkCore_045A6822</NAME>
+              <NAME>_Z14DtvMsgOutStartv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x048A6FE0</NID>
-              <NAME>onesegSdkCore_048A6FE0</NAME>
+              <NAME>_ZN13DtvEventDSMCCD1Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x0569C92F</NID>
-              <NAME>onesegSdkCore_0569C92F</NAME>
+              <NAME>_ZN22DtvPESPacketByteReaderD0Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x05BE06D7</NID>
-              <NAME>onesegSdkCore_05BE06D7</NAME>
+              <NAME>_ZN8DtvLock24FreeEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x06345FF4</NID>
-              <NAME>onesegSdkCore_06345FF4</NAME>
+              <NAME>_ZN13DtvDescriptorC1Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x06CD08CE</NID>
-              <NAME>onesegSdkCore_06CD08CE</NAME>
+              <NAME>_ZN17DtvEventAudioInfo5ParamEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x0724F8ED</NID>
-              <NAME>onesegSdkCore_0724F8ED</NAME>
+              <NAME>_ZN9DtvDlListC2Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x0766E051</NID>
-              <NAME>onesegSdkCore_0766E051</NAME>
+              <NAME>_ZN15DtvEventTracker6CancelEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x07BAA6AB</NID>
-              <NAME>onesegSdkCore_07BAA6AB</NAME>
+              <NAME>_ZN10DtvElement4InitEPKc</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x0918A6D3</NID>
-              <NAME>onesegSdkCore_0918A6D3</NAME>
+              <NAME>_ZN8DtvEvent6TargetEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x09656408</NID>
@@ -23853,7 +23853,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x09A6A119</NID>
-              <NAME>onesegSdkCore_09A6A119</NAME>
+              <NAME>_ZN14DtvEventRecord5ParamEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x0A271503</NID>
@@ -23861,15 +23861,15 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0B12C3E8</NID>
-              <NAME>onesegSdkCore_0B12C3E8</NAME>
+              <NAME>_ZN16DtvMiniPESPacketD0Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x0B54A66E</NID>
-              <NAME>onesegSdkCore_0B54A66E</NAME>
+              <NAME>_ZN17DtvEventAudioInfoC2Ei</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x0BD8D9CC</NID>
-              <NAME>onesegSdkCore_0BD8D9CC</NAME>
+              <NAME>_ZN13DtvDescriptorD1Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x0C071576</NID>
@@ -23877,7 +23877,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0C1B2C80</NID>
-              <NAME>onesegSdkCore_0C1B2C80</NAME>
+              <NAME>_ZN8DtvEventD0Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x0CC84F9C</NID>
@@ -23885,7 +23885,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0D37EA8B</NID>
-              <NAME>onesegSdkCore_0D37EA8B</NAME>
+              <NAME>_ZN11DtvEventSTCC2Ei</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x0EC5EC0A</NID>
@@ -23897,7 +23897,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0FA9E7D2</NID>
-              <NAME>onesegSdkCore_0FA9E7D2</NAME>
+              <NAME>_ZN10DtvElement3RunEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x1099FA42</NID>
@@ -23905,15 +23905,15 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x10A76A91</NID>
-              <NAME>onesegSdkCore_10A76A91</NAME>
+              <NAME>_ZN9DtvDlListD1Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x10B2D465</NID>
-              <NAME>onesegSdkCore_10B2D465</NAME>
+              <NAME>_ZN6DtvMapC1Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x11381253</NID>
-              <NAME>onesegSdkCore_11381253</NAME>
+              <NAME>_ZN13DtvEventDSMCC5CloneEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x1178B4E8</NID>
@@ -23921,23 +23921,23 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x11C177A1</NID>
-              <NAME>onesegSdkCore_11C177A1</NAME>
+              <NAME>_ZNK8DtvTable2IDEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x13FEC384</NID>
-              <NAME>onesegSdkCore_13FEC384</NAME>
+              <NAME>_ZN11DtvEventSTC5ParamEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x147FA2B2</NID>
-              <NAME>onesegSdkCore_147FA2B2</NAME>
+              <NAME>_ZN19DtvEventCaptionInfoC1Ei</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x14F72A4C</NID>
-              <NAME>onesegSdkCore_14F72A4C</NAME>
+              <NAME>_ZN9DtvStream5CloseEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x155EA45A</NID>
-              <NAME>onesegSdkCore_155EA45A</NAME>
+              <NAME>_ZN9DtvTSData4FreeEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x15B20A84</NID>
@@ -23945,35 +23945,35 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x17022DF8</NID>
-              <NAME>onesegSdkCore_17022DF8</NAME>
+              <NAME>_ZNK8DtvTable3CRCEi</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x171F06DF</NID>
-              <NAME>onesegSdkCore_171F06DF</NAME>
+              <NAME>_ZN12DtvBitReader8GetBytesEPhi</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x1786513F</NID>
-              <NAME>onesegSdkCore_1786513F</NAME>
+              <NAME>_ZN12DtvAllocator4StopEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x18EC071A</NID>
-              <NAME>onesegSdkCore_18EC071A</NAME>
+              <NAME>_ZN13DtvEventQueue8GetCountEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x19146736</NID>
-              <NAME>onesegSdkCore_19146736</NAME>
+              <NAME>_ZN14DtvEventRecordD1Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x1998A16E</NID>
-              <NAME>onesegSdkCore_1998A16E</NAME>
+              <NAME>_ZNK9DtvString4LeftEi</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x1A14C3D6</NID>
-              <NAME>onesegSdkCore_1A14C3D6</NAME>
+              <NAME>_ZN9DtvString5ResetEPKci</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x1ACB415D</NID>
-              <NAME>onesegSdkCore_1ACB415D</NAME>
+              <NAME>_ZN14DtvDlListEntryD2Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x1B34D513</NID>
@@ -23989,7 +23989,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1BFE7BBC</NID>
-              <NAME>onesegSdkCore_1BFE7BBC</NAME>
+              <NAME>_ZN13DtvEventQueue7DequeueEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x1C8BE1EF</NID>
@@ -24001,7 +24001,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1D66B96B</NID>
-              <NAME>onesegSdkCore_1D66B96B</NAME>
+              <NAME>_ZN11DtvEventSTC6TargetEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x1D9798DD</NID>
@@ -24009,11 +24009,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1E91D292</NID>
-              <NAME>onesegSdkCore_1E91D292</NAME>
+              <NAME>_ZN10DtvElement10GetElementEPKc</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x1EA5CD84</NID>
-              <NAME>onesegSdkCore_1EA5CD84</NAME>
+              <NAME>_ZN9DtvStreamlsEj</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x1EFC3ED6</NID>
@@ -24021,39 +24021,39 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1F8D6292</NID>
-              <NAME>onesegSdkCore_1F8D6292</NAME>
+              <NAME>_ZN9DtvDlList4SizeEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x1FC4079F</NID>
-              <NAME>onesegSdkCore_1FC4079F</NAME>
+              <NAME>_ZN10DtvElement8OnPacketEP9DtvPacket</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x202067E8</NID>
-              <NAME>onesegSdkCore_202067E8</NAME>
+              <NAME>_ZN8DtvTable6DecRefEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x20D75070</NID>
-              <NAME>onesegSdkCore_20D75070</NAME>
+              <NAME>_ZN9DtvTSDataC2Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x221195E2</NID>
-              <NAME>onesegSdkCore_221195E2</NAME>
+              <NAME>_ZN19DtvSectionBitReader7HasNextEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x22437F04</NID>
-              <NAME>onesegSdkCore_22437F04</NAME>
+              <NAME>_ZN10DtvElement6UninitEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x23294F50</NID>
-              <NAME>onesegSdkCore_23294F50</NAME>
+              <NAME>_ZN9DtvObject4InitEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x2392335D</NID>
-              <NAME>onesegSdkCore_2392335D</NAME>
+              <NAME>_ZN19DtvSectionBitReaderC1EP10DtvSection</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x23BF48EB</NID>
-              <NAME>onesegSdkCore_23BF48EB</NAME>
+              <NAME>_ZN8DtvTable5ParseEP14DtvSectionList</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x246BFCD9</NID>
@@ -24069,11 +24069,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x255C9C47</NID>
-              <NAME>onesegSdkCore_255C9C47</NAME>
+              <NAME>_ZN8DtvArray4NextEPPv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x257DFA20</NID>
-              <NAME>onesegSdkCore_257DFA20</NAME>
+              <NAME>_ZN14DtvObjectQueueC2Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x25893CF1</NID>
@@ -24081,19 +24081,19 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x25D2F1DD</NID>
-              <NAME>onesegSdkCore_25D2F1DD</NAME>
+              <NAME>_ZN13DtvEventDSMCCC1Ei</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x26011B49</NID>
-              <NAME>onesegSdkCore_26011B49</NAME>
+              <NAME>_ZN11DtvEventSTC5CloneEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x268BF78C</NID>
-              <NAME>onesegSdkCore_268BF78C</NAME>
+              <NAME>_ZN9DtvStreamC1Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x2797088E</NID>
-              <NAME>onesegSdkCore_2797088E</NAME>
+              <NAME>_ZN10DtvElement4SendEP9DtvPacket</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x27ED56D5</NID>
@@ -24105,7 +24105,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2914BE2A</NID>
-              <NAME>onesegSdkCore_2914BE2A</NAME>
+              <NAME>_ZN8DtvTable4FreeEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x297BCD6E</NID>
@@ -24117,23 +24117,23 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x29F49374</NID>
-              <NAME>onesegSdkCore_29F49374</NAME>
+              <NAME>_Z15DtvGlobalUninitv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x29F65B66</NID>
-              <NAME>onesegSdkCore_29F65B66</NAME>
+              <NAME>_ZN9DtvDlList6RemoveEPPv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x29FBF32F</NID>
-              <NAME>onesegSdkCore_29FBF32F</NAME>
+              <NAME>_ZN6DtvMapD2Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x2A5D79B6</NID>
-              <NAME>onesegSdkCore_2A5D79B6</NAME>
+              <NAME>_ZN9DtvStreamrsERy</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x2AA45BC5</NID>
-              <NAME>onesegSdkCore_2AA45BC5</NAME>
+              <NAME>_ZN10DtvSection11IsCompletedEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x2AAF720D</NID>
@@ -24141,7 +24141,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2B3C77CB</NID>
-              <NAME>onesegSdkCore_2B3C77CB</NAME>
+              <NAME>_ZN14DtvSectionListD1Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x2B42DB44</NID>
@@ -24149,11 +24149,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2B89A163</NID>
-              <NAME>onesegSdkCore_2B89A163</NAME>
+              <NAME>_ZN15DtvEventIOError6TargetEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x2BFB402C</NID>
-              <NAME>onesegSdkCore_2BFB402C</NAME>
+              <NAME>_ZN13DtvEventDSMCCC2Ei</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x2C957E47</NID>
@@ -24161,31 +24161,31 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2CC8ECFE</NID>
-              <NAME>onesegSdkCore_2CC8ECFE</NAME>
+              <NAME>_ZN9DtvTSDataC1Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x2CF547AF</NID>
-              <NAME>onesegSdkCore_2CF547AF</NAME>
+              <NAME>_ZN14DtvObjectQueue8GetCountEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x2DF7AA98</NID>
-              <NAME>onesegSdkCore_2DF7AA98</NAME>
+              <NAME>_ZN9DtvDlListD0Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x2E32B2D9</NID>
-              <NAME>onesegSdkCore_2E32B2D9</NAME>
+              <NAME>_ZN12DtvAllocatorC2Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x2E4F2374</NID>
-              <NAME>onesegSdkCore_2E4F2374</NAME>
+              <NAME>_ZN14DtvObjectQueueD1Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x2F1BB0E6</NID>
-              <NAME>onesegSdkCore_2F1BB0E6</NAME>
+              <NAME>_ZN13DtvEventQueueD2Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x2F4CF1B7</NID>
-              <NAME>onesegSdkCore_2F4CF1B7</NAME>
+              <NAME>_ZN9DtvStreamlsEy</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x30B202E3</NID>
@@ -24193,11 +24193,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x30D0017E</NID>
-              <NAME>onesegSdkCore_30D0017E</NAME>
+              <NAME>_ZN9DtvTSData7PayloadEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x30DF2C86</NID>
-              <NAME>onesegSdkCore_30DF2C86</NAME>
+              <NAME>_ZN14DtvSectionListD0Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x30F81BF3</NID>
@@ -24205,11 +24205,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x321A1B11</NID>
-              <NAME>onesegSdkCore_321A1B11</NAME>
+              <NAME>_ZN8DtvArray3AddEi</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x3240954A</NID>
-              <NAME>onesegSdkCore_3240954A</NAME>
+              <NAME>_ZN9DtvStreamrsERb</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x3279E689</NID>
@@ -24217,11 +24217,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3451AF22</NID>
-              <NAME>onesegSdkCore_3451AF22</NAME>
+              <NAME>_ZN9DtvStream4OpenEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x34EA02D1</NID>
-              <NAME>onesegSdkCore_34EA02D1</NAME>
+              <NAME>_ZN9DtvStreamD1Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x34FF9C86</NID>
@@ -24233,11 +24233,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x36869DDE</NID>
-              <NAME>onesegSdkCore_36869DDE</NAME>
+              <NAME>_ZN9DtvStreamrsERf</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x373892B5</NID>
-              <NAME>onesegSdkCore_373892B5</NAME>
+              <NAME>_ZN16DtvMiniPESPacket6CreateEPPS_</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x3880435E</NID>
@@ -24245,7 +24245,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x38F624CA</NID>
-              <NAME>onesegSdkCore_38F624CA</NAME>
+              <NAME>_ZN9DtvDlList4NextEPPv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x39939A33</NID>
@@ -24253,35 +24253,35 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3B8D0636</NID>
-              <NAME>onesegSdkCore_3B8D0636</NAME>
+              <NAME>_ZN8DtvLock26CreateEPPS_</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x3B9B8073</NID>
-              <NAME>onesegSdkCore_3B9B8073</NAME>
+              <NAME>_ZN14DtvObjectQueueD2Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x3BD4CA31</NID>
-              <NAME>onesegSdkCore_3BD4CA31</NAME>
+              <NAME>_ZN9DtvPacketC2Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x3D37EACF</NID>
-              <NAME>onesegSdkCore_3D37EACF</NAME>
+              <NAME>_ZN10DtvSection6CreateEPPS_</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x3E4E1D8E</NID>
-              <NAME>onesegSdkCore_3E4E1D8E</NAME>
+              <NAME>_ZN9DtvStreamlsEb</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x3E64AB48</NID>
-              <NAME>onesegSdkCore_3E64AB48</NAME>
+              <NAME>_ZN13DtvByteReader4NextEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x3E8405B0</NID>
-              <NAME>onesegSdkCore_3E8405B0</NAME>
+              <NAME>_ZN8DtvArrayD0Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x3ECA9AC8</NID>
-              <NAME>onesegSdkCore_3ECA9AC8</NAME>
+              <NAME>_ZN13DtvEventQueueD1Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x3EEAD11D</NID>
@@ -24289,39 +24289,39 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3F0CF2B1</NID>
-              <NAME>onesegSdkCore_3F0CF2B1</NAME>
+              <NAME>_ZN6DtvMap6RemoveEPPv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x416D0C8B</NID>
-              <NAME>onesegSdkCore_416D0C8B</NAME>
+              <NAME>_ZN6DtvMap7IsEmptyEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x419E68FC</NID>
-              <NAME>onesegSdkCore_419E68FC</NAME>
+              <NAME>_ZN8DtvLock24InitEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x424BDCEE</NID>
-              <NAME>onesegSdkCore_424BDCEE</NAME>
+              <NAME>_Z13DtvGlobalInitv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x42AB28C2</NID>
-              <NAME>onesegSdkCore_42AB28C2</NAME>
+              <NAME>_ZN9DtvStreamrsERd</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x435B4698</NID>
-              <NAME>onesegSdkCore_435B4698</NAME>
+              <NAME>_ZN13DtvEventQueueD0Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x437D3280</NID>
-              <NAME>onesegSdkCore_437D3280</NAME>
+              <NAME>_ZN9DtvStreamlsEh</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x437E2B2C</NID>
-              <NAME>onesegSdkCore_437E2B2C</NAME>
+              <NAME>_ZN12DtvPESPacketD1Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x43802DDD</NID>
-              <NAME>onesegSdkCore_43802DDD</NAME>
+              <NAME>_ZN9DtvStreamD2Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x4384339D</NID>
@@ -24337,11 +24337,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x43B0DF6C</NID>
-              <NAME>onesegSdkCore_43B0DF6C</NAME>
+              <NAME>_ZN9DtvStreamrsERh</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x43DF3883</NID>
-              <NAME>onesegSdkCore_43DF3883</NAME>
+              <NAME>_ZN13DtvArrayEntryD2Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x454F9D65</NID>
@@ -24349,23 +24349,23 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x45FF44B2</NID>
-              <NAME>onesegSdkCore_45FF44B2</NAME>
+              <NAME>_ZN8DtvEventC2Ei</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x45FF57F4</NID>
-              <NAME>onesegSdkCore_45FF57F4</NAME>
+              <NAME>_ZN9DtvTSData22DiscontinuityIndicatorEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x46053998</NID>
-              <NAME>onesegSdkCore_46053998</NAME>
+              <NAME>_ZN14DtvObjectQueue7EnqueueEP9DtvObject</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x467264DA</NID>
-              <NAME>onesegSdkCore_467264DA</NAME>
+              <NAME>_ZN8DtvArrayD2Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x471674CD</NID>
-              <NAME>onesegSdkCore_471674CD</NAME>
+              <NAME>_ZN15DtvEventTrackerD2Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x4737AA00</NID>
@@ -24377,7 +24377,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x47E3164F</NID>
-              <NAME>onesegSdkCore_47E3164F</NAME>
+              <NAME>_ZN6DtvMap5ResetEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x47EF81A1</NID>
@@ -24385,11 +24385,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4813DA31</NID>
-              <NAME>onesegSdkCore_4813DA31</NAME>
+              <NAME>_ZN9DtvStreamD0Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x489C2736</NID>
-              <NAME>onesegSdkCore_489C2736</NAME>
+              <NAME>_ZN13DtvByteReader7GetDataEPhi</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x48FCCBD7</NID>
@@ -24401,7 +24401,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x498075AD</NID>
-              <NAME>onesegSdkCore_498075AD</NAME>
+              <NAME>_ZN9DtvStreamlsEc</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x498879F9</NID>
@@ -24409,7 +24409,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x49E12393</NID>
-              <NAME>onesegSdkCore_49E12393</NAME>
+              <NAME>_ZN12DtvPESPacket4TypeEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x4A683E14</NID>
@@ -24421,55 +24421,55 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4A7EB9C4</NID>
-              <NAME>onesegSdkCore_4A7EB9C4</NAME>
+              <NAME>_ZN13DtvEventQueue5ResetEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x4AFCC168</NID>
-              <NAME>onesegSdkCore_4AFCC168</NAME>
+              <NAME>_ZN13DtvEventQueue7EnqueueEP8DtvEvent</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x4B613467</NID>
-              <NAME>onesegSdkCore_4B613467</NAME>
+              <NAME>_ZN22DtvPESPacketByteReader4NextEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x4B71437B</NID>
-              <NAME>onesegSdkCore_4B71437B</NAME>
+              <NAME>_ZN13DtvPersistentC2Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x4B8D90FC</NID>
-              <NAME>onesegSdkCore_4B8D90FC</NAME>
+              <NAME>_ZN8DtvArray5ResetEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x4C27D893</NID>
-              <NAME>onesegSdkCore_4C27D893</NAME>
+              <NAME>_ZN9DtvTSData6UninitEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x4D883172</NID>
-              <NAME>onesegSdkCore_4D883172</NAME>
+              <NAME>_ZN8DtvTable6IncRefEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x4E001383</NID>
-              <NAME>onesegSdkCore_4E001383</NAME>
+              <NAME>_ZN19DtvEventEndOfStreamD1Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x4ECAD09F</NID>
-              <NAME>onesegSdkCore_4ECAD09F</NAME>
+              <NAME>_ZN11DtvMapEntryC1Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x4F0E4E97</NID>
-              <NAME>onesegSdkCore_4F0E4E97</NAME>
+              <NAME>_ZN11DtvEventSTCD1Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x4F5B7FF6</NID>
-              <NAME>onesegSdkCore_4F5B7FF6</NAME>
+              <NAME>_ZN15DtvEventTracker6NotifyEP8DtvEvent</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x4F9F939F</NID>
-              <NAME>onesegSdkCore_4F9F939F</NAME>
+              <NAME>_ZN9DtvStreamrsERi</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x4FF08502</NID>
-              <NAME>onesegSdkCore_4FF08502</NAME>
+              <NAME>_ZN13DtvPersistentD2Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x4FFC4949</NID>
@@ -24477,63 +24477,63 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x510DCDD9</NID>
-              <NAME>onesegSdkCore_510DCDD9</NAME>
+              <NAME>_ZN13DtvPersistent9SerializeER9DtvStream</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x512BC2B1</NID>
-              <NAME>onesegSdkCore_512BC2B1</NAME>
+              <NAME>_ZN9DtvStreamrsERt</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x5154C645</NID>
-              <NAME>onesegSdkCore_5154C645</NAME>
+              <NAME>_ZN14DtvObjectQueueC1Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x51C945D0</NID>
-              <NAME>onesegSdkCore_51C945D0</NAME>
+              <NAME>_ZN19DtvEventEndOfStream2IDEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x52677A41</NID>
-              <NAME>onesegSdkCore_52677A41</NAME>
+              <NAME>_ZN8DtvArray4SizeEi</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x528984A2</NID>
-              <NAME>onesegSdkCore_528984A2</NAME>
+              <NAME>_ZN11DtvMapEntryD1Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x52DDD286</NID>
-              <NAME>onesegSdkCore_52DDD286</NAME>
+              <NAME>_ZN22DtvPESPacketByteReaderC2EP12DtvPESPacket</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x5356728C</NID>
-              <NAME>onesegSdkCore_5356728C</NAME>
+              <NAME>_ZN12DtvBitReaderC1Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x53DE3E10</NID>
-              <NAME>onesegSdkCore_53DE3E10</NAME>
+              <NAME>_ZN8DtvLock26UninitEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x54072FFA</NID>
-              <NAME>onesegSdkCore_54072FFA</NAME>
+              <NAME>_ZN8DtvTableD0Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x54AD5826</NID>
-              <NAME>onesegSdkCore_54AD5826</NAME>
+              <NAME>_ZN13DtvEventDSMCC2IDEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x55765CE4</NID>
-              <NAME>onesegSdkCore_55765CE4</NAME>
+              <NAME>_ZN6DtvMap13GetEntryByKeyEPv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x55A95738</NID>
-              <NAME>onesegSdkCore_55A95738</NAME>
+              <NAME>_ZN14DtvEventRecord2IDEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x55F4F32B</NID>
-              <NAME>onesegSdkCore_55F4F32B</NAME>
+              <NAME>_ZN10DtvSection4FreeEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x5658CA3D</NID>
-              <NAME>onesegSdkCore_5658CA3D</NAME>
+              <NAME>_ZN9DtvString6FormatEPKcz</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x56608403</NID>
@@ -24545,11 +24545,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x592306DB</NID>
-              <NAME>onesegSdkCore_592306DB</NAME>
+              <NAME>_ZN15DtvEventTrackerD1Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x592536C2</NID>
-              <NAME>onesegSdkCore_592536C2</NAME>
+              <NAME>_ZN13DtvPersistentD0Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x5A35F1FB</NID>
@@ -24557,7 +24557,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5A575867</NID>
-              <NAME>onesegSdkCore_5A575867</NAME>
+              <NAME>_ZN9DtvString6AppendEPKc</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x5B5BCA2A</NID>
@@ -24565,31 +24565,31 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5DE61AD7</NID>
-              <NAME>onesegSdkCore_5DE61AD7</NAME>
+              <NAME>_ZN13DtvEventDSMCCD2Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x5EB7A8F8</NID>
-              <NAME>onesegSdkCore_5EB7A8F8</NAME>
+              <NAME>_ZN14DtvObjectQueue7DequeueEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x5EF1C3EE</NID>
-              <NAME>onesegSdkCore_5EF1C3EE</NAME>
+              <NAME>_ZN13DtvEventDSMCC5ParamEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x5F289A7B</NID>
-              <NAME>onesegSdkCore_5F289A7B</NAME>
+              <NAME>_ZN13DtvDescriptorD0Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x5F5992B8</NID>
-              <NAME>onesegSdkCore_5F5992B8</NAME>
+              <NAME>_ZN14DtvObjectQueue5ResetEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x5FDB64A4</NID>
-              <NAME>onesegSdkCore_5FDB64A4</NAME>
+              <NAME>_ZN19DtvEventCaptionInfo6TargetEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x6012A0B2</NID>
-              <NAME>onesegSdkCore_6012A0B2</NAME>
+              <NAME>_ZN17DtvEventAudioInfoD1Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x609E43F2</NID>
@@ -24605,35 +24605,35 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x62C812E9</NID>
-              <NAME>onesegSdkCore_62C812E9</NAME>
+              <NAME>_ZN13DtvPersistentD1Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x62D95121</NID>
-              <NAME>onesegSdkCore_62D95121</NAME>
+              <NAME>_ZN6DtvMap4NextEPPv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x62E3271B</NID>
-              <NAME>onesegSdkCore_62E3271B</NAME>
+              <NAME>_ZN14DtvEventRecordD0Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x63EDD347</NID>
-              <NAME>onesegSdkCore_63EDD347</NAME>
+              <NAME>_ZN12DtvBitReader9SkipBytesEi</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x63F9A079</NID>
-              <NAME>onesegSdkCore_63F9A079</NAME>
+              <NAME>_ZN6DtvMap7IsValidEPv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x6403A366</NID>
-              <NAME>onesegSdkCore_6403A366</NAME>
+              <NAME>_ZN13DtvObjectList5FirstEPPv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x64093F1F</NID>
-              <NAME>onesegSdkCore_64093F1F</NAME>
+              <NAME>_ZN9DtvStreamlsEx</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x6533339B</NID>
-              <NAME>onesegSdkCore_6533339B</NAME>
+              <NAME>_ZN10DtvSectionD0Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x66728793</NID>
@@ -24641,7 +24641,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x66CCA53D</NID>
-              <NAME>onesegSdkCore_66CCA53D</NAME>
+              <NAME>_ZN9DtvStreamlsEt</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x66CDA537</NID>
@@ -24649,11 +24649,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x670399C0</NID>
-              <NAME>onesegSdkCore_670399C0</NAME>
+              <NAME>_ZN8DtvEventC1Ei</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x67CDDBCE</NID>
-              <NAME>onesegSdkCore_67CDDBCE</NAME>
+              <NAME>_ZN19DtvEventEndOfStreamC2Ei</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x67D9A047</NID>
@@ -24661,15 +24661,15 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x68C556E6</NID>
-              <NAME>onesegSdkCore_68C556E6</NAME>
+              <NAME>_ZN6DtvMap5FirstEPPv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x693953B9</NID>
-              <NAME>onesegSdkCore_693953B9</NAME>
+              <NAME>_ZN13DtvObjectListC2Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x694452C6</NID>
-              <NAME>onesegSdkCore_694452C6</NAME>
+              <NAME>_Z9DtvMsgOutPKcz</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x695B7109</NID>
@@ -24677,19 +24677,19 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x69789A5B</NID>
-              <NAME>onesegSdkCore_69789A5B</NAME>
+              <NAME>_ZN9DtvTSData6CreateEPPS_</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x697FFADA</NID>
-              <NAME>onesegSdkCore_697FFADA</NAME>
+              <NAME>_ZN19DtvEventCaptionInfoC2Ei</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x6A60C5FA</NID>
-              <NAME>onesegSdkCore_6A60C5FA</NAME>
+              <NAME>_ZN19DtvSectionBitReaderC2EP10DtvSection</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x6AD20A84</NID>
-              <NAME>onesegSdkCore_6AD20A84</NAME>
+              <NAME>_ZN17DtvEventAudioInfoD0Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x6B64D618</NID>
@@ -24701,27 +24701,27 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6C5443C6</NID>
-              <NAME>onesegSdkCore_6C5443C6</NAME>
+              <NAME>_ZN9DtvDlList7IsEmptyEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x6C9A4406</NID>
-              <NAME>onesegSdkCore_6C9A4406</NAME>
+              <NAME>_ZN8DtvArray7IsEmptyEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x6D929303</NID>
-              <NAME>onesegSdkCore_6D929303</NAME>
+              <NAME>_ZN9DtvDlList6InsertEPPv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x6DB88F67</NID>
-              <NAME>onesegSdkCore_6DB88F67</NAME>
+              <NAME>_ZN13DtvByteReaderD1Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x6DFEB69A</NID>
-              <NAME>onesegSdkCore_6DFEB69A</NAME>
+              <NAME>_ZN9DtvStreamlsEi</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x6E69E89B</NID>
-              <NAME>onesegSdkCore_6E69E89B</NAME>
+              <NAME>_ZN19DtvEventCaptionInfo5CloneEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x6EC9C1F9</NID>
@@ -24729,19 +24729,19 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6F9E5C62</NID>
-              <NAME>onesegSdkCore_6F9E5C62</NAME>
+              <NAME>_ZN8DtvEvent5CloneEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x71CEB37E</NID>
-              <NAME>onesegSdkCore_71CEB37E</NAME>
+              <NAME>_ZN17DtvEventAudioInfo2IDEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x71F1CE3B</NID>
-              <NAME>onesegSdkCore_71F1CE3B</NAME>
+              <NAME>_ZN6DtvMapD0Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x7300F5C0</NID>
-              <NAME>onesegSdkCore_7300F5C0</NAME>
+              <NAME>_ZN8DtvArray8GetEntryEPv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x735BE2A2</NID>
@@ -24749,7 +24749,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x73F4FA26</NID>
-              <NAME>onesegSdkCore_73F4FA26</NAME>
+              <NAME>_ZN10DtvElement8GetChildEPKc</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x756696F7</NID>
@@ -24757,31 +24757,31 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x76217FDC</NID>
-              <NAME>onesegSdkCore_76217FDC</NAME>
+              <NAME>_ZNK8DtvTable3PIDEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x773EAB5C</NID>
-              <NAME>onesegSdkCore_773EAB5C</NAME>
+              <NAME>_ZN8DtvEvent2IDEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x77E4D598</NID>
-              <NAME>onesegSdkCore_77E4D598</NAME>
+              <NAME>_ZN9DtvStream5WriteEPvi</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x77FA53D5</NID>
-              <NAME>onesegSdkCore_77FA53D5</NAME>
+              <NAME>_ZN19DtvEventEndOfStreamC1Ei</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x78110A7F</NID>
-              <NAME>onesegSdkCore_78110A7F</NAME>
+              <NAME>_ZN9DtvDlList3AddEPPv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x78462469</NID>
-              <NAME>onesegSdkCore_78462469</NAME>
+              <NAME>_ZN7DtvLock4InitEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x787B490C</NID>
-              <NAME>onesegSdkCore_787B490C</NAME>
+              <NAME>_ZN13DtvObjectList7GetHeadEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x78CA2471</NID>
@@ -24789,7 +24789,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x78D2BFF0</NID>
-              <NAME>onesegSdkCore_78D2BFF0</NAME>
+              <NAME>_ZN8DtvArrayC2Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x7A128D86</NID>
@@ -24797,11 +24797,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7B3828E7</NID>
-              <NAME>onesegSdkCore_7B3828E7</NAME>
+              <NAME>_ZN14DtvSectionList4FreeEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x7B53E21B</NID>
-              <NAME>onesegSdkCore_7B53E21B</NAME>
+              <NAME>_ZN13DtvArrayEntryC1Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x7B7532E8</NID>
@@ -24813,7 +24813,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7CACD5F1</NID>
-              <NAME>onesegSdkCore_7CACD5F1</NAME>
+              <NAME>_ZN19DtvEventCaptionInfoD1Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x7CAF1CEB</NID>
@@ -24821,27 +24821,27 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7CB89BE0</NID>
-              <NAME>onesegSdkCore_7CB89BE0</NAME>
+              <NAME>_ZN13DtvDescriptorC2Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x7CF6E394</NID>
-              <NAME>onesegSdkCore_7CF6E394</NAME>
+              <NAME>_ZN7DtvLock6CreateEPPS_</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x7D4C5361</NID>
-              <NAME>onesegSdkCore_7D4C5361</NAME>
+              <NAME>_ZN9DtvTSData3PCREb</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x7D818EC8</NID>
-              <NAME>onesegSdkCore_7D818EC8</NAME>
+              <NAME>_ZN9DtvString3SetEPKc</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x7D951790</NID>
-              <NAME>onesegSdkCore_7D951790</NAME>
+              <NAME>_ZN11DtvMapEntryD0Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x7DDAED5E</NID>
-              <NAME>onesegSdkCore_7DDAED5E</NAME>
+              <NAME>_ZN8DtvTable4InitEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x7DECDAD3</NID>
@@ -24849,23 +24849,23 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7E393E89</NID>
-              <NAME>onesegSdkCore_7E393E89</NAME>
+              <NAME>_ZN6DtvMapD1Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x7EFA7779</NID>
-              <NAME>onesegSdkCore_7EFA7779</NAME>
+              <NAME>_ZN22DtvPESPacketByteReaderD1Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x7F747847</NID>
-              <NAME>onesegSdkCore_7F747847</NAME>
+              <NAME>_ZN12DtvPESPacket4FreeEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x803125C5</NID>
-              <NAME>onesegSdkCore_803125C5</NAME>
+              <NAME>_ZN14DtvEventRecord6TargetEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x835651E5</NID>
-              <NAME>onesegSdkCore_835651E5</NAME>
+              <NAME>_ZN13DtvEventQueueC2Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x838A1E79</NID>
@@ -24885,7 +24885,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x877CB4F9</NID>
-              <NAME>onesegSdkCore_877CB4F9</NAME>
+              <NAME>_ZN10DtvElement4WaitEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x878B398A</NID>
@@ -24893,15 +24893,15 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x87E7958A</NID>
-              <NAME>onesegSdkCore_87E7958A</NAME>
+              <NAME>_ZN8DtvArrayD1Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x88F18FC0</NID>
-              <NAME>onesegSdkCore_88F18FC0</NAME>
+              <NAME>_ZN16DtvMiniPESPacket11IsCompletedEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x8908B386</NID>
-              <NAME>onesegSdkCore_8908B386</NAME>
+              <NAME>_ZN7DtvLock4LockEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x890F51BB</NID>
@@ -24909,11 +24909,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x894A9C71</NID>
-              <NAME>onesegSdkCore_894A9C71</NAME>
+              <NAME>_ZN13DtvObjectList3GetEPv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x89F891CA</NID>
-              <NAME>onesegSdkCore_89F891CA</NAME>
+              <NAME>_ZN8DtvArray5FirstEPPv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x8A0724EE</NID>
@@ -24921,19 +24921,19 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8A728A94</NID>
-              <NAME>onesegSdkCore_8A728A94</NAME>
+              <NAME>_ZN9DtvStream5WriteEP9DtvPacket</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x8AE9775D</NID>
-              <NAME>onesegSdkCore_8AE9775D</NAME>
+              <NAME>_ZN9DtvStream11GetPositionEPx</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x8BF928C2</NID>
-              <NAME>onesegSdkCore_8BF928C2</NAME>
+              <NAME>_ZN9DtvTSData15AdaptationFieldEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x8C14CC4D</NID>
-              <NAME>onesegSdkCore_8C14CC4D</NAME>
+              <NAME>_ZN13DtvObjectList7IsValidEPv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x8C6F5DAF</NID>
@@ -24941,19 +24941,19 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8D0EABEA</NID>
-              <NAME>onesegSdkCore_8D0EABEA</NAME>
+              <NAME>_ZN9DtvStreamrsERj</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x8D44543A</NID>
-              <NAME>onesegSdkCore_8D44543A</NAME>
+              <NAME>_ZN8DtvArray7IsValidEPv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x8D7371A5</NID>
-              <NAME>onesegSdkCore_8D7371A5</NAME>
+              <NAME>_ZN7DtvLock4FreeEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x8E246FF3</NID>
-              <NAME>onesegSdkCore_8E246FF3</NAME>
+              <NAME>_ZN8DtvEventD1Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x8F067DAD</NID>
@@ -24961,15 +24961,15 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8F3011B8</NID>
-              <NAME>onesegSdkCore_8F3011B8</NAME>
+              <NAME>_ZN13DtvArrayEntryC2Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x8FCE7B39</NID>
-              <NAME>onesegSdkCore_8FCE7B39</NAME>
+              <NAME>_Z12DtvMsgOutEndv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x91185F3D</NID>
-              <NAME>onesegSdkCore_91185F3D</NAME>
+              <NAME>_ZN16DtvMiniPESPacket4TypeEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x93A9FA7C</NID>
@@ -24981,15 +24981,15 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9543F2E2</NID>
-              <NAME>onesegSdkCore_9543F2E2</NAME>
+              <NAME>_ZN9DtvStream5FlushEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x95B01BBE</NID>
-              <NAME>onesegSdkCore_95B01BBE</NAME>
+              <NAME>_ZN10DtvElement4StopEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x95C87976</NID>
-              <NAME>onesegSdkCore_95C87976</NAME>
+              <NAME>_ZN8DtvEventD2Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x963C6C54</NID>
@@ -24997,7 +24997,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x96716522</NID>
-              <NAME>onesegSdkCore_96716522</NAME>
+              <NAME>_ZN12DtvBitReaderC2Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x96978CBB</NID>
@@ -25005,7 +25005,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x96CADA11</NID>
-              <NAME>onesegSdkCore_96CADA11</NAME>
+              <NAME>_ZN12DtvBitReader8SeekBitsEi</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x96DC059F</NID>
@@ -25017,7 +25017,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x98088C17</NID>
-              <NAME>onesegSdkCore_98088C17</NAME>
+              <NAME>_ZN15DtvEventTracker4FreeEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x989E1296</NID>
@@ -25029,31 +25029,31 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x98B609DC</NID>
-              <NAME>onesegSdkCore_98B609DC</NAME>
+              <NAME>_ZN12DtvBitReader14GetBitPositionEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x98FCF0DB</NID>
-              <NAME>onesegSdkCore_98FCF0DB</NAME>
+              <NAME>_ZN13DtvObjectListD2Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x99BEA43E</NID>
-              <NAME>onesegSdkCore_99BEA43E</NAME>
+              <NAME>_ZN12DtvPESPacket11IsCompletedEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x9ABBCB55</NID>
-              <NAME>onesegSdkCore_9ABBCB55</NAME>
+              <NAME>_ZN8DtvLock24LockEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x9AC4AC53</NID>
-              <NAME>onesegSdkCore_9AC4AC53</NAME>
+              <NAME>_ZN14DtvEventRecord5CloneEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x9AE42F8C</NID>
-              <NAME>onesegSdkCore_9AE42F8C</NAME>
+              <NAME>_ZN10DtvElement9IsStartedEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x9B6D848C</NID>
-              <NAME>onesegSdkCore_9B6D848C</NAME>
+              <NAME>_ZN9DtvObject6UninitEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x9D072C28</NID>
@@ -25061,31 +25061,31 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9D80E606</NID>
-              <NAME>onesegSdkCore_9D80E606</NAME>
+              <NAME>_ZN12DtvBitReaderD1Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x9DFA5417</NID>
-              <NAME>onesegSdkCore_9DFA5417</NAME>
+              <NAME>_ZN9DtvTSData4TypeEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x9DFB2C64</NID>
-              <NAME>onesegSdkCore_9DFB2C64</NAME>
+              <NAME>_ZN10DtvElementC2Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x9E090356</NID>
-              <NAME>onesegSdkCore_9E090356</NAME>
+              <NAME>_ZN11DtvEventSTCC1Ei</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x9E09DA66</NID>
-              <NAME>onesegSdkCore_9E09DA66</NAME>
+              <NAME>_ZNK9DtvString5RightEi</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x9E3BC512</NID>
-              <NAME>onesegSdkCore_9E3BC512</NAME>
+              <NAME>_ZN7DtvLockD0Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x9EDE3D48</NID>
-              <NAME>onesegSdkCore_9EDE3D48</NAME>
+              <NAME>_ZN9DtvTSData11PayloadSizeEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xA079E459</NID>
@@ -25093,7 +25093,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA0EC334D</NID>
-              <NAME>onesegSdkCore_A0EC334D</NAME>
+              <NAME>_ZN8DtvLock2C2Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xA17ED99F</NID>
@@ -25101,35 +25101,35 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA2096DEE</NID>
-              <NAME>onesegSdkCore_A2096DEE</NAME>
+              <NAME>_ZN14DtvSectionList6CreateEPPS_</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xA3662654</NID>
-              <NAME>onesegSdkCore_A3662654</NAME>
+              <NAME>_ZN13DtvObjectListD1Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xA3895657</NID>
-              <NAME>onesegSdkCore_A3895657</NAME>
+              <NAME>_ZN8DtvArray4SizeEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xA50A47BF</NID>
-              <NAME>onesegSdkCore_A50A47BF</NAME>
+              <NAME>_Z10DtvGetLockv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xA560BBC6</NID>
-              <NAME>onesegSdkCore_A560BBC6</NAME>
+              <NAME>_ZN9DtvTSData4InitEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xA56FD8B3</NID>
-              <NAME>onesegSdkCore_A56FD8B3</NAME>
+              <NAME>_ZN12DtvPESPacketD0Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xA5D28AF3</NID>
-              <NAME>onesegSdkCore_A5D28AF3</NAME>
+              <NAME>_ZN9DtvStreamrsERc</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xA66140B4</NID>
-              <NAME>onesegSdkCore_A66140B4</NAME>
+              <NAME>_ZN9DtvThread4WaitEj</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xA67DA839</NID>
@@ -25137,23 +25137,23 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA747F888</NID>
-              <NAME>onesegSdkCore_A747F888</NAME>
+              <NAME>_ZNK8DtvTable5IDExtEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xA773EC6D</NID>
-              <NAME>onesegSdkCore_A773EC6D</NAME>
+              <NAME>_ZN8DtvArray10GetEntryAtEi</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xA7C1AD9D</NID>
-              <NAME>onesegSdkCore_A7C1AD9D</NAME>
+              <NAME>_ZN19DtvEventCaptionInfo5ParamEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xA7E09B92</NID>
-              <NAME>onesegSdkCore_A7E09B92</NAME>
+              <NAME>_ZN13DtvByteReader7HasNextEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xA86E8141</NID>
-              <NAME>onesegSdkCore_A86E8141</NAME>
+              <NAME>_ZN8DtvLock2D1Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xA8740679</NID>
@@ -25161,23 +25161,23 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA91C2037</NID>
-              <NAME>onesegSdkCore_A91C2037</NAME>
+              <NAME>_ZN9DtvPacketD2Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xA96AC4FC</NID>
-              <NAME>onesegSdkCore_A96AC4FC</NAME>
+              <NAME>_ZN10DtvElement7GetRootEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xA9B20473</NID>
-              <NAME>onesegSdkCore_A9B20473</NAME>
+              <NAME>_ZN22DtvPESPacketByteReaderC1EP12DtvPESPacket</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xAA33F8A3</NID>
-              <NAME>onesegSdkCore_AA33F8A3</NAME>
+              <NAME>_ZN6DtvMap3AddEPPv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xAAB4862B</NID>
-              <NAME>onesegSdkCore_AAB4862B</NAME>
+              <NAME>_ZN12DtvBitReaderD2Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xAAC931E1</NID>
@@ -25185,7 +25185,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xAAD37865</NID>
-              <NAME>onesegSdkCore_AAD37865</NAME>
+              <NAME>_ZN12DtvAllocator6UninitEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xAADF9167</NID>
@@ -25193,11 +25193,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xAAF9F3B0</NID>
-              <NAME>onesegSdkCore_AAF9F3B0</NAME>
+              <NAME>_ZN16DtvMiniPESPacketD1Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xABE2100D</NID>
-              <NAME>onesegSdkCore_ABE2100D</NAME>
+              <NAME>_ZN11DtvMapEntryC2Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xAD46CE03</NID>
@@ -25205,15 +25205,15 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xAD8AD198</NID>
-              <NAME>onesegSdkCore_AD8AD198</NAME>
+              <NAME>_ZN11DtvMapEntryD2Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xADCCA76D</NID>
-              <NAME>onesegSdkCore_ADCCA76D</NAME>
+              <NAME>_ZN9DtvThread5StartEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xADDC7E4C</NID>
-              <NAME>onesegSdkCore_ADDC7E4C</NAME>
+              <NAME>_ZN13DtvObjectList5ResetEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xAE9737FA</NID>
@@ -25221,11 +25221,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xAF61DCF4</NID>
-              <NAME>onesegSdkCore_AF61DCF4</NAME>
+              <NAME>_ZN10DtvElement11StartThreadEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xAFC011A2</NID>
-              <NAME>onesegSdkCore_AFC011A2</NAME>
+              <NAME>_ZN8DtvLock26UnlockEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xB001E6C7</NID>
@@ -25233,7 +25233,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB0940C84</NID>
-              <NAME>onesegSdkCore_B0940C84</NAME>
+              <NAME>_ZN10DtvElement7OnEventEP8DtvEvent</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xB0DEB4D9</NID>
@@ -25249,11 +25249,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB5017E91</NID>
-              <NAME>onesegSdkCore_B5017E91</NAME>
+              <NAME>_ZN9DtvString3SetEPKci</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xB50FF19B</NID>
-              <NAME>onesegSdkCore_B50FF19B</NAME>
+              <NAME>_ZN19DtvSectionBitReaderD1Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xB554C052</NID>
@@ -25261,11 +25261,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB5554872</NID>
-              <NAME>onesegSdkCore_B5554872</NAME>
+              <NAME>_ZN9DtvDlList5ResetEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xB57573DC</NID>
-              <NAME>onesegSdkCore_B57573DC</NAME>
+              <NAME>_ZN8DtvArrayC1Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xB5F4CF49</NID>
@@ -25273,23 +25273,23 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB6E7527C</NID>
-              <NAME>onesegSdkCore_B6E7527C</NAME>
+              <NAME>_ZN9DtvDlListC1Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xB7028331</NID>
-              <NAME>onesegSdkCore_B7028331</NAME>
+              <NAME>_ZN6DtvMap4SizeEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xB710DD3B</NID>
-              <NAME>onesegSdkCore_B710DD3B</NAME>
+              <NAME>_ZN15DtvEventTracker6UninitEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xB713B786</NID>
-              <NAME>onesegSdkCore_B713B786</NAME>
+              <NAME>_ZN10DtvElement12AttachThreadEP9DtvThread</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xB7FB74C2</NID>
-              <NAME>onesegSdkCore_B7FB74C2</NAME>
+              <NAME>_ZN13DtvArrayEntryD1Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xB84C3546</NID>
@@ -25297,11 +25297,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB8558DCB</NID>
-              <NAME>onesegSdkCore_B8558DCB</NAME>
+              <NAME>_ZN8DtvLock2D0Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xB9188153</NID>
-              <NAME>onesegSdkCore_B9188153</NAME>
+              <NAME>_ZN22DtvPESPacketByteReader5FirstEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xB94420F9</NID>
@@ -25313,15 +25313,15 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xBA5FA37D</NID>
-              <NAME>onesegSdkCore_BA5FA37D</NAME>
+              <NAME>_ZN12DtvBitReaderD0Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xBA9794DA</NID>
-              <NAME>onesegSdkCore_BA9794DA</NAME>
+              <NAME>_ZN13DtvObjectListC1Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xBAB4FB82</NID>
-              <NAME>onesegSdkCore_BAB4FB82</NAME>
+              <NAME>_ZN13DtvObjectList4NextEPPv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xBBE021B0</NID>
@@ -25337,71 +25337,71 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xBD1AD6F1</NID>
-              <NAME>onesegSdkCore_BD1AD6F1</NAME>
+              <NAME>_ZN15DtvEventTrackerC2Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xBDC6F102</NID>
-              <NAME>onesegSdkCore_BDC6F102</NAME>
+              <NAME>_ZN13DtvArrayEntryD0Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xBEA032BC</NID>
-              <NAME>onesegSdkCore_BEA032BC</NAME>
+              <NAME>_ZN9DtvStream6RemoveEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xBF0B4924</NID>
-              <NAME>onesegSdkCore_BF0B4924</NAME>
+              <NAME>_ZN9DtvStreamlsEd</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xBFEF9483</NID>
-              <NAME>onesegSdkCore_BFEF9483</NAME>
+              <NAME>_ZN17DtvEventAudioInfoC1Ei</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xC0489005</NID>
-              <NAME>onesegSdkCore_C0489005</NAME>
+              <NAME>_ZN15DtvEventIOError2IDEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xC08FA16E</NID>
-              <NAME>onesegSdkCore_C08FA16E</NAME>
+              <NAME>_ZN19DtvSectionBitReaderD0Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xC095EFB1</NID>
-              <NAME>onesegSdkCore_C095EFB1</NAME>
+              <NAME>_ZN9DtvStreamrsERs</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xC0D683C1</NID>
-              <NAME>onesegSdkCore_C0D683C1</NAME>
+              <NAME>_ZNK8DtvTable7VersionEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xC0EC4702</NID>
-              <NAME>onesegSdkCore_C0EC4702</NAME>
+              <NAME>_ZN9DtvStreamlsEs</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xC0FD3186</NID>
-              <NAME>onesegSdkCore_C0FD3186</NAME>
+              <NAME>_ZN9DtvString8AllocateEi</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xC13FF004</NID>
-              <NAME>onesegSdkCore_C13FF004</NAME>
+              <NAME>_ZN9DtvThread4FreeEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xC16868ED</NID>
-              <NAME>onesegSdkCore_C16868ED</NAME>
+              <NAME>_ZN10DtvElementC1Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xC2DA6C48</NID>
-              <NAME>onesegSdkCore_C2DA6C48</NAME>
+              <NAME>_ZN7DtvLock6UninitEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xC4664AC6</NID>
-              <NAME>onesegSdkCore_C4664AC6</NAME>
+              <NAME>_ZN6DtvMap8GetEntryEPv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xC4773C16</NID>
-              <NAME>onesegSdkCore_C4773C16</NAME>
+              <NAME>_ZN12DtvBitReader5bslbfEi</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xC4C5F85C</NID>
-              <NAME>onesegSdkCore_C4C5F85C</NAME>
+              <NAME>_ZN14DtvObjectQueueD0Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xC56F59B8</NID>
@@ -25417,11 +25417,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC65BBBDC</NID>
-              <NAME>onesegSdkCore_C65BBBDC</NAME>
+              <NAME>_ZN9DtvThread6WakeUpEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xC65BF203</NID>
-              <NAME>onesegSdkCore_C65BF203</NAME>
+              <NAME>_ZN9DtvDlList8GetEntryEPv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xC65D1CA2</NID>
@@ -25429,7 +25429,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC68F14A9</NID>
-              <NAME>onesegSdkCore_C68F14A9</NAME>
+              <NAME>_ZN10DtvElement6WakeUpEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xC6C5E28D</NID>
@@ -25441,7 +25441,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC7E3CDBB</NID>
-              <NAME>onesegSdkCore_C7E3CDBB</NAME>
+              <NAME>_ZN10DtvElement4SendEP8DtvEvent</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xC8053537</NID>
@@ -25457,15 +25457,15 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xCA862C0B</NID>
-              <NAME>onesegSdkCore_CA862C0B</NAME>
+              <NAME>_ZN13DtvEventDSMCCD0Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xCAC6B270</NID>
-              <NAME>onesegSdkCore_CAC6B270</NAME>
+              <NAME>_ZN9DtvStream8CanWriteEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xCB0A03CB</NID>
-              <NAME>onesegSdkCore_CB0A03CB</NAME>
+              <NAME>_ZN7DtvLockD2Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xCBA155B1</NID>
@@ -25473,23 +25473,23 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xCC3316A4</NID>
-              <NAME>onesegSdkCore_CC3316A4</NAME>
+              <NAME>_ZNK12DtvBitReader7IsValidEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xCD25D9BB</NID>
-              <NAME>onesegSdkCore_CD25D9BB</NAME>
+              <NAME>_ZN8DtvTableD1Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xCD28C942</NID>
-              <NAME>onesegSdkCore_CD28C942</NAME>
+              <NAME>_ZN9DtvStream7IsErrorEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xCD4C61C4</NID>
-              <NAME>onesegSdkCore_CD4C61C4</NAME>
+              <NAME>_ZN9DtvStreamC2Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xCD5CA164</NID>
-              <NAME>onesegSdkCore_CD5CA164</NAME>
+              <NAME>_ZN8DtvArray7MaxSizeEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xCD5D60C0</NID>
@@ -25497,7 +25497,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xCE12925C</NID>
-              <NAME>onesegSdkCore_CE12925C</NAME>
+              <NAME>_ZN15DtvEventIOErrorD1Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xCF663D2E</NID>
@@ -25517,7 +25517,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD2D173C3</NID>
-              <NAME>onesegSdkCore_D2D173C3</NAME>
+              <NAME>_ZN11DtvEventSTCD0Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xD2D2776E</NID>
@@ -25533,7 +25533,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD3F21F6D</NID>
-              <NAME>onesegSdkCore_D3F21F6D</NAME>
+              <NAME>_ZN10DtvElement9GetParentEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xD43EA056</NID>
@@ -25541,15 +25541,15 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD5703E05</NID>
-              <NAME>onesegSdkCore_D5703E05</NAME>
+              <NAME>_ZN16DtvMiniPESPacket4FreeEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xD5B5A22C</NID>
-              <NAME>onesegSdkCore_D5B5A22C</NAME>
+              <NAME>_ZN19DtvEventEndOfStreamD0Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xD5EFD0FA</NID>
-              <NAME>onesegSdkCore_D5EFD0FA</NAME>
+              <NAME>_ZN14DtvDlListEntryC2Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xD683364C</NID>
@@ -25557,31 +25557,31 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD6AB2AA9</NID>
-              <NAME>onesegSdkCore_D6AB2AA9</NAME>
+              <NAME>_ZN9DtvStreamlsEf</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xD6FDA3D1</NID>
-              <NAME>onesegSdkCore_D6FDA3D1</NAME>
+              <NAME>_ZN19DtvSectionBitReader4NextEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xD72A21CD</NID>
-              <NAME>onesegSdkCore_D72A21CD</NAME>
+              <NAME>_ZNK8DtvTable12SectionCountEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xD7B861FC</NID>
-              <NAME>onesegSdkCore_D7B861FC</NAME>
+              <NAME>_ZN13DtvEventQueueC1Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xD8F9FA36</NID>
-              <NAME>onesegSdkCore_D8F9FA36</NAME>
+              <NAME>_ZN13DtvObjectListD0Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xD91AE683</NID>
-              <NAME>onesegSdkCore_D91AE683</NAME>
+              <NAME>_ZN8DtvLock2D2Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xD9733275</NID>
-              <NAME>onesegSdkCore_D9733275</NAME>
+              <NAME>_ZN7DtvLockC1Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xDB7035E6</NID>
@@ -25593,7 +25593,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xDBFB6120</NID>
-              <NAME>onesegSdkCore_DBFB6120</NAME>
+              <NAME>_ZN12DtvPESPacket6CreateEPPS_</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xDC11FD19</NID>
@@ -25601,39 +25601,39 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xDCA66A46</NID>
-              <NAME>onesegSdkCore_DCA66A46</NAME>
+              <NAME>_ZN8DtvArray7MaxSizeEi</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xDCA74DCF</NID>
-              <NAME>onesegSdkCore_DCA74DCF</NAME>
+              <NAME>_ZN9DtvDlList5FirstEPPv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xDD26788A</NID>
-              <NAME>onesegSdkCore_DD26788A</NAME>
+              <NAME>_ZN19DtvEventCaptionInfo2IDEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xDD581FB8</NID>
-              <NAME>onesegSdkCore_DD581FB8</NAME>
+              <NAME>_ZN10DtvElement7ProcessEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xDD7CA395</NID>
-              <NAME>onesegSdkCore_DD7CA395</NAME>
+              <NAME>_ZN8DtvLock2C1Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xDD873EA6</NID>
-              <NAME>onesegSdkCore_DD873EA6</NAME>
+              <NAME>_ZN12DtvBitReader6uimsbfEi</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xDDDF0D92</NID>
-              <NAME>onesegSdkCore_DDDF0D92</NAME>
+              <NAME>_ZN10DtvSection4TypeEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xDE141C98</NID>
-              <NAME>onesegSdkCore_DE141C98</NAME>
+              <NAME>_ZN9DtvDlListD2Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xDE3758DB</NID>
-              <NAME>onesegSdkCore_DE3758DB</NAME>
+              <NAME>_ZN14DtvSectionList4TypeEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xDE47A295</NID>
@@ -25641,31 +25641,31 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xDE90FBCF</NID>
-              <NAME>onesegSdkCore_DE90FBCF</NAME>
+              <NAME>_ZN10DtvElement10StopThreadEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xDEC13F03</NID>
-              <NAME>onesegSdkCore_DEC13F03</NAME>
+              <NAME>_ZN15DtvEventIOErrorD0Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xDF864C84</NID>
-              <NAME>onesegSdkCore_DF864C84</NAME>
+              <NAME>_ZN9DtvStream4ReadEPvi</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xDFD9088B</NID>
-              <NAME>onesegSdkCore_DFD9088B</NAME>
+              <NAME>_ZN9DtvString6AppendERKS_</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xE0D847D1</NID>
-              <NAME>onesegSdkCore_E0D847D1</NAME>
+              <NAME>_ZN15DtvEventIOError5ParamEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xE1CA5B1D</NID>
-              <NAME>onesegSdkCore_E1CA5B1D</NAME>
+              <NAME>_ZN9DtvString3SetERKS_</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xE2245E92</NID>
-              <NAME>onesegSdkCore_E2245E92</NAME>
+              <NAME>_ZN8DtvTableC2Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xE26DF6E3</NID>
@@ -25673,7 +25673,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE2B27243</NID>
-              <NAME>onesegSdkCore_E2B27243</NAME>
+              <NAME>_ZN10DtvSectionD1Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xE3772292</NID>
@@ -25681,7 +25681,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE402D77C</NID>
-              <NAME>onesegSdkCore_E402D77C</NAME>
+              <NAME>_ZN13DtvPersistentC1Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xE407F54E</NID>
@@ -25689,7 +25689,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE4E5B082</NID>
-              <NAME>onesegSdkCore_E4E5B082</NAME>
+              <NAME>_ZN7DtvLock6UnlockEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xE52C2A09</NID>
@@ -25701,11 +25701,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE68C0D5A</NID>
-              <NAME>onesegSdkCore_E68C0D5A</NAME>
+              <NAME>_ZN10DtvElement7GetNameEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xE777CB41</NID>
-              <NAME>onesegSdkCore_E777CB41</NAME>
+              <NAME>_ZN19DtvEventEndOfStream6TargetEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xE782F377</NID>
@@ -25713,11 +25713,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE7CE1E1F</NID>
-              <NAME>onesegSdkCore_E7CE1E1F</NAME>
+              <NAME>_ZN15DtvEventTracker4InitEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xE87D2210</NID>
-              <NAME>onesegSdkCore_E87D2210</NAME>
+              <NAME>_ZN19DtvEventEndOfStream5CloneEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xE8A0808B</NID>
@@ -25741,19 +25741,19 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xEB563476</NID>
-              <NAME>onesegSdkCore_EB563476</NAME>
+              <NAME>_ZN15DtvEventTracker4WaitEj</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xEC35AE0E</NID>
-              <NAME>onesegSdkCore_EC35AE0E</NAME>
+              <NAME>_ZN10DtvElement5StartEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xEC461872</NID>
-              <NAME>onesegSdkCore_EC461872</NAME>
+              <NAME>_ZN13DtvByteReaderC2Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xECCC1C35</NID>
-              <NAME>onesegSdkCore_ECCC1C35</NAME>
+              <NAME>_ZN9DtvString9MakeLowerEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xED2BB0FD</NID>
@@ -25765,23 +25765,23 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xED91863A</NID>
-              <NAME>onesegSdkCore_ED91863A</NAME>
+              <NAME>_ZN15DtvEventIOError5CloneEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xEDC79B81</NID>
-              <NAME>onesegSdkCore_EDC79B81</NAME>
+              <NAME>_ZN9DtvString6AppendEPKci</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xEE0853A1</NID>
-              <NAME>onesegSdkCore_EE0853A1</NAME>
+              <NAME>_ZN9DtvThread4StopEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xEE841AFC</NID>
-              <NAME>onesegSdkCore_EE841AFC</NAME>
+              <NAME>_ZN13DtvByteReaderD2Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xEF220051</NID>
-              <NAME>onesegSdkCore_EF220051</NAME>
+              <NAME>_ZN12DtvBitReader17AlignByteBoundaryEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xEFEFA8E7</NID>
@@ -25793,19 +25793,19 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF1144B0D</NID>
-              <NAME>onesegSdkCore_F1144B0D</NAME>
+              <NAME>_ZN17DtvEventAudioInfo6TargetEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xF11A3065</NID>
-              <NAME>onesegSdkCore_F11A3065</NAME>
+              <NAME>_ZN12DtvPESPacket5ParseEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xF12DD5B9</NID>
-              <NAME>onesegSdkCore_F12DD5B9</NAME>
+              <NAME>_ZN13DtvByteReaderC1Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xF14EF205</NID>
-              <NAME>onesegSdkCore_F14EF205</NAME>
+              <NAME>_ZN15DtvEventTracker6CreateEPPS_</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xF1B33695</NID>
@@ -25813,11 +25813,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF2004EB0</NID>
-              <NAME>onesegSdkCore_F2004EB0</NAME>
+              <NAME>_ZN22DtvPESPacketByteReader7HasNextEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xF23B68B6</NID>
-              <NAME>onesegSdkCore_F23B68B6</NAME>
+              <NAME>_ZN9DtvStream4ModeEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xF2663071</NID>
@@ -25829,15 +25829,15 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF2C8B96E</NID>
-              <NAME>onesegSdkCore_F2C8B96E</NAME>
+              <NAME>_ZN6DtvMapC2Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xF488CB10</NID>
-              <NAME>onesegSdkCore_F488CB10</NAME>
+              <NAME>_ZN9DtvStreamrsERx</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xF4C01D59</NID>
-              <NAME>onesegSdkCore_F4C01D59</NAME>
+              <NAME>_ZN19DtvSectionBitReader5FirstEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xF4E930A2</NID>
@@ -25853,11 +25853,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF5F08D3A</NID>
-              <NAME>onesegSdkCore_F5F08D3A</NAME>
+              <NAME>_ZN17DtvEventAudioInfo5CloneEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xF5FA3A19</NID>
-              <NAME>onesegSdkCore_F5FA3A19</NAME>
+              <NAME>_ZN9DtvStream12GetTotalSizeEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xF600D148</NID>
@@ -25865,7 +25865,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF687C019</NID>
-              <NAME>onesegSdkCore_F687C019</NAME>
+              <NAME>_ZN14DtvSectionList3AddEP10DtvSection</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xF76864F7</NID>
@@ -25873,23 +25873,23 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF7CBB1F9</NID>
-              <NAME>onesegSdkCore_F7CBB1F9</NAME>
+              <NAME>_ZN13DtvEventDSMCC6TargetEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xF816DD54</NID>
-              <NAME>onesegSdkCore_F816DD54</NAME>
+              <NAME>_ZN7DtvLockD1Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xF865AEC0</NID>
-              <NAME>onesegSdkCore_F865AEC0</NAME>
+              <NAME>_ZN9DtvStream7CanReadEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xF88DB2A8</NID>
-              <NAME>onesegSdkCore_F88DB2A8</NAME>
+              <NAME>_ZN7DtvLockC2Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xF8BF75E5</NID>
-              <NAME>onesegSdkCore_F8BF75E5</NAME>
+              <NAME>_ZN15DtvEventTracker8SetEventEP8DtvEvent</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xF942A64D</NID>
@@ -25897,7 +25897,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xFA912BC6</NID>
-              <NAME>onesegSdkCore_FA912BC6</NAME>
+              <NAME>_ZN9DtvStringaSEPKc</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xFAB36093</NID>
@@ -25905,7 +25905,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xFB58F788</NID>
-              <NAME>onesegSdkCore_FB58F788</NAME>
+              <NAME>_ZN13DtvByteReaderD0Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xFBC1C0A3</NID>
@@ -25913,53 +25913,53 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xFC227770</NID>
-              <NAME>onesegSdkCore_FC227770</NAME>
+              <NAME>_ZN12DtvAllocator5StartEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xFC72C371</NID>
-              <NAME>onesegSdkCore_FC72C371</NAME>
+              <NAME>_ZN8DtvTableD2Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xFDD744F1</NID>
-              <NAME>onesegSdkCore_FDD744F1</NAME>
+              <NAME>_ZN11DtvEventSTCD2Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xFE0034EB</NID>
-              <NAME>onesegSdkCore_FE0034EB</NAME>
+              <NAME>_ZN13DtvObjectList7HasNextEPv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xFE361B00</NID>
-              <NAME>onesegSdkCore_FE361B00</NAME>
+              <NAME>_ZN13DtvObjectList7AddTailEP9DtvObject</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xFE879777</NID>
-              <NAME>onesegSdkCore_FE879777</NAME>
+              <NAME>_ZN15DtvEventTrackerD0Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xFE99CE67</NID>
-              <NAME>onesegSdkCore_FE99CE67</NAME>
+              <NAME>_ZN10DtvElement13AttachElementEPKcPS_</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xFEC7DB72</NID>
-              <NAME>onesegSdkCore_FEC7DB72</NAME>
+              <NAME>_ZN8DtvTable6UninitEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xFF7AB4FA</NID>
-              <NAME>onesegSdkCore_FF7AB4FA</NAME>
+              <NAME>_ZN10DtvElement8AddChildEPS_</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xFF8CE0AF</NID>
-              <NAME>onesegSdkCore_FF8CE0AF</NAME>
+              <NAME>_ZN12DtvAllocator4FreeEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xFF9362B9</NID>
-              <NAME>onesegSdkCore_FF9362B9</NAME>
+              <NAME>_ZN11DtvEventSTC2IDEv</NAME>
             </FUNCTION>
           </FUNCTIONS>
           <VARIABLES>
             <VARIABLE>
               <NID>0x06CC1A58</NID>
-              <NAME>onesegSdkCore_06CC1A58</NAME>
+              <NAME>_ZTV13DtvByteReader</NAME>
             </VARIABLE>
             <VARIABLE>
               <NID>0x0A381646</NID>
@@ -25967,19 +25967,19 @@
             </VARIABLE>
             <VARIABLE>
               <NID>0x0BAC190E</NID>
-              <NAME>onesegSdkCore_0BAC190E</NAME>
+              <NAME>_ZTV14DtvSectionList</NAME>
             </VARIABLE>
             <VARIABLE>
               <NID>0x12CFD085</NID>
-              <NAME>onesegSdkCore_12CFD085</NAME>
+              <NAME>_ZTV16DtvMiniPESPacket</NAME>
             </VARIABLE>
             <VARIABLE>
               <NID>0x183C985A</NID>
-              <NAME>onesegSdkCore_183C985A</NAME>
+              <NAME>_ZTV9DtvDlList</NAME>
             </VARIABLE>
             <VARIABLE>
               <NID>0x2418E2DE</NID>
-              <NAME>onesegSdkCore_2418E2DE</NAME>
+              <NAME>_ZTV19DtvEventEndOfStream</NAME>
             </VARIABLE>
             <VARIABLE>
               <NID>0x296B3785</NID>
@@ -25987,11 +25987,11 @@
             </VARIABLE>
             <VARIABLE>
               <NID>0x2B5EC19C</NID>
-              <NAME>onesegSdkCore_2B5EC19C</NAME>
+              <NAME>_ZTV13DtvArrayEntry</NAME>
             </VARIABLE>
             <VARIABLE>
               <NID>0x31BA4799</NID>
-              <NAME>onesegSdkCore_31BA4799</NAME>
+              <NAME>_ZTV13DtvPersistent</NAME>
             </VARIABLE>
             <VARIABLE>
               <NID>0x3637A06F</NID>
@@ -25999,35 +25999,35 @@
             </VARIABLE>
             <VARIABLE>
               <NID>0x39017C8C</NID>
-              <NAME>onesegSdkCore_39017C8C</NAME>
+              <NAME>_ZTV8DtvTable</NAME>
             </VARIABLE>
             <VARIABLE>
               <NID>0x3A202F78</NID>
-              <NAME>onesegSdkCore_3A202F78</NAME>
+              <NAME>_ZTV10DtvSection</NAME>
             </VARIABLE>
             <VARIABLE>
               <NID>0x3EBDE1C8</NID>
-              <NAME>onesegSdkCore_3EBDE1C8</NAME>
+              <NAME>_ZTV13DtvDescriptor</NAME>
             </VARIABLE>
             <VARIABLE>
               <NID>0x424645DF</NID>
-              <NAME>onesegSdkCore_424645DF</NAME>
+              <NAME>_ZTV19DtvSectionBitReader</NAME>
             </VARIABLE>
             <VARIABLE>
               <NID>0x508D8403</NID>
-              <NAME>onesegSdkCore_508D8403</NAME>
+              <NAME>_ZTV9DtvStream</NAME>
             </VARIABLE>
             <VARIABLE>
               <NID>0x591500C3</NID>
-              <NAME>onesegSdkCore_591500C3</NAME>
+              <NAME>_ZTV13DtvObjectList</NAME>
             </VARIABLE>
             <VARIABLE>
               <NID>0x5B6D3CC5</NID>
-              <NAME>onesegSdkCore_5B6D3CC5</NAME>
+              <NAME>_ZTV12DtvAllocator</NAME>
             </VARIABLE>
             <VARIABLE>
               <NID>0x60EEFDCF</NID>
-              <NAME>onesegSdkCore_60EEFDCF</NAME>
+              <NAME>_ZTV8DtvEvent</NAME>
             </VARIABLE>
             <VARIABLE>
               <NID>0x6BD9FCB4</NID>
@@ -26039,79 +26039,79 @@
             </VARIABLE>
             <VARIABLE>
               <NID>0x75F02308</NID>
-              <NAME>onesegSdkCore_75F02308</NAME>
+              <NAME>_ZTV11DtvEventSTC</NAME>
             </VARIABLE>
             <VARIABLE>
               <NID>0x7EDE3681</NID>
-              <NAME>onesegSdkCore_7EDE3681</NAME>
+              <NAME>_ZTV14DtvEventRecord</NAME>
             </VARIABLE>
             <VARIABLE>
               <NID>0x96FCA29B</NID>
-              <NAME>onesegSdkCore_96FCA29B</NAME>
+              <NAME>_ZTV22DtvPESPacketByteReader</NAME>
             </VARIABLE>
             <VARIABLE>
               <NID>0x98C7A3AB</NID>
-              <NAME>onesegSdkCore_98C7A3AB</NAME>
+              <NAME>_ZTV11DtvMapEntry</NAME>
             </VARIABLE>
             <VARIABLE>
               <NID>0xA42B9C33</NID>
-              <NAME>onesegSdkCore_A42B9C33</NAME>
+              <NAME>_ZTV13DtvEventQueue</NAME>
             </VARIABLE>
             <VARIABLE>
               <NID>0xA635C95C</NID>
-              <NAME>onesegSdkCore_A635C95C</NAME>
+              <NAME>_ZTV12DtvPESPacket</NAME>
             </VARIABLE>
             <VARIABLE>
               <NID>0xAC832FFA</NID>
-              <NAME>onesegSdkCore_AC832FFA</NAME>
+              <NAME>_ZTV15DtvEventTracker</NAME>
             </VARIABLE>
             <VARIABLE>
               <NID>0xB0EF9DBB</NID>
-              <NAME>onesegSdkCore_B0EF9DBB</NAME>
+              <NAME>_ZTV19DtvEventCaptionInfo</NAME>
             </VARIABLE>
             <VARIABLE>
               <NID>0xB16E4BD4</NID>
-              <NAME>onesegSdkCore_B16E4BD4</NAME>
+              <NAME>_ZTV14DtvObjectQueue</NAME>
             </VARIABLE>
             <VARIABLE>
               <NID>0xC0F1CF2A</NID>
-              <NAME>onesegSdkCore_C0F1CF2A</NAME>
+              <NAME>_ZTV15DtvEventIOError</NAME>
             </VARIABLE>
             <VARIABLE>
               <NID>0xC3F94087</NID>
-              <NAME>onesegSdkCore_C3F94087</NAME>
+              <NAME>_ZTV10DtvElement</NAME>
             </VARIABLE>
             <VARIABLE>
               <NID>0xC65ACC28</NID>
-              <NAME>onesegSdkCore_C65ACC28</NAME>
+              <NAME>_ZTV17DtvEventAudioInfo</NAME>
             </VARIABLE>
             <VARIABLE>
               <NID>0xC6A2E1E9</NID>
-              <NAME>onesegSdkCore_C6A2E1E9</NAME>
+              <NAME>_ZTV8DtvLock2</NAME>
             </VARIABLE>
             <VARIABLE>
               <NID>0xD4A540D8</NID>
-              <NAME>onesegSdkCore_D4A540D8</NAME>
+              <NAME>_ZTV7DtvLock</NAME>
             </VARIABLE>
             <VARIABLE>
               <NID>0xE68914FB</NID>
-              <NAME>onesegSdkCore_E68914FB</NAME>
+              <NAME>_ZTV13DtvEventDSMCC</NAME>
             </VARIABLE>
             <VARIABLE>
               <NID>0xE8CCC90C</NID>
-              <NAME>onesegSdkCore_E8CCC90C</NAME>
+              <NAME>_ZTV12DtvBitReader</NAME>
             </VARIABLE>
             <VARIABLE>
               <NID>0xF24C6538</NID>
-              <NAME>onesegSdkCore_F24C6538</NAME>
+              <NAME>_ZTV6DtvMap</NAME>
             </VARIABLE>
             <VARIABLE>
               <NID>0xF4554135</NID>
-              <NAME>onesegSdkCore_F4554135</NAME>
+              <NAME>_ZTV9DtvTSData</NAME>
             </VARIABLE>
             <VARIABLE>
               <NID>0xFFC0B520</NID>
-              <NAME>onesegSdkCore_FFC0B520</NAME>
+              <NAME>_ZTV8DtvArray</NAME>
             </VARIABLE>
           </VARIABLES>
         </LIBRARY>
@@ -30380,7 +30380,7 @@
           <VARIABLES>
             <VARIABLE>
               <NID>0x06D574A5</NID>
-              <NAME>scePaf_06D574A5</NAME>
+              <NAME>_ZN3paf13PhApplication12display_infoE</NAME>
             </VARIABLE>
             <VARIABLE>
               <NID>0x1F193B94</NID>
@@ -30392,7 +30392,7 @@
             </VARIABLE>
             <VARIABLE>
               <NID>0x4C607B01</NID>
-              <NAME>scePaf_4C607B01</NAME>
+              <NAME>_ZN3paf12basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEEE12empty_stringE</NAME>
             </VARIABLE>
             <VARIABLE>
               <NID>0x5419EEC9</NID>
@@ -30448,7 +30448,7 @@
             </VARIABLE>
             <VARIABLE>
               <NID>0xBA4E4E5B</NID>
-              <NAME>scePaf_BA4E4E5B</NAME>
+              <NAME>_ZN3paf12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE12empty_stringE</NAME>
             </VARIABLE>
             <VARIABLE>
               <NID>0xBAC57301</NID>
@@ -30460,7 +30460,7 @@
             </VARIABLE>
             <VARIABLE>
               <NID>0xE1D9D292</NID>
-              <NAME>scePaf_E1D9D292</NAME>
+              <NAME>__stack_chk_guard</NAME>
             </VARIABLE>
           </VARIABLES>
         </LIBRARY>
@@ -34550,7 +34550,7 @@
           <VARIABLES>
             <VARIABLE>
               <NID>0x06D574A5</NID>
-              <NAME>scePaf_06D574A5</NAME>
+              <NAME>_ZN3paf13PhApplication12display_infoE</NAME>
             </VARIABLE>
             <VARIABLE>
               <NID>0x1F193B94</NID>
@@ -34562,7 +34562,7 @@
             </VARIABLE>
             <VARIABLE>
               <NID>0x4C607B01</NID>
-              <NAME>scePaf_4C607B01</NAME>
+              <NAME>_ZN3paf12basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEEE12empty_stringE</NAME>
             </VARIABLE>
             <VARIABLE>
               <NID>0x5419EEC9</NID>
@@ -34618,7 +34618,7 @@
             </VARIABLE>
             <VARIABLE>
               <NID>0xBA4E4E5B</NID>
-              <NAME>scePaf_BA4E4E5B</NAME>
+              <NAME>_ZN3paf12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE12empty_stringE</NAME>
             </VARIABLE>
             <VARIABLE>
               <NID>0xBAC57301</NID>
@@ -34630,7 +34630,7 @@
             </VARIABLE>
             <VARIABLE>
               <NID>0xE1D9D292</NID>
-              <NAME>scePaf_E1D9D292</NAME>
+              <NAME>__stack_chk_guard</NAME>
             </VARIABLE>
           </VARIABLES>
         </LIBRARY>
@@ -47517,7 +47517,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4555B010</NID>
-              <NAME>vsh_4555B010</NAME>
+              <NAME>_ZN3vsh22Mebooter_Load_UmdVideoEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x481B2875</NID>
@@ -47569,7 +47569,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5F2360D7</NID>
-              <NAME>vsh_5F2360D7</NAME>
+              <NAME>_ZN3vsh20Mebooter_Load_NormalEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x60AA031C</NID>
