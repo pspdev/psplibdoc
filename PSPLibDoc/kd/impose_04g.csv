@@ -2,10 +2,6 @@ sceAudioRouting,fun,28235C56,sceAudioRoutingGetVolumeMode,matching
 sceAudioRouting,fun,36FD8AA9,sceAudioRoutingSetMode,matching
 sceAudioRouting,fun,39240E7D,sceAudioRoutingGetMode,matching
 sceAudioRouting,fun,BB548475,sceAudioRoutingSetVolumeMode,matching
-sceAudioRouting_driver,fun,051E312A,sceAudioRoutingSetVolumeMode,name of the userland alias
-sceAudioRouting_driver,fun,1A4BE166,sceAudioRoutingSetMode,name of the userland alias
-sceAudioRouting_driver,fun,40AE4390,sceAudioRoutingGetMode,name of the userland alias
-sceAudioRouting_driver,fun,800B51A0,sceAudioRoutingGetVolumeMode,name of the userland alias
 sceImpose,fun,0F341BE4,sceImposeGetHomePopup,matching
 sceImpose,fun,24FD7BCF,sceImposeGetLanguageMode,matching
 sceImpose,fun,36AA6E91,sceImposeSetLanguageMode,matching
@@ -24,37 +20,6 @@ sceImpose,fun,FF1A2F07,sceImpose_FF1A2F07,
 sceImpose,fun,133636DD,sceImpose_133636DD,
 sceImpose,fun,7084E72C,sceImposeGetSpecialButtonMode,matching
 sceImpose,fun,9DBCE0C4,sceImposeSetSpecialButtonMode,matching
-sceImpose_driver,fun,013C56B8,sceImpose_driver_013C56B8,
-sceImpose_driver,fun,08492741,sceImpose_driver_08492741,
-sceImpose_driver,fun,08D636B0,sceImpose_driver_08D636B0,
-sceImpose_driver,fun,11636CD9,sceImpose_driver_11636CD9,
-sceImpose_driver,fun,167F9A77,sceImpose_driver_167F9A77,
-sceImpose_driver,fun,1E4FCC78,sceImpose_driver_1E4FCC78,
-sceImpose_driver,fun,257ECCE2,sceImpose_driver_257ECCE2,
-sceImpose_driver,fun,2FA77627,sceImpose_driver_2FA77627,
-sceImpose_driver,fun,35555326,sceImpose_driver_35555326,
-sceImpose_driver,fun,475FE7CA,sceImpose_driver_475FE7CA,
-sceImpose_driver,fun,4FAB831E,sceImpose_driver_4FAB831E,
-sceImpose_driver,fun,5B249CD8,sceImpose_driver_5B249CD8,
-sceImpose_driver,fun,808FB92B,sceImpose_driver_808FB92B,
-sceImpose_driver,fun,86F829C2,sceImpose_driver_86F829C2,
-sceImpose_driver,fun,A134825D,sceImpose_driver_A134825D,
-sceImpose_driver,fun,A33B9CB9,sceImpose_driver_A33B9CB9,
-sceImpose_driver,fun,B7315A5D,sceImpose_driver_B7315A5D,
-sceImpose_driver,fun,BB27480D,sceImpose_driver_BB27480D,
-sceImpose_driver,fun,BC407F63,sceImpose_driver_BC407F63,
-sceImpose_driver,fun,BDD01584,sceImpose_driver_BDD01584,
-sceImpose_driver,fun,C2D844B3,sceImpose_driver_C2D844B3,
-sceImpose_driver,fun,C7FE826A,sceImpose_driver_C7FE826A,
-sceImpose_driver,fun,D84F2983,sceImpose_driver_D84F2983,
-sceImpose_driver,fun,D99F01C4,sceImpose_driver_D99F01C4,
-sceImpose_driver,fun,E1D3FCFA,sceImpose_driver_E1D3FCFA,
-sceImpose_driver,fun,F13EE477,sceImpose_driver_F13EE477,
-sceImpose_driver,fun,F13EEDD1,sceImpose_driver_F13EEDD1,
-sceImpose_driver,fun,F890077F,sceImpose_driver_F890077F,
-sceImpose_driver,fun,FBF753DA,sceImpose_driver_FBF753DA,
-sceImpose_driver,fun,FE95717F,sceImpose_driver_FE95717F,
-sceImpose_driver,fun,FF62F893,sceImpose_driver_FF62F893,
 syslib,fun,D632ACDB,module_start,matching
 syslib,fun,ADF12745,module_reboot_phase,matching
 syslib,fun,2F064FA6,module_reboot_before,matching

@@ -29,7 +29,6 @@ sceWlanDrv_driver,fun,EB3235B5,sceWlanSetDropRate,matching
 sceWlanDrv_driver,fun,FBD385FB,sceWlanDropCheck,matching
 sceWlanDrv_driver,fun,749B813A,sceWlanSetHostDiscover,matching
 sceWlanDrv_driver,fun,E50312AB,sceWlanSetFirm,matching
-sceWlanDrv_driver,fun,6DC332EE,sceWlanDrv_driver_6DC332EE,
 sceWlanDrv_lib,fun,05FE320C,sceWlanDevGetStateGPIO,matching
 sceWlanDrv_lib,fun,19E51F54,sceWlanDevGetMacAddr,matching
 sceWlanDrv_lib,fun,2D0FAE4E,sceWlanDrv_lib_2D0FAE4E,
@@ -54,14 +53,6 @@ sceWlanDrv_lib,fun,6D5C839E,sceWlanGPGetOptData,matching
 sceWlanDrv_lib,fun,EB3235B5,sceWlanSetDropRate,matching
 sceWlanDrv_lib,fun,FBD385FB,sceWlanDropCheck,matching
 sceWlanDrv_lib,fun,749B813A,sceWlanSetHostDiscover,matching
-sceWlanDrv_lib,fun,9B74EC2F,sceWlanDrv_lib_9B74EC2F,
-sceWlanDrv_lib,fun,F0E897B9,sceWlanDrv_lib_F0E897B9,
-sceWlanDrv_lib,fun,61DFA72D,sceWlanDrv_lib_61DFA72D,
-sceWlanDrv_lib,fun,826AC42A,sceWlanDrv_lib_826AC42A,
-sceWlanDrv_lib,fun,41C4C119,sceWlanDrv_lib_41C4C119,
-sceWlanDrv_lib,fun,87DC6D45,sceWlanDrv_lib_87DC6D45,
-sceWlanDrv_lib,fun,1AE1B369,sceWlanDrv_lib_1AE1B369,
-sceWlanDrv_lib,fun,4ADEA1CF,sceWlanDrv_lib_4ADEA1CF,
 syslib,fun,CEE8593C,module_stop,matching
 syslib,fun,D632ACDB,module_start,matching
 syslib,fun,2F064FA6,module_reboot_before,matching

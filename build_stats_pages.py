@@ -81,8 +81,9 @@ def html_library(module, lib, stats_byver, versions):
     nok = cnt["unknown"] + cnt["obf_new"]
     total = ok + nok
     if total == 0:
-        total = cnt["obf_unk"]
-    stat = "%.1f%% (%d/%d)" % (ok / total * 100, ok, total)
+        ok = cnt["obf_ok"]
+        total = cnt["obf_ok"] + cnt["obf_unk"]
+    stat = "%.1f%% (%d/%d)" % (ok / total * 100, ok, total) if total else "N/A"
     output += f"""<td style="white-space: nowrap;">{stat}</td>"""
 
     # Make a column for each firmware version

@@ -25542,9 +25542,6 @@ mlnbridge.prx,sceMlnBridge_driver,6.39,6.60,OLD,D7750CE9
 mlnbridge.prx,sceMlnBridge_driver,6.39,6.60,OLD,E26B775F
 mlnbridge.prx,sceMlnBridge_driver,6.39,6.60,OLD,F8F68969
 mlnbridge.prx,sceMlnBridge_driver,6.39,6.60,OLD,FEC31445
-mlncmn.prx,mlncmn,6.20,6.30,NEW,99F06403
-mlncmn.prx,mlncmn,6.20,6.30,OLD,23237CF1
-modulemgr.prx,InitForKernel,5.70,6.00,NEW,040C934B
 modulemgr.prx,InitForKernel,5.70,6.00,NEW,1FB70A60
 modulemgr.prx,InitForKernel,5.70,6.00,NEW,29DAA63F
 modulemgr.prx,InitForKernel,5.70,6.00,NEW,59960D0E
@@ -33694,11 +33691,12 @@ np_core.prx,sceNpCore,3.60,3.70,OLD,B8F79ECE
 np_core.prx,sceNpCore,3.60,3.70,OLD,C5680D3E
 np_core.prx,sceNpCore,3.60,3.70,OLD,DF0865B0
 np_core.prx,sceNpCore,3.60,3.70,OLD,FE78939F
+np_service.prx,sceNpService,3.93,3.95,NEW,61AB2062
 np_service.prx,sceNpService,3.93,3.95,NEW,C5094BE6
 np_service.prx,sceNpService,3.93,3.95,OLD,BA1B12A2
+np_service.prx,sceNpService,3.93,3.95,OLD,D9032730
 openpsid.prx,sceOpenPSID_driver,5.55,5.70,NEW,7D0886D6
 openpsid.prx,sceOpenPSID_driver,5.55,5.70,OLD,FD7BFE3B
-openpsid.prx,sceOpenPSID_driver,5.70,6.00,NEW,8546569E
 openpsid.prx,sceOpenPSID_driver,5.70,6.00,NEW,E8A338F3
 openpsid.prx,sceOpenPSID_driver,5.70,6.00,OLD,7D0886D6
 openpsid.prx,sceOpenPSID_driver,6.20,6.30,NEW,56679D12
@@ -56275,7 +56273,6 @@ power_01g.prx,scePower_driver,6.20,6.30,NEW,37DB9C37
 power_01g.prx,scePower_driver,6.20,6.30,NEW,3BB93FFE
 power_01g.prx,scePower_driver,6.20,6.30,NEW,3C0B1828
 power_01g.prx,scePower_driver,6.20,6.30,NEW,4274C154
-power_01g.prx,scePower_driver,6.20,6.30,NEW,469989AD
 power_01g.prx,scePower_driver,6.20,6.30,NEW,473DE4F3
 power_01g.prx,scePower_driver,6.20,6.30,NEW,481F5556
 power_01g.prx,scePower_driver,6.20,6.30,NEW,489E4F4C
@@ -59826,6 +59823,8 @@ rss_downloader.prx,rss_downloader,6.39,6.60,OLD,F386B050
 rss_downloader.prx,rss_downloader,6.39,6.60,OLD,F7E351F7
 rss_downloader.prx,rss_downloader,6.39,6.60,OLD,FC1FB2DA
 rss_downloader.prx,rss_downloader,6.39,6.60,OLD,FDD090D3
+rtc.prx,sceRtc,5.55,5.70,NEW,51F145A5
+rtc.prx,sceRtc,5.55,5.70,OLD,A93CF7D8
 rtc.prx,sceRtc,5.70,6.00,NEW,30A88CBB
 rtc.prx,sceRtc,5.70,6.00,OLD,51F145A5
 rtc.prx,sceRtc,6.20,6.30,NEW,B75568DD
@@ -61466,7 +61465,6 @@ syscon.prx,sceSyscon_driver,4.05,4.20,NEW,64C0D24E
 syscon.prx,sceSyscon_driver,4.05,4.20,NEW,6B2568E4
 syscon.prx,sceSyscon_driver,4.05,4.20,NEW,73B487A5
 syscon.prx,sceSyscon_driver,4.05,4.20,NEW,74DDE76D
-syscon.prx,sceSyscon_driver,4.05,4.20,NEW,755CF72B
 syscon.prx,sceSyscon_driver,4.05,4.20,NEW,75DBF8E1
 syscon.prx,sceSyscon_driver,4.05,4.20,NEW,7627A3BA
 syscon.prx,sceSyscon_driver,4.05,4.20,NEW,78C594D9
@@ -61479,7 +61477,6 @@ syscon.prx,sceSyscon_driver,4.05,4.20,NEW,893F44B1
 syscon.prx,sceSyscon_driver,4.05,4.20,NEW,8EC598F5
 syscon.prx,sceSyscon_driver,4.05,4.20,NEW,8F62D63D
 syscon.prx,sceSyscon_driver,4.05,4.20,NEW,8FB5FF62
-syscon.prx,sceSyscon_driver,4.05,4.20,NEW,90EAEA2B
 syscon.prx,sceSyscon_driver,4.05,4.20,NEW,9195CFF4
 syscon.prx,sceSyscon_driver,4.05,4.20,NEW,91E18C98
 syscon.prx,sceSyscon_driver,4.05,4.20,NEW,92DE661B
@@ -61932,7 +61929,6 @@ syscon.prx,sceSyscon_driver,5.55,5.70,NEW,7182551B
 syscon.prx,sceSyscon_driver,5.55,5.70,NEW,7208FF18
 syscon.prx,sceSyscon_driver,5.55,5.70,NEW,72CD59D6
 syscon.prx,sceSyscon_driver,5.55,5.70,NEW,73B8182B
-syscon.prx,sceSyscon_driver,5.55,5.70,NEW,765775EB
 syscon.prx,sceSyscon_driver,5.55,5.70,NEW,774183BA
 syscon.prx,sceSyscon_driver,5.55,5.70,NEW,7756B875
 syscon.prx,sceSyscon_driver,5.55,5.70,NEW,7A704096
@@ -61972,7 +61968,6 @@ syscon.prx,sceSyscon_driver,5.55,5.70,NEW,B6913894
 syscon.prx,sceSyscon_driver,5.55,5.70,NEW,B8D36509
 syscon.prx,sceSyscon_driver,5.55,5.70,NEW,B9650E7D
 syscon.prx,sceSyscon_driver,5.55,5.70,NEW,BADA48F1
-syscon.prx,sceSyscon_driver,5.55,5.70,NEW,BADF1260
 syscon.prx,sceSyscon_driver,5.55,5.70,NEW,BB14D9A5
 syscon.prx,sceSyscon_driver,5.55,5.70,NEW,BC6EA8D6
 syscon.prx,sceSyscon_driver,5.55,5.70,NEW,C2509C75
@@ -62123,7 +62118,6 @@ syscon.prx,sceSyscon_driver,5.55,5.70,OLD,FCEC47B0
 syscon.prx,sceSyscon_driver,5.55,5.70,OLD,FEF5521D
 syscon.prx,sceSyscon_driver,5.70,6.00,NEW,027785AD
 syscon.prx,sceSyscon_driver,5.70,6.00,NEW,067EA5AF
-syscon.prx,sceSyscon_driver,5.70,6.00,NEW,0B51E34D
 syscon.prx,sceSyscon_driver,5.70,6.00,NEW,0D7477A5
 syscon.prx,sceSyscon_driver,5.70,6.00,NEW,0FAAAA72
 syscon.prx,sceSyscon_driver,5.70,6.00,NEW,0FD370D9
@@ -74536,8 +74530,14 @@ wlan.prx,sceWlanDrv_driver,6.39,6.60,OLD,E7BDF808
 wlan.prx,sceWlanDrv_driver,6.39,6.60,OLD,F529E81C
 wlan.prx,sceWlanDrv_driver,6.39,6.60,OLD,F716121C
 wlan.prx,sceWlanDrv_driver,6.39,6.60,OLD,F9860867
+wlan.prx,sceWlanDrv_lib,5.70,6.00,NEW,61DFA72D
 wlan.prx,sceWlanDrv_lib,5.70,6.00,NEW,826AC42A
 wlan.prx,sceWlanDrv_lib,5.70,6.00,OLD,9B74EC2F
+wlan.prx,sceWlanDrv_lib,5.70,6.00,OLD,F0E897B9
+wlan.prx,sceWlanDrv_lib,6.20,6.30,NEW,41C4C119
+wlan.prx,sceWlanDrv_lib,6.20,6.30,NEW,87DC6D45
+wlan.prx,sceWlanDrv_lib,6.20,6.30,OLD,61DFA72D
+wlan.prx,sceWlanDrv_lib,6.20,6.30,OLD,826AC42A
 wlan.prx,sceWlanDrv_lib,6.39,6.60,NEW,1AE1B369
 wlan.prx,sceWlanDrv_lib,6.39,6.60,NEW,4ADEA1CF
 wlan.prx,sceWlanDrv_lib,6.39,6.60,OLD,41C4C119
