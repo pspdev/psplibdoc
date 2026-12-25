@@ -426,7 +426,7 @@
           <FUNCTIONS>
             <FUNCTION>
               <NID>0x0C73BFE0</NID>
-              <NAME>sceHprm_driver_0C73BFE0</NAME>
+              <NAME>sceHprmGetInternalState</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -435,7 +435,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x11941056</NID>
-              <NAME>sceHprm_driver_11941056</NAME>
+              <NAME>sceHprmIsHeadphoneExist</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -530,7 +530,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x220BD082</NID>
-              <NAME>sceHprm_driver_220BD082</NAME>
+              <NAME>sceHprmSetIdleCancelKey</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -582,7 +582,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3A15B093</NID>
-              <NAME>sceHprm_driver_3A15B093</NAME>
+              <NAME>sceHprmReset</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -591,7 +591,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4E893DF2</NID>
-              <NAME>sceHprm_driver_4E893DF2</NAME>
+              <NAME>sceHprmUpdateCableType</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -686,7 +686,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7FA77FBD</NID>
-              <NAME>sceHprm_driver_7FA77FBD</NAME>
+              <NAME>sceHprmIsRemoteExist</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -695,7 +695,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8C728076</NID>
-              <NAME>sceHprm_driver_8C728076</NAME>
+              <NAME>sceHprmReadLatch</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -704,7 +704,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8C882D86</NID>
-              <NAME>sceHprm_driver_8C882D86</NAME>
+              <NAME>sceHprmPeekLatch</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -713,7 +713,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9975BBAE</NID>
-              <NAME>sceHprm_driver_9975BBAE</NAME>
+              <NAME>sceHprmGetHpDetect</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -722,7 +722,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9C1D9ADB</NID>
-              <NAME>sceHprm_driver_9C1D9ADB</NAME>
+              <NAME>sceHprmGetIdleCancelKey</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -731,7 +731,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9D148F75</NID>
-              <NAME>sceHprm_driver_9D148F75</NAME>
+              <NAME>sceHprmSetConnectCallback</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -740,7 +740,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA742948B</NID>
-              <NAME>sceHprm_driver_A742948B</NAME>
+              <NAME>sceHprmGetCableType</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -767,7 +767,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD691F551</NID>
-              <NAME>sceHprm_driver_D691F551</NAME>
+              <NAME>sceHprmGetModel</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -776,7 +776,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xDD32948D</NID>
-              <NAME>sceHprm_driver_DD32948D</NAME>
+              <NAME>sceHprmUnregitserCallback</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -785,7 +785,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE148201E</NID>
-              <NAME>sceHprm_driver_E148201E</NAME>
+              <NAME>sceHprmRegisterCallback</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -794,7 +794,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF526CE88</NID>
-              <NAME>sceHprm_driver_F526CE88</NAME>
+              <NAME>sceHprmIsMicrophoneExist</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -814,7 +814,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1E9B5518</NID>
-              <NAME>sceHprm_driver_1E9B5518</NAME>
+              <NAME>sceHprmSetIdleCancelKey</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -836,7 +836,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3459F450</NID>
-              <NAME>sceHprm_driver_3459F450</NAME>
+              <NAME>sceHprmIsHeadphoneExist</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -847,7 +847,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3709DC86</NID>
-              <NAME>sceHprm_driver_3709DC86</NAME>
+              <NAME>sceHprmSetConnectCallback</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -858,7 +858,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x404D9DE4</NID>
-              <NAME>sceHprm_driver_404D9DE4</NAME>
+              <NAME>sceHprmGetCableType</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -869,7 +869,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x52C355F7</NID>
-              <NAME>sceHprm_driver_52C355F7</NAME>
+              <NAME>sceHprmIsMicrophoneExist</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -902,7 +902,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x629EB023</NID>
-              <NAME>sceHprm_driver_629EB023</NAME>
+              <NAME>sceHprmGetInternalState</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -913,7 +913,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x71E989F4</NID>
-              <NAME>sceHprm_driver_71E989F4</NAME>
+              <NAME>sceHprmGetModel</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -924,7 +924,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x75ECC582</NID>
-              <NAME>sceHprm_driver_75ECC582</NAME>
+              <NAME>sceHprmUnregitserCallback</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -935,7 +935,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x96FA0B2F</NID>
-              <NAME>sceHprm_driver_96FA0B2F</NAME>
+              <NAME>sceHprmReset</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -946,7 +946,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA6751FC1</NID>
-              <NAME>sceHprm_driver_A6751FC1</NAME>
+              <NAME>sceHprmPeekLatch</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -957,7 +957,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA6E8D4F0</NID>
-              <NAME>sceHprm_driver_A6E8D4F0</NAME>
+              <NAME>sceHprmReadLatch</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -979,7 +979,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB3885942</NID>
-              <NAME>sceHprm_driver_B3885942</NAME>
+              <NAME>sceHprmRegisterCallback</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -990,7 +990,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC4F5EB68</NID>
-              <NAME>sceHprm_driver_C4F5EB68</NAME>
+              <NAME>sceHprmUpdateCableType</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -1012,7 +1012,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xCA90EB48</NID>
-              <NAME>sceHprm_driver_CA90EB48</NAME>
+              <NAME>sceHprmGetHpDetect</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -1023,7 +1023,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE5AB910C</NID>
-              <NAME>sceHprm_driver_E5AB910C</NAME>
+              <NAME>sceHprmGetIdleCancelKey</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -1045,7 +1045,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF7FA0802</NID>
-              <NAME>sceHprm_driver_F7FA0802</NAME>
+              <NAME>sceHprmIsRemoteExist</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -1056,7 +1056,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x14B80157</NID>
-              <NAME>sceHprm_driver_14B80157</NAME>
+              <NAME>sceHprmRegisterCallback</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -1084,7 +1084,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x36C873F9</NID>
-              <NAME>sceHprm_driver_36C873F9</NAME>
+              <NAME>sceHprmSetConnectCallback</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -1098,7 +1098,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x605DEA7A</NID>
-              <NAME>sceHprm_driver_605DEA7A</NAME>
+              <NAME>sceHprmReadLatch</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -1126,7 +1126,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7EFD5B79</NID>
-              <NAME>sceHprm_driver_7EFD5B79</NAME>
+              <NAME>sceHprmGetInternalState</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -1154,7 +1154,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9024F74C</NID>
-              <NAME>sceHprm_driver_9024F74C</NAME>
+              <NAME>sceHprmIsHeadphoneExist</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -1182,7 +1182,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x976C0C73</NID>
-              <NAME>sceHprm_driver_976C0C73</NAME>
+              <NAME>sceHprmUnregitserCallback</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -1196,7 +1196,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9CCC5936</NID>
-              <NAME>sceHprm_driver_9CCC5936</NAME>
+              <NAME>sceHprmSetIdleCancelKey</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -1224,7 +1224,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xAF7CBC6E</NID>
-              <NAME>sceHprm_driver_AF7CBC6E</NAME>
+              <NAME>sceHprmGetIdleCancelKey</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -1238,7 +1238,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB38F0029</NID>
-              <NAME>sceHprm_driver_B38F0029</NAME>
+              <NAME>sceHprmGetModel</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -1252,7 +1252,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB94389F6</NID>
-              <NAME>sceHprm_driver_B94389F6</NAME>
+              <NAME>sceHprmGetHpDetect</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -1280,7 +1280,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD448E0BF</NID>
-              <NAME>sceHprm_driver_D448E0BF</NAME>
+              <NAME>sceHprmUpdateCableType</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -1294,7 +1294,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xED8742E9</NID>
-              <NAME>sceHprm_driver_ED8742E9</NAME>
+              <NAME>sceHprmReset</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -1308,7 +1308,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF15E1F4D</NID>
-              <NAME>sceHprm_driver_F15E1F4D</NAME>
+              <NAME>sceHprmIsMicrophoneExist</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -1322,7 +1322,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF430D614</NID>
-              <NAME>sceHprm_driver_F430D614</NAME>
+              <NAME>sceHprmIsRemoteExist</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -1336,7 +1336,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF5DBC7AA</NID>
-              <NAME>sceHprm_driver_F5DBC7AA</NAME>
+              <NAME>sceHprmGetCableType</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -1364,7 +1364,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF9CF4242</NID>
-              <NAME>sceHprm_driver_F9CF4242</NAME>
+              <NAME>sceHprmPeekLatch</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -1392,7 +1392,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x00CFE490</NID>
-              <NAME>sceHprm_driver_00CFE490</NAME>
+              <NAME>sceHprmPeekLatch</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -1401,7 +1401,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0588405B</NID>
-              <NAME>sceHprm_driver_0588405B</NAME>
+              <NAME>sceHprmIsMicrophoneExist</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -1410,7 +1410,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0CB055CC</NID>
-              <NAME>sceHprm_driver_0CB055CC</NAME>
+              <NAME>sceHprmUpdateCableType</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -1419,7 +1419,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1EECCA1A</NID>
-              <NAME>sceHprm_driver_1EECCA1A</NAME>
+              <NAME>sceHprmSetConnectCallback</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -1428,7 +1428,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1F631BD7</NID>
-              <NAME>sceHprm_driver_1F631BD7</NAME>
+              <NAME>sceHprmReset</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -1437,7 +1437,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2E49469C</NID>
-              <NAME>sceHprm_driver_2E49469C</NAME>
+              <NAME>sceHprmIsHeadphoneExist</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -1446,7 +1446,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2F028F97</NID>
-              <NAME>sceHprm_driver_2F028F97</NAME>
+              <NAME>sceHprmGetIdleCancelKey</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -1455,7 +1455,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x34906CFF</NID>
-              <NAME>sceHprm_driver_34906CFF</NAME>
+              <NAME>sceHprmGetInternalState</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -1464,7 +1464,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4C9BEDA4</NID>
-              <NAME>sceHprm_driver_4C9BEDA4</NAME>
+              <NAME>sceHprmIsRemoteExist</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -1473,7 +1473,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5CE3A57B</NID>
-              <NAME>sceHprm_driver_5CE3A57B</NAME>
+              <NAME>sceHprmSetIdleCancelKey</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -1482,7 +1482,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5FC5E53B</NID>
-              <NAME>sceHprm_driver_5FC5E53B</NAME>
+              <NAME>sceHprmReadLatch</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -1500,7 +1500,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x62CDFB12</NID>
-              <NAME>sceHprm_driver_62CDFB12</NAME>
+              <NAME>sceHprmGetCableType</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -1509,7 +1509,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x732EC325</NID>
-              <NAME>sceHprm_driver_732EC325</NAME>
+              <NAME>sceHprmGetModel</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -1527,7 +1527,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8A898B38</NID>
-              <NAME>sceHprm_driver_8A898B38</NAME>
+              <NAME>sceHprmGetHpDetect</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -1536,7 +1536,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xBF4C183C</NID>
-              <NAME>sceHprm_driver_BF4C183C</NAME>
+              <NAME>sceHprmUnregitserCallback</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -1599,7 +1599,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE611E89B</NID>
-              <NAME>sceHprm_driver_E611E89B</NAME>
+              <NAME>sceHprmRegisterCallback</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -1626,7 +1626,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x03145C9F</NID>
-              <NAME>sceHprm_driver_03145C9F</NAME>
+              <NAME>sceHprmUnregitserCallback</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -1639,7 +1639,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0611587F</NID>
-              <NAME>sceHprm_driver_0611587F</NAME>
+              <NAME>sceHprmPeekLatch</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -1652,7 +1652,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0682085A</NID>
-              <NAME>sceHprm_driver_0682085A</NAME>
+              <NAME>sceHprmIsRemoteExist</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -1678,7 +1678,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2717E848</NID>
-              <NAME>sceHprm_driver_2717E848</NAME>
+              <NAME>sceHprmRegisterCallback</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -1691,7 +1691,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2BE94442</NID>
-              <NAME>sceHprm_driver_2BE94442</NAME>
+              <NAME>sceHprmUpdateCableType</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -1717,7 +1717,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x47C9A7FF</NID>
-              <NAME>sceHprm_driver_47C9A7FF</NAME>
+              <NAME>sceHprmReset</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -1730,7 +1730,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4A1FDBBE</NID>
-              <NAME>sceHprm_driver_4A1FDBBE</NAME>
+              <NAME>sceHprmSetIdleCancelKey</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -1743,7 +1743,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4C1F35A1</NID>
-              <NAME>sceHprm_driver_4C1F35A1</NAME>
+              <NAME>sceHprmSetConnectCallback</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -1769,7 +1769,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x73587D56</NID>
-              <NAME>sceHprm_driver_73587D56</NAME>
+              <NAME>sceHprmGetModel</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -1795,7 +1795,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x83B75776</NID>
-              <NAME>sceHprm_driver_83B75776</NAME>
+              <NAME>sceHprmGetInternalState</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -1808,7 +1808,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x858FCA80</NID>
-              <NAME>sceHprm_driver_858FCA80</NAME>
+              <NAME>sceHprmIsMicrophoneExist</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -1821,7 +1821,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8F2559DE</NID>
-              <NAME>sceHprm_driver_8F2559DE</NAME>
+              <NAME>sceHprmIsHeadphoneExist</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -1847,7 +1847,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA3A87975</NID>
-              <NAME>sceHprm_driver_A3A87975</NAME>
+              <NAME>sceHprmReadLatch</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -1873,7 +1873,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA971659D</NID>
-              <NAME>sceHprm_driver_A971659D</NAME>
+              <NAME>sceHprmGetIdleCancelKey</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -1899,7 +1899,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xADE4B1F4</NID>
-              <NAME>sceHprm_driver_ADE4B1F4</NAME>
+              <NAME>sceHprmGetCableType</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -1912,7 +1912,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB05CD4A2</NID>
-              <NAME>sceHprm_driver_B05CD4A2</NAME>
+              <NAME>sceHprmGetHpDetect</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -1972,7 +1972,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0B83352B</NID>
-              <NAME>sceHprm_driver_0B83352B</NAME>
+              <NAME>sceHprmGetModel</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -1988,7 +1988,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1F64B227</NID>
-              <NAME>sceHprm_driver_1F64B227</NAME>
+              <NAME>sceHprmPeekLatch</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -2012,7 +2012,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2F17A548</NID>
-              <NAME>sceHprm_driver_2F17A548</NAME>
+              <NAME>sceHprmSetIdleCancelKey</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -2028,7 +2028,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x370DDC12</NID>
-              <NAME>sceHprm_driver_370DDC12</NAME>
+              <NAME>sceHprmGetHpDetect</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -2044,7 +2044,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8AEC8EE9</NID>
-              <NAME>sceHprm_driver_8AEC8EE9</NAME>
+              <NAME>sceHprmSetConnectCallback</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -2052,7 +2052,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8C728BB4</NID>
-              <NAME>sceHprm_driver_8C728BB4</NAME>
+              <NAME>sceHprmGetIdleCancelKey</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -2060,7 +2060,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9BDE174B</NID>
-              <NAME>sceHprm_driver_9BDE174B</NAME>
+              <NAME>sceHprmIsMicrophoneExist</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -2068,7 +2068,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA0B1A19B</NID>
-              <NAME>sceHprm_driver_A0B1A19B</NAME>
+              <NAME>sceHprmUpdateCableType</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -2084,7 +2084,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB2BEADB8</NID>
-              <NAME>sceHprm_driver_B2BEADB8</NAME>
+              <NAME>sceHprmGetCableType</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -2092,7 +2092,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB6895C1C</NID>
-              <NAME>sceHprm_driver_B6895C1C</NAME>
+              <NAME>sceHprmGetInternalState</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -2100,7 +2100,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC00DE13F</NID>
-              <NAME>sceHprm_driver_C00DE13F</NAME>
+              <NAME>sceHprmReset</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -2124,7 +2124,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xDFC57C88</NID>
-              <NAME>sceHprm_driver_DFC57C88</NAME>
+              <NAME>sceHprmRegisterCallback</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -2140,7 +2140,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE9B776BE</NID>
-              <NAME>sceHprm_driver_E9B776BE</NAME>
+              <NAME>sceHprmReadLatch</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -2148,7 +2148,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xEB0CFCCC</NID>
-              <NAME>sceHprm_driver_EB0CFCCC</NAME>
+              <NAME>sceHprmUnregitserCallback</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -2156,7 +2156,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xEFCFD0C5</NID>
-              <NAME>sceHprm_driver_EFCFD0C5</NAME>
+              <NAME>sceHprmIsRemoteExist</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -2164,7 +2164,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xFA4A25A7</NID>
-              <NAME>sceHprm_driver_FA4A25A7</NAME>
+              <NAME>sceHprmIsHeadphoneExist</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>

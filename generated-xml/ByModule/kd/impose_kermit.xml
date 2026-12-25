@@ -1777,7 +1777,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x01EF0650</NID>
-              <NAME>sceImpose_driver_01EF0650</NAME>
+              <NAME>sceImposeSetStatus</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -1804,7 +1804,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x25011AAB</NID>
-              <NAME>sceImpose_driver_25011AAB</NAME>
+              <NAME>sceImposeSetVideoOutMode</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -1813,7 +1813,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2700B882</NID>
-              <NAME>sceImpose_driver_2700B882</NAME>
+              <NAME>sceImposeCheckVideoOut</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -1822,7 +1822,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3745B423</NID>
-              <NAME>sceImpose_driver_3745B423</NAME>
+              <NAME>sceImposeEnd</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -1831,7 +1831,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x39B67435</NID>
-              <NAME>sceImpose_driver_39B67435</NAME>
+              <NAME>sceImposeSuspend</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -1840,7 +1840,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4D849B71</NID>
-              <NAME>sceImpose_driver_4D849B71</NAME>
+              <NAME>sceImposeGetBatteryIconStatus</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -1867,7 +1867,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x55864BD7</NID>
-              <NAME>sceImpose_driver_55864BD7</NAME>
+              <NAME>sceImposeChanges</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -1876,7 +1876,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5D93BBE4</NID>
-              <NAME>sceImpose_driver_5D93BBE4</NAME>
+              <NAME>sceImposeSetHomePopup</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -1885,7 +1885,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x67544934</NID>
-              <NAME>sceImpose_driver_67544934</NAME>
+              <NAME>sceImposeGetHomePopup</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -1894,7 +1894,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6A35E462</NID>
-              <NAME>sceImpose_driver_6A35E462</NAME>
+              <NAME>sceImposeSetSpecialButtonMode</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -1903,7 +1903,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x76D7E4D4</NID>
-              <NAME>sceImpose_driver_76D7E4D4</NAME>
+              <NAME>sceImposeInit</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -1912,7 +1912,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7C972622</NID>
-              <NAME>sceImpose_driver_7C972622</NAME>
+              <NAME>sceImposeGetLanguageMode</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -1939,7 +1939,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x90AB6874</NID>
-              <NAME>sceImpose_driver_90AB6874</NAME>
+              <NAME>sceImposeGetSpecialButtonMode</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -1948,7 +1948,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9954A241</NID>
-              <NAME>sceImpose_driver_9954A241</NAME>
+              <NAME>sceImposeSetBacklightOffTime</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -1966,7 +1966,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC54F98F6</NID>
-              <NAME>sceImpose_driver_C54F98F6</NAME>
+              <NAME>sceImposeGetBacklightOffTime</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -1975,7 +1975,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC5EA0BAC</NID>
-              <NAME>sceImpose_driver_C5EA0BAC</NAME>
+              <NAME>sceImposeSetParam</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -1993,7 +1993,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC94AC8E2</NID>
-              <NAME>sceImpose_driver_C94AC8E2</NAME>
+              <NAME>sceImposeGetParam</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -2002,7 +2002,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xCFA708BD</NID>
-              <NAME>sceImpose_driver_CFA708BD</NAME>
+              <NAME>sceImposeGetUMDPopup</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -2011,7 +2011,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD8CCF6D2</NID>
-              <NAME>sceImpose_driver_D8CCF6D2</NAME>
+              <NAME>sceImposeSetUMDPopup</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -2020,7 +2020,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xDC6B1382</NID>
-              <NAME>sceImpose_driver_DC6B1382</NAME>
+              <NAME>sceImposeGetStatus</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -2029,7 +2029,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xEC3F0727</NID>
-              <NAME>sceImpose_driver_EC3F0727</NAME>
+              <NAME>sceImposeSetLanguageMode</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -2038,7 +2038,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xFD250093</NID>
-              <NAME>sceImpose_driver_FD250093</NAME>
+              <NAME>sceImposeHomeButton</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -2047,7 +2047,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x027F21C6</NID>
-              <NAME>sceImpose_driver_027F21C6</NAME>
+              <NAME>sceImposeSetVideoOutMode</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -2056,7 +2056,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x08362264</NID>
-              <NAME>sceImpose_driver_08362264</NAME>
+              <NAME>sceImposeSetSpecialButtonMode</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -2074,7 +2074,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2462EFE4</NID>
-              <NAME>sceImpose_driver_2462EFE4</NAME>
+              <NAME>sceImposeSetStatus</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -2083,7 +2083,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x375A2913</NID>
-              <NAME>sceImpose_driver_375A2913</NAME>
+              <NAME>sceImposeSuspend</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -2119,7 +2119,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4459932F</NID>
-              <NAME>sceImpose_driver_4459932F</NAME>
+              <NAME>sceImposeCheckVideoOut</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -2128,7 +2128,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x44F17A7A</NID>
-              <NAME>sceImpose_driver_44F17A7A</NAME>
+              <NAME>sceImposeChanges</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -2137,7 +2137,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x454CB346</NID>
-              <NAME>sceImpose_driver_454CB346</NAME>
+              <NAME>sceImposeGetUMDPopup</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -2155,7 +2155,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4C4DF719</NID>
-              <NAME>sceImpose_driver_4C4DF719</NAME>
+              <NAME>sceImposeGetParam</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -2182,7 +2182,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5EF5BAF2</NID>
-              <NAME>sceImpose_driver_5EF5BAF2</NAME>
+              <NAME>sceImposeSetHomePopup</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -2191,7 +2191,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6513E3B5</NID>
-              <NAME>sceImpose_driver_6513E3B5</NAME>
+              <NAME>sceImposeSetUMDPopup</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -2200,7 +2200,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6886A3B9</NID>
-              <NAME>sceImpose_driver_6886A3B9</NAME>
+              <NAME>sceImposeGetStatus</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -2218,7 +2218,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6C41D4D6</NID>
-              <NAME>sceImpose_driver_6C41D4D6</NAME>
+              <NAME>sceImposeGetSpecialButtonMode</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -2236,7 +2236,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x72524BDB</NID>
-              <NAME>sceImpose_driver_72524BDB</NAME>
+              <NAME>sceImposeSetParam</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -2245,7 +2245,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8AEDAD79</NID>
-              <NAME>sceImpose_driver_8AEDAD79</NAME>
+              <NAME>sceImposeEnd</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -2254,7 +2254,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8C6BEAF3</NID>
-              <NAME>sceImpose_driver_8C6BEAF3</NAME>
+              <NAME>sceImposeSetBacklightOffTime</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -2263,7 +2263,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x90B3DC7F</NID>
-              <NAME>sceImpose_driver_90B3DC7F</NAME>
+              <NAME>sceImposeHomeButton</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -2272,7 +2272,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xAF2CB30B</NID>
-              <NAME>sceImpose_driver_AF2CB30B</NAME>
+              <NAME>sceImposeInit</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -2281,7 +2281,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB658F454</NID>
-              <NAME>sceImpose_driver_B658F454</NAME>
+              <NAME>sceImposeGetBacklightOffTime</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -2290,7 +2290,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xBF34567B</NID>
-              <NAME>sceImpose_driver_BF34567B</NAME>
+              <NAME>sceImposeSetLanguageMode</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -2299,7 +2299,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD33D92AF</NID>
-              <NAME>sceImpose_driver_D33D92AF</NAME>
+              <NAME>sceImposeGetLanguageMode</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -2308,7 +2308,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE8004C90</NID>
-              <NAME>sceImpose_driver_E8004C90</NAME>
+              <NAME>sceImposeGetHomePopup</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -2317,7 +2317,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xEBC850AC</NID>
-              <NAME>sceImpose_driver_EBC850AC</NAME>
+              <NAME>sceImposeGetBatteryIconStatus</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -2326,7 +2326,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0D5F811D</NID>
-              <NAME>sceImpose_driver_0D5F811D</NAME>
+              <NAME>sceImposeGetSpecialButtonMode</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -2385,7 +2385,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0F067E16</NID>
-              <NAME>sceImpose_driver_0F067E16</NAME>
+              <NAME>sceImposeChanges</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -2562,7 +2562,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x28B97035</NID>
-              <NAME>sceImpose_driver_28B97035</NAME>
+              <NAME>sceImposeSetVideoOutMode</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -2621,7 +2621,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x37F3F1D2</NID>
-              <NAME>sceImpose_driver_37F3F1D2</NAME>
+              <NAME>sceImposeSetBacklightOffTime</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -2680,7 +2680,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3C318569</NID>
-              <NAME>sceImpose_driver_3C318569</NAME>
+              <NAME>sceImposeSetParam</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -2739,7 +2739,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5557F4E2</NID>
-              <NAME>sceImpose_driver_5557F4E2</NAME>
+              <NAME>sceImposeGetBatteryIconStatus</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -2798,7 +2798,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x686B040E</NID>
-              <NAME>sceImpose_driver_686B040E</NAME>
+              <NAME>sceImposeSuspend</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -2857,7 +2857,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x842309DD</NID>
-              <NAME>sceImpose_driver_842309DD</NAME>
+              <NAME>sceImposeGetLanguageMode</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -2975,7 +2975,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9FF64142</NID>
-              <NAME>sceImpose_driver_9FF64142</NAME>
+              <NAME>sceImposeSetUMDPopup</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -3034,7 +3034,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xAABEE36A</NID>
-              <NAME>sceImpose_driver_AABEE36A</NAME>
+              <NAME>sceImposeEnd</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -3152,7 +3152,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB376EF7F</NID>
-              <NAME>sceImpose_driver_B376EF7F</NAME>
+              <NAME>sceImposeSetLanguageMode</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -3211,7 +3211,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB3EAE8F0</NID>
-              <NAME>sceImpose_driver_B3EAE8F0</NAME>
+              <NAME>sceImposeGetStatus</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -3329,7 +3329,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xBB12F974</NID>
-              <NAME>sceImpose_driver_BB12F974</NAME>
+              <NAME>sceImposeSetStatus</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -3388,7 +3388,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xBCF1D254</NID>
-              <NAME>sceImpose_driver_BCF1D254</NAME>
+              <NAME>sceImposeSetSpecialButtonMode</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -3447,7 +3447,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC08C41EF</NID>
-              <NAME>sceImpose_driver_C08C41EF</NAME>
+              <NAME>sceImposeSetHomePopup</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -3624,7 +3624,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD067235E</NID>
-              <NAME>sceImpose_driver_D067235E</NAME>
+              <NAME>sceImposeInit</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -3801,7 +3801,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xDC3BECFF</NID>
-              <NAME>sceImpose_driver_DC3BECFF</NAME>
+              <NAME>sceImposeGetParam</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -3860,7 +3860,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE1A76241</NID>
-              <NAME>sceImpose_driver_E1A76241</NAME>
+              <NAME>sceImposeGetBacklightOffTime</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -3919,7 +3919,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE9A42056</NID>
-              <NAME>sceImpose_driver_E9A42056</NAME>
+              <NAME>sceImposeGetHomePopup</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -3978,7 +3978,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE9B0E008</NID>
-              <NAME>sceImpose_driver_E9B0E008</NAME>
+              <NAME>sceImposeCheckVideoOut</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -4037,7 +4037,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xEF4D1BC5</NID>
-              <NAME>sceImpose_driver_EF4D1BC5</NAME>
+              <NAME>sceImposeGetUMDPopup</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -4096,7 +4096,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xEFB54A28</NID>
-              <NAME>sceImpose_driver_EFB54A28</NAME>
+              <NAME>sceImposeHomeButton</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>

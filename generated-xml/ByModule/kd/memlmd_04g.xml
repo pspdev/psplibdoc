@@ -12,7 +12,7 @@
           <FUNCTIONS>
             <FUNCTION>
               <NID>0x1200FC00</NID>
-              <NAME>memlmd_1200FC00</NAME>
+              <NAME>sceUtilsPrepareGetLoadModuleABLength</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -33,7 +33,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5FFCD889</NID>
-              <NAME>memlmd_5FFCD889</NAME>
+              <NAME>sceUtilsPrepareGetLoadModuleABLengthByPolling</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -47,14 +47,14 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB0064259</NID>
-              <NAME>memlmd_B0064259</NAME>
+              <NAME>sceUtilsGetLoadModuleABLengthByPolling</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
             </FUNCTION>
             <FUNCTION>
               <NID>0xE69BF9BA</NID>
-              <NAME>memlmd_E69BF9BA</NAME>
+              <NAME>sceUtilsGetLoadModuleABLength</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -75,7 +75,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x03A71DAD</NID>
-              <NAME>memlmd_03A71DAD</NAME>
+              <NAME>sceUtilsPrepareGetLoadModuleABLengthByPolling</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -93,7 +93,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2E208358</NID>
-              <NAME>memlmd_2E208358</NAME>
+              <NAME>sceUtilsPrepareGetLoadModuleABLength</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -129,7 +129,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xCA560AA6</NID>
-              <NAME>memlmd_CA560AA6</NAME>
+              <NAME>sceUtilsGetLoadModuleABLength</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -138,7 +138,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xCE3EEFD0</NID>
-              <NAME>memlmd_CE3EEFD0</NAME>
+              <NAME>sceUtilsGetLoadModuleABLengthByPolling</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -169,7 +169,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3F2AC9C6</NID>
-              <NAME>memlmd_3F2AC9C6</NAME>
+              <NAME>sceUtilsPrepareGetLoadModuleABLength</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -195,7 +195,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x97DA82BC</NID>
-              <NAME>memlmd_97DA82BC</NAME>
+              <NAME>sceUtilsPrepareGetLoadModuleABLengthByPolling</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -221,7 +221,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD56F8AEC</NID>
-              <NAME>memlmd_D56F8AEC</NAME>
+              <NAME>sceUtilsGetLoadModuleABLengthByPolling</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -234,7 +234,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE42AFE2E</NID>
-              <NAME>memlmd_E42AFE2E</NAME>
+              <NAME>sceUtilsGetLoadModuleABLength</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -289,7 +289,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6192F715</NID>
-              <NAME>memlmd_6192F715</NAME>
+              <NAME>sceUtilsPrepareGetLoadModuleABLength</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -313,7 +313,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xCF03556B</NID>
-              <NAME>memlmd_CF03556B</NAME>
+              <NAME>sceUtilsGetLoadModuleABLengthByPolling</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -321,7 +321,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xEA94592C</NID>
-              <NAME>memlmd_EA94592C</NAME>
+              <NAME>sceUtilsPrepareGetLoadModuleABLengthByPolling</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -329,7 +329,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xEF73E85B</NID>
-              <NAME>memlmd_EF73E85B</NAME>
+              <NAME>sceUtilsGetLoadModuleABLength</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>

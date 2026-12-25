@@ -326,7 +326,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1C93147A</NID>
-              <NAME>sceDisplay_driver_1C93147A</NAME>
+              <NAME>sceDisplayGetCurrentHcount</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x1EB7CD32</NID>
@@ -334,23 +334,23 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2A1826A2</NID>
-              <NAME>sceDisplay_driver_2A1826A2</NAME>
+              <NAME>sceDisplayDisable</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x2B4FF881</NID>
-              <NAME>sceDisplay_driver_2B4FF881</NAME>
+              <NAME>sceDisplayWaitVblankStart</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x2DFD5B55</NID>
-              <NAME>sceDisplay_driver_2DFD5B55</NAME>
+              <NAME>sceDisplayIsPseudoField</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x2F06E30B</NID>
-              <NAME>sceDisplay_driver_2F06E30B</NAME>
+              <NAME>sceDisplayGetAccumulatedHcount</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x2F4E7DF1</NID>
-              <NAME>sceDisplay_driver_2F4E7DF1</NAME>
+              <NAME>sceDisplayAdjustAccumulatedHcount</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x2FE5712A</NID>
@@ -362,11 +362,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3F945436</NID>
-              <NAME>sceDisplay_driver_3F945436</NAME>
+              <NAME>sceDisplayGetVblankRest</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x43BA0974</NID>
-              <NAME>sceDisplay_driver_43BA0974</NAME>
+              <NAME>sceDisplayGetBrightness</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x452B3820</NID>
@@ -374,7 +374,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4E7E51FC</NID>
-              <NAME>sceDisplay_driver_4E7E51FC</NAME>
+              <NAME>sceDisplayGetForegroundLevel</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x6477C138</NID>
@@ -382,7 +382,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x64EE9BF2</NID>
-              <NAME>sceDisplay_driver_64EE9BF2</NAME>
+              <NAME>sceDisplayGetFrameBuf</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x6C42016A</NID>
@@ -394,11 +394,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x800E01C6</NID>
-              <NAME>sceDisplay_driver_800E01C6</NAME>
+              <NAME>sceDisplayIsVsync</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x82DE8125</NID>
-              <NAME>sceDisplay_driver_82DE8125</NAME>
+              <NAME>sceDisplayGetVcount</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x8F9407C7</NID>
@@ -410,11 +410,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA20A245E</NID>
-              <NAME>sceDisplay_driver_A20A245E</NAME>
+              <NAME>sceDisplayEnable</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xA231DB56</NID>
-              <NAME>sceDisplay_driver_A231DB56</NAME>
+              <NAME>sceDisplaySetFrameBuf</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xA555AD8E</NID>
@@ -426,7 +426,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xAAC50D73</NID>
-              <NAME>sceDisplay_driver_AAC50D73</NAME>
+              <NAME>sceDisplaySetResumeMode</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xAB18818E</NID>
@@ -434,15 +434,15 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB550528B</NID>
-              <NAME>sceDisplay_driver_B550528B</NAME>
+              <NAME>sceDisplayIsForeground</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xBB8FD5C9</NID>
-              <NAME>sceDisplay_driver_BB8FD5C9</NAME>
+              <NAME>sceDisplayIsVblank</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xC7161CF7</NID>
-              <NAME>sceDisplay_driver_C7161CF7</NAME>
+              <NAME>sceDisplaySetHoldMode</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xCAB923D3</NID>
@@ -450,7 +450,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD41F8847</NID>
-              <NAME>sceDisplay_driver_D41F8847</NAME>
+              <NAME>sceDisplayGetFramePerSec</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xDC68E0EF</NID>
@@ -466,11 +466,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xFAFF79B3</NID>
-              <NAME>sceDisplay_driver_FAFF79B3</NAME>
+              <NAME>sceDisplayGetResumeMode</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xFF5A5D52</NID>
-              <NAME>sceDisplay_driver_FF5A5D52</NAME>
+              <NAME>sceDisplaySetBrightness</NAME>
             </FUNCTION>
           </FUNCTIONS>
           <VARIABLES/>
@@ -1144,7 +1144,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x01EF0650</NID>
-              <NAME>sceImpose_driver_01EF0650</NAME>
+              <NAME>sceImposeSetStatus</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x0B680162</NID>
@@ -1156,23 +1156,23 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x25011AAB</NID>
-              <NAME>sceImpose_driver_25011AAB</NAME>
+              <NAME>sceImposeSetVideoOutMode</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x2700B882</NID>
-              <NAME>sceImpose_driver_2700B882</NAME>
+              <NAME>sceImposeCheckVideoOut</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x3745B423</NID>
-              <NAME>sceImpose_driver_3745B423</NAME>
+              <NAME>sceImposeEnd</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x39B67435</NID>
-              <NAME>sceImpose_driver_39B67435</NAME>
+              <NAME>sceImposeSuspend</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x4D849B71</NID>
-              <NAME>sceImpose_driver_4D849B71</NAME>
+              <NAME>sceImposeGetBatteryIconStatus</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x5314204F</NID>
@@ -1184,27 +1184,27 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x55864BD7</NID>
-              <NAME>sceImpose_driver_55864BD7</NAME>
+              <NAME>sceImposeChanges</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x5D93BBE4</NID>
-              <NAME>sceImpose_driver_5D93BBE4</NAME>
+              <NAME>sceImposeSetHomePopup</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x67544934</NID>
-              <NAME>sceImpose_driver_67544934</NAME>
+              <NAME>sceImposeGetHomePopup</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x6A35E462</NID>
-              <NAME>sceImpose_driver_6A35E462</NAME>
+              <NAME>sceImposeSetSpecialButtonMode</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x76D7E4D4</NID>
-              <NAME>sceImpose_driver_76D7E4D4</NAME>
+              <NAME>sceImposeInit</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x7C972622</NID>
-              <NAME>sceImpose_driver_7C972622</NAME>
+              <NAME>sceImposeGetLanguageMode</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x80B0A780</NID>
@@ -1216,11 +1216,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x90AB6874</NID>
-              <NAME>sceImpose_driver_90AB6874</NAME>
+              <NAME>sceImposeGetSpecialButtonMode</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x9954A241</NID>
-              <NAME>sceImpose_driver_9954A241</NAME>
+              <NAME>sceImposeSetBacklightOffTime</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xBFB8473E</NID>
@@ -1228,11 +1228,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC54F98F6</NID>
-              <NAME>sceImpose_driver_C54F98F6</NAME>
+              <NAME>sceImposeGetBacklightOffTime</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xC5EA0BAC</NID>
-              <NAME>sceImpose_driver_C5EA0BAC</NAME>
+              <NAME>sceImposeSetParam</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xC8DD78CC</NID>
@@ -1240,27 +1240,27 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC94AC8E2</NID>
-              <NAME>sceImpose_driver_C94AC8E2</NAME>
+              <NAME>sceImposeGetParam</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xCFA708BD</NID>
-              <NAME>sceImpose_driver_CFA708BD</NAME>
+              <NAME>sceImposeGetUMDPopup</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xD8CCF6D2</NID>
-              <NAME>sceImpose_driver_D8CCF6D2</NAME>
+              <NAME>sceImposeSetUMDPopup</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xDC6B1382</NID>
-              <NAME>sceImpose_driver_DC6B1382</NAME>
+              <NAME>sceImposeGetStatus</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xEC3F0727</NID>
-              <NAME>sceImpose_driver_EC3F0727</NAME>
+              <NAME>sceImposeSetLanguageMode</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xFD250093</NID>
-              <NAME>sceImpose_driver_FD250093</NAME>
+              <NAME>sceImposeHomeButton</NAME>
             </FUNCTION>
           </FUNCTIONS>
           <VARIABLES/>
@@ -5360,7 +5360,7 @@
           <FUNCTIONS>
             <FUNCTION>
               <NID>0x00FC0987</NID>
-              <NAME>LoadExecForKernel_00FC0987</NAME>
+              <NAME>sceKernelLoadExecVSHDiscDebug</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x0525C284</NID>
@@ -5368,11 +5368,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0C12D5DC</NID>
-              <NAME>LoadExecForKernel_0C12D5DC</NAME>
+              <NAME>sceKernelLoadExecBufferVSHUsbWlanDebug</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x254F01CB</NID>
-              <NAME>LoadExecForKernel_254F01CB</NAME>
+              <NAME>sceKernelLoadExecVSHMs2</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x26D89F43</NID>
@@ -5380,11 +5380,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x29413885</NID>
-              <NAME>LoadExecForKernel_29413885</NAME>
+              <NAME>sceKernelExitVSHKernel</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x32224187</NID>
-              <NAME>LoadExecForKernel_32224187</NAME>
+              <NAME>sceKernelLoadExecBufferVSHUsbWlan</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x3FB452EA</NID>
@@ -5392,7 +5392,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x41D9398E</NID>
-              <NAME>LoadExecForKernel_41D9398E</NAME>
+              <NAME>sceKernelLoadExecVSHMs4</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x4259F89F</NID>
@@ -5404,7 +5404,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x63BB2F2C</NID>
-              <NAME>LoadExecForKernel_63BB2F2C</NAME>
+              <NAME>sceKernelInvokeExitCallback</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x691CF448</NID>
@@ -5412,19 +5412,19 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x71EF3793</NID>
-              <NAME>LoadExecForKernel_71EF3793</NAME>
+              <NAME>sceKernelUnregisterExitCallback</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x73BAD4F8</NID>
-              <NAME>LoadExecForKernel_73BAD4F8</NAME>
+              <NAME>sceKernelLoadExecVSHDisc</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x783EA19F</NID>
-              <NAME>LoadExecForKernel_783EA19F</NAME>
+              <NAME>sceKernelLoadExecVSHMs1</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x88F03BAF</NID>
-              <NAME>LoadExecForKernel_88F03BAF</NAME>
+              <NAME>sceKernelLoadExecVSHMs5</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x9584019D</NID>
@@ -5444,15 +5444,15 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xAEFEF0F4</NID>
-              <NAME>LoadExecForKernel_AEFEF0F4</NAME>
+              <NAME>sceKernelExitVSHVSH</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xB5CE3204</NID>
-              <NAME>LoadExecForKernel_B5CE3204</NAME>
+              <NAME>sceKernelRegisterExitCallback</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xB848CC2C</NID>
-              <NAME>LoadExecForKernel_B848CC2C</NAME>
+              <NAME>sceKernelCheckExitCallback</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xC79CF921</NID>
@@ -5472,11 +5472,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD364D324</NID>
-              <NAME>LoadExecForKernel_D364D324</NAME>
+              <NAME>sceKernelLoadExecVSHDiscUpdater</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xE09DAFDC</NID>
-              <NAME>LoadExecForKernel_E09DAFDC</NAME>
+              <NAME>sceKernelLoadExecVSHMs3</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xE486376A</NID>
@@ -5590,7 +5590,7 @@
           <FUNCTIONS>
             <FUNCTION>
               <NID>0x03A71DAD</NID>
-              <NAME>memlmd_03A71DAD</NAME>
+              <NAME>sceUtilsPrepareGetLoadModuleABLengthByPolling</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x2B0DE365</NID>
@@ -5598,7 +5598,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2E208358</NID>
-              <NAME>memlmd_2E208358</NAME>
+              <NAME>sceUtilsPrepareGetLoadModuleABLength</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x4A2516C6</NID>
@@ -5614,11 +5614,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xCA560AA6</NID>
-              <NAME>memlmd_CA560AA6</NAME>
+              <NAME>sceUtilsGetLoadModuleABLength</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xCE3EEFD0</NID>
-              <NAME>memlmd_CE3EEFD0</NAME>
+              <NAME>sceUtilsGetLoadModuleABLengthByPolling</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xEB740EA3</NID>
@@ -5727,7 +5727,7 @@
           <FUNCTIONS>
             <FUNCTION>
               <NID>0x095F3912</NID>
-              <NAME>sceMesgLed_driver_095F3912</NAME>
+              <NAME>sceUtilsGetLoadModuleNLength</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x0A443BB4</NID>
@@ -5739,11 +5739,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x27E6D0A1</NID>
-              <NAME>sceMesgLed_driver_27E6D0A1</NAME>
+              <NAME>sceUtilsGetLoadModuleMLengthByPolling</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x30719BB3</NID>
-              <NAME>sceMesgLed_driver_30719BB3</NAME>
+              <NAME>sceUtilsGetLoadModuleDLength</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x3186BF38</NID>
@@ -5755,23 +5755,23 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x398D48EA</NID>
-              <NAME>sceMesgLed_driver_398D48EA</NAME>
+              <NAME>sceUtilsGetLoadModuleJLengthByPolling</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x4ABDF843</NID>
-              <NAME>sceMesgLed_driver_4ABDF843</NAME>
+              <NAME>sceUtilsGetLoadModuleMLength</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x55999280</NID>
-              <NAME>sceMesgLed_driver_55999280</NAME>
+              <NAME>sceUtilsGetLoadModuleJLength</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x5D799BBF</NID>
-              <NAME>sceMesgLed_driver_5D799BBF</NAME>
+              <NAME>sceUtilsGetLoadModuleCLength</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x609DAD58</NID>
-              <NAME>sceMesgLed_driver_609DAD58</NAME>
+              <NAME>sceUtilsGetLoadModuleDLengthByPolling</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x843CA1CB</NID>
@@ -5783,7 +5783,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9AA139C3</NID>
-              <NAME>sceMesgLed_driver_9AA139C3</NAME>
+              <NAME>sceUtilsGetLoadModuleILength</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xB416C7E8</NID>
@@ -5791,7 +5791,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB9CA6FA1</NID>
-              <NAME>sceMesgLed_driver_B9CA6FA1</NAME>
+              <NAME>sceUtilsGetLoadModuleLLength</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xBACF293D</NID>
@@ -5803,27 +5803,27 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xCA772BB9</NID>
-              <NAME>sceMesgLed_driver_CA772BB9</NAME>
+              <NAME>sceUtilsGetLoadModuleILengthByPolling</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xDFFA59BD</NID>
-              <NAME>sceMesgLed_driver_DFFA59BD</NAME>
+              <NAME>sceUtilsGetLoadModuleNLengthByPolling</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xECB128CD</NID>
-              <NAME>sceMesgLed_driver_ECB128CD</NAME>
+              <NAME>sceUtilsGetLoadModuleCLengthByPolling</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xEFE7A88A</NID>
-              <NAME>sceMesgLed_driver_EFE7A88A</NAME>
+              <NAME>sceUtilsGetLoadModuleLLengthByPolling</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xF70CD5D4</NID>
-              <NAME>sceMesgLed_driver_F70CD5D4</NAME>
+              <NAME>sceUtilsGetLoadModuleKLengthByPolling</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xFCA75F43</NID>
-              <NAME>sceMesgLed_driver_FCA75F43</NAME>
+              <NAME>sceUtilsGetLoadModuleKLength</NAME>
             </FUNCTION>
           </FUNCTIONS>
           <VARIABLES/>
@@ -5976,7 +5976,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1FB70A60</NID>
-              <NAME>InitForKernel_1FB70A60</NAME>
+              <NAME>sceKernelShowIntrHandlerInfo</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x27932388</NID>
@@ -5992,7 +5992,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x59960D0E</NID>
-              <NAME>InitForKernel_59960D0E</NAME>
+              <NAME>sceKernelShowIntrMaskTime</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x7233B5BC</NID>
@@ -6020,7 +6020,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xBE6AD2AA</NID>
-              <NAME>InitForKernel_BE6AD2AA</NAME>
+              <NAME>sceKernelStartIntrLogging</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xCE88E870</NID>
@@ -7139,23 +7139,23 @@
           <FUNCTIONS>
             <FUNCTION>
               <NID>0x0633D9DC</NID>
-              <NAME>scePower_driver_0633D9DC</NAME>
+              <NAME>scePowerGetResumeCount</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x071F03B8</NID>
-              <NAME>scePower_driver_071F03B8</NAME>
+              <NAME>scePowerGetTachyonVoltage</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x08354E58</NID>
-              <NAME>scePower_driver_08354E58</NAME>
+              <NAME>scePowerSetGeEdramRefreshMode</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x12FFFD34</NID>
-              <NAME>scePower_driver_12FFFD34</NAME>
+              <NAME>scePowerVolatileMemLock</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x1A41E0ED</NID>
-              <NAME>scePower_driver_1A41E0ED</NAME>
+              <NAME>scePowerRegisterCallback</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x1BA2FCAE</NID>
@@ -7163,75 +7163,75 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x207119B3</NID>
-              <NAME>scePower_driver_207119B3</NAME>
+              <NAME>scePowerSetExclusiveWlan</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x21361196</NID>
-              <NAME>scePower_driver_21361196</NAME>
+              <NAME>scePowerIdleTimerDisable</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x279492B3</NID>
-              <NAME>scePower_driver_279492B3</NAME>
+              <NAME>scePowerIsLowBattery</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x279FD567</NID>
-              <NAME>scePower_driver_279FD567</NAME>
+              <NAME>scePowerGetBusClockFrequencyFloat</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x284A0F59</NID>
-              <NAME>scePower_driver_284A0F59</NAME>
+              <NAME>scePowerGetUsbChargingCapable</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x2D5A880D</NID>
-              <NAME>scePower_driver_2D5A880D</NAME>
+              <NAME>scePowerGetWatchDog</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x2F67557D</NID>
-              <NAME>scePower_driver_2F67557D</NAME>
+              <NAME>scePowerLimitScBusClock</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x37C9C3FE</NID>
-              <NAME>scePower_driver_37C9C3FE</NAME>
+              <NAME>scePowerSetDdrVoltage</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x37DCC2DA</NID>
-              <NAME>scePower_driver_37DCC2DA</NAME>
+              <NAME>scePowerSetCpuClockFrequency</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x39274F61</NID>
-              <NAME>scePower_driver_39274F61</NAME>
+              <NAME>scePowerWaitRequestCompletion</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x3C7B0B84</NID>
-              <NAME>scePower_driver_3C7B0B84</NAME>
+              <NAME>scePowerGetBatteryVolt</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x4084E678</NID>
-              <NAME>scePower_driver_4084E678</NAME>
+              <NAME>scePowerGetBacklightMaximum</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x45E2AEB9</NID>
-              <NAME>scePower_driver_45E2AEB9</NAME>
+              <NAME>scePowerSetTachyonVoltage</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x47F4E1A8</NID>
-              <NAME>scePower_driver_47F4E1A8</NAME>
+              <NAME>scePowerRequestStandby</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x4AA479BE</NID>
-              <NAME>scePower_driver_4AA479BE</NAME>
+              <NAME>scePowerGetInnerTemp</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x4CAE06EF</NID>
-              <NAME>scePower_driver_4CAE06EF</NAME>
+              <NAME>scePowerGetCpuClockFrequencyFloat</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x5202A826</NID>
-              <NAME>scePower_driver_5202A826</NAME>
+              <NAME>scePowerIsBatteryCharging</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x534D471F</NID>
-              <NAME>scePower_driver_534D471F</NAME>
+              <NAME>scePowerLock</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x5996754F</NID>
@@ -7239,43 +7239,43 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x599A2901</NID>
-              <NAME>scePower_driver_599A2901</NAME>
+              <NAME>scePowerRequestColdReset</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x5BB0D018</NID>
-              <NAME>scePower_driver_5BB0D018</NAME>
+              <NAME>scePowerGetLedOffTiming</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x5D311801</NID>
-              <NAME>scePower_driver_5D311801</NAME>
+              <NAME>scePowerWlanDeactivate</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x5D3CE741</NID>
-              <NAME>scePower_driver_5D3CE741</NAME>
+              <NAME>scePowerGetDdrStrength</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x5D9E954F</NID>
-              <NAME>scePower_driver_5D9E954F</NAME>
+              <NAME>scePowerGetBatteryChargingStatus</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x666E6BE3</NID>
-              <NAME>scePower_driver_666E6BE3</NAME>
+              <NAME>scePowerGetPllClockFrequencyFloat</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x69513373</NID>
-              <NAME>scePower_driver_69513373</NAME>
+              <NAME>scePowerIdleTimerEnable</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x6DE6166A</NID>
-              <NAME>scePower_driver_6DE6166A</NAME>
+              <NAME>scePowerGetDdrVoltage</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x6E7E0056</NID>
-              <NAME>scePower_driver_6E7E0056</NAME>
+              <NAME>scePowerGetBatteryFullCapacity</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x74035D33</NID>
-              <NAME>scePower_driver_74035D33</NAME>
+              <NAME>scePowerVolatileMemTryLock</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x756261FC</NID>
@@ -7283,47 +7283,47 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x75E2A155</NID>
-              <NAME>scePower_driver_75E2A155</NAME>
+              <NAME>scePowerGetCallbackMode</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x79CC68FC</NID>
-              <NAME>scePower_driver_79CC68FC</NAME>
+              <NAME>scePowerBatteryUpdateInfo</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x7E30F280</NID>
-              <NAME>scePower_driver_7E30F280</NAME>
+              <NAME>scePowerSetDdrStrength</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x7F480684</NID>
-              <NAME>scePower_driver_7F480684</NAME>
+              <NAME>scePowerIsPowerOnline</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x86B475A4</NID>
-              <NAME>scePower_driver_86B475A4</NAME>
+              <NAME>scePowerRebootStart</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x8AFD31BC</NID>
-              <NAME>scePower_driver_8AFD31BC</NAME>
+              <NAME>scePowerRequestSuspendTouchAndGo</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x8BDEC501</NID>
-              <NAME>scePower_driver_8BDEC501</NAME>
+              <NAME>scePowerGetLowBatteryCapacity</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x8E71E273</NID>
-              <NAME>scePower_driver_8E71E273</NAME>
+              <NAME>scePowerVolatileMemUnlock</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x92030113</NID>
-              <NAME>scePower_driver_92030113</NAME>
+              <NAME>scePowerGetPowerSwMode</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x9A27EFA6</NID>
-              <NAME>scePower_driver_9A27EFA6</NAME>
+              <NAME>scePowerSetWakeupCondition</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x9CDB22B5</NID>
-              <NAME>scePower_driver_9CDB22B5</NAME>
+              <NAME>scePowerCheckWlanCondition</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x9CE06934</NID>
@@ -7331,39 +7331,39 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9E08030B</NID>
-              <NAME>scePower_driver_9E08030B</NAME>
+              <NAME>scePowerSetPowerSwMode</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x9E09D19B</NID>
-              <NAME>scePower_driver_9E09D19B</NAME>
+              <NAME>scePowerIsSuspendRequired</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x9E1FB9FE</NID>
-              <NAME>scePower_driver_9E1FB9FE</NAME>
+              <NAME>scePowerGetCurrentTachyonVoltage</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x9E77DDBA</NID>
-              <NAME>scePower_driver_9E77DDBA</NAME>
+              <NAME>scePowerGetForceSuspendCapacity</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xA247240B</NID>
-              <NAME>scePower_driver_A247240B</NAME>
+              <NAME>scePowerBatteryForbidCharging</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xA30B558A</NID>
-              <NAME>scePower_driver_A30B558A</NAME>
+              <NAME>scePowerLimitScCpuClock</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xA4ABE2C5</NID>
-              <NAME>scePower_driver_A4ABE2C5</NAME>
+              <NAME>scePowerGetGeEdramRefreshMode</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xA73D777D</NID>
-              <NAME>scePower_driver_A73D777D</NAME>
+              <NAME>scePowerGetBatteryChargeCycle</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xA8909AE1</NID>
-              <NAME>scePower_driver_A8909AE1</NAME>
+              <NAME>scePowerWlanActivate</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xAD5BB433</NID>
@@ -7371,15 +7371,15 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB361215A</NID>
-              <NAME>scePower_driver_B361215A</NAME>
+              <NAME>scePowerGetIdleTimer</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xB3C30947</NID>
-              <NAME>scePower_driver_B3C30947</NAME>
+              <NAME>scePowerGetBatteryLifeTime</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xB6782EAE</NID>
-              <NAME>scePower_driver_B6782EAE</NAME>
+              <NAME>scePowerGetBatteryRemainCapacity</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xB84F2A2F</NID>
@@ -7387,47 +7387,47 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xBA93F79B</NID>
-              <NAME>scePower_driver_BA93F79B</NAME>
+              <NAME>scePowerGetPllClockFrequencyInt</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xBC8823E8</NID>
-              <NAME>scePower_driver_BC8823E8</NAME>
+              <NAME>scePowerIsBatteryExist</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xBF5BA7FC</NID>
-              <NAME>scePower_driver_BF5BA7FC</NAME>
+              <NAME>scePowerGetBusClockFrequencyInt</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xC2B7CD0C</NID>
-              <NAME>scePower_driver_C2B7CD0C</NAME>
+              <NAME>scePowerBatteryDisableUsbCharging</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xC5371DAD</NID>
-              <NAME>scePower_driver_C5371DAD</NAME>
+              <NAME>scePowerSetBusClockFrequency</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xC9885394</NID>
-              <NAME>scePower_driver_C9885394</NAME>
+              <NAME>scePowerRequestSuspend</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xCA1B6E91</NID>
-              <NAME>scePower_driver_CA1B6E91</NAME>
+              <NAME>scePowerBatteryPermitCharging</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xCE5D389B</NID>
-              <NAME>scePower_driver_CE5D389B</NAME>
+              <NAME>scePowerUnregisterCallback</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xCE9C5F0E</NID>
-              <NAME>scePower_driver_CE9C5F0E</NAME>
+              <NAME>scePowerGetWlanActivity</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xD80E403B</NID>
-              <NAME>scePower_driver_D80E403B</NAME>
+              <NAME>scePowerUnlock</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xDB086E2B</NID>
-              <NAME>scePower_driver_DB086E2B</NAME>
+              <NAME>scePowerSetCallbackMode</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xDB62C9CF</NID>
@@ -7435,35 +7435,35 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xDC73B503</NID>
-              <NAME>scePower_driver_DC73B503</NAME>
+              <NAME>scePowerGetBatteryElec</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xDDBB64D9</NID>
-              <NAME>scePower_driver_DDBB64D9</NAME>
+              <NAME>scePowerGetCurrentDdrStrength</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xE3A5CA86</NID>
-              <NAME>scePower_driver_E3A5CA86</NAME>
+              <NAME>scePowerLimitPllClock</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xE4C917A5</NID>
-              <NAME>scePower_driver_E4C917A5</NAME>
+              <NAME>scePowerGetCurrentDdrVoltage</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xE59EF335</NID>
-              <NAME>scePower_driver_E59EF335</NAME>
+              <NAME>scePowerTick</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xE5C40F85</NID>
-              <NAME>scePower_driver_E5C40F85</NAME>
+              <NAME>scePowerIsRequest</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xE5F8596E</NID>
-              <NAME>scePower_driver_E5F8596E</NAME>
+              <NAME>scePowerGetBatteryLifePercent</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xE66978D7</NID>
-              <NAME>scePower_driver_E66978D7</NAME>
+              <NAME>scePowerGetBatteryTemp</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xEBD177D6</NID>
@@ -7471,7 +7471,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF52F66EB</NID>
-              <NAME>scePower_driver_F52F66EB</NAME>
+              <NAME>scePowerBatteryEnableUsbCharging</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xFDB5BFE9</NID>

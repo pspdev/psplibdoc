@@ -70,7 +70,7 @@
           <FUNCTIONS>
             <FUNCTION>
               <NID>0x21AFFAAC</NID>
-              <NAME>sceMesgLed_driver_21AFFAAC</NAME>
+              <NAME>sceUtilsGetLoadModuleMLength</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -78,7 +78,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2CB700EC</NID>
-              <NAME>sceMesgLed_driver_2CB700EC</NAME>
+              <NAME>sceUtilsGetLoadModuleDLength</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -86,7 +86,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x308D37FF</NID>
-              <NAME>sceMesgLed_driver_308D37FF</NAME>
+              <NAME>sceUtilsGetLoadModuleDLengthByPolling</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -102,7 +102,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x337D0DD3</NID>
-              <NAME>sceMesgLed_driver_337D0DD3</NAME>
+              <NAME>sceUtilsGetLoadModuleILength</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -110,7 +110,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3783B0AD</NID>
-              <NAME>sceMesgLed_driver_3783B0AD</NAME>
+              <NAME>sceUtilsGetLoadModuleCLengthByPolling</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -118,7 +118,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4BE02A12</NID>
-              <NAME>sceMesgLed_driver_4BE02A12</NAME>
+              <NAME>sceUtilsGetLoadModuleJLengthByPolling</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -126,7 +126,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4EAB9850</NID>
-              <NAME>sceMesgLed_driver_4EAB9850</NAME>
+              <NAME>sceUtilsGetLoadModuleJLength</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -134,7 +134,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x52B6E552</NID>
-              <NAME>sceMesgLed_driver_52B6E552</NAME>
+              <NAME>sceUtilsGetLoadModuleMLengthByPolling</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -142,7 +142,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5C3A61FE</NID>
-              <NAME>sceMesgLed_driver_5C3A61FE</NAME>
+              <NAME>sceUtilsGetLoadModuleCLength</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -158,7 +158,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6BF453D3</NID>
-              <NAME>sceMesgLed_driver_6BF453D3</NAME>
+              <NAME>sceUtilsGetLoadModuleLLengthByPolling</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -166,7 +166,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x792A6126</NID>
-              <NAME>sceMesgLed_driver_792A6126</NAME>
+              <NAME>sceUtilsGetLoadModuleILengthByPolling</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -190,7 +190,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB2CDAC3F</NID>
-              <NAME>sceMesgLed_driver_B2CDAC3F</NAME>
+              <NAME>sceUtilsGetLoadModuleKLength</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -206,7 +206,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB5596BE4</NID>
-              <NAME>sceMesgLed_driver_B5596BE4</NAME>
+              <NAME>sceUtilsGetLoadModuleKLengthByPolling</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -214,7 +214,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC00DAD75</NID>
-              <NAME>sceMesgLed_driver_C00DAD75</NAME>
+              <NAME>sceUtilsGetLoadModuleNLength</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -222,7 +222,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC79E3488</NID>
-              <NAME>sceMesgLed_driver_C79E3488</NAME>
+              <NAME>sceUtilsGetLoadModuleLLength</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -262,7 +262,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF8485C9C</NID>
-              <NAME>sceMesgLed_driver_F8485C9C</NAME>
+              <NAME>sceUtilsGetLoadModuleNLengthByPolling</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>

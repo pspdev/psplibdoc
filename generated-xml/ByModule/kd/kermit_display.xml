@@ -1471,7 +1471,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x08A10838</NID>
-              <NAME>sceDisplay_driver_08A10838</NAME>
+              <NAME>sceDisplayGetFrameBuf</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -1480,7 +1480,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0D3248C1</NID>
-              <NAME>sceDisplay_driver_0D3248C1</NAME>
+              <NAME>sceDisplayGetFramePerSec</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -1631,7 +1631,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x21F912F4</NID>
-              <NAME>sceDisplay_driver_21F912F4</NAME>
+              <NAME>sceDisplayGetVcount</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -1640,7 +1640,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2D859B86</NID>
-              <NAME>sceDisplay_driver_2D859B86</NAME>
+              <NAME>sceDisplayIsForeground</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -1649,7 +1649,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2F701A85</NID>
-              <NAME>sceDisplay_driver_2F701A85</NAME>
+              <NAME>sceDisplayGetVblankRest</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -1658,7 +1658,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x37533141</NID>
-              <NAME>sceDisplay_driver_37533141</NAME>
+              <NAME>sceDisplaySetFrameBuf</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -1667,7 +1667,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3A5621E0</NID>
-              <NAME>sceDisplay_driver_3A5621E0</NAME>
+              <NAME>sceDisplayGetBrightness</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -1676,7 +1676,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3DABE438</NID>
-              <NAME>sceDisplay_driver_3DABE438</NAME>
+              <NAME>sceDisplaySetResumeMode</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -1694,7 +1694,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x45FC50F8</NID>
-              <NAME>sceDisplay_driver_45FC50F8</NAME>
+              <NAME>sceDisplayGetForegroundLevel</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -1703,7 +1703,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4E6526A4</NID>
-              <NAME>sceDisplay_driver_4E6526A4</NAME>
+              <NAME>sceDisplayIsVsync</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -1712,7 +1712,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x575B0CC5</NID>
-              <NAME>sceDisplay_driver_575B0CC5</NAME>
+              <NAME>sceDisplayAdjustAccumulatedHcount</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -1721,7 +1721,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x59456A3E</NID>
-              <NAME>sceDisplay_driver_59456A3E</NAME>
+              <NAME>sceDisplayIsVblank</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -1739,7 +1739,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x73CA5F45</NID>
-              <NAME>sceDisplay_driver_73CA5F45</NAME>
+              <NAME>sceDisplaySetHoldMode</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -1810,7 +1810,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7A3E7402</NID>
-              <NAME>sceDisplay_driver_7A3E7402</NAME>
+              <NAME>sceDisplayGetAccumulatedHcount</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -1819,7 +1819,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x823F72B2</NID>
-              <NAME>sceDisplay_driver_823F72B2</NAME>
+              <NAME>sceDisplayIsPseudoField</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -1837,7 +1837,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x89FD2128</NID>
-              <NAME>sceDisplay_driver_89FD2128</NAME>
+              <NAME>sceDisplaySetBrightness</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -1926,7 +1926,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA70E2B3C</NID>
-              <NAME>sceDisplay_driver_A70E2B3C</NAME>
+              <NAME>sceDisplayEnable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -1944,7 +1944,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA87F508D</NID>
-              <NAME>sceDisplay_driver_A87F508D</NAME>
+              <NAME>sceDisplayGetCurrentHcount</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -1962,7 +1962,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC30D327D</NID>
-              <NAME>sceDisplay_driver_C30D327D</NAME>
+              <NAME>sceDisplayWaitVblankStart</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -1998,7 +1998,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD4EF6579</NID>
-              <NAME>sceDisplay_driver_D4EF6579</NAME>
+              <NAME>sceDisplayDisable</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -2087,7 +2087,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE1B2D7D3</NID>
-              <NAME>sceDisplay_driver_E1B2D7D3</NAME>
+              <NAME>sceDisplayGetResumeMode</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -3002,7 +3002,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x60112E07</NID>
-              <NAME>sceDisplay_driver_60112E07</NAME>
+              <NAME>sceDisplaySetBrightness</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>

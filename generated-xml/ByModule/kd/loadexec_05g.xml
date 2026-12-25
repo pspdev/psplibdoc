@@ -40,35 +40,35 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2124A18D</NID>
-              <NAME>LoadExecForKernel_2124A18D</NAME>
+              <NAME>sceKernelUnregisterExitCallback</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
             </FUNCTION>
             <FUNCTION>
               <NID>0x2337C49F</NID>
-              <NAME>LoadExecForKernel_2337C49F</NAME>
+              <NAME>sceKernelLoadExecVSHMs4</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
             </FUNCTION>
             <FUNCTION>
               <NID>0x2398D31F</NID>
-              <NAME>LoadExecForKernel_2398D31F</NAME>
+              <NAME>sceKernelExitVSHKernel</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
             </FUNCTION>
             <FUNCTION>
               <NID>0x2B073A4F</NID>
-              <NAME>LoadExecForKernel_2B073A4F</NAME>
+              <NAME>sceKernelLoadExecVSHMs3</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
             </FUNCTION>
             <FUNCTION>
               <NID>0x3C750E80</NID>
-              <NAME>LoadExecForKernel_3C750E80</NAME>
+              <NAME>sceKernelLoadExecVSHDisc</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -82,14 +82,14 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x487FFEBA</NID>
-              <NAME>LoadExecForKernel_487FFEBA</NAME>
+              <NAME>sceKernelLoadExecBufferVSHUsbWlan</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
             </FUNCTION>
             <FUNCTION>
               <NID>0x5154628D</NID>
-              <NAME>LoadExecForKernel_5154628D</NAME>
+              <NAME>sceKernelExitVSHVSH</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -110,42 +110,42 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6409EEE5</NID>
-              <NAME>LoadExecForKernel_6409EEE5</NAME>
+              <NAME>sceKernelLoadExecVSHMs2</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
             </FUNCTION>
             <FUNCTION>
               <NID>0x68053E60</NID>
-              <NAME>LoadExecForKernel_68053E60</NAME>
+              <NAME>sceKernelLoadExecVSHDiscDebug</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
             </FUNCTION>
             <FUNCTION>
               <NID>0x6EAB5462</NID>
-              <NAME>LoadExecForKernel_6EAB5462</NAME>
+              <NAME>sceKernelCheckExitCallback</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
             </FUNCTION>
             <FUNCTION>
               <NID>0x6FF69DB0</NID>
-              <NAME>LoadExecForKernel_6FF69DB0</NAME>
+              <NAME>sceKernelLoadExecVSHMs5</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
             </FUNCTION>
             <FUNCTION>
               <NID>0x78C4D931</NID>
-              <NAME>LoadExecForKernel_78C4D931</NAME>
+              <NAME>sceKernelLoadExecBufferVSHUsbWlanDebug</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
             </FUNCTION>
             <FUNCTION>
               <NID>0x84E587E6</NID>
-              <NAME>LoadExecForKernel_84E587E6</NAME>
+              <NAME>sceKernelRegisterExitCallback</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -159,7 +159,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA882234D</NID>
-              <NAME>LoadExecForKernel_A882234D</NAME>
+              <NAME>sceKernelLoadExecVSHDiscUpdater</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -180,7 +180,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xDB53926C</NID>
-              <NAME>LoadExecForKernel_DB53926C</NAME>
+              <NAME>sceKernelInvokeExitCallback</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -201,14 +201,14 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF2F73F8F</NID>
-              <NAME>LoadExecForKernel_F2F73F8F</NAME>
+              <NAME>sceKernelLoadExecVSHMs1</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
             </FUNCTION>
             <FUNCTION>
               <NID>0x00FC0987</NID>
-              <NAME>LoadExecForKernel_00FC0987</NAME>
+              <NAME>sceKernelLoadExecVSHDiscDebug</NAME>
               <VERSIONS>
                 <VERSION>6.10</VERSION>
                 <VERSION>6.20</VERSION>
@@ -224,7 +224,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0C12D5DC</NID>
-              <NAME>LoadExecForKernel_0C12D5DC</NAME>
+              <NAME>sceKernelLoadExecBufferVSHUsbWlanDebug</NAME>
               <VERSIONS>
                 <VERSION>6.10</VERSION>
                 <VERSION>6.20</VERSION>
@@ -232,7 +232,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x254F01CB</NID>
-              <NAME>LoadExecForKernel_254F01CB</NAME>
+              <NAME>sceKernelLoadExecVSHMs2</NAME>
               <VERSIONS>
                 <VERSION>6.10</VERSION>
                 <VERSION>6.20</VERSION>
@@ -248,7 +248,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x29413885</NID>
-              <NAME>LoadExecForKernel_29413885</NAME>
+              <NAME>sceKernelExitVSHKernel</NAME>
               <VERSIONS>
                 <VERSION>6.10</VERSION>
                 <VERSION>6.20</VERSION>
@@ -256,7 +256,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x32224187</NID>
-              <NAME>LoadExecForKernel_32224187</NAME>
+              <NAME>sceKernelLoadExecBufferVSHUsbWlan</NAME>
               <VERSIONS>
                 <VERSION>6.10</VERSION>
                 <VERSION>6.20</VERSION>
@@ -272,7 +272,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x41D9398E</NID>
-              <NAME>LoadExecForKernel_41D9398E</NAME>
+              <NAME>sceKernelLoadExecVSHMs4</NAME>
               <VERSIONS>
                 <VERSION>6.10</VERSION>
                 <VERSION>6.20</VERSION>
@@ -296,7 +296,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x63BB2F2C</NID>
-              <NAME>LoadExecForKernel_63BB2F2C</NAME>
+              <NAME>sceKernelInvokeExitCallback</NAME>
               <VERSIONS>
                 <VERSION>6.10</VERSION>
                 <VERSION>6.20</VERSION>
@@ -312,7 +312,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x71EF3793</NID>
-              <NAME>LoadExecForKernel_71EF3793</NAME>
+              <NAME>sceKernelUnregisterExitCallback</NAME>
               <VERSIONS>
                 <VERSION>6.10</VERSION>
                 <VERSION>6.20</VERSION>
@@ -320,7 +320,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x73BAD4F8</NID>
-              <NAME>LoadExecForKernel_73BAD4F8</NAME>
+              <NAME>sceKernelLoadExecVSHDisc</NAME>
               <VERSIONS>
                 <VERSION>6.10</VERSION>
                 <VERSION>6.20</VERSION>
@@ -328,7 +328,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x783EA19F</NID>
-              <NAME>LoadExecForKernel_783EA19F</NAME>
+              <NAME>sceKernelLoadExecVSHMs1</NAME>
               <VERSIONS>
                 <VERSION>6.10</VERSION>
                 <VERSION>6.20</VERSION>
@@ -336,7 +336,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x88F03BAF</NID>
-              <NAME>LoadExecForKernel_88F03BAF</NAME>
+              <NAME>sceKernelLoadExecVSHMs5</NAME>
               <VERSIONS>
                 <VERSION>6.10</VERSION>
                 <VERSION>6.20</VERSION>
@@ -376,7 +376,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xAEFEF0F4</NID>
-              <NAME>LoadExecForKernel_AEFEF0F4</NAME>
+              <NAME>sceKernelExitVSHVSH</NAME>
               <VERSIONS>
                 <VERSION>6.10</VERSION>
                 <VERSION>6.20</VERSION>
@@ -384,7 +384,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB5CE3204</NID>
-              <NAME>LoadExecForKernel_B5CE3204</NAME>
+              <NAME>sceKernelRegisterExitCallback</NAME>
               <VERSIONS>
                 <VERSION>6.10</VERSION>
                 <VERSION>6.20</VERSION>
@@ -392,7 +392,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB848CC2C</NID>
-              <NAME>LoadExecForKernel_B848CC2C</NAME>
+              <NAME>sceKernelCheckExitCallback</NAME>
               <VERSIONS>
                 <VERSION>6.10</VERSION>
                 <VERSION>6.20</VERSION>
@@ -432,7 +432,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD364D324</NID>
-              <NAME>LoadExecForKernel_D364D324</NAME>
+              <NAME>sceKernelLoadExecVSHDiscUpdater</NAME>
               <VERSIONS>
                 <VERSION>6.10</VERSION>
                 <VERSION>6.20</VERSION>
@@ -440,7 +440,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE09DAFDC</NID>
-              <NAME>LoadExecForKernel_E09DAFDC</NAME>
+              <NAME>sceKernelLoadExecVSHMs3</NAME>
               <VERSIONS>
                 <VERSION>6.10</VERSION>
                 <VERSION>6.20</VERSION>
@@ -536,7 +536,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x179D905A</NID>
-              <NAME>LoadExecForKernel_179D905A</NAME>
+              <NAME>sceKernelLoadExecVSHDiscUpdater</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -560,7 +560,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3D805DE6</NID>
-              <NAME>LoadExecForKernel_3D805DE6</NAME>
+              <NAME>sceKernelLoadExecVSHMs2</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -572,7 +572,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x45C6125B</NID>
-              <NAME>LoadExecForKernel_45C6125B</NAME>
+              <NAME>sceKernelLoadExecVSHDisc</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -620,7 +620,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5AA1A6D2</NID>
-              <NAME>LoadExecForKernel_5AA1A6D2</NAME>
+              <NAME>sceKernelExitVSHVSH</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -644,7 +644,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7286CF0B</NID>
-              <NAME>LoadExecForKernel_7286CF0B</NAME>
+              <NAME>sceKernelLoadExecVSHMs1</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -692,7 +692,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7C0ADE1F</NID>
-              <NAME>LoadExecForKernel_7C0ADE1F</NAME>
+              <NAME>sceKernelUnregisterExitCallback</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -704,7 +704,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x818E14A4</NID>
-              <NAME>LoadExecForKernel_818E14A4</NAME>
+              <NAME>sceKernelLoadExecBufferVSHUsbWlan</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -716,7 +716,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8CE2AB86</NID>
-              <NAME>LoadExecForKernel_8CE2AB86</NAME>
+              <NAME>sceKernelInvokeExitCallback</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -740,7 +740,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x905FDDB6</NID>
-              <NAME>LoadExecForKernel_905FDDB6</NAME>
+              <NAME>sceKernelLoadExecBufferVSHUsbWlanDebug</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -788,7 +788,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xBAEB4B89</NID>
-              <NAME>LoadExecForKernel_BAEB4B89</NAME>
+              <NAME>sceKernelLoadExecVSHMs3</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -824,7 +824,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xCEFE1100</NID>
-              <NAME>LoadExecForKernel_CEFE1100</NAME>
+              <NAME>sceKernelLoadExecVSHMs4</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -836,7 +836,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD35D6403</NID>
-              <NAME>LoadExecForKernel_D35D6403</NAME>
+              <NAME>sceKernelLoadExecVSHMs5</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -860,7 +860,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xDEA6A7FC</NID>
-              <NAME>LoadExecForKernel_DEA6A7FC</NAME>
+              <NAME>sceKernelLoadExecVSHDiscDebug</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -884,7 +884,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE9B45481</NID>
-              <NAME>LoadExecForKernel_E9B45481</NAME>
+              <NAME>sceKernelRegisterExitCallback</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -896,7 +896,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xEF9C9627</NID>
-              <NAME>LoadExecForKernel_EF9C9627</NAME>
+              <NAME>sceKernelCheckExitCallback</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -908,7 +908,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xFCD765C9</NID>
-              <NAME>LoadExecForKernel_FCD765C9</NAME>
+              <NAME>sceKernelExitVSHKernel</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -940,7 +940,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x032A7938</NID>
-              <NAME>LoadExecForKernel_032A7938</NAME>
+              <NAME>sceKernelLoadExecVSHMs5</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -956,7 +956,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x08F7166C</NID>
-              <NAME>LoadExecForKernel_08F7166C</NAME>
+              <NAME>sceKernelExitVSHVSH</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -964,7 +964,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x16A68007</NID>
-              <NAME>LoadExecForKernel_16A68007</NAME>
+              <NAME>sceKernelLoadExecVSHMs4</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -972,7 +972,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1B305B09</NID>
-              <NAME>LoadExecForKernel_1B305B09</NAME>
+              <NAME>sceKernelLoadExecVSHDiscDebug</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -988,7 +988,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1F08547A</NID>
-              <NAME>LoadExecForKernel_1F08547A</NAME>
+              <NAME>sceKernelInvokeExitCallback</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -996,7 +996,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1F88A490</NID>
-              <NAME>LoadExecForKernel_1F88A490</NAME>
+              <NAME>sceKernelRegisterExitCallback</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -1004,7 +1004,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x24114598</NID>
-              <NAME>LoadExecForKernel_24114598</NAME>
+              <NAME>sceKernelUnregisterExitCallback</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -1012,7 +1012,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2B8813AF</NID>
-              <NAME>LoadExecForKernel_2B8813AF</NAME>
+              <NAME>sceKernelLoadExecBufferVSHUsbWlanDebug</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -1036,7 +1036,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4FB44D27</NID>
-              <NAME>LoadExecForKernel_4FB44D27</NAME>
+              <NAME>sceKernelLoadExecVSHMs1</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -1108,7 +1108,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB57D0DEC</NID>
-              <NAME>LoadExecForKernel_B57D0DEC</NAME>
+              <NAME>sceKernelCheckExitCallback</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -1124,7 +1124,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xBEF585EC</NID>
-              <NAME>LoadExecForKernel_BEF585EC</NAME>
+              <NAME>sceKernelLoadExecBufferVSHUsbWlan</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -1140,7 +1140,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC3474C2A</NID>
-              <NAME>LoadExecForKernel_C3474C2A</NAME>
+              <NAME>sceKernelExitVSHKernel</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -1164,7 +1164,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xCC6A47D2</NID>
-              <NAME>LoadExecForKernel_CC6A47D2</NAME>
+              <NAME>sceKernelLoadExecVSHMs3</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -1172,7 +1172,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD4B49C4B</NID>
-              <NAME>LoadExecForKernel_D4B49C4B</NAME>
+              <NAME>sceKernelLoadExecVSHDiscUpdater</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -1180,7 +1180,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD8320A28</NID>
-              <NAME>LoadExecForKernel_D8320A28</NAME>
+              <NAME>sceKernelLoadExecVSHDisc</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -1188,7 +1188,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD940C83C</NID>
-              <NAME>LoadExecForKernel_D940C83C</NAME>
+              <NAME>sceKernelLoadExecVSHMs2</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>

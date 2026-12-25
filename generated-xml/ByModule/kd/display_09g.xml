@@ -402,7 +402,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x08A10838</NID>
-              <NAME>sceDisplay_driver_08A10838</NAME>
+              <NAME>sceDisplayGetFrameBuf</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -415,7 +415,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0D3248C1</NID>
-              <NAME>sceDisplay_driver_0D3248C1</NAME>
+              <NAME>sceDisplayGetFramePerSec</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -484,7 +484,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x21F912F4</NID>
-              <NAME>sceDisplay_driver_21F912F4</NAME>
+              <NAME>sceDisplayGetVcount</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -497,7 +497,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2D859B86</NID>
-              <NAME>sceDisplay_driver_2D859B86</NAME>
+              <NAME>sceDisplayIsForeground</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -510,7 +510,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2F701A85</NID>
-              <NAME>sceDisplay_driver_2F701A85</NAME>
+              <NAME>sceDisplayGetVblankRest</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -523,7 +523,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x37533141</NID>
-              <NAME>sceDisplay_driver_37533141</NAME>
+              <NAME>sceDisplaySetFrameBuf</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -536,7 +536,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3A5621E0</NID>
-              <NAME>sceDisplay_driver_3A5621E0</NAME>
+              <NAME>sceDisplayGetBrightness</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -549,7 +549,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3DABE438</NID>
-              <NAME>sceDisplay_driver_3DABE438</NAME>
+              <NAME>sceDisplaySetResumeMode</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -575,7 +575,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x45FC50F8</NID>
-              <NAME>sceDisplay_driver_45FC50F8</NAME>
+              <NAME>sceDisplayGetForegroundLevel</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -588,7 +588,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4E6526A4</NID>
-              <NAME>sceDisplay_driver_4E6526A4</NAME>
+              <NAME>sceDisplayIsVsync</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -601,7 +601,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x575B0CC5</NID>
-              <NAME>sceDisplay_driver_575B0CC5</NAME>
+              <NAME>sceDisplayAdjustAccumulatedHcount</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -614,7 +614,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x59456A3E</NID>
-              <NAME>sceDisplay_driver_59456A3E</NAME>
+              <NAME>sceDisplayIsVblank</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -640,7 +640,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x73CA5F45</NID>
-              <NAME>sceDisplay_driver_73CA5F45</NAME>
+              <NAME>sceDisplaySetHoldMode</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -668,7 +668,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7A3E7402</NID>
-              <NAME>sceDisplay_driver_7A3E7402</NAME>
+              <NAME>sceDisplayGetAccumulatedHcount</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -681,7 +681,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x823F72B2</NID>
-              <NAME>sceDisplay_driver_823F72B2</NAME>
+              <NAME>sceDisplayIsPseudoField</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -707,7 +707,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x89FD2128</NID>
-              <NAME>sceDisplay_driver_89FD2128</NAME>
+              <NAME>sceDisplaySetBrightness</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -761,7 +761,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA70E2B3C</NID>
-              <NAME>sceDisplay_driver_A70E2B3C</NAME>
+              <NAME>sceDisplayEnable</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -787,7 +787,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA87F508D</NID>
-              <NAME>sceDisplay_driver_A87F508D</NAME>
+              <NAME>sceDisplayGetCurrentHcount</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -813,7 +813,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC30D327D</NID>
-              <NAME>sceDisplay_driver_C30D327D</NAME>
+              <NAME>sceDisplayWaitVblankStart</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -865,7 +865,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD4EF6579</NID>
-              <NAME>sceDisplay_driver_D4EF6579</NAME>
+              <NAME>sceDisplayDisable</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -919,7 +919,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE1B2D7D3</NID>
-              <NAME>sceDisplay_driver_E1B2D7D3</NAME>
+              <NAME>sceDisplayGetResumeMode</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -973,7 +973,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0043973F</NID>
-              <NAME>sceDisplay_driver_0043973F</NAME>
+              <NAME>sceDisplayGetBrightness</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -981,7 +981,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x03F16FD4</NID>
-              <NAME>sceDisplay_driver_03F16FD4</NAME>
+              <NAME>sceDisplaySetResumeMode</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -997,7 +997,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x117C3E2C</NID>
-              <NAME>sceDisplay_driver_117C3E2C</NAME>
+              <NAME>sceDisplayEnable</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -1005,7 +1005,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1EAA0BDC</NID>
-              <NAME>sceDisplay_driver_1EAA0BDC</NAME>
+              <NAME>sceDisplayGetFramePerSec</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -1013,7 +1013,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1FBE8856</NID>
-              <NAME>sceDisplay_driver_1FBE8856</NAME>
+              <NAME>sceDisplayGetVcount</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -1021,7 +1021,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x33B620AF</NID>
-              <NAME>sceDisplay_driver_33B620AF</NAME>
+              <NAME>sceDisplayDisable</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -1029,7 +1029,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x34516323</NID>
-              <NAME>sceDisplay_driver_34516323</NAME>
+              <NAME>sceDisplayIsPseudoField</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -1037,7 +1037,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3552AB11</NID>
-              <NAME>sceDisplay_driver_3552AB11</NAME>
+              <NAME>sceDisplaySetHoldMode</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -1061,7 +1061,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x46CC2336</NID>
-              <NAME>sceDisplay_driver_46CC2336</NAME>
+              <NAME>sceDisplayGetResumeMode</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -1069,7 +1069,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x572D7804</NID>
-              <NAME>sceDisplay_driver_572D7804</NAME>
+              <NAME>sceDisplayIsVblank</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -1085,7 +1085,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x60112E07</NID>
-              <NAME>sceDisplay_driver_60112E07</NAME>
+              <NAME>sceDisplaySetBrightness</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -1093,7 +1093,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x71695015</NID>
-              <NAME>sceDisplay_driver_71695015</NAME>
+              <NAME>sceDisplayIsVsync</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -1117,7 +1117,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8059136A</NID>
-              <NAME>sceDisplay_driver_8059136A</NAME>
+              <NAME>sceDisplayGetForegroundLevel</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -1141,7 +1141,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x99E358F1</NID>
-              <NAME>sceDisplay_driver_99E358F1</NAME>
+              <NAME>sceDisplayIsForeground</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -1157,7 +1157,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA38B3F89</NID>
-              <NAME>sceDisplay_driver_A38B3F89</NAME>
+              <NAME>sceDisplaySetFrameBuf</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -1181,7 +1181,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB0942511</NID>
-              <NAME>sceDisplay_driver_B0942511</NAME>
+              <NAME>sceDisplayWaitVblankStart</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -1205,7 +1205,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD81A8FF9</NID>
-              <NAME>sceDisplay_driver_D81A8FF9</NAME>
+              <NAME>sceDisplayAdjustAccumulatedHcount</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -1229,7 +1229,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE7397E7A</NID>
-              <NAME>sceDisplay_driver_E7397E7A</NAME>
+              <NAME>sceDisplayGetVblankRest</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -1245,7 +1245,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xEC80D435</NID>
-              <NAME>sceDisplay_driver_EC80D435</NAME>
+              <NAME>sceDisplayGetCurrentHcount</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -1269,7 +1269,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF84D16CC</NID>
-              <NAME>sceDisplay_driver_F84D16CC</NAME>
+              <NAME>sceDisplayGetAccumulatedHcount</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -1277,7 +1277,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xFBB369FD</NID>
-              <NAME>sceDisplay_driver_FBB369FD</NAME>
+              <NAME>sceDisplayGetFrameBuf</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>

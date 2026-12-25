@@ -26,7 +26,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x073640C8</NID>
-              <NAME>sceUsb1Seg_073640C8</NAME>
+              <NAME>sceUsb1SegSetEncKey</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -54,7 +54,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x21F77931</NID>
-              <NAME>sceUsb1Seg_21F77931</NAME>
+              <NAME>sceUsb1SegDestruct</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -68,7 +68,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2D8F42A0</NID>
-              <NAME>sceUsb1Seg_2D8F42A0</NAME>
+              <NAME>sceUsb1SegChangeCh</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -82,7 +82,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3305BA98</NID>
-              <NAME>sceUsb1Seg_3305BA98</NAME>
+              <NAME>sceUsb1SegSetBPER</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -96,7 +96,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3E6B6606</NID>
-              <NAME>sceUsb1Seg_3E6B6606</NAME>
+              <NAME>sceUsb1SegScanCh</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -124,7 +124,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4A2F2BCE</NID>
-              <NAME>sceUsb1Seg_4A2F2BCE</NAME>
+              <NAME>sceUsb1SegPutPacketBuffer</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -138,7 +138,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4F13642C</NID>
-              <NAME>sceUsb1Seg_4F13642C</NAME>
+              <NAME>sceUsb1SegSetDebug</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -166,7 +166,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x55DF6B82</NID>
-              <NAME>sceUsb1Seg_55DF6B82</NAME>
+              <NAME>sceUsb1SegGetDebug</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -194,7 +194,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5EB641A5</NID>
-              <NAME>sceUsb1Seg_5EB641A5</NAME>
+              <NAME>sceUsb1SegEEPROMParamRead</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -208,7 +208,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x683E3CA7</NID>
-              <NAME>sceUsb1Seg_683E3CA7</NAME>
+              <NAME>sceUsb1SegEEPROMUpdate</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -236,7 +236,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7951690D</NID>
-              <NAME>sceUsb1Seg_7951690D</NAME>
+              <NAME>sceUsb1SegGetReg</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -250,7 +250,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x81E73793</NID>
-              <NAME>sceUsb1Seg_81E73793</NAME>
+              <NAME>sceUsb1SegInitTuner</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -278,7 +278,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8A3EA6EC</NID>
-              <NAME>sceUsb1Seg_8A3EA6EC</NAME>
+              <NAME>sceUsb1SegSetPwm</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -292,7 +292,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9AD13303</NID>
-              <NAME>sceUsb1Seg_9AD13303</NAME>
+              <NAME>sceUsb1SegGetFirmVer</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -306,7 +306,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9B85B14C</NID>
-              <NAME>sceUsb1Seg_9B85B14C</NAME>
+              <NAME>sceUsb1SegGetModule</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -320,7 +320,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9E02232E</NID>
-              <NAME>sceUsb1Seg_9E02232E</NAME>
+              <NAME>sceUsb1SegEEPROMParamChange</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -334,7 +334,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xADB8C365</NID>
-              <NAME>sceUsb1Seg_ADB8C365</NAME>
+              <NAME>sceUsb1SegEEPROMParamWrite</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -348,7 +348,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xAF28F994</NID>
-              <NAME>sceUsb1Seg_AF28F994</NAME>
+              <NAME>sceUsb1SegSetReg</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -362,7 +362,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB37CE568</NID>
-              <NAME>sceUsb1Seg_B37CE568</NAME>
+              <NAME>sceUsb1SegGetPacketBufferBlocking</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -376,7 +376,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xCAD56DFB</NID>
-              <NAME>sceUsb1Seg_CAD56DFB</NAME>
+              <NAME>sceUsb1SegGetPacketBuffer</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -390,7 +390,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD0C3BE1D</NID>
-              <NAME>sceUsb1Seg_D0C3BE1D</NAME>
+              <NAME>sceUsb1SegSetAntenna</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -418,7 +418,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xDB681DD4</NID>
-              <NAME>sceUsb1Seg_DB681DD4</NAME>
+              <NAME>sceUsb1SegConstruct</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -452,7 +452,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x073640C8</NID>
-              <NAME>sceUsb1Seg_driver_073640C8</NAME>
+              <NAME>sceUsb1SegSetEncKey</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -480,7 +480,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x21F77931</NID>
-              <NAME>sceUsb1Seg_driver_21F77931</NAME>
+              <NAME>sceUsb1SegDestruct</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -494,7 +494,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2D8F42A0</NID>
-              <NAME>sceUsb1Seg_driver_2D8F42A0</NAME>
+              <NAME>sceUsb1SegChangeCh</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -508,7 +508,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3305BA98</NID>
-              <NAME>sceUsb1Seg_driver_3305BA98</NAME>
+              <NAME>sceUsb1SegSetBPER</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -522,7 +522,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3E6B6606</NID>
-              <NAME>sceUsb1Seg_driver_3E6B6606</NAME>
+              <NAME>sceUsb1SegScanCh</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -550,7 +550,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4A2F2BCE</NID>
-              <NAME>sceUsb1Seg_driver_4A2F2BCE</NAME>
+              <NAME>sceUsb1SegPutPacketBuffer</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -564,7 +564,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4F13642C</NID>
-              <NAME>sceUsb1Seg_driver_4F13642C</NAME>
+              <NAME>sceUsb1SegSetDebug</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -592,7 +592,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x55DF6B82</NID>
-              <NAME>sceUsb1Seg_driver_55DF6B82</NAME>
+              <NAME>sceUsb1SegGetDebug</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -620,7 +620,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5EB641A5</NID>
-              <NAME>sceUsb1Seg_driver_5EB641A5</NAME>
+              <NAME>sceUsb1SegEEPROMParamRead</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -634,7 +634,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x683E3CA7</NID>
-              <NAME>sceUsb1Seg_driver_683E3CA7</NAME>
+              <NAME>sceUsb1SegEEPROMUpdate</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -662,7 +662,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7951690D</NID>
-              <NAME>sceUsb1Seg_driver_7951690D</NAME>
+              <NAME>sceUsb1SegGetReg</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -676,7 +676,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x81E73793</NID>
-              <NAME>sceUsb1Seg_driver_81E73793</NAME>
+              <NAME>sceUsb1SegInitTuner</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -704,7 +704,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8A3EA6EC</NID>
-              <NAME>sceUsb1Seg_driver_8A3EA6EC</NAME>
+              <NAME>sceUsb1SegSetPwm</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -718,7 +718,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9AD13303</NID>
-              <NAME>sceUsb1Seg_driver_9AD13303</NAME>
+              <NAME>sceUsb1SegGetFirmVer</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -732,7 +732,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9B85B14C</NID>
-              <NAME>sceUsb1Seg_driver_9B85B14C</NAME>
+              <NAME>sceUsb1SegGetModule</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -746,7 +746,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9E02232E</NID>
-              <NAME>sceUsb1Seg_driver_9E02232E</NAME>
+              <NAME>sceUsb1SegEEPROMParamChange</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -760,7 +760,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xADB8C365</NID>
-              <NAME>sceUsb1Seg_driver_ADB8C365</NAME>
+              <NAME>sceUsb1SegEEPROMParamWrite</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -774,7 +774,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xAF28F994</NID>
-              <NAME>sceUsb1Seg_driver_AF28F994</NAME>
+              <NAME>sceUsb1SegSetReg</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -788,7 +788,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB37CE568</NID>
-              <NAME>sceUsb1Seg_driver_B37CE568</NAME>
+              <NAME>sceUsb1SegGetPacketBufferBlocking</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -802,7 +802,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xCAD56DFB</NID>
-              <NAME>sceUsb1Seg_driver_CAD56DFB</NAME>
+              <NAME>sceUsb1SegGetPacketBuffer</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -816,7 +816,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD0C3BE1D</NID>
-              <NAME>sceUsb1Seg_driver_D0C3BE1D</NAME>
+              <NAME>sceUsb1SegSetAntenna</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -844,7 +844,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xDB681DD4</NID>
-              <NAME>sceUsb1Seg_driver_DB681DD4</NAME>
+              <NAME>sceUsb1SegConstruct</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>

@@ -38,7 +38,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x07C5F005</NID>
-              <NAME>sceCodec_driver_07C5F005</NAME>
+              <NAME>sceCodecInputDisable</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -64,7 +64,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2924EB22</NID>
-              <NAME>sceCodec_driver_2924EB22</NAME>
+              <NAME>sceCodecSelectVolumeTable</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -90,7 +90,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5166FE96</NID>
-              <NAME>sceCodec_driver_5166FE96</NAME>
+              <NAME>sceCodecAudioClkoutClkDisable</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -111,7 +111,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x81D2A876</NID>
-              <NAME>sceCodec_driver_81D2A876</NAME>
+              <NAME>sceCodecSetSpeakerVolume</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -137,7 +137,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x885CED0E</NID>
-              <NAME>sceCodec_driver_885CED0E</NAME>
+              <NAME>sceCodecSetVolumeOffset</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -163,21 +163,21 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC1589DDE</NID>
-              <NAME>sceCodec_driver_C1589DDE</NAME>
+              <NAME>sceCodecInputEnable</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
             </FUNCTION>
             <FUNCTION>
               <NID>0xE8602051</NID>
-              <NAME>sceCodec_driver_E8602051</NAME>
+              <NAME>sceCodecInputSetAlcTime</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
             </FUNCTION>
             <FUNCTION>
               <NID>0xE9E5884A</NID>
-              <NAME>sceCodec_driver_E9E5884A</NAME>
+              <NAME>sceCodecSetFrequency</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -193,7 +193,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0BA1AF49</NID>
-              <NAME>sceCodec_driver_0BA1AF49</NAME>
+              <NAME>sceCodecInputSetAlcTime</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -202,7 +202,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x26DF5EF9</NID>
-              <NAME>sceCodec_driver_26DF5EF9</NAME>
+              <NAME>sceCodecSetFrequency</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -211,7 +211,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x59A04473</NID>
-              <NAME>sceCodec_driver_59A04473</NAME>
+              <NAME>sceCodecInputDisable</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -220,7 +220,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x70C56A98</NID>
-              <NAME>sceCodec_driver_70C56A98</NAME>
+              <NAME>sceCodecSetVolumeOffset</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -229,7 +229,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x794EE731</NID>
-              <NAME>sceCodec_driver_794EE731</NAME>
+              <NAME>sceCodecAudioClkoutClkDisable</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -238,7 +238,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8E11D696</NID>
-              <NAME>sceCodec_driver_8E11D696</NAME>
+              <NAME>sceCodecSetSpeakerVolume</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -247,7 +247,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB0E2AB56</NID>
-              <NAME>sceCodec_driver_B0E2AB56</NAME>
+              <NAME>sceCodecInputEnable</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -256,7 +256,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xBCE58DC4</NID>
-              <NAME>sceCodec_driver_BCE58DC4</NAME>
+              <NAME>sceCodecSelectVolumeTable</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -283,7 +283,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x431C0C8E</NID>
-              <NAME>sceCodec_driver_431C0C8E</NAME>
+              <NAME>sceCodecSetFrequency</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -296,7 +296,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x55CD9281</NID>
-              <NAME>sceCodec_driver_55CD9281</NAME>
+              <NAME>sceCodecSetSpeakerVolume</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -348,7 +348,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB0141A1B</NID>
-              <NAME>sceCodec_driver_B0141A1B</NAME>
+              <NAME>sceCodecInputEnable</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -361,7 +361,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB2EF6B19</NID>
-              <NAME>sceCodec_driver_B2EF6B19</NAME>
+              <NAME>sceCodecAudioClkoutClkDisable</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -374,7 +374,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD26B6CCE</NID>
-              <NAME>sceCodec_driver_D26B6CCE</NAME>
+              <NAME>sceCodecSelectVolumeTable</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -387,7 +387,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD6A2D0D6</NID>
-              <NAME>sceCodec_driver_D6A2D0D6</NAME>
+              <NAME>sceCodecInputSetAlcTime</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -400,7 +400,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE4D7F914</NID>
-              <NAME>sceCodec_driver_E4D7F914</NAME>
+              <NAME>sceCodecInputDisable</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -413,7 +413,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF071BF60</NID>
-              <NAME>sceCodec_driver_F071BF60</NAME>
+              <NAME>sceCodecSetVolumeOffset</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -426,7 +426,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x277DFFB6</NID>
-              <NAME>sceCodec_driver_277DFFB6</NAME>
+              <NAME>sceCodecInputDisable</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -434,7 +434,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x376399B6</NID>
-              <NAME>sceCodec_driver_376399B6</NAME>
+              <NAME>sceCodecAudioClkoutClkDisable</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -442,7 +442,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x49C13ACF</NID>
-              <NAME>sceCodec_driver_49C13ACF</NAME>
+              <NAME>sceCodecInputSetAlcTime</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -458,7 +458,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA88FD064</NID>
-              <NAME>sceCodec_driver_A88FD064</NAME>
+              <NAME>sceCodecInputEnable</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -466,7 +466,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD27707A8</NID>
-              <NAME>sceCodec_driver_D27707A8</NAME>
+              <NAME>sceCodecSetVolumeOffset</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -474,7 +474,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE4456BC3</NID>
-              <NAME>sceCodec_driver_E4456BC3</NAME>
+              <NAME>sceCodecSelectVolumeTable</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -490,7 +490,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xEACF7284</NID>
-              <NAME>sceCodec_driver_EACF7284</NAME>
+              <NAME>sceCodecSetSpeakerVolume</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -506,7 +506,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xFCA6D35B</NID>
-              <NAME>sceCodec_driver_FCA6D35B</NAME>
+              <NAME>sceCodecSetFrequency</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
