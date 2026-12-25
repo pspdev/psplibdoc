@@ -683,13 +683,13 @@ scePaf,fun,0B4C0DB6,sce_paf_private_ferror,matching
 scePaf,fun,539F2583,_ZN3paf15CriticalSection5LeaveEv,matching
 scePaf,fun,7116224C,_ZN3paf11PhLabelText21SetPrivateSurfacePoolEPNS_11SurfacePoolE,matching
 scePaf,fun,80E521C5,_ZN3paf6Thread5StartEv,matching
-scePaf,fun,86926BB9,scePaf_86926BB9,
+scePaf,fun,86926BB9,_ZN3paf6PhList11SetLabelNumEi,matching
 scePaf,fun,9399AF50,_ZN3paf15CriticalSectionD1Ev,matching
 scePaf,fun,9DD9CA07,_ZN3paf10PhInfoList21SetPrivateSurfacePoolEPNS_11SurfacePoolE,matching
 scePaf,fun,B884B031,_ZN3paf15CriticalSectionC1Ev,matching
 scePaf,fun,C1F72218,_ZN3paf15CriticalSection5EnterEv,matching
 scePaf,fun,C933B3C5,_ZN3paf8PhXmList10SetKeyMaskEi,matching
-scePaf,fun,E05F3CEF,scePaf_E05F3CEF,
+scePaf,fun,E05F3CEF,_ZN3paf6ThreadC2EjjPKc,matching
 scePaf,fun,E5BAC873,_ZN3paf7PhClock9SetFormatEii,matching
 scePaf,fun,E977B833,_ZN3paf6ThreadD2Ev,matching
 scePaf,fun,EFAC3E9F,_ZN3paf8PhXmList16UpdateLabelColorEv,matching
@@ -897,7 +897,7 @@ scePaf,fun,BDEA3115,sceGuTexEnvColor,matching
 scePaf,fun,C3AD96FE,_ZN3paf10PhMenuList10SetTextureERKNS_12SurfaceRCPtrINS_7SurfaceEEEi,matching
 scePaf,fun,C6DF54AD,_ZN3paf10PhMenuList18HandleKeycodeEventEPNS_7PhEventE,matching
 scePaf,fun,CD3A094C,_ZN3paf6PhList22HandleFocusSwitchEventEPNS_7PhEventE,matching
-scePaf,fun,D44604DD,scePaf_D44604DD,
+scePaf,fun,D44604DD,_ZN3paf10PhMenuList7SetTextERKNS_12basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEEEEi,matching
 scePaf,fun,DDAF43EC,_ZN3paf10PhMenuListC2EPNS_8PhWidgetEPNS_8PhAppearE,matching
 scePaf,fun,DEB2D1C9,sce_paf_private_strncasecmp,matching
 scePaf,fun,DF92BA98,_ZN3paf10PhMenuList15SetSize_ontimerERK4vec4,matching
@@ -978,8 +978,8 @@ scePaf,fun,39AD080B,__stack_chk_fail,matching
 scePaf,fun,69ECA576,_ZN3paf8PhXmItem12LineParamSetERK4vec4,matching
 scePaf,fun,B5EC42B5,_ZN3paf8PhXmList13ItemLineParamEiRK4vec4,matching
 scePaf,fun,FD205FAA,_ZN3paf9Framework20GetVideoOutCableTypeEv,matching
-scePaf,var,3E7114AF,scePaf_3E7114AF,
-scePaf,var,7C94404D,scePaf_7C94404D,
+scePaf,var,3E7114AF,_ZN3paf12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE12empty_stringE,matching
+scePaf,var,7C94404D,_ZN3paf12basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEEE12empty_stringE,matching
 scePaf,var,5CE4C6C9,_ZTVN3paf7PhSPrimE,matching
 scePaf,var,56855329,_ZN3paf13PhApplication10draw_stateE,matching
 scePaf,var,F7912F20,_ZN3paf13PhApplication14focused_widgetE,matching
@@ -996,8 +996,8 @@ scePaf,var,3BAE494B,_ZN10psjsvector13element_shiftE,matching
 scePaf,var,5335AE79,_ZTV9PSJSError,matching
 scePaf,var,877AD2FA,_ZN8psjsname18null_psjs_char_strE,matching
 scePaf,var,A702BE64,scePaf_A702BE64,
-scePaf,var,CA658A01,scePaf_CA658A01,
-scePaf,var,1EA375E6,scePaf_1EA375E6,
+scePaf,var,CA658A01,_ZN3paf13PhApplication12display_infoE,matching
+scePaf,var,1EA375E6,__stack_chk_guard,matching
 syslib,fun,D632ACDB,module_start,matching
 syslib,fun,CEE8593C,module_stop,matching
 syslib,var,F01D73A7,module_info,matching
