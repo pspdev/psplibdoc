@@ -3033,7 +3033,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0BAAE4C5</NID>
-              <NAME>sceDdr_driver_0BAAE4C5</NAME>
+              <NAME>sceDdrSetupDriverStrength</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x2AA39A80</NID>
@@ -6688,7 +6688,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x60A078E9</NID>
-              <NAME>sceWlanDrv_driver_60A078E9</NAME>
+              <NAME>sceWlanGPGetOptData</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x67645D5F</NID>
@@ -6803,7 +6803,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6D5C839E</NID>
-              <NAME>sceWlanDrv_lib_6D5C839E</NAME>
+              <NAME>sceWlanGPGetOptData</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x749B813A</NID>
@@ -7716,11 +7716,11 @@
           <FUNCTIONS>
             <FUNCTION>
               <NID>0x7A0E484C</NID>
-              <NAME>sceWmd_driver_7A0E484C</NAME>
+              <NAME>sceWmdGetWmSize</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xB7CE9041</NID>
-              <NAME>sceWmd_driver_B7CE9041</NAME>
+              <NAME>sceWmdGetWmSizeByPolling</NAME>
             </FUNCTION>
           </FUNCTIONS>
           <VARIABLES/>
@@ -9456,7 +9456,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xFE3CF2BC</NID>
-              <NAME>sceKernelGetUsersystemLibWork</NAME>
+              <NAME>sceKernelGetUserSystemLibWork</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xFFC63884</NID>
@@ -10235,7 +10235,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x67B59042</NID>
-              <NAME>sceSuspendForKernel_67B59042</NAME>
+              <NAME>sceKernelSuspendSetjmp</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x8F58B1EC</NID>
@@ -10247,7 +10247,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB2C9640B</NID>
-              <NAME>sceSuspendForKernel_B2C9640B</NAME>
+              <NAME>sceKernelResumeLongjmp</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xB43D1A8C</NID>
@@ -11035,7 +11035,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8672E3D0</NID>
-              <NAME>ThreadManForKernel_8672E3D0</NAME>
+              <NAME>sceKernelGetCallbackNest</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x721067F3</NID>
@@ -11627,7 +11627,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8672E3D0</NID>
-              <NAME>ThreadManForUser_8672E3D0</NAME>
+              <NAME>sceKernelGetCallbackNest</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x28BFD974</NID>

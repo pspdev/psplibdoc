@@ -597,7 +597,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x67B59042</NID>
-              <NAME>sceSuspendForKernel_67B59042</NAME>
+              <NAME>sceKernelSuspendSetjmp</NAME>
               <VERSIONS>
                 <VERSION>1.03</VERSION>
               </VERSIONS>
@@ -625,7 +625,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB2C9640B</NID>
-              <NAME>sceSuspendForKernel_B2C9640B</NAME>
+              <NAME>sceKernelResumeLongjmp</NAME>
               <VERSIONS>
                 <VERSION>1.03</VERSION>
               </VERSIONS>

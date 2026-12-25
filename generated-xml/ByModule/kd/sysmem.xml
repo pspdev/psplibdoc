@@ -7605,7 +7605,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xEF2EE8C1</NID>
-              <NAME>SysMemForKernel_EF2EE8C1</NAME>
+              <NAME>sceKernelGetUserSystemLibWork</NAME>
               <VERSIONS>
                 <VERSION>2.00</VERSION>
                 <VERSION>2.01</VERSION>
@@ -8572,7 +8572,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x52A8B734</NID>
-              <NAME>sceKernelSysMemRealMemorySize</NAME>
+              <NAME>sceKernelGetUserSystemLibWork</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -9902,7 +9902,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8F9054B5</NID>
-              <NAME>sceKernelSysMemRealMemorySize</NAME>
+              <NAME>sceKernelGetUserSystemLibWork</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -10452,7 +10452,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3DD5B931</NID>
-              <NAME>sceKernelSysMemRealMemorySize</NAME>
+              <NAME>sceKernelGetUserSystemLibWork</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -11604,7 +11604,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5EF3AE22</NID>
-              <NAME>sceKernelSysMemRealMemorySize</NAME>
+              <NAME>sceKernelGetUserSystemLibWork</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -12661,7 +12661,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x532617D7</NID>
-              <NAME>sceKernelSysMemRealMemorySize</NAME>
+              <NAME>sceKernelGetUserSystemLibWork</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -13351,7 +13351,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2F15F149</NID>
-              <NAME>sceKernelGetGameInfo</NAME>
+              <NAME>sceKernelGetUserSystemLibWork</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -14751,7 +14751,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x38F4EBDC</NID>
-              <NAME>sceKernelGetGameInfo</NAME>
+              <NAME>sceKernelGetUserSystemLibWork</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -22346,7 +22346,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xFE3CF2BC</NID>
-              <NAME>sceKernelGetUsersystemLibWork</NAME>
+              <NAME>sceKernelGetUserSystemLibWork</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -42922,7 +42922,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x67B59042</NID>
-              <NAME>sceSuspendForKernel_67B59042</NAME>
+              <NAME>sceKernelSuspendSetjmp</NAME>
               <VERSIONS>
                 <VERSION>1.00</VERSION>
                 <VERSION>1.03</VERSION>
@@ -43300,7 +43300,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB2C9640B</NID>
-              <NAME>sceSuspendForKernel_B2C9640B</NAME>
+              <NAME>sceKernelResumeLongjmp</NAME>
               <VERSIONS>
                 <VERSION>1.00</VERSION>
                 <VERSION>1.03</VERSION>
