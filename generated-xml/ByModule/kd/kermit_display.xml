@@ -1685,7 +1685,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3E4B1B28</NID>
-              <NAME>sceDisplay_driver_3E4B1B28</NAME>
+              <NAME>sceDisplayWaitVblankStartCB</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -1917,7 +1917,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA10EABE8</NID>
-              <NAME>sceDisplay_driver_A10EABE8</NAME>
+              <NAME>sceDisplayWaitVblankCB</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -1935,7 +1935,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA7427DE0</NID>
-              <NAME>sceDisplay_driver_A7427DE0</NAME>
+              <NAME>sceDisplayWaitVblankStartMultiCB</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -1953,7 +1953,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB6C8FD75</NID>
-              <NAME>sceDisplay_driver_B6C8FD75</NAME>
+              <NAME>sceDisplayWaitVblank</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -2096,7 +2096,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE407E049</NID>
-              <NAME>sceDisplay_driver_E407E049</NAME>
+              <NAME>sceDisplayWaitVblankStartMulti</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -2294,7 +2294,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x113958AE</NID>
-              <NAME>sceDisplay_driver_113958AE</NAME>
+              <NAME>sceDisplayWaitVblankStartMultiCB</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -3592,7 +3592,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA70066A1</NID>
-              <NAME>sceDisplay_driver_A70066A1</NAME>
+              <NAME>sceDisplayWaitVblankStartMulti</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>

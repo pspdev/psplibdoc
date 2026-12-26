@@ -5568,7 +5568,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC2007859</NID>
-              <NAME>sceRtc_driver_C2007859</NAME>
+              <NAME>sceRtcSetCurrentSecureTick</NAME>
               <VERSIONS>
                 <VERSION>3.70</VERSION>
                 <VERSION>3.71</VERSION>
@@ -5578,7 +5578,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC3143D3B</NID>
-              <NAME>sceRtc_driver_C3143D3B</NAME>
+              <NAME>sceRtcSetTick</NAME>
               <VERSIONS>
                 <VERSION>3.70</VERSION>
                 <VERSION>3.71</VERSION>
@@ -5588,7 +5588,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC52D8361</NID>
-              <NAME>sceRtc_driver_C52D8361</NAME>
+              <NAME>sceRtcSetCurrentTick</NAME>
               <VERSIONS>
                 <VERSION>3.70</VERSION>
                 <VERSION>3.71</VERSION>
@@ -5942,7 +5942,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9DF7D256</NID>
-              <NAME>sceRtc_driver_9DF7D256</NAME>
+              <NAME>sceRtcSetCurrentSecureTick</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -6014,7 +6014,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD24DF719</NID>
-              <NAME>sceRtc_driver_D24DF719</NAME>
+              <NAME>sceRtcGetCurrentSecureTick</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -6201,7 +6201,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4527DCC9</NID>
-              <NAME>sceRtcGetAlarmTick</NAME>
+              <NAME>sceRtcUnregisterCallback</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -6586,7 +6586,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xFB243795</NID>
-              <NAME>sceRtc_driver_FB243795</NAME>
+              <NAME>sceRtcSetCurrentSecureTick</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -6816,7 +6816,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB3EBDC73</NID>
-              <NAME>sceRtc_driver_B3EBDC73</NAME>
+              <NAME>sceRtcSetCurrentSecureTick</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -6864,7 +6864,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xCD32689F</NID>
-              <NAME>sceRtcGetAlarmTick</NAME>
+              <NAME>sceRtcUnregisterCallback</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -6960,7 +6960,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF68B186D</NID>
-              <NAME>sceRtc_driver_F68B186D</NAME>
+              <NAME>sceRtcSetTick</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -6996,7 +6996,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0656E4B6</NID>
-              <NAME>sceRtc_driver_0656E4B6</NAME>
+              <NAME>sceRtcGetCurrentNetworkTick</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -7206,7 +7206,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x607187EA</NID>
-              <NAME>sceRtc_driver_607187EA</NAME>
+              <NAME>sceRtcSetCurrentSecureTick</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -7388,7 +7388,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA74281A4</NID>
-              <NAME>sceRtc_driver_A74281A4</NAME>
+              <NAME>sceRtcGetCurrentSecureTick</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -7584,7 +7584,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE2A7FEA9</NID>
-              <NAME>sceRtcGetAlarmTick</NAME>
+              <NAME>sceRtcUnregisterCallback</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -7703,7 +7703,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x32B8AFC1</NID>
-              <NAME>sceRtc_driver_32B8AFC1</NAME>
+              <NAME>sceRtcGetCurrentNetworkTick</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -7752,7 +7752,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x513997A2</NID>
-              <NAME>sceRtc_driver_513997A2</NAME>
+              <NAME>sceRtcGetCurrentSecureTick</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -7787,7 +7787,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6D7EB9C8</NID>
-              <NAME>sceRtc_driver_6D7EB9C8</NAME>
+              <NAME>sceRtcSetCurrentSecureTick</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -7815,7 +7815,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x838A041E</NID>
-              <NAME>sceRtcGetAlarmTick</NAME>
+              <NAME>sceRtcUnregisterCallback</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -7920,7 +7920,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xDB7EE744</NID>
-              <NAME>sceRtc_driver_DB7EE744</NAME>
+              <NAME>sceRtcSetCurrentTick</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -7982,7 +7982,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x14C88796</NID>
-              <NAME>sceRtc_driver_14C88796</NAME>
+              <NAME>sceRtcGetCurrentSecureTick</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -8090,7 +8090,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x49FF9A51</NID>
-              <NAME>sceRtcGetAlarmTick</NAME>
+              <NAME>sceRtcUnregisterCallback</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -8108,7 +8108,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4F970DF9</NID>
-              <NAME>sceRtc_driver_4F970DF9</NAME>
+              <NAME>sceRtcSetCurrentSecureTick</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -8351,7 +8351,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF2FCB0F3</NID>
-              <NAME>sceRtc_driver_F2FCB0F3</NAME>
+              <NAME>sceRtcGetCurrentNetworkTick</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -8360,7 +8360,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF6E4C8A6</NID>
-              <NAME>sceRtc_driver_F6E4C8A6</NAME>
+              <NAME>sceRtcTickAddSeconds</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -8690,7 +8690,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8CD35D2D</NID>
-              <NAME>sceRtc_driver_8CD35D2D</NAME>
+              <NAME>sceRtcGetCurrentSecureTick</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -8716,7 +8716,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x99037763</NID>
-              <NAME>sceRtc_driver_99037763</NAME>
+              <NAME>sceRtcSetTick</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -8781,7 +8781,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xAB8F477C</NID>
-              <NAME>sceRtcGetAlarmTick</NAME>
+              <NAME>sceRtcUnregisterCallback</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -8885,7 +8885,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD6335482</NID>
-              <NAME>sceRtc_driver_D6335482</NAME>
+              <NAME>sceRtcGetCurrentNetworkTick</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -8937,7 +8937,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE7F1DBE3</NID>
-              <NAME>sceRtc_driver_E7F1DBE3</NAME>
+              <NAME>sceRtcGetTickResolution</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -9101,7 +9101,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x66054C2A</NID>
-              <NAME>sceRtc_driver_66054C2A</NAME>
+              <NAME>sceRtcSetCurrentSecureTick</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -9133,7 +9133,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7D8E37E1</NID>
-              <NAME>sceRtcGetAlarmTick</NAME>
+              <NAME>sceRtcUnregisterCallback</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -9261,7 +9261,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC66D9686</NID>
-              <NAME>sceRtc_driver_C66D9686</NAME>
+              <NAME>sceRtcGetTickResolution</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -9277,7 +9277,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xCEEF238F</NID>
-              <NAME>sceRtc_driver_CEEF238F</NAME>
+              <NAME>sceRtcGetCurrentSecureTick</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -9333,7 +9333,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE7B3ABF4</NID>
-              <NAME>sceRtc_driver_E7B3ABF4</NAME>
+              <NAME>sceRtcSetTick</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -9357,7 +9357,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xED15334F</NID>
-              <NAME>sceRtc_driver_ED15334F</NAME>
+              <NAME>sceRtcGetCurrentNetworkTick</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>

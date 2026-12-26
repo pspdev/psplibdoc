@@ -3481,7 +3481,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x10BBEABD</NID>
-              <NAME>sceCtrl_driver_10BBEABD</NAME>
+              <NAME>sceCtrlReadBufferNegative2</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -3537,7 +3537,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4DE537E9</NID>
-              <NAME>sceCtrl_driver_4DE537E9</NAME>
+              <NAME>sceCtrlPeekBufferNegative2</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -3649,7 +3649,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC0870C3C</NID>
-              <NAME>sceCtrlPeekBufferNegative</NAME>
+              <NAME>sceCtrlReadBufferNegative</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -3663,7 +3663,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xDDD34FB2</NID>
-              <NAME>sceCtrlPeekBufferPositive</NAME>
+              <NAME>sceCtrlPeekBufferNegative</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -3739,7 +3739,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1A5393EC</NID>
-              <NAME>sceCtrlReadBufferNegative</NAME>
+              <NAME>sceCtrlReadBufferPositive2</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -3748,7 +3748,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2468E1F3</NID>
-              <NAME>sceCtrlPeekBufferPositive</NAME>
+              <NAME>sceCtrlPeekBufferNegative</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -3793,7 +3793,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x52404C02</NID>
-              <NAME>sceCtrl_driver_52404C02</NAME>
+              <NAME>sceCtrlPeekBufferNegative2</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -3820,7 +3820,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5E758582</NID>
-              <NAME>sceCtrlPeekBufferNegative</NAME>
+              <NAME>sceCtrlReadBufferNegative</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -3982,7 +3982,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE8121137</NID>
-              <NAME>sceCtrlReadBufferPositive</NAME>
+              <NAME>sceCtrlPeekBufferPositive2</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -4018,7 +4018,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF8508E92</NID>
-              <NAME>sceCtrl_driver_F8508E92</NAME>
+              <NAME>sceCtrlReadBufferNegative2</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -4036,7 +4036,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x02DD57CF</NID>
-              <NAME>sceCtrlPeekBufferPositive</NAME>
+              <NAME>sceCtrlPeekBufferNegative</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -4088,7 +4088,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x16BB4085</NID>
-              <NAME>sceCtrlReadBufferNegative</NAME>
+              <NAME>sceCtrlReadBufferPositive2</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -4140,7 +4140,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1D75C1D4</NID>
-              <NAME>sceCtrlReadBufferPositive</NAME>
+              <NAME>sceCtrlPeekBufferPositive2</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -4192,7 +4192,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4870C6AF</NID>
-              <NAME>sceCtrl_driver_4870C6AF</NAME>
+              <NAME>sceCtrlReadBufferNegative2</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -4335,7 +4335,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6E552572</NID>
-              <NAME>sceCtrl_driver_6E552572</NAME>
+              <NAME>sceCtrlPeekBufferNegative2</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -4478,7 +4478,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xEB5F1D7A</NID>
-              <NAME>sceCtrlPeekBufferNegative</NAME>
+              <NAME>sceCtrlReadBufferNegative</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -4560,7 +4560,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3A6A612A</NID>
-              <NAME>sceCtrlPeekBufferNegative</NAME>
+              <NAME>sceCtrlReadBufferNegative</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -4568,7 +4568,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3BD76EDE</NID>
-              <NAME>sceCtrlReadBufferNegative</NAME>
+              <NAME>sceCtrlReadBufferPositive2</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -4712,7 +4712,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD4692E77</NID>
-              <NAME>sceCtrlReadBufferPositive</NAME>
+              <NAME>sceCtrlPeekBufferPositive2</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -4752,7 +4752,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE6085C33</NID>
-              <NAME>sceCtrlPeekBufferPositive</NAME>
+              <NAME>sceCtrlPeekBufferNegative</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>

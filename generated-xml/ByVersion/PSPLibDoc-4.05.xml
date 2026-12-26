@@ -539,7 +539,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB90DB3A0</NID>
-              <NAME>sceAudio_driver_B90DB3A0</NAME>
+              <NAME>sceAudioOutput2GetRestSample</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xB99D064F</NID>
@@ -15877,11 +15877,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7C64FD84</NID>
-              <NAME>sceMlnBridgeSHA1</NAME>
+              <NAME>sceMlnBridgeHMAC</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xA29A0459</NID>
-              <NAME>sceMlnBridgeAesEcbEncrypt</NAME>
+              <NAME>sceMlnBridgeSHA1</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xD4365A81</NID>
@@ -25410,7 +25410,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x574957C0</NID>
-              <NAME>onesegSdkCore_574957C0</NAME>
+              <NAME>_ZN10DtvElement15OnAttachElementEPKcPS_</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x592306DB</NID>
@@ -40129,7 +40129,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4527DCC9</NID>
-              <NAME>sceRtcGetAlarmTick</NAME>
+              <NAME>sceRtcUnregisterCallback</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x490DE552</NID>
@@ -40269,7 +40269,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xFB243795</NID>
-              <NAME>sceRtc_driver_FB243795</NAME>
+              <NAME>sceRtcSetCurrentSecureTick</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xFDF94ECE</NID>
@@ -44205,11 +44205,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5E50AF3F</NID>
-              <NAME>sceUmdCache_driver_5E50AF3F</NAME>
+              <NAME>sceUmdCacheGetCacheParam</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x5EE62B60</NID>
-              <NAME>sceUmdCache_driver_5EE62B60</NAME>
+              <NAME>sceUmdCacheGetCacheNum</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x867AD031</NID>
@@ -46218,27 +46218,27 @@
           <FUNCTIONS>
             <FUNCTION>
               <NID>0x30440A8C</NID>
-              <NAME>sceUsbstormln_driver_30440A8C</NAME>
+              <NAME>sceUsbstormlnNotifyResponse</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x504E8C75</NID>
-              <NAME>sceUsbstormln_driver_504E8C75</NAME>
+              <NAME>sceUsbstormlnUnregisterBuffer</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x5E01134C</NID>
-              <NAME>sceUsbstormln_driver_5E01134C</NAME>
+              <NAME>sceUsbstormlnWaitStatus</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x90BBBDB9</NID>
-              <NAME>sceUsbstormln_driver_90BBBDB9</NAME>
+              <NAME>sceUsbstormlnGetCommand</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x99D4D1B5</NID>
-              <NAME>sceUsbstormln_driver_99D4D1B5</NAME>
+              <NAME>sceUsbstormlnCancelWaitStatus</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xD07E1D8A</NID>
-              <NAME>sceUsbstormln_driver_D07E1D8A</NAME>
+              <NAME>sceUsbstormlnRegisterBuffer</NAME>
             </FUNCTION>
           </FUNCTIONS>
           <VARIABLES/>

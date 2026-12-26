@@ -462,7 +462,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0DC95FF8</NID>
-              <NAME>sceDisplay_driver_0DC95FF8</NAME>
+              <NAME>sceDisplayWaitVblankCB</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -535,7 +535,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x253C3B4F</NID>
-              <NAME>sceDisplay_driver_253C3B4F</NAME>
+              <NAME>sceDisplayWaitVblankStartMultiCB</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -584,7 +584,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4E279920</NID>
-              <NAME>sceDisplay_driver_4E279920</NAME>
+              <NAME>sceDisplayWaitVblank</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -645,7 +645,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7CA51653</NID>
-              <NAME>sceDisplay_driver_7CA51653</NAME>
+              <NAME>sceDisplayWaitVblankStartMulti</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -816,7 +816,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE2D3104E</NID>
-              <NAME>sceDisplay_driver_E2D3104E</NAME>
+              <NAME>sceDisplayWaitVblankStartCB</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -858,7 +858,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0F82D90A</NID>
-              <NAME>sceDisplay_driver_0F82D90A</NAME>
+              <NAME>sceDisplayWaitVblankStartCB</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -1020,7 +1020,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x770DF790</NID>
-              <NAME>sceDisplay_driver_770DF790</NAME>
+              <NAME>sceDisplayWaitVblankCB</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -1092,7 +1092,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA979F8FB</NID>
-              <NAME>sceDisplay_driver_A979F8FB</NAME>
+              <NAME>sceDisplayWaitVblankStartMultiCB</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -1110,7 +1110,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xAB18818E</NID>
-              <NAME>sceDisplay_driver_AB18818E</NAME>
+              <NAME>sceDisplayWaitVblankStartMulti</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -1173,7 +1173,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xECFADEAB</NID>
-              <NAME>sceDisplay_driver_ECFADEAB</NAME>
+              <NAME>sceDisplayWaitVblank</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -1378,7 +1378,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3E4B1B28</NID>
-              <NAME>sceDisplay_driver_3E4B1B28</NAME>
+              <NAME>sceDisplayWaitVblankStartCB</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -1534,7 +1534,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA10EABE8</NID>
-              <NAME>sceDisplay_driver_A10EABE8</NAME>
+              <NAME>sceDisplayWaitVblankCB</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -1560,7 +1560,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA7427DE0</NID>
-              <NAME>sceDisplay_driver_A7427DE0</NAME>
+              <NAME>sceDisplayWaitVblankStartMultiCB</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -1586,7 +1586,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB6C8FD75</NID>
-              <NAME>sceDisplay_driver_B6C8FD75</NAME>
+              <NAME>sceDisplayWaitVblank</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -1703,7 +1703,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE407E049</NID>
-              <NAME>sceDisplay_driver_E407E049</NAME>
+              <NAME>sceDisplayWaitVblankStartMulti</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -1745,7 +1745,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x113958AE</NID>
-              <NAME>sceDisplay_driver_113958AE</NAME>
+              <NAME>sceDisplayWaitVblankStartMultiCB</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -1833,7 +1833,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x58E8680E</NID>
-              <NAME>sceDisplay_driver_58E8680E</NAME>
+              <NAME>sceDisplayWaitVblankCB</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -1921,7 +1921,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA70066A1</NID>
-              <NAME>sceDisplay_driver_A70066A1</NAME>
+              <NAME>sceDisplayWaitVblankStartMulti</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -1977,7 +1977,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE38CA615</NID>
-              <NAME>sceDisplay_driver_E38CA615</NAME>
+              <NAME>sceDisplayWaitVblankStartCB</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -2041,7 +2041,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xFE5884EF</NID>
-              <NAME>sceDisplay_driver_FE5884EF</NAME>
+              <NAME>sceDisplayWaitVblank</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>

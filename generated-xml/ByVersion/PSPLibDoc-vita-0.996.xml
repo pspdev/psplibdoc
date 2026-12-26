@@ -1674,7 +1674,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x250F4101</NID>
-              <NAME>sceAudio_driver_250F4101</NAME>
+              <NAME>sceAudioOutput2GetRestSample</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x2E5E3227</NID>
@@ -1914,7 +1914,7 @@
           <FUNCTIONS>
             <FUNCTION>
               <NID>0x02DD57CF</NID>
-              <NAME>sceCtrlPeekBufferPositive</NAME>
+              <NAME>sceCtrlPeekBufferNegative</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x08DE9E04</NID>
@@ -1930,11 +1930,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x16BB4085</NID>
-              <NAME>sceCtrlReadBufferNegative</NAME>
+              <NAME>sceCtrlReadBufferPositive2</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x18654FC0</NID>
-              <NAME>sceCtrl_driver_18654FC0</NAME>
+              <NAME>sceCtrlPeekBufferPositive</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x196CF2F4</NID>
@@ -1946,7 +1946,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1D75C1D4</NID>
-              <NAME>sceCtrlReadBufferPositive</NAME>
+              <NAME>sceCtrlPeekBufferPositive2</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x33AB5BDB</NID>
@@ -1962,7 +1962,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4870C6AF</NID>
-              <NAME>sceCtrl_driver_4870C6AF</NAME>
+              <NAME>sceCtrlReadBufferNegative2</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x4E972A76</NID>
@@ -2006,7 +2006,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6E552572</NID>
-              <NAME>sceCtrl_driver_6E552572</NAME>
+              <NAME>sceCtrlPeekBufferNegative2</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x84CEAE74</NID>
@@ -2022,7 +2022,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9F3038AC</NID>
-              <NAME>sceCtrl_driver_9F3038AC</NAME>
+              <NAME>sceCtrlReadBufferPositive</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xA759DB6A</NID>
@@ -2050,7 +2050,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xEB5F1D7A</NID>
-              <NAME>sceCtrlPeekBufferNegative</NAME>
+              <NAME>sceCtrlReadBufferNegative</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xFAF675CB</NID>
@@ -2254,7 +2254,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3E4B1B28</NID>
-              <NAME>sceDisplay_driver_3E4B1B28</NAME>
+              <NAME>sceDisplayWaitVblankStartCB</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x45FC50F8</NID>
@@ -2310,7 +2310,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA10EABE8</NID>
-              <NAME>sceDisplay_driver_A10EABE8</NAME>
+              <NAME>sceDisplayWaitVblankCB</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xA70E2B3C</NID>
@@ -2318,7 +2318,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA7427DE0</NID>
-              <NAME>sceDisplay_driver_A7427DE0</NAME>
+              <NAME>sceDisplayWaitVblankStartMultiCB</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xA87F508D</NID>
@@ -2326,7 +2326,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB6C8FD75</NID>
-              <NAME>sceDisplay_driver_B6C8FD75</NAME>
+              <NAME>sceDisplayWaitVblank</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xC30D327D</NID>
@@ -2366,7 +2366,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE407E049</NID>
-              <NAME>sceDisplay_driver_E407E049</NAME>
+              <NAME>sceDisplayWaitVblankStartMulti</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xE55F0D50</NID>
@@ -2580,7 +2580,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xEF1B48C6</NID>
-              <NAME>sceGe_driver_EF1B48C6</NAME>
+              <NAME>sceGeListUpdateStallAddr</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xF490E8A0</NID>
@@ -2851,7 +2851,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9B916290</NID>
-              <NAME>sceHprm_driver_9B916290</NAME>
+              <NAME>sceHprmIsMicrophoneExist</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xA3A87975</NID>
@@ -5343,7 +5343,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x059B7D97</NID>
-              <NAME>sceRtc_driver_059B7D97</NAME>
+              <NAME>sceRtcSetCurrentSecureTick</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x0686868F</NID>
@@ -5423,7 +5423,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6E69ED54</NID>
-              <NAME>sceRtc_driver_6E69ED54</NAME>
+              <NAME>sceRtcSetCurrentTick</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x797B5418</NID>
@@ -5435,7 +5435,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8CD35D2D</NID>
-              <NAME>sceRtc_driver_8CD35D2D</NAME>
+              <NAME>sceRtcGetCurrentSecureTick</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x8FFE941C</NID>
@@ -5443,7 +5443,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x99037763</NID>
-              <NAME>sceRtc_driver_99037763</NAME>
+              <NAME>sceRtcSetTick</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x994BA17E</NID>
@@ -5463,7 +5463,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xAB8F477C</NID>
-              <NAME>sceRtc_driver_AB8F477C</NAME>
+              <NAME>sceRtcUnregisterCallback</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xB75568DD</NID>
@@ -5475,7 +5475,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC2C55D5C</NID>
-              <NAME>sceRtc_driver_C2C55D5C</NAME>
+              <NAME>sceRtcTickAddSeconds</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xC34F73EB</NID>
@@ -5495,7 +5495,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD6335482</NID>
-              <NAME>sceRtc_driver_D6335482</NAME>
+              <NAME>sceRtcGetCurrentNetworkTick</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xDA941BC2</NID>
@@ -5511,7 +5511,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE7F1DBE3</NID>
-              <NAME>sceRtc_driver_E7F1DBE3</NAME>
+              <NAME>sceRtcGetTickResolution</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xE8E3D9CB</NID>

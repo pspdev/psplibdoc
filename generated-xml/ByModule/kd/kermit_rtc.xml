@@ -3177,7 +3177,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x14C88796</NID>
-              <NAME>sceRtc_driver_14C88796</NAME>
+              <NAME>sceRtcGetCurrentSecureTick</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -3397,7 +3397,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x43F38ED8</NID>
-              <NAME>sceRtc_driver_43F38ED8</NAME>
+              <NAME>sceRtcSetTick</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -3545,7 +3545,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x49FF9A51</NID>
-              <NAME>sceRtc_driver_49FF9A51</NAME>
+              <NAME>sceRtcUnregisterCallback</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -3693,7 +3693,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4F970DF9</NID>
-              <NAME>sceRtc_driver_4F970DF9</NAME>
+              <NAME>sceRtcSetCurrentSecureTick</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -3913,7 +3913,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8FD3886D</NID>
-              <NAME>sceRtc_driver_8FD3886D</NAME>
+              <NAME>sceRtcSetCurrentTick</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -4227,7 +4227,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xBB63A22D</NID>
-              <NAME>sceRtc_driver_BB63A22D</NAME>
+              <NAME>sceRtcGetTickResolution</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -4521,7 +4521,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF2FCB0F3</NID>
-              <NAME>sceRtc_driver_F2FCB0F3</NAME>
+              <NAME>sceRtcGetCurrentNetworkTick</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -4530,7 +4530,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF6E4C8A6</NID>
-              <NAME>sceRtc_driver_F6E4C8A6</NAME>
+              <NAME>sceRtcTickAddSeconds</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -4557,7 +4557,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x059B7D97</NID>
-              <NAME>sceRtc_driver_059B7D97</NAME>
+              <NAME>sceRtcSetCurrentSecureTick</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -4737,7 +4737,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6E69ED54</NID>
-              <NAME>sceRtc_driver_6E69ED54</NAME>
+              <NAME>sceRtcSetCurrentTick</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -4764,7 +4764,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8CD35D2D</NID>
-              <NAME>sceRtc_driver_8CD35D2D</NAME>
+              <NAME>sceRtcGetCurrentSecureTick</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -4782,7 +4782,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x99037763</NID>
-              <NAME>sceRtc_driver_99037763</NAME>
+              <NAME>sceRtcSetTick</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -4827,7 +4827,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xAB8F477C</NID>
-              <NAME>sceRtc_driver_AB8F477C</NAME>
+              <NAME>sceRtcUnregisterCallback</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -4854,7 +4854,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC2C55D5C</NID>
-              <NAME>sceRtc_driver_C2C55D5C</NAME>
+              <NAME>sceRtcTickAddSeconds</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -4899,7 +4899,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD6335482</NID>
-              <NAME>sceRtc_driver_D6335482</NAME>
+              <NAME>sceRtcGetCurrentNetworkTick</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -4935,7 +4935,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE7F1DBE3</NID>
-              <NAME>sceRtc_driver_E7F1DBE3</NAME>
+              <NAME>sceRtcGetTickResolution</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -5797,7 +5797,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x66054C2A</NID>
-              <NAME>sceRtc_driver_66054C2A</NAME>
+              <NAME>sceRtcSetCurrentSecureTick</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -6033,7 +6033,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7D8E37E1</NID>
-              <NAME>sceRtc_driver_7D8E37E1</NAME>
+              <NAME>sceRtcUnregisterCallback</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -6269,7 +6269,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x89FA4262</NID>
-              <NAME>sceRtc_driver_89FA4262</NAME>
+              <NAME>sceRtcTickAddSeconds</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -6446,7 +6446,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x929620CE</NID>
-              <NAME>sceRtc_driver_929620CE</NAME>
+              <NAME>sceRtcSetCurrentTick</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -6977,7 +6977,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC66D9686</NID>
-              <NAME>sceRtc_driver_C66D9686</NAME>
+              <NAME>sceRtcGetTickResolution</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -7095,7 +7095,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xCEEF238F</NID>
-              <NAME>sceRtc_driver_CEEF238F</NAME>
+              <NAME>sceRtcGetCurrentSecureTick</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -7508,7 +7508,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE7B3ABF4</NID>
-              <NAME>sceRtc_driver_E7B3ABF4</NAME>
+              <NAME>sceRtcSetTick</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -7685,7 +7685,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xED15334F</NID>
-              <NAME>sceRtc_driver_ED15334F</NAME>
+              <NAME>sceRtcGetCurrentNetworkTick</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>

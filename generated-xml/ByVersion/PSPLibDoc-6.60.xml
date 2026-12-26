@@ -5401,11 +5401,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3A6A612A</NID>
-              <NAME>sceCtrlPeekBufferNegative</NAME>
+              <NAME>sceCtrlReadBufferNegative</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x3BD76EDE</NID>
-              <NAME>sceCtrlReadBufferNegative</NAME>
+              <NAME>sceCtrlReadBufferPositive2</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x41BCD9ED</NID>
@@ -5477,7 +5477,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD4692E77</NID>
-              <NAME>sceCtrlReadBufferPositive</NAME>
+              <NAME>sceCtrlPeekBufferPositive2</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xDB76878D</NID>
@@ -5497,7 +5497,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE6085C33</NID>
-              <NAME>sceCtrlPeekBufferPositive</NAME>
+              <NAME>sceCtrlPeekBufferNegative</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xF0074903</NID>
@@ -5752,7 +5752,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x113958AE</NID>
-              <NAME>sceDisplay_driver_113958AE</NAME>
+              <NAME>sceDisplayWaitVblankStartMultiCB</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x117C3E2C</NID>
@@ -5796,7 +5796,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x58E8680E</NID>
-              <NAME>sceDisplay_driver_58E8680E</NAME>
+              <NAME>sceDisplayWaitVblankCB</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x60112E07</NID>
@@ -5840,7 +5840,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA70066A1</NID>
-              <NAME>sceDisplay_driver_A70066A1</NAME>
+              <NAME>sceDisplayWaitVblankStartMulti</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xAF2E6CDC</NID>
@@ -5868,7 +5868,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE38CA615</NID>
-              <NAME>sceDisplay_driver_E38CA615</NAME>
+              <NAME>sceDisplayWaitVblankStartCB</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xE7397E7A</NID>
@@ -5900,7 +5900,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xFE5884EF</NID>
-              <NAME>sceDisplay_driver_FE5884EF</NAME>
+              <NAME>sceDisplayWaitVblank</NAME>
             </FUNCTION>
           </FUNCTIONS>
           <VARIABLES/>
@@ -6072,7 +6072,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x113958AE</NID>
-              <NAME>sceDisplay_driver_113958AE</NAME>
+              <NAME>sceDisplayWaitVblankStartMultiCB</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x117C3E2C</NID>
@@ -6116,7 +6116,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x58E8680E</NID>
-              <NAME>sceDisplay_driver_58E8680E</NAME>
+              <NAME>sceDisplayWaitVblankCB</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x60112E07</NID>
@@ -6160,7 +6160,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA70066A1</NID>
-              <NAME>sceDisplay_driver_A70066A1</NAME>
+              <NAME>sceDisplayWaitVblankStartMulti</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xAF2E6CDC</NID>
@@ -6188,7 +6188,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE38CA615</NID>
-              <NAME>sceDisplay_driver_E38CA615</NAME>
+              <NAME>sceDisplayWaitVblankStartCB</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xE7397E7A</NID>
@@ -6220,7 +6220,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xFE5884EF</NID>
-              <NAME>sceDisplay_driver_FE5884EF</NAME>
+              <NAME>sceDisplayWaitVblank</NAME>
             </FUNCTION>
           </FUNCTIONS>
           <VARIABLES/>
@@ -6634,7 +6634,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x113958AE</NID>
-              <NAME>sceDisplay_driver_113958AE</NAME>
+              <NAME>sceDisplayWaitVblankStartMultiCB</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x117C3E2C</NID>
@@ -6678,7 +6678,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x58E8680E</NID>
-              <NAME>sceDisplay_driver_58E8680E</NAME>
+              <NAME>sceDisplayWaitVblankCB</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x60112E07</NID>
@@ -6722,7 +6722,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA70066A1</NID>
-              <NAME>sceDisplay_driver_A70066A1</NAME>
+              <NAME>sceDisplayWaitVblankStartMulti</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xAF2E6CDC</NID>
@@ -6750,7 +6750,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE38CA615</NID>
-              <NAME>sceDisplay_driver_E38CA615</NAME>
+              <NAME>sceDisplayWaitVblankStartCB</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xE7397E7A</NID>
@@ -6782,7 +6782,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xFE5884EF</NID>
-              <NAME>sceDisplay_driver_FE5884EF</NAME>
+              <NAME>sceDisplayWaitVblank</NAME>
             </FUNCTION>
           </FUNCTIONS>
           <VARIABLES/>
@@ -7228,7 +7228,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x113958AE</NID>
-              <NAME>sceDisplay_driver_113958AE</NAME>
+              <NAME>sceDisplayWaitVblankStartMultiCB</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x117C3E2C</NID>
@@ -7272,7 +7272,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x58E8680E</NID>
-              <NAME>sceDisplay_driver_58E8680E</NAME>
+              <NAME>sceDisplayWaitVblankCB</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x60112E07</NID>
@@ -7316,7 +7316,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA70066A1</NID>
-              <NAME>sceDisplay_driver_A70066A1</NAME>
+              <NAME>sceDisplayWaitVblankStartMulti</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xAF2E6CDC</NID>
@@ -7344,7 +7344,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE38CA615</NID>
-              <NAME>sceDisplay_driver_E38CA615</NAME>
+              <NAME>sceDisplayWaitVblankStartCB</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xE7397E7A</NID>
@@ -7376,7 +7376,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xFE5884EF</NID>
-              <NAME>sceDisplay_driver_FE5884EF</NAME>
+              <NAME>sceDisplayWaitVblank</NAME>
             </FUNCTION>
           </FUNCTIONS>
           <VARIABLES/>
@@ -7822,7 +7822,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x113958AE</NID>
-              <NAME>sceDisplay_driver_113958AE</NAME>
+              <NAME>sceDisplayWaitVblankStartMultiCB</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x117C3E2C</NID>
@@ -7866,7 +7866,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x58E8680E</NID>
-              <NAME>sceDisplay_driver_58E8680E</NAME>
+              <NAME>sceDisplayWaitVblankCB</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x60112E07</NID>
@@ -7910,7 +7910,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA70066A1</NID>
-              <NAME>sceDisplay_driver_A70066A1</NAME>
+              <NAME>sceDisplayWaitVblankStartMulti</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xAF2E6CDC</NID>
@@ -7938,7 +7938,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE38CA615</NID>
-              <NAME>sceDisplay_driver_E38CA615</NAME>
+              <NAME>sceDisplayWaitVblankStartCB</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xE7397E7A</NID>
@@ -7970,7 +7970,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xFE5884EF</NID>
-              <NAME>sceDisplay_driver_FE5884EF</NAME>
+              <NAME>sceDisplayWaitVblank</NAME>
             </FUNCTION>
           </FUNCTIONS>
           <VARIABLES/>
@@ -8416,7 +8416,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x113958AE</NID>
-              <NAME>sceDisplay_driver_113958AE</NAME>
+              <NAME>sceDisplayWaitVblankStartMultiCB</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x117C3E2C</NID>
@@ -8460,7 +8460,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x58E8680E</NID>
-              <NAME>sceDisplay_driver_58E8680E</NAME>
+              <NAME>sceDisplayWaitVblankCB</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x60112E07</NID>
@@ -8504,7 +8504,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA70066A1</NID>
-              <NAME>sceDisplay_driver_A70066A1</NAME>
+              <NAME>sceDisplayWaitVblankStartMulti</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xAF2E6CDC</NID>
@@ -8532,7 +8532,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE38CA615</NID>
-              <NAME>sceDisplay_driver_E38CA615</NAME>
+              <NAME>sceDisplayWaitVblankStartCB</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xE7397E7A</NID>
@@ -8564,7 +8564,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xFE5884EF</NID>
-              <NAME>sceDisplay_driver_FE5884EF</NAME>
+              <NAME>sceDisplayWaitVblank</NAME>
             </FUNCTION>
           </FUNCTIONS>
           <VARIABLES/>
@@ -8990,7 +8990,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x113958AE</NID>
-              <NAME>sceDisplay_driver_113958AE</NAME>
+              <NAME>sceDisplayWaitVblankStartMultiCB</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x117C3E2C</NID>
@@ -9034,7 +9034,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x58E8680E</NID>
-              <NAME>sceDisplay_driver_58E8680E</NAME>
+              <NAME>sceDisplayWaitVblankCB</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x60112E07</NID>
@@ -9078,7 +9078,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA70066A1</NID>
-              <NAME>sceDisplay_driver_A70066A1</NAME>
+              <NAME>sceDisplayWaitVblankStartMulti</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xAF2E6CDC</NID>
@@ -9106,7 +9106,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE38CA615</NID>
-              <NAME>sceDisplay_driver_E38CA615</NAME>
+              <NAME>sceDisplayWaitVblankStartCB</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xE7397E7A</NID>
@@ -9138,7 +9138,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xFE5884EF</NID>
-              <NAME>sceDisplay_driver_FE5884EF</NAME>
+              <NAME>sceDisplayWaitVblank</NAME>
             </FUNCTION>
           </FUNCTIONS>
           <VARIABLES/>
@@ -9564,7 +9564,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x113958AE</NID>
-              <NAME>sceDisplay_driver_113958AE</NAME>
+              <NAME>sceDisplayWaitVblankStartMultiCB</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x117C3E2C</NID>
@@ -9612,7 +9612,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x58E8680E</NID>
-              <NAME>sceDisplay_driver_58E8680E</NAME>
+              <NAME>sceDisplayWaitVblankCB</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x60112E07</NID>
@@ -9664,7 +9664,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA70066A1</NID>
-              <NAME>sceDisplay_driver_A70066A1</NAME>
+              <NAME>sceDisplayWaitVblankStartMulti</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xAF2E6CDC</NID>
@@ -9696,7 +9696,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE38CA615</NID>
-              <NAME>sceDisplay_driver_E38CA615</NAME>
+              <NAME>sceDisplayWaitVblankStartCB</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xE55F0D50</NID>
@@ -9732,7 +9732,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xFE5884EF</NID>
-              <NAME>sceDisplay_driver_FE5884EF</NAME>
+              <NAME>sceDisplayWaitVblank</NAME>
             </FUNCTION>
           </FUNCTIONS>
           <VARIABLES/>
@@ -11045,7 +11045,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xAD158331</NID>
-              <NAME>sceHprm_driver_AD158331</NAME>
+              <NAME>sceHprmIsMicrophoneExist</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xB2BEADB8</NID>
@@ -11261,7 +11261,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xAD158331</NID>
-              <NAME>sceHprm_driver_AD158331</NAME>
+              <NAME>sceHprmIsMicrophoneExist</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xB2BEADB8</NID>
@@ -11477,7 +11477,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xAD158331</NID>
-              <NAME>sceHprm_driver_AD158331</NAME>
+              <NAME>sceHprmIsMicrophoneExist</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xB2BEADB8</NID>
@@ -11693,7 +11693,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xAD158331</NID>
-              <NAME>sceHprm_driver_AD158331</NAME>
+              <NAME>sceHprmIsMicrophoneExist</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xB2BEADB8</NID>
@@ -11909,7 +11909,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xAD158331</NID>
-              <NAME>sceHprm_driver_AD158331</NAME>
+              <NAME>sceHprmIsMicrophoneExist</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xB2BEADB8</NID>
@@ -12125,7 +12125,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xAD158331</NID>
-              <NAME>sceHprm_driver_AD158331</NAME>
+              <NAME>sceHprmIsMicrophoneExist</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xB2BEADB8</NID>
@@ -12341,7 +12341,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xAD158331</NID>
-              <NAME>sceHprm_driver_AD158331</NAME>
+              <NAME>sceHprmIsMicrophoneExist</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xB2BEADB8</NID>
@@ -12557,7 +12557,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xAD158331</NID>
-              <NAME>sceHprm_driver_AD158331</NAME>
+              <NAME>sceHprmIsMicrophoneExist</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xB2BEADB8</NID>
@@ -29438,7 +29438,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2BA8F4F3</NID>
-              <NAME>sceMlnBridgeSHA1</NAME>
+              <NAME>sceMlnBridgeHMAC</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x74E011B7</NID>
@@ -29446,7 +29446,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC820899C</NID>
-              <NAME>sceMlnBridgeAesEcbEncrypt</NAME>
+              <NAME>sceMlnBridgeSHA1</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xE7188207</NID>
@@ -43839,7 +43839,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x574957C0</NID>
-              <NAME>onesegSdkCore_574957C0</NAME>
+              <NAME>_ZN10DtvElement15OnAttachElementEPKcPS_</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x592306DB</NID>
@@ -64338,7 +64338,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x66054C2A</NID>
-              <NAME>sceRtc_driver_66054C2A</NAME>
+              <NAME>sceRtcSetCurrentSecureTick</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x74772CCC</NID>
@@ -64354,7 +64354,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7D8E37E1</NID>
-              <NAME>sceRtcGetAlarmTick</NAME>
+              <NAME>sceRtcUnregisterCallback</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x80F21937</NID>
@@ -64418,7 +64418,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC66D9686</NID>
-              <NAME>sceRtc_driver_C66D9686</NAME>
+              <NAME>sceRtcGetTickResolution</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xCB0538FD</NID>
@@ -64426,7 +64426,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xCEEF238F</NID>
-              <NAME>sceRtc_driver_CEEF238F</NAME>
+              <NAME>sceRtcGetCurrentSecureTick</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xCEF8FE8E</NID>
@@ -64454,7 +64454,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE7B3ABF4</NID>
-              <NAME>sceRtc_driver_E7B3ABF4</NAME>
+              <NAME>sceRtcSetTick</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xE86D8FC0</NID>
@@ -64466,7 +64466,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xED15334F</NID>
-              <NAME>sceRtc_driver_ED15334F</NAME>
+              <NAME>sceRtcGetCurrentNetworkTick</NAME>
             </FUNCTION>
           </FUNCTIONS>
           <VARIABLES/>
@@ -69113,11 +69113,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5E50AF3F</NID>
-              <NAME>sceUmdCache_driver_5E50AF3F</NAME>
+              <NAME>sceUmdCacheGetCacheParam</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x5EE62B60</NID>
-              <NAME>sceUmdCache_driver_5EE62B60</NAME>
+              <NAME>sceUmdCacheGetCacheNum</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x867AD031</NID>
@@ -71726,27 +71726,27 @@
           <FUNCTIONS>
             <FUNCTION>
               <NID>0x160A3C6F</NID>
-              <NAME>sceUsbstormln_driver_160A3C6F</NAME>
+              <NAME>sceUsbstormlnNotifyResponse</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x314B815E</NID>
-              <NAME>sceUsbstormln_driver_314B815E</NAME>
+              <NAME>sceUsbstormlnCancelWaitStatus</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x78FFE20A</NID>
-              <NAME>sceUsbstormln_driver_78FFE20A</NAME>
+              <NAME>sceUsbstormlnGetCommand</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xC9544736</NID>
-              <NAME>sceUsbstormln_driver_C9544736</NAME>
+              <NAME>sceUsbstormlnWaitStatus</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xEF612710</NID>
-              <NAME>sceUsbstormln_driver_EF612710</NAME>
+              <NAME>sceUsbstormlnRegisterBuffer</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xFF43CC4B</NID>
-              <NAME>sceUsbstormln_driver_FF43CC4B</NAME>
+              <NAME>sceUsbstormlnUnregisterBuffer</NAME>
             </FUNCTION>
           </FUNCTIONS>
           <VARIABLES/>
