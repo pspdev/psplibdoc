@@ -61,6 +61,8 @@ sceUmd,fun,8EF08FCE,sceUmdWaitDriveStat,matching
 sceUmd,fun,C6183D47,sceUmdActivate,matching
 sceUmd,fun,CBE9F02A,sceUmdReplacePermit,matching
 sceUmd,fun,E83742BA,sceUmdDeactivate,matching
+sceUmd,fun,AD1444AB,sceUmdUseUMDInMsUsbWlan,same address as sceUmdUser_B103FA38 in 6.60
+sceUmd,fun,F0C51280,sceUmdUnuseUMDInMsUsbWlan,same address as sceUmdUser_14C6C45C in 6.60
 sceUmdUser,fun,20628E6F,sceUmdGetErrorStat,matching
 sceUmdUser,fun,340B7686,sceUmdGetDiscInfo,matching
 sceUmdUser,fun,46EBB729,sceUmdCheckMedium,matching

@@ -99,6 +99,13 @@ sceRtc_driver,fun,6A676D2D,sceRtcUnregisterCallback,matching
 sceRtc_driver,fun,81FCDA34,sceRtcIsAlarmed,matching
 sceRtc_driver,fun,C499AF2F,sceRtcReset,matching
 sceRtc_driver,fun,FB3B18CD,sceRtcRegisterCallback,matching
+sceRtc_driver,fun,C3143D3B,sceRtcSetTick,same address as sceRtc_7ED29E40 in 6.60
+sceRtc_driver,fun,52AF26AA,sceRtcGetTickResolution,same address as sceRtc_C41C2853 in 6.60
+sceRtc_driver,fun,B873ACBB,sceRtcTickAddSeconds,same address as sceRtc_F2A4AFE5 in 6.60
+sceRtc_driver,fun,0656E4B6,sceRtcGetCurrentNetworkTick,same address as sceRtc_F5FCC995 in 6.60
+sceRtc_driver,fun,C2007859,sceRtcSetCurrentSecureTick,same address as sceRtc_driver_17C26C00 in 6.60
+sceRtc_driver,fun,C52D8361,sceRtcSetCurrentTick,same address as sceRtc_driver_9763C138 in 6.60
+sceRtc_driver,fun,3B21ADC9,sceRtcGetCurrentSecureTick,same address as sceRtc_driver_B44BDAED in 6.60
 syslib,fun,D632ACDB,module_start,matching
 syslib,fun,2F064FA6,module_reboot_before,matching
 syslib,var,F01D73A7,module_info,matching

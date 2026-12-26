@@ -8,3 +8,9 @@ syslib,fun,D632ACDB,module_start,matching
 syslib,fun,CEE8593C,module_stop,matching
 syslib,var,F01D73A7,module_info,matching
 syslib,var,11B97506,module_sdk_version,matching
+sceUsbstormln_driver,fun,30440A8C,sceUsbstormlnNotifyResponse,same address as sceUsbstormln_5821060D in 6.60
+sceUsbstormln_driver,fun,99D4D1B5,sceUsbstormlnCancelWaitStatus,same address as sceUsbstormln_E11DEFDF in 6.60
+sceUsbstormln_driver,fun,90BBBDB9,sceUsbstormlnGetCommand,same address as sceUsbstormln_1F4AC19C in 6.60
+sceUsbstormln_driver,fun,5E01134C,sceUsbstormlnWaitStatus,same address as sceUsbstormln_DEC0FE8C in 6.60
+sceUsbstormln_driver,fun,D07E1D8A,sceUsbstormlnRegisterBuffer,same address as sceUsbstormln_382898DE in 6.60
+sceUsbstormln_driver,fun,504E8C75,sceUsbstormlnUnregisterBuffer,same address as sceUsbstormln_25B6F372 in 6.60
