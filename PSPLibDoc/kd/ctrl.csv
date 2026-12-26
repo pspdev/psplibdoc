@@ -45,6 +45,10 @@ sceCtrl_driver,fun,687660FA,sceCtrlGetIdleCancelThreshold,matching
 sceCtrl_driver,fun,A7144800,sceCtrlSetIdleCancelThreshold,matching
 sceCtrl_driver,fun,252D3A8D,sceCtrlSetPollingMode,matching
 sceCtrl_driver,fun,CC70B61E,sceCtrl_driver_CC70B61E,
+sceCtrl_driver,fun,1C35D4BE,sceCtrlReadBufferPositive2,same address as sceCtrl_1098030B in 6.60
+sceCtrl_driver,fun,4DE537E9,sceCtrlPeekBufferNegative2,same address as sceCtrl_239A6BA7 in 6.60
+sceCtrl_driver,fun,E0DB61F5,sceCtrlPeekBufferPositive2,same address as sceCtrl_5A36B1C2 in 6.60
+sceCtrl_driver,fun,10BBEABD,sceCtrlReadBufferNegative2,same address as sceCtrl_7C3675AB in 6.60
 syslib,fun,D632ACDB,module_start,matching
 syslib,fun,2F064FA6,module_reboot_before,matching
 syslib,var,F01D73A7,module_info,matching

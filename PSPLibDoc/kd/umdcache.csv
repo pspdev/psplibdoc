@@ -3,3 +3,5 @@ sceUmdCacheUser,fun,86B3196A,sceUmdCacheGetCacheNum,matching
 syslib,fun,D632ACDB,module_start,matching
 syslib,var,F01D73A7,module_info,matching
 syslib,var,11B97506,module_sdk_version,matching
+sceUmdCache_driver,fun,5E50AF3F,sceUmdCacheGetCacheParam,same address as sceUmdCacheUser_03D67340 in 6.60
+sceUmdCache_driver,fun,5EE62B60,sceUmdCacheGetCacheNum,same address as sceUmdCacheUser_86B3196A in 6.60
