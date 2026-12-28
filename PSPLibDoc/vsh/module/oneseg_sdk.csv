@@ -1,5 +1,5 @@
 onesegSdk,fun,00D147AD,IDtvSetPlaybackRate,matching
-onesegSdk,fun,02707926,onesegSdk_02707926,
+onesegSdk,fun,02707926,IDtvGetChannelSubInfo,matching
 onesegSdk,fun,02F116A7,onesegSdk_02F116A7,
 onesegSdk,fun,039B5518,IDtvGetAudioMute,matching
 onesegSdk,fun,04645D22,IDtvGetAudioES,matching
@@ -10,7 +10,7 @@ onesegSdk,fun,07262945,IDtvSetAudioMute,matching
 onesegSdk,fun,0949CC6C,IDtvGetChannelInfo,matching
 onesegSdk,fun,0C7B2B90,IDtvGetDateTime,matching
 onesegSdk,fun,0D572198,IDtvReplaceString,matching
-onesegSdk,fun,0FB76870,onesegSdk_0FB76870,
+onesegSdk,fun,0FB76870,IDtvGetAudioESTotal,matching
 onesegSdk,fun,118B4370,IDtvActivateBrowser,matching
 onesegSdk,fun,165C14F3,IDtvSetCaptionMute,matching
 onesegSdk,fun,18500E96,onesegSdk_18500E96,
@@ -22,7 +22,7 @@ onesegSdk,fun,1FC8DC38,onesegSdk_1FC8DC38,
 onesegSdk,fun,239EDAE8,onesegSdk_239EDAE8,
 onesegSdk,fun,23BE4953,onesegSdk_23BE4953,
 onesegSdk,fun,23DB5F6C,IDtvStop,matching
-onesegSdk,fun,242E6BB9,onesegSdk_242E6BB9,
+onesegSdk,fun,242E6BB9,IDtvGetSummerTime,matching
 onesegSdk,fun,266EA4A9,onesegSdk_266EA4A9,
 onesegSdk,fun,2678357F,IDtvResumeBrowser,matching
 onesegSdk,fun,282D9324,IDtvGetBookmarkList,matching
@@ -72,8 +72,8 @@ onesegSdk,fun,6A9CDC5D,IDtvUninit,matching
 onesegSdk,fun,6B1C3A98,onesegSdk_6B1C3A98,
 onesegSdk,fun,6C496094,IDtvSetBrowserWindowSize,matching
 onesegSdk,fun,6CC23E35,IDtvSetVideoMute,matching
-onesegSdk,fun,6DFAED4E,onesegSdk_6DFAED4E,
-onesegSdk,fun,6EED104C,onesegSdk_6EED104C,
+onesegSdk,fun,6DFAED4E,IDtvSetGPIO,matching
+onesegSdk,fun,6EED104C,IDtvGetGPIO,matching
 onesegSdk,fun,70240322,onesegSdk_70240322,
 onesegSdk,fun,70890BFB,onesegSdk_70890BFB,
 onesegSdk,fun,76FA4BB0,onesegSdk_76FA4BB0,
@@ -85,7 +85,7 @@ onesegSdk,fun,7F7CA7C7,IDtvSetCaptionDataMode,matching
 onesegSdk,fun,7FBEE2B5,onesegSdk_7FBEE2B5,
 onesegSdk,fun,85338DF3,IDtvNextFrame,matching
 onesegSdk,fun,8695E2C4,IDtvSetCaptionText,matching
-onesegSdk,fun,8D37290E,onesegSdk_8D37290E,
+onesegSdk,fun,8D37290E,IDtvGetPlaybackRateValue,matching
 onesegSdk,fun,8D7B030A,onesegSdk_8D7B030A,
 onesegSdk,fun,8EF351D3,onesegSdk_8EF351D3,
 onesegSdk,fun,8FE14B7B,IDtvGetPosition,matching
@@ -122,7 +122,7 @@ onesegSdk,fun,CA5D95C8,onesegSdk_CA5D95C8,
 onesegSdk,fun,CC2D75AF,IDtvSetTrickPlayMode,matching
 onesegSdk,fun,CD61E399,IDtvSetDisplayParam,matching
 onesegSdk,fun,CEB7B49A,IDtvScan,matching
-onesegSdk,fun,CEC01472,onesegSdk_CEC01472,
+onesegSdk,fun,CEC01472,IDtvStopPrepareScan,matching
 onesegSdk,fun,D60D54A7,IDtvLockBookmark,matching
 onesegSdk,fun,D63FD680,IDtvControlDevice,matching
 onesegSdk,fun,D70D7CD4,IDtvGetChannelCount,matching
@@ -135,7 +135,7 @@ onesegSdk,fun,E54531FA,IDtvSetAudioDelay,matching
 onesegSdk,fun,E5520306,IDtvGetTrickPlayRate,matching
 onesegSdk,fun,ECBE7001,IDtvSetDisplayMode,matching
 onesegSdk,fun,F50818E1,onesegSdk_F50818E1,
-onesegSdk,fun,F94ACD55,onesegSdk_F94ACD55,
+onesegSdk,fun,F94ACD55,IDtvCanDeleteNVRAM,matching
 onesegSdk,fun,FC2E59BA,IDtvControlAudioOutput,matching
 onesegSdk,fun,FE1B78C4,onesegSdk_FE1B78C4,
 syslib,fun,D632ACDB,module_start,matching
