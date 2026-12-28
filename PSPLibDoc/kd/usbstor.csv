@@ -1,7 +1,7 @@
 sceUsbstor,fun,60066CFE,sceUsbstorGetStatus,matching
 sceUsbstor_driver,fun,60066CFE,sceUsbstorGetStatus,matching
-sceUsbstor_internal,fun,2CAFEFF1,sceUsbstor_internal_2CAFEFF1,
-sceUsbstor_internal,fun,489E6BF1,sceUsbstor_internal_489E6BF1,
+sceUsbstor_internal,fun,2CAFEFF1,sceUsbstorUnregisterHdlr,matching
+sceUsbstor_internal,fun,489E6BF1,sceUsbstorRegisterHdlr,matching
 sceUsbstor_internal,fun,50F99EAD,sceUsbstorGetString,matching
 sceUsbstor_internal,fun,DC1A5833,sceUsbstorSendData,matching
 sceUsbstor_internal,fun,FC4D0080,sceUsbstorRecvData,matching
