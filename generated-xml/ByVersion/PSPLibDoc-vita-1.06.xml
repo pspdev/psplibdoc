@@ -1486,11 +1486,11 @@
           <FUNCTIONS>
             <FUNCTION>
               <NID>0x9EDB1390</NID>
-              <NAME>sceKermit_driver_9EDB1390</NAME>
+              <NAME>sceKermitInit</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xDF0CA60E</NID>
-              <NAME>sceKermit_driver_DF0CA60E</NAME>
+              <NAME>sceKermitEnd</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x2CB23ED7</NID>
@@ -2403,7 +2403,7 @@
           <FUNCTIONS>
             <FUNCTION>
               <NID>0x78D76B63</NID>
-              <NAME>sceKermitFlashfs_driver_78D76B63</NAME>
+              <NAME>sceKermitFlashfsInit</NAME>
             </FUNCTION>
           </FUNCTIONS>
           <VARIABLES/>
@@ -2716,11 +2716,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3953DE6B</NID>
-              <NAME>sceHprm_3953DE6B</NAME>
+              <NAME>sceHprmPeekSircsBuffer</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x396FD885</NID>
-              <NAME>sceHprm_396FD885</NAME>
+              <NAME>sceHprmReadSircsBuffer</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x40D2F9F0</NID>
@@ -3045,11 +3045,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3D50DEC9</NID>
-              <NAME>sceDdr_driver_3D50DEC9</NAME>
+              <NAME>sceDdrSetupEmcRowColumn</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x4F30BFE8</NID>
-              <NAME>sceDdrWriteMaxAllocate</NAME>
+              <NAME>sceDdrSetupDllDelayManual</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x6DE74D80</NID>
@@ -4045,23 +4045,23 @@
           <FUNCTIONS>
             <FUNCTION>
               <NID>0x6AD33F60</NID>
-              <NAME>sceMeAudio_driver_6AD33F60</NAME>
+              <NAME>ME_Audio_Init</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x81956A0B</NID>
-              <NAME>sceMeAudio_driver_81956A0B</NAME>
+              <NAME>ME_Audio_Open</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x9A9E21EE</NID>
-              <NAME>sceMeAudio_driver_9A9E21EE</NAME>
+              <NAME>ME_Audio_Decode</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xB57F033A</NID>
-              <NAME>sceMeAudio_driver_B57F033A</NAME>
+              <NAME>ME_Audio_Init_MonoOut</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xC300D466</NID>
-              <NAME>sceMeAudio_driver_C300D466</NAME>
+              <NAME>ME_Audio_IOCtrl</NAME>
             </FUNCTION>
           </FUNCTIONS>
           <VARIABLES/>
@@ -4149,27 +4149,27 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4D78330C</NID>
-              <NAME>sceMeVideo_driver_4D78330C</NAME>
+              <NAME>ME_Video_Stop</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x6D68B223</NID>
-              <NAME>sceMeVideo_driver_6D68B223</NAME>
+              <NAME>ME_Video_IOCtrl</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x8768915D</NID>
-              <NAME>sceMeVideo_driver_8768915D</NAME>
+              <NAME>ME_Video_Decode</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x8DD56014</NID>
-              <NAME>sceMeVideo_driver_8DD56014</NAME>
+              <NAME>ME_Video_Delete</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xC441994C</NID>
-              <NAME>sceMeVideo_driver_C441994C</NAME>
+              <NAME>ME_Video_Open</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xE8CD3C75</NID>
-              <NAME>sceMeVideo_driver_E8CD3C75</NAME>
+              <NAME>ME_Video_Init</NAME>
             </FUNCTION>
           </FUNCTIONS>
           <VARIABLES/>
@@ -4196,7 +4196,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4D78330C</NID>
-              <NAME>sceMeWrapper_driver_4D78330C</NAME>
+              <NAME>ME_Video_Stop</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x5F6BF6DF</NID>
@@ -4208,11 +4208,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6AD33F60</NID>
-              <NAME>sceMeWrapper_driver_6AD33F60</NAME>
+              <NAME>ME_Audio_Init</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x6D68B223</NID>
-              <NAME>sceMeWrapper_driver_6D68B223</NAME>
+              <NAME>ME_Video_IOCtrl</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x6ED69327</NID>
@@ -4220,15 +4220,15 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x81956A0B</NID>
-              <NAME>sceMeWrapper_driver_81956A0B</NAME>
+              <NAME>ME_Audio_Open</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x8768915D</NID>
-              <NAME>sceMeWrapper_driver_8768915D</NAME>
+              <NAME>ME_Video_Decode</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x8DD56014</NID>
-              <NAME>sceMeWrapper_driver_8DD56014</NAME>
+              <NAME>ME_Video_Delete</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x92D3BAA1</NID>
@@ -4240,7 +4240,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9A9E21EE</NID>
-              <NAME>sceMeWrapper_driver_9A9E21EE</NAME>
+              <NAME>ME_Audio_Decode</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xB37562AA</NID>
@@ -4248,11 +4248,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC300D466</NID>
-              <NAME>sceMeWrapper_driver_C300D466</NAME>
+              <NAME>ME_Audio_IOCtrl</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xC441994C</NID>
-              <NAME>sceMeWrapper_driver_C441994C</NAME>
+              <NAME>ME_Video_Open</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xC4EDA9F4</NID>
@@ -4260,7 +4260,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE8CD3C75</NID>
-              <NAME>sceMeWrapper_driver_E8CD3C75</NAME>
+              <NAME>ME_Video_Init</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xE9F69ACF</NID>
@@ -4371,23 +4371,23 @@
           <FUNCTIONS>
             <FUNCTION>
               <NID>0x1613D306</NID>
-              <NAME>sceKermitPeripheral_driver_1613D306</NAME>
+              <NAME>sceKermitPeripheralRtcGetCurrentTick</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xA5395F0F</NID>
-              <NAME>sceKermitPeripheral_driver_A5395F0F</NAME>
+              <NAME>sceKermitPeripheralEnd</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xCD59C607</NID>
-              <NAME>sceKermitPeripheral_driver_CD59C607</NAME>
+              <NAME>sceKermitPeripheralInit</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x1764B6CF</NID>
-              <NAME>sceKermitPeripheral_driver_1764B6CF</NAME>
+              <NAME>sceKermitPeripheralIdStorageLookup</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xAEC83435</NID>
-              <NAME>sceKermitPeripheral_driver_AEC83435</NAME>
+              <NAME>sceKermitPeripheralAudioRouting</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x7AB9BFE5</NID>
@@ -6636,7 +6636,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x041810C3</NID>
-              <NAME>sceWlanDrv_driver_041810C3</NAME>
+              <NAME>sceWlanGPSetMiscParam</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x04DBA413</NID>
@@ -6668,7 +6668,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x53F89D4E</NID>
-              <NAME>sceWlanDrv_driver_53F89D4E</NAME>
+              <NAME>sceWlanGPGetMiscParam</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x54764A18</NID>
@@ -6676,7 +6676,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x561FD176</NID>
-              <NAME>sceWlanDrv_driver_561FD176</NAME>
+              <NAME>sceWlanSetNetStackVer</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x58EDD140</NID>
@@ -6684,7 +6684,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5E3A5AD3</NID>
-              <NAME>sceWlanDrv_driver_5E3A5AD3</NAME>
+              <NAME>sceWlanGPSetRateControlParam</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x60A078E9</NID>
@@ -6712,7 +6712,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA082E6A2</NID>
-              <NAME>sceWlanDrv_driver_A082E6A2</NAME>
+              <NAME>sceWlanIsWOLActive</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xA9E6A56D</NID>
@@ -6720,7 +6720,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB17481BB</NID>
-              <NAME>sceWlanDrv_driver_B17481BB</NAME>
+              <NAME>sceWlanGPSetRateControlFlag</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xB6A9700D</NID>
@@ -6748,7 +6748,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF713143F</NID>
-              <NAME>sceWlanDrv_driver_F713143F</NAME>
+              <NAME>sceWlanGPGetRateControlStatus</NAME>
             </FUNCTION>
           </FUNCTIONS>
           <VARIABLES/>
@@ -6767,11 +6767,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2D0FAE4E</NID>
-              <NAME>sceWlanDrv_lib_2D0FAE4E</NAME>
+              <NAME>sceWlanGPSetMiscParam</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x40B0AA4A</NID>
-              <NAME>sceWlanDrv_lib_40B0AA4A</NAME>
+              <NAME>sceWlanIsWOLActive</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x482CAE9A</NID>
@@ -6779,7 +6779,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4C14BACA</NID>
-              <NAME>sceWlanDrv_lib_4C14BACA</NAME>
+              <NAME>sceWlanGPGetRateControlStatus</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x4C7F62E0</NID>
@@ -6787,11 +6787,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x56F467CA</NID>
-              <NAME>sceWlanDrv_lib_56F467CA</NAME>
+              <NAME>sceWlanGPGetMiscParam</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x5BAA1FE5</NID>
-              <NAME>sceWlanDrv_lib_5BAA1FE5</NAME>
+              <NAME>sceWlanGPSetRateControlFlag</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x5E7C8D94</NID>
@@ -6815,11 +6815,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x81579D36</NID>
-              <NAME>sceWlanDrv_lib_81579D36</NAME>
+              <NAME>sceWlanGPSetRateControlParam</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x8D5F551B</NID>
-              <NAME>sceWlanDrv_lib_8D5F551B</NAME>
+              <NAME>sceWlanSetNetStackVer</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x9658C9F7</NID>
@@ -8270,15 +8270,15 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7EB57F56</NID>
-              <NAME>sceUmd9660_driver_7EB57F56</NAME>
+              <NAME>sceUmd9660GetL0EndSectorOnDVD</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x887C3193</NID>
-              <NAME>sceUmd9660_driver_887C3193</NAME>
+              <NAME>sceUmd9660GetUserData0LBA4DVD</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xC0933C16</NID>
-              <NAME>sceUmd9660_driver_C0933C16</NAME>
+              <NAME>sceUmd9660GetUserData1LBA4DVD</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xFE3A8B67</NID>
@@ -9567,7 +9567,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x945E45DA</NID>
-              <NAME>SysMemUserForUser_945E45DA</NAME>
+              <NAME>sceKernelGetNpEnv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x1B4217BC</NID>

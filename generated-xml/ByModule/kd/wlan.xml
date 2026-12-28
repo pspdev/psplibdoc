@@ -318,7 +318,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2D0FAE4E</NID>
-              <NAME>sceWlanDrv_driver_2D0FAE4E</NAME>
+              <NAME>sceWlanGPSetMiscParam</NAME>
               <VERSIONS>
                 <VERSION>1.00</VERSION>
                 <VERSION>1.03</VERSION>
@@ -350,7 +350,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x40B0AA4A</NID>
-              <NAME>sceWlanDrv_driver_40B0AA4A</NAME>
+              <NAME>sceWlanIsWOLActive</NAME>
               <VERSIONS>
                 <VERSION>1.00</VERSION>
                 <VERSION>1.03</VERSION>
@@ -414,7 +414,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4C14BACA</NID>
-              <NAME>sceWlanDrv_driver_4C14BACA</NAME>
+              <NAME>sceWlanGPGetRateControlStatus</NAME>
               <VERSIONS>
                 <VERSION>1.00</VERSION>
                 <VERSION>1.03</VERSION>
@@ -478,7 +478,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x56F467CA</NID>
-              <NAME>sceWlanDrv_driver_56F467CA</NAME>
+              <NAME>sceWlanGPGetMiscParam</NAME>
               <VERSIONS>
                 <VERSION>1.00</VERSION>
                 <VERSION>1.03</VERSION>
@@ -510,7 +510,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5BAA1FE5</NID>
-              <NAME>sceWlanDrv_driver_5BAA1FE5</NAME>
+              <NAME>sceWlanGPSetRateControlFlag</NAME>
               <VERSIONS>
                 <VERSION>1.00</VERSION>
                 <VERSION>1.03</VERSION>
@@ -670,7 +670,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x81579D36</NID>
-              <NAME>sceWlanGPPrevEstablishActive</NAME>
+              <NAME>sceWlanGPSetRateControlParam</NAME>
               <VERSIONS>
                 <VERSION>1.00</VERSION>
                 <VERSION>1.03</VERSION>
@@ -926,7 +926,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8D5F551B</NID>
-              <NAME>sceWlanDrv_driver_8D5F551B</NAME>
+              <NAME>sceWlanSetNetStackVer</NAME>
               <VERSIONS>
                 <VERSION>1.50</VERSION>
                 <VERSION>1.51</VERSION>
@@ -1179,7 +1179,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6150A229</NID>
-              <NAME>sceWlanDrv_driver_6150A229</NAME>
+              <NAME>sceWlanIsWOLActive</NAME>
               <VERSIONS>
                 <VERSION>3.70</VERSION>
                 <VERSION>3.71</VERSION>
@@ -1199,7 +1199,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x680FADAE</NID>
-              <NAME>sceWlanDrv_driver_680FADAE</NAME>
+              <NAME>sceWlanGPSetMiscParam</NAME>
               <VERSIONS>
                 <VERSION>3.70</VERSION>
                 <VERSION>3.71</VERSION>
@@ -1229,7 +1229,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x86EEA7A5</NID>
-              <NAME>sceWlanDrv_driver_86EEA7A5</NAME>
+              <NAME>sceWlanGPGetMiscParam</NAME>
               <VERSIONS>
                 <VERSION>3.70</VERSION>
                 <VERSION>3.71</VERSION>
@@ -1239,7 +1239,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x92854F7E</NID>
-              <NAME>sceWlanDrv_driver_92854F7E</NAME>
+              <NAME>sceWlanSetNetStackVer</NAME>
               <VERSIONS>
                 <VERSION>3.70</VERSION>
                 <VERSION>3.71</VERSION>
@@ -1269,7 +1269,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA24D50D5</NID>
-              <NAME>sceWlanDrv_driver_A24D50D5</NAME>
+              <NAME>sceWlanGPSetRateControlParam</NAME>
               <VERSIONS>
                 <VERSION>3.70</VERSION>
                 <VERSION>3.71</VERSION>
@@ -1319,7 +1319,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD742556C</NID>
-              <NAME>sceWlanDrv_driver_D742556C</NAME>
+              <NAME>sceWlanGPGetRateControlStatus</NAME>
               <VERSIONS>
                 <VERSION>3.70</VERSION>
                 <VERSION>3.71</VERSION>
@@ -1329,7 +1329,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xDC824CAF</NID>
-              <NAME>sceWlanDrv_driver_DC824CAF</NAME>
+              <NAME>sceWlanGPSetRateControlFlag</NAME>
               <VERSIONS>
                 <VERSION>3.70</VERSION>
                 <VERSION>3.71</VERSION>
@@ -1424,7 +1424,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4AA07F34</NID>
-              <NAME>sceWlanDrv_driver_4AA07F34</NAME>
+              <NAME>sceWlanGPSetMiscParam</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -1433,7 +1433,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x525F56D4</NID>
-              <NAME>sceWlanDrv_driver_525F56D4</NAME>
+              <NAME>sceWlanSetNetStackVer</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -1460,7 +1460,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x79BD9728</NID>
-              <NAME>sceWlanDrv_driver_79BD9728</NAME>
+              <NAME>sceWlanGPGetRateControlStatus</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -1469,7 +1469,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x80F48E79</NID>
-              <NAME>sceWlanDrv_driver_80F48E79</NAME>
+              <NAME>sceWlanGPSetRateControlParam</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -1595,7 +1595,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE0C2B53D</NID>
-              <NAME>sceWlanDrv_driver_E0C2B53D</NAME>
+              <NAME>sceWlanGPSetRateControlFlag</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -1604,7 +1604,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE4693054</NID>
-              <NAME>sceWlanDrv_driver_E4693054</NAME>
+              <NAME>sceWlanGPGetMiscParam</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -1613,7 +1613,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE6607CBE</NID>
-              <NAME>sceWlanDrv_driver_E6607CBE</NAME>
+              <NAME>sceWlanIsWOLActive</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -1622,7 +1622,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x070FF9DE</NID>
-              <NAME>sceWlanDrv_driver_070FF9DE</NAME>
+              <NAME>sceWlanGPGetRateControlStatus</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -1666,7 +1666,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x34F547F3</NID>
-              <NAME>sceWlanDrv_driver_34F547F3</NAME>
+              <NAME>sceWlanGPSetRateControlFlag</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -1699,7 +1699,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5116F80B</NID>
-              <NAME>sceWlanDrv_driver_5116F80B</NAME>
+              <NAME>sceWlanGPSetMiscParam</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -1754,7 +1754,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x84D5DD84</NID>
-              <NAME>sceWlanDrv_driver_84D5DD84</NAME>
+              <NAME>sceWlanIsWOLActive</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -1809,7 +1809,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA9E20C2B</NID>
-              <NAME>sceWlanDrv_driver_A9E20C2B</NAME>
+              <NAME>sceWlanGPGetMiscParam</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -1853,7 +1853,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xBE9EDC63</NID>
-              <NAME>sceWlanDrv_driver_BE9EDC63</NAME>
+              <NAME>sceWlanSetNetStackVer</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -1908,7 +1908,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xFCAFB9D5</NID>
-              <NAME>sceWlanDrv_driver_FCAFB9D5</NAME>
+              <NAME>sceWlanGPSetRateControlParam</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -1935,7 +1935,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x366FCBC5</NID>
-              <NAME>sceWlanDrv_driver_366FCBC5</NAME>
+              <NAME>sceWlanGPSetRateControlFlag</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -1991,7 +1991,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9363E1A9</NID>
-              <NAME>sceWlanDrv_driver_9363E1A9</NAME>
+              <NAME>sceWlanGPGetMiscParam</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -2015,7 +2015,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x99345158</NID>
-              <NAME>sceWlanDrv_driver_99345158</NAME>
+              <NAME>sceWlanSetNetStackVer</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -2023,7 +2023,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA38E0434</NID>
-              <NAME>sceWlanDrv_driver_A38E0434</NAME>
+              <NAME>sceWlanGPSetRateControlParam</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -2039,7 +2039,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB14372AA</NID>
-              <NAME>sceWlanDrv_driver_B14372AA</NAME>
+              <NAME>sceWlanGPGetRateControlStatus</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -2079,7 +2079,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE26294EC</NID>
-              <NAME>sceWlanGPPrevEstablishActive</NAME>
+              <NAME>sceWlanGPSetMiscParam</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -2127,7 +2127,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF71F2E27</NID>
-              <NAME>sceWlanDrv_driver_F71F2E27</NAME>
+              <NAME>sceWlanIsWOLActive</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -2219,7 +2219,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4356C916</NID>
-              <NAME>sceWlanDrv_driver_4356C916</NAME>
+              <NAME>sceWlanGPGetRateControlStatus</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -2345,7 +2345,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7061DB26</NID>
-              <NAME>sceWlanDrv_driver_7061DB26</NAME>
+              <NAME>sceWlanIsWOLActive</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -2359,7 +2359,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x757EFEA7</NID>
-              <NAME>sceWlanDrv_driver_757EFEA7</NAME>
+              <NAME>sceWlanGPSetRateControlFlag</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -2387,7 +2387,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8158677B</NID>
-              <NAME>sceWlanDrv_driver_8158677B</NAME>
+              <NAME>sceWlanSetNetStackVer</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -2401,7 +2401,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8BF75E97</NID>
-              <NAME>sceWlanGPPrevEstablishActive</NAME>
+              <NAME>sceWlanGPSetMiscParam</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -2429,7 +2429,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8F49EEF6</NID>
-              <NAME>sceWlanDrv_driver_8F49EEF6</NAME>
+              <NAME>sceWlanGPSetRateControlParam</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -2457,7 +2457,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC6005BF9</NID>
-              <NAME>sceWlanDrv_driver_C6005BF9</NAME>
+              <NAME>sceWlanGPGetMiscParam</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -2522,7 +2522,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1174A919</NID>
-              <NAME>sceWlanGPPrevEstablishActive</NAME>
+              <NAME>sceWlanGPGetRateControlStatus</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -2550,14 +2550,14 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3B69C3F4</NID>
-              <NAME>sceWlanDrv_driver_3B69C3F4</NAME>
+              <NAME>sceWlanGPSetMiscParam</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
             </FUNCTION>
             <FUNCTION>
               <NID>0x523CA28F</NID>
-              <NAME>sceWlanDrv_driver_523CA28F</NAME>
+              <NAME>sceWlanSetNetStackVer</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -2571,7 +2571,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x591EB5A9</NID>
-              <NAME>sceWlanDrv_driver_591EB5A9</NAME>
+              <NAME>sceWlanGPSetRateControlParam</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -2641,7 +2641,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9DCB1FA1</NID>
-              <NAME>sceWlanDrv_driver_9DCB1FA1</NAME>
+              <NAME>sceWlanGPGetMiscParam</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -2669,14 +2669,14 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xAE7B3088</NID>
-              <NAME>sceWlanDrv_driver_AE7B3088</NAME>
+              <NAME>sceWlanIsWOLActive</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
             </FUNCTION>
             <FUNCTION>
               <NID>0xAFA8DA64</NID>
-              <NAME>sceWlanDrv_driver_AFA8DA64</NAME>
+              <NAME>sceWlanGPSetRateControlFlag</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -2786,7 +2786,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2F84CD2A</NID>
-              <NAME>sceWlanDrv_driver_2F84CD2A</NAME>
+              <NAME>sceWlanGPSetMiscParam</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -2849,7 +2849,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4735FDEE</NID>
-              <NAME>sceWlanDrv_driver_4735FDEE</NAME>
+              <NAME>sceWlanGPGetMiscParam</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -2876,7 +2876,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x68154217</NID>
-              <NAME>sceWlanDrv_driver_68154217</NAME>
+              <NAME>sceWlanIsWOLActive</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -2939,7 +2939,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x996BCE87</NID>
-              <NAME>sceWlanDrv_driver_996BCE87</NAME>
+              <NAME>sceWlanGPSetRateControlFlag</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -2957,7 +2957,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC9EA77A6</NID>
-              <NAME>sceWlanDrv_driver_C9EA77A6</NAME>
+              <NAME>sceWlanSetNetStackVer</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -2984,7 +2984,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD84017C4</NID>
-              <NAME>sceWlanDrv_driver_D84017C4</NAME>
+              <NAME>sceWlanGPSetRateControlParam</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -2993,7 +2993,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xFF0D5F08</NID>
-              <NAME>sceWlanGPPrevEstablishActive</NAME>
+              <NAME>sceWlanGPGetRateControlStatus</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -3054,7 +3054,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x28228898</NID>
-              <NAME>sceWlanDrv_driver_28228898</NAME>
+              <NAME>sceWlanGPGetRateControlStatus</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -3106,7 +3106,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x424C2192</NID>
-              <NAME>sceWlanDrv_driver_424C2192</NAME>
+              <NAME>sceWlanGPSetRateControlParam</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -3119,7 +3119,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x430B316C</NID>
-              <NAME>sceWlanDrv_driver_430B316C</NAME>
+              <NAME>sceWlanGPSetMiscParam</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -3132,7 +3132,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x476C6C4E</NID>
-              <NAME>sceWlanDrv_driver_476C6C4E</NAME>
+              <NAME>sceWlanGPGetMiscParam</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -3210,7 +3210,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7086BAEF</NID>
-              <NAME>sceWlanDrv_driver_7086BAEF</NAME>
+              <NAME>sceWlanIsWOLActive</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -3275,7 +3275,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB960D66F</NID>
-              <NAME>sceWlanDrv_driver_B960D66F</NAME>
+              <NAME>sceWlanGPSetRateControlFlag</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -3327,7 +3327,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE3CAF3F7</NID>
-              <NAME>sceWlanDrv_driver_E3CAF3F7</NAME>
+              <NAME>sceWlanSetNetStackVer</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -3421,7 +3421,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x041810C3</NID>
-              <NAME>sceWlanDrv_driver_041810C3</NAME>
+              <NAME>sceWlanGPSetMiscParam</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -3485,7 +3485,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x53F89D4E</NID>
-              <NAME>sceWlanDrv_driver_53F89D4E</NAME>
+              <NAME>sceWlanGPGetMiscParam</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -3501,7 +3501,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x561FD176</NID>
-              <NAME>sceWlanDrv_driver_561FD176</NAME>
+              <NAME>sceWlanSetNetStackVer</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -3517,7 +3517,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5E3A5AD3</NID>
-              <NAME>sceWlanDrv_driver_5E3A5AD3</NAME>
+              <NAME>sceWlanGPSetRateControlParam</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -3573,7 +3573,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA082E6A2</NID>
-              <NAME>sceWlanDrv_driver_A082E6A2</NAME>
+              <NAME>sceWlanIsWOLActive</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -3589,7 +3589,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB17481BB</NID>
-              <NAME>sceWlanDrv_driver_B17481BB</NAME>
+              <NAME>sceWlanGPSetRateControlFlag</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -3645,7 +3645,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF713143F</NID>
-              <NAME>sceWlanDrv_driver_F713143F</NAME>
+              <NAME>sceWlanGPGetRateControlStatus</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -3793,7 +3793,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2D0FAE4E</NID>
-              <NAME>sceWlanDrv_lib_2D0FAE4E</NAME>
+              <NAME>sceWlanGPSetMiscParam</NAME>
               <VERSIONS>
                 <VERSION>1.00</VERSION>
                 <VERSION>1.03</VERSION>
@@ -3860,7 +3860,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x40B0AA4A</NID>
-              <NAME>sceWlanDrv_lib_40B0AA4A</NAME>
+              <NAME>sceWlanIsWOLActive</NAME>
               <VERSIONS>
                 <VERSION>1.00</VERSION>
                 <VERSION>1.03</VERSION>
@@ -3994,7 +3994,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4C14BACA</NID>
-              <NAME>sceWlanDrv_lib_4C14BACA</NAME>
+              <NAME>sceWlanGPGetRateControlStatus</NAME>
               <VERSIONS>
                 <VERSION>1.00</VERSION>
                 <VERSION>1.03</VERSION>
@@ -4128,7 +4128,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x56F467CA</NID>
-              <NAME>sceWlanDrv_lib_56F467CA</NAME>
+              <NAME>sceWlanGPGetMiscParam</NAME>
               <VERSIONS>
                 <VERSION>1.00</VERSION>
                 <VERSION>1.03</VERSION>
@@ -4195,7 +4195,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5BAA1FE5</NID>
-              <NAME>sceWlanDrv_lib_5BAA1FE5</NAME>
+              <NAME>sceWlanGPSetRateControlFlag</NAME>
               <VERSIONS>
                 <VERSION>1.00</VERSION>
                 <VERSION>1.03</VERSION>
@@ -4463,7 +4463,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x81579D36</NID>
-              <NAME>sceWlanGPPrevEstablishActive</NAME>
+              <NAME>sceWlanGPSetRateControlParam</NAME>
               <VERSIONS>
                 <VERSION>1.00</VERSION>
                 <VERSION>1.03</VERSION>
@@ -4865,7 +4865,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8D5F551B</NID>
-              <NAME>sceWlanDrv_lib_8D5F551B</NAME>
+              <NAME>sceWlanSetNetStackVer</NAME>
               <VERSIONS>
                 <VERSION>1.50</VERSION>
                 <VERSION>1.51</VERSION>

@@ -2199,11 +2199,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9EDB1390</NID>
-              <NAME>sceKermit_driver_9EDB1390</NAME>
+              <NAME>sceKermitInit</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xDF0CA60E</NID>
-              <NAME>sceKermit_driver_DF0CA60E</NAME>
+              <NAME>sceKermitEnd</NAME>
             </FUNCTION>
           </FUNCTIONS>
           <VARIABLES/>
@@ -2788,7 +2788,7 @@
           <FUNCTIONS>
             <FUNCTION>
               <NID>0x493F2EEC</NID>
-              <NAME>sceKermitHostfs_driver_493F2EEC</NAME>
+              <NAME>sceKermitHostfsInit</NAME>
             </FUNCTION>
           </FUNCTIONS>
           <VARIABLES/>
@@ -2970,11 +2970,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xCDBED410</NID>
-              <NAME>sceDdrWriteMaxAllocate</NAME>
+              <NAME>sceDdrSetupDllDelayManual</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xD48CC758</NID>
-              <NAME>sceDdr_driver_D48CC758</NAME>
+              <NAME>sceDdrSetupEmcRowColumn</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xD8910A05</NID>
@@ -4250,23 +4250,23 @@
           <FUNCTIONS>
             <FUNCTION>
               <NID>0x257F8893</NID>
-              <NAME>sceMeAudio_driver_257F8893</NAME>
+              <NAME>ME_Audio_Decode</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x7E62816E</NID>
-              <NAME>sceMeAudio_driver_7E62816E</NAME>
+              <NAME>ME_Audio_Open</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xB772194A</NID>
-              <NAME>sceMeAudio_driver_B772194A</NAME>
+              <NAME>ME_Audio_Init_MonoOut</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xD7545AA4</NID>
-              <NAME>sceMeAudio_driver_D7545AA4</NAME>
+              <NAME>ME_Audio_IOCtrl</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xF268A558</NID>
-              <NAME>sceMeAudio_driver_F268A558</NAME>
+              <NAME>ME_Audio_Init</NAME>
             </FUNCTION>
           </FUNCTIONS>
           <VARIABLES/>
@@ -4346,19 +4346,19 @@
           <FUNCTIONS>
             <FUNCTION>
               <NID>0x1E363FB3</NID>
-              <NAME>sceMeVideo_driver_1E363FB3</NAME>
+              <NAME>ME_Video_Init</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x8400054B</NID>
-              <NAME>sceMeVideo_driver_8400054B</NAME>
+              <NAME>ME_Video_Stop</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x8D897F60</NID>
-              <NAME>sceMeVideo_driver_8D897F60</NAME>
+              <NAME>ME_Video_Open</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x95CA43DB</NID>
-              <NAME>sceMeVideo_driver_95CA43DB</NAME>
+              <NAME>ME_Video_Delete</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x9696FAA5</NID>
@@ -4366,11 +4366,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB3BAF5D3</NID>
-              <NAME>sceMeVideo_driver_B3BAF5D3</NAME>
+              <NAME>ME_Video_Decode</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xB66EE7F5</NID>
-              <NAME>sceMeVideo_driver_B66EE7F5</NAME>
+              <NAME>ME_Video_IOCtrl</NAME>
             </FUNCTION>
           </FUNCTIONS>
           <VARIABLES/>
@@ -4389,7 +4389,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1E363FB3</NID>
-              <NAME>sceMeWrapper_driver_1E363FB3</NAME>
+              <NAME>ME_Video_Init</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x1F5F6D21</NID>
@@ -4397,7 +4397,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x257F8893</NID>
-              <NAME>sceMeWrapper_driver_257F8893</NAME>
+              <NAME>ME_Audio_Decode</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x5331B4E8</NID>
@@ -4405,11 +4405,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7E62816E</NID>
-              <NAME>sceMeWrapper_driver_7E62816E</NAME>
+              <NAME>ME_Audio_Open</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x8400054B</NID>
-              <NAME>sceMeWrapper_driver_8400054B</NAME>
+              <NAME>ME_Video_Stop</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x84F74FD7</NID>
@@ -4417,7 +4417,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8D897F60</NID>
-              <NAME>sceMeWrapper_driver_8D897F60</NAME>
+              <NAME>ME_Video_Open</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x90F1F5C1</NID>
@@ -4425,7 +4425,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x95CA43DB</NID>
-              <NAME>sceMeWrapper_driver_95CA43DB</NAME>
+              <NAME>ME_Video_Delete</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x9696FAA5</NID>
@@ -4437,11 +4437,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB3BAF5D3</NID>
-              <NAME>sceMeWrapper_driver_B3BAF5D3</NAME>
+              <NAME>ME_Video_Decode</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xB66EE7F5</NID>
-              <NAME>sceMeWrapper_driver_B66EE7F5</NAME>
+              <NAME>ME_Video_IOCtrl</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xB7F19C03</NID>
@@ -4461,11 +4461,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD7545AA4</NID>
-              <NAME>sceMeWrapper_driver_D7545AA4</NAME>
+              <NAME>ME_Audio_IOCtrl</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xF268A558</NID>
-              <NAME>sceMeWrapper_driver_F268A558</NAME>
+              <NAME>ME_Audio_Init</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xF70FFB2E</NID>
@@ -6477,15 +6477,15 @@
           <FUNCTIONS>
             <FUNCTION>
               <NID>0x63342C0F</NID>
-              <NAME>sceUmd9660_driver_63342C0F</NAME>
+              <NAME>sceUmd9660GetUserData0LBA4DVD</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x6FFFEE54</NID>
-              <NAME>sceUmd9660_driver_6FFFEE54</NAME>
+              <NAME>sceUmd9660GetUserData1LBA4DVD</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x7CB291E3</NID>
-              <NAME>sceUmd9660_driver_7CB291E3</NAME>
+              <NAME>sceUmd9660GetL0EndSectorOnDVD</NAME>
             </FUNCTION>
           </FUNCTIONS>
           <VARIABLES/>
@@ -9019,7 +9019,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x945E45DA</NID>
-              <NAME>SysMemUserForUser_945E45DA</NAME>
+              <NAME>sceKernelGetNpEnv</NAME>
             </FUNCTION>
           </FUNCTIONS>
           <VARIABLES/>

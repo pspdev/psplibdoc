@@ -158,7 +158,7 @@
           <FUNCTIONS>
             <FUNCTION>
               <NID>0x2CAFEFF1</NID>
-              <NAME>sceUsbstor_internal_2CAFEFF1</NAME>
+              <NAME>sceUsbstorUnregisterHdlr</NAME>
               <VERSIONS>
                 <VERSION>1.00</VERSION>
                 <VERSION>1.03</VERSION>
@@ -225,7 +225,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x489E6BF1</NID>
-              <NAME>sceUsbstor_internal_489E6BF1</NAME>
+              <NAME>sceUsbstorRegisterHdlr</NAME>
               <VERSIONS>
                 <VERSION>1.00</VERSION>
                 <VERSION>1.03</VERSION>

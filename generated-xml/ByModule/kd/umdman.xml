@@ -20,7 +20,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0BDD5754</NID>
-              <NAME>sceUmdMan_driver_0BDD5754</NAME>
+              <NAME>sceUmdManGetCommandTimeoutId</NAME>
               <VERSIONS>
                 <VERSION>1.00</VERSION>
                 <VERSION>1.03</VERSION>
@@ -333,7 +333,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1CB85F05</NID>
-              <NAME>sceUmdMan_driver_1CB85F05</NAME>
+              <NAME>sceUmdManGetStateMachineError</NAME>
               <VERSIONS>
                 <VERSION>1.00</VERSION>
                 <VERSION>1.03</VERSION>
@@ -600,7 +600,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x43255AD6</NID>
-              <NAME>sceUmdMan_driver_43255AD6</NAME>
+              <NAME>sceUmdManSetStateMachineError</NAME>
               <VERSIONS>
                 <VERSION>1.00</VERSION>
                 <VERSION>1.03</VERSION>
@@ -1222,7 +1222,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7E2A680C</NID>
-              <NAME>sceUmdMan_driver_7E2A680C</NAME>
+              <NAME>sceUmdManSetStateMachineStatus</NAME>
               <VERSIONS>
                 <VERSION>1.00</VERSION>
                 <VERSION>1.03</VERSION>
@@ -1752,7 +1752,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC634697D</NID>
-              <NAME>sceUmdMan_driver_C634697D</NAME>
+              <NAME>sceUmdManGetStateMachineStatus</NAME>
               <VERSIONS>
                 <VERSION>1.00</VERSION>
                 <VERSION>1.03</VERSION>
@@ -2278,7 +2278,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF6BE91FC</NID>
-              <NAME>sceUmdMan_driver_F6BE91FC</NAME>
+              <NAME>sceUmdManChangeStateMachineThreadPriority</NAME>
               <VERSIONS>
                 <VERSION>1.00</VERSION>
                 <VERSION>1.03</VERSION>
@@ -3224,7 +3224,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x65D0DEC6</NID>
-              <NAME>sceUmdMan_driver_65D0DEC6</NAME>
+              <NAME>sceUmdManGetVol1StartLBA</NAME>
               <VERSIONS>
                 <VERSION>1.52</VERSION>
                 <VERSION>2.00</VERSION>
@@ -3252,7 +3252,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xEFD566A8</NID>
-              <NAME>sceUmdMan_driver_EFD566A8</NAME>
+              <NAME>sceUmdManUseUMDInMsUsbWlan</NAME>
               <VERSIONS>
                 <VERSION>1.52</VERSION>
                 <VERSION>2.00</VERSION>
@@ -3353,7 +3353,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x528503B3</NID>
-              <NAME>sceUmdMan_driver_528503B3</NAME>
+              <NAME>sceUmdManGetErrorCodeFromSenseCode</NAME>
               <VERSIONS>
                 <VERSION>2.70</VERSION>
                 <VERSION>2.71</VERSION>
@@ -3376,7 +3376,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5FB669CE</NID>
-              <NAME>sceUmdMan_driver_5FB669CE</NAME>
+              <NAME>sceUmdManSetMediaOutTiming</NAME>
               <VERSIONS>
                 <VERSION>2.70</VERSION>
                 <VERSION>2.71</VERSION>
@@ -3422,7 +3422,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x85AEA6C5</NID>
-              <NAME>sceUmdMan_driver_85AEA6C5</NAME>
+              <NAME>sceUmdManGetMediaOutTiming</NAME>
               <VERSIONS>
                 <VERSION>2.70</VERSION>
                 <VERSION>2.71</VERSION>
@@ -3647,7 +3647,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3483AF9F</NID>
-              <NAME>sceUmdMan_driver_3483AF9F</NAME>
+              <NAME>sceUmdManGetVol1StartLBA</NAME>
               <VERSIONS>
                 <VERSION>3.70</VERSION>
                 <VERSION>3.71</VERSION>
@@ -3677,7 +3677,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3CF29325</NID>
-              <NAME>sceUmdMan_driver_3CF29325</NAME>
+              <NAME>sceUmdManChangeStateMachineThreadPriority</NAME>
               <VERSIONS>
                 <VERSION>3.70</VERSION>
                 <VERSION>3.71</VERSION>
@@ -3907,7 +3907,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8BA78CD7</NID>
-              <NAME>sceUmdMan_driver_8BA78CD7</NAME>
+              <NAME>sceUmdManUseUMDInMsUsbWlan</NAME>
               <VERSIONS>
                 <VERSION>3.70</VERSION>
                 <VERSION>3.71</VERSION>
@@ -4137,7 +4137,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC587409E</NID>
-              <NAME>sceUmdMan_driver_C587409E</NAME>
+              <NAME>sceUmdManGetErrorCodeFromSenseCode</NAME>
               <VERSIONS>
                 <VERSION>3.70</VERSION>
                 <VERSION>3.71</VERSION>
@@ -4177,7 +4177,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD64DFD57</NID>
-              <NAME>sceUmdMan_driver_D64DFD57</NAME>
+              <NAME>sceUmdManGetMediaOutTiming</NAME>
               <VERSIONS>
                 <VERSION>3.70</VERSION>
                 <VERSION>3.71</VERSION>
@@ -4197,7 +4197,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE441A7BB</NID>
-              <NAME>sceUmdMan_driver_E441A7BB</NAME>
+              <NAME>sceUmdManSetMediaOutTiming</NAME>
               <VERSIONS>
                 <VERSION>3.70</VERSION>
                 <VERSION>3.71</VERSION>
@@ -4284,7 +4284,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0D4CDDFF</NID>
-              <NAME>sceUmdMan_driver_0D4CDDFF</NAME>
+              <NAME>sceUmdManSetMediaOutTiming</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -4500,7 +4500,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x53D6D63B</NID>
-              <NAME>sceUmdMan_driver_53D6D63B</NAME>
+              <NAME>sceUmdManGetVol1StartLBA</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -4527,7 +4527,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x603CF9B7</NID>
-              <NAME>sceUmdMan_driver_603CF9B7</NAME>
+              <NAME>sceUmdManUseUMDInMsUsbWlan</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -4725,7 +4725,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x96C3E98C</NID>
-              <NAME>sceUmdMan_driver_96C3E98C</NAME>
+              <NAME>sceUmdManGetErrorCodeFromSenseCode</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -4788,7 +4788,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC608B329</NID>
-              <NAME>sceUmdManGetCommandTimerFlag</NAME>
+              <NAME>sceUmdManGetMediaOutTiming</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -4860,7 +4860,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE7693402</NID>
-              <NAME>sceUmdMan_driver_E7693402</NAME>
+              <NAME>sceUmdManChangeStateMachineThreadPriority</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -4982,7 +4982,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0B23DE62</NID>
-              <NAME>sceUmdMan_driver_0B23DE62</NAME>
+              <NAME>sceUmdManGetMediaOutTiming</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -5103,7 +5103,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2EFE542C</NID>
-              <NAME>sceUmdMan_driver_2EFE542C</NAME>
+              <NAME>sceUmdManSetMediaOutTiming</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -5125,7 +5125,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x342A3877</NID>
-              <NAME>sceUmdMan_driver_342A3877</NAME>
+              <NAME>sceUmdManChangeStateMachineThreadPriority</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -5345,7 +5345,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9566B5DC</NID>
-              <NAME>sceUmdMan_driver_9566B5DC</NAME>
+              <NAME>sceUmdManGetErrorCodeFromSenseCode</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -5389,7 +5389,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9C0731F9</NID>
-              <NAME>sceUmdMan_driver_9C0731F9</NAME>
+              <NAME>sceUmdManUseUMDInMsUsbWlan</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -5609,7 +5609,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xDF22A0E2</NID>
-              <NAME>sceUmdMan_driver_DF22A0E2</NAME>
+              <NAME>sceUmdManGetVol1StartLBA</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -5921,7 +5921,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x568A0259</NID>
-              <NAME>sceUmdMan_driver_568A0259</NAME>
+              <NAME>sceUmdManChangeStateMachineThreadPriority</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -5937,7 +5937,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5C004711</NID>
-              <NAME>sceUmdMan_driver_5C004711</NAME>
+              <NAME>sceUmdManGetErrorCodeFromSenseCode</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -5953,7 +5953,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x628451F9</NID>
-              <NAME>sceUmdMan_driver_628451F9</NAME>
+              <NAME>sceUmdManGetVol1StartLBA</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -6049,7 +6049,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA5B442EC</NID>
-              <NAME>sceUmdMan_driver_A5B442EC</NAME>
+              <NAME>sceUmdManUseUMDInMsUsbWlan</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -6177,7 +6177,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xEBF3483A</NID>
-              <NAME>sceUmdMan_driver_EBF3483A</NAME>
+              <NAME>sceUmdManSetMediaOutTiming</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -6209,7 +6209,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF0E260B0</NID>
-              <NAME>sceUmdMan_driver_F0E260B0</NAME>
+              <NAME>sceUmdManGetMediaOutTiming</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -6455,7 +6455,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2F08F01A</NID>
-              <NAME>sceUmdMan_driver_2F08F01A</NAME>
+              <NAME>sceUmdManUseUMDInMsUsbWlan</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -6539,7 +6539,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x408EBD3F</NID>
-              <NAME>sceUmdMan_driver_408EBD3F</NAME>
+              <NAME>sceUmdManChangeStateMachineThreadPriority</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -6665,7 +6665,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6A0A4364</NID>
-              <NAME>sceUmdMan_driver_6A0A4364</NAME>
+              <NAME>sceUmdManGetErrorCodeFromSenseCode</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -6833,7 +6833,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9DACB12D</NID>
-              <NAME>sceUmdMan_driver_9DACB12D</NAME>
+              <NAME>sceUmdManSetMediaOutTiming</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -7071,7 +7071,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xCF1F355A</NID>
-              <NAME>sceUmdMan_driver_CF1F355A</NAME>
+              <NAME>sceUmdManGetMediaOutTiming</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -7169,7 +7169,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xEEF6849E</NID>
-              <NAME>sceUmdMan_driver_EEF6849E</NAME>
+              <NAME>sceUmdManGetVol1StartLBA</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -7295,7 +7295,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x15441CF7</NID>
-              <NAME>sceUmdMan_driver_15441CF7</NAME>
+              <NAME>sceUmdManChangeStateMachineThreadPriority</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -7351,7 +7351,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3ADA3E72</NID>
-              <NAME>sceUmdMan_driver_3ADA3E72</NAME>
+              <NAME>sceUmdManGetMediaOutTiming</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -7428,7 +7428,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5F579FDF</NID>
-              <NAME>sceUmdMan_driver_5F579FDF</NAME>
+              <NAME>sceUmdManGetErrorCodeFromSenseCode</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -7547,7 +7547,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9A5DEDCF</NID>
-              <NAME>sceUmdMan_driver_9A5DEDCF</NAME>
+              <NAME>sceUmdManGetVol1StartLBA</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -7673,7 +7673,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xDAB50720</NID>
-              <NAME>sceUmdMan_driver_DAB50720</NAME>
+              <NAME>sceUmdManSetMediaOutTiming</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -7743,7 +7743,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xFA070AC3</NID>
-              <NAME>sceUmdMan_driver_FA070AC3</NAME>
+              <NAME>sceUmdManUseUMDInMsUsbWlan</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -7821,7 +7821,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x143EC521</NID>
-              <NAME>sceUmdMan_driver_143EC521</NAME>
+              <NAME>sceUmdManGetErrorCodeFromSenseCode</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -7875,7 +7875,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2B67424C</NID>
-              <NAME>sceUmdMan_driver_2B67424C</NAME>
+              <NAME>sceUmdManGetMediaOutTiming</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -7911,7 +7911,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3C5CA657</NID>
-              <NAME>sceUmdMan_driver_3C5CA657</NAME>
+              <NAME>sceUmdManChangeStateMachineThreadPriority</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -8055,7 +8055,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6DD4A511</NID>
-              <NAME>sceUmdMan_driver_6DD4A511</NAME>
+              <NAME>sceUmdManSetMediaOutTiming</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -8154,7 +8154,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA2B4C3D6</NID>
-              <NAME>sceUmdMan_driver_A2B4C3D6</NAME>
+              <NAME>sceUmdManGetVol1StartLBA</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -8253,7 +8253,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xCE1C0970</NID>
-              <NAME>sceUmdMan_driver_CE1C0970</NAME>
+              <NAME>sceUmdManUseUMDInMsUsbWlan</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -8487,7 +8487,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x21F1F1A0</NID>
-              <NAME>sceUmdMan_driver_21F1F1A0</NAME>
+              <NAME>sceUmdManSetMediaOutTiming</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -8617,7 +8617,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x51DA8917</NID>
-              <NAME>sceUmdMan_driver_51DA8917</NAME>
+              <NAME>sceUmdManGetVol1StartLBA</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -8630,7 +8630,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x54444900</NID>
-              <NAME>sceUmdMan_driver_54444900</NAME>
+              <NAME>sceUmdManUseUMDInMsUsbWlan</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -8838,7 +8838,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x86FF362C</NID>
-              <NAME>sceUmdMan_driver_86FF362C</NAME>
+              <NAME>sceUmdManChangeStateMachineThreadPriority</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -8877,7 +8877,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8934675D</NID>
-              <NAME>sceUmdMan_driver_8934675D</NAME>
+              <NAME>sceUmdManGetErrorCodeFromSenseCode</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -8929,7 +8929,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x96141A73</NID>
-              <NAME>sceUmdMan_driver_96141A73</NAME>
+              <NAME>sceUmdManGetMediaOutTiming</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -9223,7 +9223,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0F648A61</NID>
-              <NAME>sceUmdMan_driver_0F648A61</NAME>
+              <NAME>sceUmdManGetMediaOutTiming</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -9255,7 +9255,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x266580BB</NID>
-              <NAME>sceUmdMan_driver_266580BB</NAME>
+              <NAME>sceUmdManChangeStateMachineThreadPriority</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -9271,7 +9271,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x291AE376</NID>
-              <NAME>sceUmdMan_driver_291AE376</NAME>
+              <NAME>sceUmdManUseUMDInMsUsbWlan</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -9455,7 +9455,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x806CE160</NID>
-              <NAME>sceUmdMan_driver_806CE160</NAME>
+              <NAME>sceUmdManSetMediaOutTiming</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -9599,7 +9599,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC8D137FA</NID>
-              <NAME>sceUmdMan_driver_C8D137FA</NAME>
+              <NAME>sceUmdManGetErrorCodeFromSenseCode</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -9695,7 +9695,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF31D8208</NID>
-              <NAME>sceUmdMan_driver_F31D8208</NAME>
+              <NAME>sceUmdManGetVol1StartLBA</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>

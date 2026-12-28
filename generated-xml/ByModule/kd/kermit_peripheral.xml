@@ -191,7 +191,7 @@
           <FUNCTIONS>
             <FUNCTION>
               <NID>0x1613D306</NID>
-              <NAME>sceKermitPeripheral_driver_1613D306</NAME>
+              <NAME>sceKermitPeripheralRtcGetCurrentTick</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -234,7 +234,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA5395F0F</NID>
-              <NAME>sceKermitPeripheral_driver_A5395F0F</NAME>
+              <NAME>sceKermitPeripheralEnd</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -277,7 +277,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xCD59C607</NID>
-              <NAME>sceKermitPeripheral_driver_CD59C607</NAME>
+              <NAME>sceKermitPeripheralInit</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -320,7 +320,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1764B6CF</NID>
-              <NAME>sceKermitPeripheral_driver_1764B6CF</NAME>
+              <NAME>sceKermitPeripheralIdStorageLookup</NAME>
               <VERSIONS>
                 <VERSION>vita-0.995</VERSION>
                 <VERSION>vita-0.996</VERSION>
@@ -362,7 +362,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xAEC83435</NID>
-              <NAME>sceKermitPeripheral_driver_AEC83435</NAME>
+              <NAME>sceKermitPeripheralAudioRouting</NAME>
               <VERSIONS>
                 <VERSION>vita-0.996</VERSION>
                 <VERSION>vita-1.03</VERSION>
@@ -523,7 +523,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3943440D</NID>
-              <NAME>sceKermitPeripheral_driver_3943440D</NAME>
+              <NAME>sceKermitPeripheralPowerFreq</NAME>
               <VERSIONS>
                 <VERSION>vita-1.50</VERSION>
                 <VERSION>vita-1.51</VERSION>
@@ -559,7 +559,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x434D0081</NID>
-              <NAME>sceKermitPeripheral_driver_434D0081</NAME>
+              <NAME>sceKermitPeripheralExitGame</NAME>
               <VERSIONS>
                 <VERSION>vita-1.50</VERSION>
                 <VERSION>vita-1.51</VERSION>
@@ -631,7 +631,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC4C688DD</NID>
-              <NAME>sceKermitPeripheral_driver_C4C688DD</NAME>
+              <NAME>sceKermitPeripheralRequestSuspend</NAME>
               <VERSIONS>
                 <VERSION>vita-1.50</VERSION>
                 <VERSION>vita-1.51</VERSION>
@@ -715,7 +715,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x62255652</NID>
-              <NAME>sceKermitPeripheral_driver_62255652</NAME>
+              <NAME>sceKermitPeripheralRtcAccumulativeTime</NAME>
               <VERSIONS>
                 <VERSION>vita-1.80</VERSION>
                 <VERSION>vita-1.81</VERSION>
@@ -756,7 +756,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3A715A8D</NID>
-              <NAME>sceKermitPeripheral_driver_3A715A8D</NAME>
+              <NAME>sceKermitPeripheralIsToolMode</NAME>
               <VERSIONS>
                 <VERSION>vita-2.00</VERSION>
                 <VERSION>vita-2.01</VERSION>
@@ -802,7 +802,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB40F63C7</NID>
-              <NAME>sceKermitPeripheral_driver_B40F63C7</NAME>
+              <NAME>sceKermitPeripheralRtcGetCurrentSecureTick</NAME>
               <VERSIONS>
                 <VERSION>vita-2.10</VERSION>
                 <VERSION>vita-2.11</VERSION>
@@ -820,7 +820,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x20ED5B0D</NID>
-              <NAME>sceKermitPeripheral_driver_20ED5B0D</NAME>
+              <NAME>sceKermitPeripheralSetActuator</NAME>
               <VERSIONS>
                 <VERSION>vita-2.50</VERSION>
                 <VERSION>vita-2.60</VERSION>
@@ -835,7 +835,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x29F237DA</NID>
-              <NAME>sceKermitPeripheral_driver_29F237DA</NAME>
+              <NAME>sceKermitPeripheralGetDeviceInfo</NAME>
               <VERSIONS>
                 <VERSION>vita-2.50</VERSION>
                 <VERSION>vita-2.60</VERSION>

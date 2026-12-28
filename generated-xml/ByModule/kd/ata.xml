@@ -394,7 +394,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4222D6F3</NID>
-              <NAME>sceAta_driver_4222D6F3</NAME>
+              <NAME>sceAtaAhbIDEResetAssert</NAME>
               <VERSIONS>
                 <VERSION>1.00</VERSION>
                 <VERSION>1.03</VERSION>
@@ -469,7 +469,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4D225674</NID>
-              <NAME>sceAta_driver_4D225674</NAME>
+              <NAME>sceAtaAhbIDEResetNegate</NAME>
               <VERSIONS>
                 <VERSION>1.00</VERSION>
                 <VERSION>1.03</VERSION>
@@ -568,7 +568,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x638EEA14</NID>
-              <NAME>sceAta_driver_638EEA14</NAME>
+              <NAME>sceAtaRegisterMediumPresentCallBack</NAME>
               <VERSIONS>
                 <VERSION>1.00</VERSION>
                 <VERSION>1.03</VERSION>
@@ -600,7 +600,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x689FCB7D</NID>
-              <NAME>sceAta_driver_689FCB7D</NAME>
+              <NAME>sceAtaSetIordyIntr</NAME>
               <VERSIONS>
                 <VERSION>1.00</VERSION>
                 <VERSION>1.03</VERSION>
@@ -798,7 +798,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x76C0923D</NID>
-              <NAME>sceAta_driver_76C0923D</NAME>
+              <NAME>sceAtaAhbGetAHBusMaster</NAME>
               <VERSIONS>
                 <VERSION>1.00</VERSION>
                 <VERSION>1.03</VERSION>
@@ -1268,7 +1268,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB5982381</NID>
-              <NAME>sceAta_driver_B5982381</NAME>
+              <NAME>sceAtaUnRegisterMediumPresentCallBack</NAME>
               <VERSIONS>
                 <VERSION>1.00</VERSION>
                 <VERSION>1.03</VERSION>
@@ -1460,7 +1460,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC144826E</NID>
-              <NAME>sceAta_driver_C144826E</NAME>
+              <NAME>sceAtaSetCreatAtapiCmd</NAME>
               <VERSIONS>
                 <VERSION>1.00</VERSION>
                 <VERSION>1.03</VERSION>
@@ -1805,7 +1805,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE3E1EED7</NID>
-              <NAME>sceAta_driver_E3E1EED7</NAME>
+              <NAME>sceAtaAhbSetAHBusMaster</NAME>
               <VERSIONS>
                 <VERSION>1.00</VERSION>
                 <VERSION>1.03</VERSION>
@@ -1885,7 +1885,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF61EAFC0</NID>
-              <NAME>sceAta_driver_F61EAFC0</NAME>
+              <NAME>sceAtaAhbSetAHBMasterCtl</NAME>
               <VERSIONS>
                 <VERSION>1.00</VERSION>
                 <VERSION>1.03</VERSION>
@@ -2510,7 +2510,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3AFFD484</NID>
-              <NAME>sceAta_driver_3AFFD484</NAME>
+              <NAME>sceAtaUnRegisterMediumPresentCallBack</NAME>
               <VERSIONS>
                 <VERSION>3.70</VERSION>
                 <VERSION>3.71</VERSION>
@@ -2600,7 +2600,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6A921826</NID>
-              <NAME>sceAta_driver_6A921826</NAME>
+              <NAME>sceAtaAhbSetAHBusMaster</NAME>
               <VERSIONS>
                 <VERSION>3.70</VERSION>
                 <VERSION>3.71</VERSION>
@@ -2690,7 +2690,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x93505AC1</NID>
-              <NAME>sceAta_driver_93505AC1</NAME>
+              <NAME>sceAtaAhbSetAHBMasterCtl</NAME>
               <VERSIONS>
                 <VERSION>3.70</VERSION>
                 <VERSION>3.71</VERSION>
@@ -2700,7 +2700,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x956586C4</NID>
-              <NAME>sceAta_driver_956586C4</NAME>
+              <NAME>sceAtaRegisterMediumPresentCallBack</NAME>
               <VERSIONS>
                 <VERSION>3.70</VERSION>
                 <VERSION>3.71</VERSION>
@@ -2850,7 +2850,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE57D3109</NID>
-              <NAME>sceAta_driver_E57D3109</NAME>
+              <NAME>sceAtaAhbGetAHBusMaster</NAME>
               <VERSIONS>
                 <VERSION>3.70</VERSION>
                 <VERSION>3.71</VERSION>
@@ -2880,7 +2880,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF42769CC</NID>
-              <NAME>sceAta_driver_F42769CC</NAME>
+              <NAME>sceAtaSetIordyIntr</NAME>
               <VERSIONS>
                 <VERSION>3.70</VERSION>
                 <VERSION>3.71</VERSION>
@@ -2908,7 +2908,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x17422EF4</NID>
-              <NAME>sceAta_driver_17422EF4</NAME>
+              <NAME>sceAtaAhbSetAHBMasterCtl</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -2917,7 +2917,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x183DAF03</NID>
-              <NAME>sceAta_driver_183DAF03</NAME>
+              <NAME>sceAtaUnRegisterMediumPresentCallBack</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -2980,7 +2980,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x44FB44AA</NID>
-              <NAME>sceAta_driver_44FB44AA</NAME>
+              <NAME>sceAtaSetIordyIntr</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -3133,7 +3133,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x87AC2886</NID>
-              <NAME>sceAta_driver_87AC2886</NAME>
+              <NAME>sceAtaAhbSetAHBusMaster</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -3178,7 +3178,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB89DE647</NID>
-              <NAME>sceAta_driver_B89DE647</NAME>
+              <NAME>sceAtaAhbGetAHBusMaster</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -3268,7 +3268,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF6E07CC9</NID>
-              <NAME>sceAta_driver_F6E07CC9</NAME>
+              <NAME>sceAtaRegisterMediumPresentCallBack</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -3308,7 +3308,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0C735AE0</NID>
-              <NAME>sceAta_driver_0C735AE0</NAME>
+              <NAME>sceAtaRegisterMediumPresentCallBack</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -3385,7 +3385,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3DCECCFA</NID>
-              <NAME>sceAta_driver_3DCECCFA</NAME>
+              <NAME>sceAtaAhbSetAHBusMaster</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -3462,7 +3462,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5AFB46D5</NID>
-              <NAME>sceAta_driver_5AFB46D5</NAME>
+              <NAME>sceAtaAhbSetAHBMasterCtl</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -3528,7 +3528,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7FC03E54</NID>
-              <NAME>sceAta_driver_7FC03E54</NAME>
+              <NAME>sceAtaSetIordyIntr</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -3704,7 +3704,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xDD3D952B</NID>
-              <NAME>sceAta_driver_DD3D952B</NAME>
+              <NAME>sceAtaAhbGetAHBusMaster</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -3866,7 +3866,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5D5089A6</NID>
-              <NAME>sceAta_driver_5D5089A6</NAME>
+              <NAME>sceAtaRegisterMediumPresentCallBack</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -3882,7 +3882,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x643CF76B</NID>
-              <NAME>sceAta_driver_643CF76B</NAME>
+              <NAME>sceAtaSetIordyIntr</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -3970,7 +3970,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA8DCF1BF</NID>
-              <NAME>sceAta_driver_A8DCF1BF</NAME>
+              <NAME>sceAtaAhbSetAHBusMaster</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -4026,7 +4026,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD8C5CA8C</NID>
-              <NAME>sceAta_driver_D8C5CA8C</NAME>
+              <NAME>sceAtaAhbGetAHBusMaster</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -4114,7 +4114,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xFE19310D</NID>
-              <NAME>sceAta_driver_FE19310D</NAME>
+              <NAME>sceAtaAhbSetAHBMasterCtl</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -4136,7 +4136,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0AC8F250</NID>
-              <NAME>sceAta_driver_0AC8F250</NAME>
+              <NAME>sceAtaAhbSetAHBMasterCtl</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -4234,7 +4234,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3AE54125</NID>
-              <NAME>sceAta_driver_3AE54125</NAME>
+              <NAME>sceAtaSetIordyIntr</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -4248,7 +4248,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x40EB3E33</NID>
-              <NAME>sceAta_driver_40EB3E33</NAME>
+              <NAME>sceAtaAhbGetAHBusMaster</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -4332,7 +4332,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x703189EB</NID>
-              <NAME>sceAta_driver_703189EB</NAME>
+              <NAME>sceAtaRegisterMediumPresentCallBack</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -4500,7 +4500,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA8704EAE</NID>
-              <NAME>sceAta_driver_A8704EAE</NAME>
+              <NAME>sceAtaAhbSetAHBusMaster</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -4829,7 +4829,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x55BC549B</NID>
-              <NAME>sceAta_driver_55BC549B</NAME>
+              <NAME>sceAtaRegisterMediumPresentCallBack</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -4850,7 +4850,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7BB25790</NID>
-              <NAME>sceAta_driver_7BB25790</NAME>
+              <NAME>sceAtaAhbGetAHBusMaster</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -4920,7 +4920,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA20FA432</NID>
-              <NAME>sceAta_driver_A20FA432</NAME>
+              <NAME>sceAtaSetIordyIntr</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -4976,7 +4976,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD5EE550F</NID>
-              <NAME>sceAta_driver_D5EE550F</NAME>
+              <NAME>sceAtaAhbSetAHBMasterCtl</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -4997,7 +4997,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xDF755BA3</NID>
-              <NAME>sceAta_driver_DF755BA3</NAME>
+              <NAME>sceAtaAhbSetAHBusMaster</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -5127,7 +5127,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2D7BE5BB</NID>
-              <NAME>sceAta_driver_2D7BE5BB</NAME>
+              <NAME>sceAtaAhbSetAHBusMaster</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -5163,7 +5163,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3C672385</NID>
-              <NAME>sceAta_driver_3C672385</NAME>
+              <NAME>sceAtaRegisterMediumPresentCallBack</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -5271,7 +5271,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7AA33791</NID>
-              <NAME>sceAta_driver_7AA33791</NAME>
+              <NAME>sceAtaAhbSetAHBMasterCtl</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -5334,7 +5334,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB06EA941</NID>
-              <NAME>sceAta_driver_B06EA941</NAME>
+              <NAME>sceAtaSetIordyIntr</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -5397,7 +5397,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF973336F</NID>
-              <NAME>sceAta_driver_F973336F</NAME>
+              <NAME>sceAtaAhbGetAHBusMaster</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -5520,7 +5520,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x24187E12</NID>
-              <NAME>sceAta_driver_24187E12</NAME>
+              <NAME>sceAtaAhbGetAHBusMaster</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -5533,7 +5533,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x27AF6FC1</NID>
-              <NAME>sceAta_driver_27AF6FC1</NAME>
+              <NAME>sceAtaRegisterMediumPresentCallBack</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -5546,7 +5546,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2BD69FCA</NID>
-              <NAME>sceAta_driver_2BD69FCA</NAME>
+              <NAME>sceAtaAhbSetAHBusMaster</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -5598,7 +5598,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x507A1225</NID>
-              <NAME>sceAta_driver_507A1225</NAME>
+              <NAME>sceAtaAhbSetAHBMasterCtl</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -5858,7 +5858,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB7FF88DE</NID>
-              <NAME>sceAta_driver_B7FF88DE</NAME>
+              <NAME>sceAtaSetIordyIntr</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -6190,7 +6190,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x649D9DC2</NID>
-              <NAME>sceAta_driver_649D9DC2</NAME>
+              <NAME>sceAtaSetIordyIntr</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -6206,7 +6206,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x80FFF6B3</NID>
-              <NAME>sceAta_driver_80FFF6B3</NAME>
+              <NAME>sceAtaAhbGetAHBusMaster</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -6246,7 +6246,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA06499E5</NID>
-              <NAME>sceAta_driver_A06499E5</NAME>
+              <NAME>sceAtaAhbSetAHBMasterCtl</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -6254,7 +6254,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA52D77C0</NID>
-              <NAME>sceAta_driver_A52D77C0</NAME>
+              <NAME>sceAtaAhbSetAHBusMaster</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -6286,7 +6286,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB13F6489</NID>
-              <NAME>sceAta_driver_B13F6489</NAME>
+              <NAME>sceAtaRegisterMediumPresentCallBack</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>

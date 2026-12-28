@@ -61,7 +61,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2C6C3F4C</NID>
-              <NAME>sceUmd9660_driver_2C6C3F4C</NAME>
+              <NAME>sceUmd9660GetL0EndSectorOnDVD</NAME>
               <VERSIONS>
                 <VERSION>1.00</VERSION>
                 <VERSION>1.03</VERSION>
@@ -93,7 +93,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x44EF600C</NID>
-              <NAME>sceUmd9660_driver_44EF600C</NAME>
+              <NAME>sceUmd9660GetUserData0LBA4DVD</NAME>
               <VERSIONS>
                 <VERSION>1.00</VERSION>
                 <VERSION>1.03</VERSION>
@@ -157,7 +157,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC7CD9CE8</NID>
-              <NAME>sceUmd9660_driver_C7CD9CE8</NAME>
+              <NAME>sceUmd9660GetUserData1LBA4DVD</NAME>
               <VERSIONS>
                 <VERSION>1.00</VERSION>
                 <VERSION>1.03</VERSION>
@@ -238,7 +238,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xDB1AC979</NID>
-              <NAME>sceUmd9660_driver_DB1AC979</NAME>
+              <NAME>sceUmd9660SetSpeedOnDVD</NAME>
               <VERSIONS>
                 <VERSION>1.00</VERSION>
                 <VERSION>1.03</VERSION>
@@ -249,7 +249,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF42C0AEE</NID>
-              <NAME>sceUmd9660_driver_F42C0AEE</NAME>
+              <NAME>sceUmd9660GetLastSectorOnDVD</NAME>
               <VERSIONS>
                 <VERSION>1.00</VERSION>
                 <VERSION>1.03</VERSION>
@@ -281,7 +281,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3C150E0D</NID>
-              <NAME>sceUmd9660_driver_3C150E0D</NAME>
+              <NAME>sceUmd9660GetDVDFmtVersion</NAME>
               <VERSIONS>
                 <VERSION>1.52</VERSION>
                 <VERSION>2.00</VERSION>
@@ -292,7 +292,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xCAAFFE8D</NID>
-              <NAME>sceUmd9660_driver_CAAFFE8D</NAME>
+              <NAME>sceUmd9660GetVol1StartLBA4DVD</NAME>
               <VERSIONS>
                 <VERSION>1.52</VERSION>
                 <VERSION>2.00</VERSION>
@@ -401,7 +401,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB23266CA</NID>
-              <NAME>sceUmd9660_driver_B23266CA</NAME>
+              <NAME>sceUmd9660GetUserL0ImgSectorNum4DVD</NAME>
               <VERSIONS>
                 <VERSION>2.70</VERSION>
                 <VERSION>2.71</VERSION>
@@ -429,7 +429,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x32AC17C8</NID>
-              <NAME>sceUmd9660_driver_32AC17C8</NAME>
+              <NAME>sceUmd9660GetUserData1LBA4DVD</NAME>
               <VERSIONS>
                 <VERSION>3.70</VERSION>
                 <VERSION>3.71</VERSION>
@@ -439,7 +439,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x37F409DE</NID>
-              <NAME>sceUmd9660_driver_37F409DE</NAME>
+              <NAME>sceUmd9660GetUserData0LBA4DVD</NAME>
               <VERSIONS>
                 <VERSION>3.70</VERSION>
                 <VERSION>3.71</VERSION>
@@ -469,7 +469,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7C96D442</NID>
-              <NAME>sceUmd9660_driver_7C96D442</NAME>
+              <NAME>sceUmd9660GetVol1StartLBA4DVD</NAME>
               <VERSIONS>
                 <VERSION>3.70</VERSION>
                 <VERSION>3.71</VERSION>
@@ -499,7 +499,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xEF2A1F8A</NID>
-              <NAME>sceUmd9660_driver_EF2A1F8A</NAME>
+              <NAME>sceUmd9660GetL0EndSectorOnDVD</NAME>
               <VERSIONS>
                 <VERSION>3.70</VERSION>
                 <VERSION>3.71</VERSION>
@@ -509,7 +509,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF2D541F7</NID>
-              <NAME>sceUmd9660_driver_F2D541F7</NAME>
+              <NAME>sceUmd9660GetLastSectorOnDVD</NAME>
               <VERSIONS>
                 <VERSION>3.70</VERSION>
                 <VERSION>3.71</VERSION>
@@ -555,7 +555,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x548F2C04</NID>
-              <NAME>sceUmd9660_driver_548F2C04</NAME>
+              <NAME>sceUmd9660GetUserData1LBA4DVD</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -582,7 +582,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD07AB295</NID>
-              <NAME>sceUmd9660_driver_D07AB295</NAME>
+              <NAME>sceUmd9660GetLastSectorOnDVD</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -591,7 +591,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD582142B</NID>
-              <NAME>sceUmd9660_driver_D582142B</NAME>
+              <NAME>sceUmd9660GetUserData0LBA4DVD</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -600,7 +600,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xDF05DCB9</NID>
-              <NAME>sceUmd9660_driver_DF05DCB9</NAME>
+              <NAME>sceUmd9660GetVol1StartLBA4DVD</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -618,7 +618,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xFBD990B1</NID>
-              <NAME>sceUmd9660_driver_FBD990B1</NAME>
+              <NAME>sceUmd9660GetL0EndSectorOnDVD</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -671,7 +671,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x53E07684</NID>
-              <NAME>sceUmd9660_driver_53E07684</NAME>
+              <NAME>sceUmd9660GetLastSectorOnDVD</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -682,7 +682,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5D18803C</NID>
-              <NAME>sceUmd9660_driver_5D18803C</NAME>
+              <NAME>sceUmd9660GetUserData0LBA4DVD</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -715,7 +715,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9D9B8E9E</NID>
-              <NAME>sceUmd9660_driver_9D9B8E9E</NAME>
+              <NAME>sceUmd9660GetL0EndSectorOnDVD</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -726,7 +726,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC93AC815</NID>
-              <NAME>sceUmd9660_driver_C93AC815</NAME>
+              <NAME>sceUmd9660GetUserData1LBA4DVD</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -748,7 +748,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF24F6632</NID>
-              <NAME>sceUmd9660_driver_F24F6632</NAME>
+              <NAME>sceUmd9660GetVol1StartLBA4DVD</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -759,7 +759,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x01BB0DD5</NID>
-              <NAME>sceUmd9660_driver_01BB0DD5</NAME>
+              <NAME>sceUmd9660GetUserData0LBA4DVD</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -767,7 +767,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x08B5AA41</NID>
-              <NAME>sceUmd9660_driver_08B5AA41</NAME>
+              <NAME>sceUmd9660GetLastSectorOnDVD</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -815,7 +815,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8F11CB7C</NID>
-              <NAME>sceUmd9660_driver_8F11CB7C</NAME>
+              <NAME>sceUmd9660GetUserData1LBA4DVD</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -823,7 +823,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9C12CF34</NID>
-              <NAME>sceUmd9660_driver_9C12CF34</NAME>
+              <NAME>sceUmd9660GetL0EndSectorOnDVD</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -847,7 +847,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xFCEF208E</NID>
-              <NAME>sceUmd9660_driver_FCEF208E</NAME>
+              <NAME>sceUmd9660GetVol1StartLBA4DVD</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -897,7 +897,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7BF6DE7C</NID>
-              <NAME>sceUmd9660_driver_7BF6DE7C</NAME>
+              <NAME>sceUmd9660GetUserData0LBA4DVD</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -925,7 +925,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB142E428</NID>
-              <NAME>sceUmd9660_driver_B142E428</NAME>
+              <NAME>sceUmd9660GetLastSectorOnDVD</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -939,7 +939,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB15139FE</NID>
-              <NAME>sceUmd9660_driver_B15139FE</NAME>
+              <NAME>sceUmd9660GetUserData1LBA4DVD</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -981,7 +981,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC05824AE</NID>
-              <NAME>sceUmd9660_driver_C05824AE</NAME>
+              <NAME>sceUmd9660GetVol1StartLBA4DVD</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -995,7 +995,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xDF36DCB6</NID>
-              <NAME>sceUmd9660_driver_DF36DCB6</NAME>
+              <NAME>sceUmd9660GetL0EndSectorOnDVD</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -1030,21 +1030,21 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x17DC16B3</NID>
-              <NAME>sceUmd9660_driver_17DC16B3</NAME>
+              <NAME>sceUmd9660GetUserData0LBA4DVD</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
             </FUNCTION>
             <FUNCTION>
               <NID>0x1953DA15</NID>
-              <NAME>sceUmd9660_driver_1953DA15</NAME>
+              <NAME>sceUmd9660GetUserData1LBA4DVD</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
             </FUNCTION>
             <FUNCTION>
               <NID>0x1AF074D7</NID>
-              <NAME>sceUmd9660_driver_1AF074D7</NAME>
+              <NAME>sceUmd9660GetL0EndSectorOnDVD</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -1065,7 +1065,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x42AAF889</NID>
-              <NAME>sceUmd9660_driver_42AAF889</NAME>
+              <NAME>sceUmd9660GetVol1StartLBA4DVD</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -1079,7 +1079,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8DBA99FD</NID>
-              <NAME>sceUmd9660_driver_8DBA99FD</NAME>
+              <NAME>sceUmd9660GetLastSectorOnDVD</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -1107,7 +1107,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x083A1886</NID>
-              <NAME>sceUmd9660_driver_083A1886</NAME>
+              <NAME>sceUmd9660GetVol1StartLBA4DVD</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -1116,7 +1116,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2163B967</NID>
-              <NAME>sceUmd9660_driver_2163B967</NAME>
+              <NAME>sceUmd9660GetLastSectorOnDVD</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -1143,7 +1143,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x63342C0F</NID>
-              <NAME>sceUmd9660_driver_63342C0F</NAME>
+              <NAME>sceUmd9660GetUserData0LBA4DVD</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -1152,7 +1152,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6FFFEE54</NID>
-              <NAME>sceUmd9660_driver_6FFFEE54</NAME>
+              <NAME>sceUmd9660GetUserData1LBA4DVD</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -1188,7 +1188,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7CB291E3</NID>
-              <NAME>sceUmd9660_driver_7CB291E3</NAME>
+              <NAME>sceUmd9660GetL0EndSectorOnDVD</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -1233,7 +1233,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1D89BD8F</NID>
-              <NAME>sceUmd9660_driver_1D89BD8F</NAME>
+              <NAME>sceUmd9660GetUserData1LBA4DVD</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -1259,7 +1259,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x385336B5</NID>
-              <NAME>sceUmd9660_driver_385336B5</NAME>
+              <NAME>sceUmd9660GetUserData0LBA4DVD</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -1311,7 +1311,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6DE0FAEA</NID>
-              <NAME>sceUmd9660_driver_6DE0FAEA</NAME>
+              <NAME>sceUmd9660GetLastSectorOnDVD</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -1337,7 +1337,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8F05CCC8</NID>
-              <NAME>sceUmd9660_driver_8F05CCC8</NAME>
+              <NAME>sceUmd9660GetVol1StartLBA4DVD</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -1350,7 +1350,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x94ACF219</NID>
-              <NAME>sceUmd9660_driver_94ACF219</NAME>
+              <NAME>sceUmd9660GetL0EndSectorOnDVD</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -1447,7 +1447,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x40FF9B68</NID>
-              <NAME>sceUmd9660_driver_40FF9B68</NAME>
+              <NAME>sceUmd9660GetLastSectorOnDVD</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -1463,7 +1463,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x56D806DD</NID>
-              <NAME>sceUmd9660_driver_56D806DD</NAME>
+              <NAME>sceUmd9660GetVol1StartLBA4DVD</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -1487,7 +1487,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7EB57F56</NID>
-              <NAME>sceUmd9660_driver_7EB57F56</NAME>
+              <NAME>sceUmd9660GetL0EndSectorOnDVD</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -1495,7 +1495,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x887C3193</NID>
-              <NAME>sceUmd9660_driver_887C3193</NAME>
+              <NAME>sceUmd9660GetUserData0LBA4DVD</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -1511,7 +1511,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC0933C16</NID>
-              <NAME>sceUmd9660_driver_C0933C16</NAME>
+              <NAME>sceUmd9660GetUserData1LBA4DVD</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>

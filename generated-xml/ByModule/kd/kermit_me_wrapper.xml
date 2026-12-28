@@ -12,7 +12,7 @@
           <FUNCTIONS>
             <FUNCTION>
               <NID>0x257F8893</NID>
-              <NAME>sceMeAudio_driver_257F8893</NAME>
+              <NAME>ME_Audio_Decode</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -21,7 +21,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7E62816E</NID>
-              <NAME>sceMeAudio_driver_7E62816E</NAME>
+              <NAME>ME_Audio_Open</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -30,7 +30,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB772194A</NID>
-              <NAME>sceMeAudio_driver_B772194A</NAME>
+              <NAME>ME_Audio_Init_MonoOut</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -39,7 +39,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD7545AA4</NID>
-              <NAME>sceMeAudio_driver_D7545AA4</NAME>
+              <NAME>ME_Audio_IOCtrl</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -48,7 +48,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF268A558</NID>
-              <NAME>sceMeAudio_driver_F268A558</NAME>
+              <NAME>ME_Audio_Init</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -57,7 +57,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3906EDF2</NID>
-              <NAME>sceMeAudio_driver_3906EDF2</NAME>
+              <NAME>ME_Audio_Init_MonoOut</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -66,7 +66,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3C0E577B</NID>
-              <NAME>sceMeAudio_driver_3C0E577B</NAME>
+              <NAME>ME_Audio_Decode</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -75,7 +75,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5F920A33</NID>
-              <NAME>sceMeAudio_driver_5F920A33</NAME>
+              <NAME>ME_Audio_IOCtrl</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -84,7 +84,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x94D6E4E2</NID>
-              <NAME>sceMeAudio_driver_94D6E4E2</NAME>
+              <NAME>ME_Audio_Open</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -93,7 +93,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9E218A69</NID>
-              <NAME>sceMeAudio_driver_9E218A69</NAME>
+              <NAME>ME_Audio_Init</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -102,7 +102,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6AD33F60</NID>
-              <NAME>sceMeAudio_driver_6AD33F60</NAME>
+              <NAME>ME_Audio_Init</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -161,7 +161,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x81956A0B</NID>
-              <NAME>sceMeAudio_driver_81956A0B</NAME>
+              <NAME>ME_Audio_Open</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -220,7 +220,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9A9E21EE</NID>
-              <NAME>sceMeAudio_driver_9A9E21EE</NAME>
+              <NAME>ME_Audio_Decode</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -279,7 +279,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB57F033A</NID>
-              <NAME>sceMeAudio_driver_B57F033A</NAME>
+              <NAME>ME_Audio_Init_MonoOut</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -338,7 +338,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC300D466</NID>
-              <NAME>sceMeAudio_driver_C300D466</NAME>
+              <NAME>ME_Audio_IOCtrl</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -1648,7 +1648,7 @@
           <FUNCTIONS>
             <FUNCTION>
               <NID>0x1E363FB3</NID>
-              <NAME>sceMeVideo_driver_1E363FB3</NAME>
+              <NAME>ME_Video_Init</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -1657,7 +1657,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8400054B</NID>
-              <NAME>sceMeVideo_driver_8400054B</NAME>
+              <NAME>ME_Video_Stop</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -1666,7 +1666,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8D897F60</NID>
-              <NAME>sceMeVideo_driver_8D897F60</NAME>
+              <NAME>ME_Video_Open</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -1675,7 +1675,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x95CA43DB</NID>
-              <NAME>sceMeVideo_driver_95CA43DB</NAME>
+              <NAME>ME_Video_Delete</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -1693,7 +1693,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB3BAF5D3</NID>
-              <NAME>sceMeVideo_driver_B3BAF5D3</NAME>
+              <NAME>ME_Video_Decode</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -1702,7 +1702,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB66EE7F5</NID>
-              <NAME>sceMeVideo_driver_B66EE7F5</NAME>
+              <NAME>ME_Video_IOCtrl</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -1711,7 +1711,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x02A6DFDD</NID>
-              <NAME>sceMeVideo_driver_02A6DFDD</NAME>
+              <NAME>ME_Video_Init</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -1720,7 +1720,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x13681A01</NID>
-              <NAME>sceMeVideo_driver_13681A01</NAME>
+              <NAME>ME_Video_Decode</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -1729,7 +1729,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x341CB854</NID>
-              <NAME>sceMeVideo_driver_341CB854</NAME>
+              <NAME>ME_Video_Open</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -1747,7 +1747,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x663A83AE</NID>
-              <NAME>sceMeVideo_driver_663A83AE</NAME>
+              <NAME>ME_Video_IOCtrl</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -1756,7 +1756,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xDAA4E891</NID>
-              <NAME>sceMeVideo_driver_DAA4E891</NAME>
+              <NAME>ME_Video_Stop</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -1765,7 +1765,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE3C09817</NID>
-              <NAME>sceMeVideo_driver_E3C09817</NAME>
+              <NAME>ME_Video_Delete</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -1833,7 +1833,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4D78330C</NID>
-              <NAME>sceMeVideo_driver_4D78330C</NAME>
+              <NAME>ME_Video_Stop</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -1892,7 +1892,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6D68B223</NID>
-              <NAME>sceMeVideo_driver_6D68B223</NAME>
+              <NAME>ME_Video_IOCtrl</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -1951,7 +1951,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8768915D</NID>
-              <NAME>sceMeVideo_driver_8768915D</NAME>
+              <NAME>ME_Video_Decode</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -2010,7 +2010,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8DD56014</NID>
-              <NAME>sceMeVideo_driver_8DD56014</NAME>
+              <NAME>ME_Video_Delete</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -2069,7 +2069,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC441994C</NID>
-              <NAME>sceMeVideo_driver_C441994C</NAME>
+              <NAME>ME_Video_Open</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -2128,7 +2128,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE8CD3C75</NID>
-              <NAME>sceMeVideo_driver_E8CD3C75</NAME>
+              <NAME>ME_Video_Init</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -2211,7 +2211,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1E363FB3</NID>
-              <NAME>sceMeWrapper_driver_1E363FB3</NAME>
+              <NAME>ME_Video_Init</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -2229,7 +2229,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x257F8893</NID>
-              <NAME>sceMeWrapper_driver_257F8893</NAME>
+              <NAME>ME_Audio_Decode</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -2247,7 +2247,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7E62816E</NID>
-              <NAME>sceMeWrapper_driver_7E62816E</NAME>
+              <NAME>ME_Audio_Open</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -2256,7 +2256,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8400054B</NID>
-              <NAME>sceMeWrapper_driver_8400054B</NAME>
+              <NAME>ME_Video_Stop</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -2274,7 +2274,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8D897F60</NID>
-              <NAME>sceMeWrapper_driver_8D897F60</NAME>
+              <NAME>ME_Video_Open</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -2292,7 +2292,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x95CA43DB</NID>
-              <NAME>sceMeWrapper_driver_95CA43DB</NAME>
+              <NAME>ME_Video_Delete</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -2319,7 +2319,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB3BAF5D3</NID>
-              <NAME>sceMeWrapper_driver_B3BAF5D3</NAME>
+              <NAME>ME_Video_Decode</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -2328,7 +2328,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB66EE7F5</NID>
-              <NAME>sceMeWrapper_driver_B66EE7F5</NAME>
+              <NAME>ME_Video_IOCtrl</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -2373,7 +2373,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD7545AA4</NID>
-              <NAME>sceMeWrapper_driver_D7545AA4</NAME>
+              <NAME>ME_Audio_IOCtrl</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -2382,7 +2382,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF268A558</NID>
-              <NAME>sceMeWrapper_driver_F268A558</NAME>
+              <NAME>ME_Audio_Init</NAME>
               <VERSIONS>
                 <VERSION>vita-0.931</VERSION>
                 <VERSION>vita-0.940</VERSION>
@@ -2400,7 +2400,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x02A6DFDD</NID>
-              <NAME>sceMeWrapper_driver_02A6DFDD</NAME>
+              <NAME>ME_Video_Init</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -2427,7 +2427,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x13681A01</NID>
-              <NAME>sceMeWrapper_driver_13681A01</NAME>
+              <NAME>ME_Video_Decode</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -2445,7 +2445,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x341CB854</NID>
-              <NAME>sceMeWrapper_driver_341CB854</NAME>
+              <NAME>ME_Video_Open</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -2454,7 +2454,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3C0E577B</NID>
-              <NAME>sceMeWrapper_driver_3C0E577B</NAME>
+              <NAME>ME_Audio_Decode</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -2472,7 +2472,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5F920A33</NID>
-              <NAME>sceMeWrapper_driver_5F920A33</NAME>
+              <NAME>ME_Audio_IOCtrl</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -2481,7 +2481,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x663A83AE</NID>
-              <NAME>sceMeWrapper_driver_663A83AE</NAME>
+              <NAME>ME_Video_IOCtrl</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -2517,7 +2517,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x94D6E4E2</NID>
-              <NAME>sceMeWrapper_driver_94D6E4E2</NAME>
+              <NAME>ME_Audio_Open</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -2526,7 +2526,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9E218A69</NID>
-              <NAME>sceMeWrapper_driver_9E218A69</NAME>
+              <NAME>ME_Audio_Init</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -2571,7 +2571,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xDAA4E891</NID>
-              <NAME>sceMeWrapper_driver_DAA4E891</NAME>
+              <NAME>ME_Video_Stop</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -2580,7 +2580,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE3C09817</NID>
-              <NAME>sceMeWrapper_driver_E3C09817</NAME>
+              <NAME>ME_Video_Delete</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -2843,7 +2843,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4D78330C</NID>
-              <NAME>sceMeWrapper_driver_4D78330C</NAME>
+              <NAME>ME_Video_Stop</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -3020,7 +3020,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6AD33F60</NID>
-              <NAME>sceMeWrapper_driver_6AD33F60</NAME>
+              <NAME>ME_Audio_Init</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -3079,7 +3079,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6D68B223</NID>
-              <NAME>sceMeWrapper_driver_6D68B223</NAME>
+              <NAME>ME_Video_IOCtrl</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -3197,7 +3197,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x81956A0B</NID>
-              <NAME>sceMeWrapper_driver_81956A0B</NAME>
+              <NAME>ME_Audio_Open</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -3256,7 +3256,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8768915D</NID>
-              <NAME>sceMeWrapper_driver_8768915D</NAME>
+              <NAME>ME_Video_Decode</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -3315,7 +3315,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8DD56014</NID>
-              <NAME>sceMeWrapper_driver_8DD56014</NAME>
+              <NAME>ME_Video_Delete</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -3492,7 +3492,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9A9E21EE</NID>
-              <NAME>sceMeWrapper_driver_9A9E21EE</NAME>
+              <NAME>ME_Audio_Decode</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -3610,7 +3610,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC300D466</NID>
-              <NAME>sceMeWrapper_driver_C300D466</NAME>
+              <NAME>ME_Audio_IOCtrl</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -3669,7 +3669,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC441994C</NID>
-              <NAME>sceMeWrapper_driver_C441994C</NAME>
+              <NAME>ME_Video_Open</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -3787,7 +3787,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE8CD3C75</NID>
-              <NAME>sceMeWrapper_driver_E8CD3C75</NAME>
+              <NAME>ME_Video_Init</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
