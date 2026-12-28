@@ -1,7 +1,7 @@
 sceAudioc,fun,29681260,sceAudiocodecReleaseEDRAM,matching
 sceAudioc,fun,3A20A200,sceAudiocodecGetEDRAM,matching
 sceAudioc,fun,3DD7EE1A,sceAudiocodecInitMonoOut,matching
-sceAudioc,fun,59176A0F,sceAudiocodecAlcExtendParameter,matching
+sceAudioc,fun,59176A0F,sceAudiocodecGetMaxOutputByte,matching
 sceAudioc,fun,5B37EB1D,sceAudiocodecInit,matching
 sceAudioc,fun,70A703F8,sceAudiocodecDecode,matching
 sceAudioc,fun,8ACA11D5,sceAudiocodecGetInfo,matching
@@ -63,7 +63,7 @@ syslib,var,11B97506,module_sdk_version,matching
 sceAudiocodec,fun,29681260,sceAudiocodecReleaseEDRAM,matching
 sceAudiocodec,fun,3A20A200,sceAudiocodecGetEDRAM,matching
 sceAudiocodec,fun,3DD7EE1A,sceAudiocodecInitMonoOut,matching
-sceAudiocodec,fun,59176A0F,sceAudiocodecAlcExtendParameter,matching
+sceAudiocodec,fun,59176A0F,sceAudiocodecGetMaxOutputByte,matching
 sceAudiocodec,fun,5B37EB1D,sceAudiocodecInit,matching
 sceAudiocodec,fun,70A703F8,sceAudiocodecDecode,matching
 sceAudiocodec,fun,8ACA11D5,sceAudiocodecGetInfo,matching
