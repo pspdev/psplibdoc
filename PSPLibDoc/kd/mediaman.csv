@@ -33,8 +33,8 @@ sceUmd,fun,D01B2DC6,sceUmdGetAssignedFlag,matching
 sceUmd,fun,D45D1FE6,sceUmdGetDriveStatus,matching
 sceUmd,fun,E71270FA,sceUmdUnRegisterSuspendResumeUMDCallBack,matching
 sceUmd,fun,EB56097E,sceUmdGetDetectUMDCallBackId,matching
-sceUmd,fun,F6AC1DBA,sceUmd_F6AC1DBA,
-sceUmd,fun,F8FD25E7,sceUmd_F8FD25E7,
+sceUmd,fun,F6AC1DBA,sceUmdRegisterIsMediumInDVDCallBack,matching
+sceUmd,fun,F8FD25E7,sceUmdUnRegisterIsMediumInDVDCallBack,matching
 sceUmd,fun,1E62CCA3,sceUmdSetIntrStateFlag,matching
 sceUmd,fun,3CE40626,sceUmdGetIntrStateFlag,matching
 sceUmd,fun,4C952ACF,sceUmdSetSuspendResumeMode,matching
