@@ -1,5 +1,5 @@
 sceUmdMan_driver,fun,08EB09C8,sceUmdManSPKDisableIntr,matching
-sceUmdMan_driver,fun,0BDD5754,sceUmdMan_driver_0BDD5754,
+sceUmdMan_driver,fun,0BDD5754,sceUmdManGetCommandTimeoutId,matching
 sceUmdMan_driver,fun,0D3EA203,sceUmdManTerm,matching
 sceUmdMan_driver,fun,108B2322,sceUmdExecGetMediaInfoCmd,matching
 sceUmdMan_driver,fun,14AAB3FC,sceUmdManSyncState,matching
@@ -7,7 +7,7 @@ sceUmdMan_driver,fun,14D3381C,sceUmdExecTestCmd,matching
 sceUmdMan_driver,fun,18DE1880,sceUmdExecPrefetch10Cmd,matching
 sceUmdMan_driver,fun,1B19A313,sceUmdExecInquiryCmd,matching
 sceUmdMan_driver,fun,1B1BF9FD,sceUmdExecRead10Cmd,matching
-sceUmdMan_driver,fun,1CB85F05,sceUmdMan_driver_1CB85F05,
+sceUmdMan_driver,fun,1CB85F05,sceUmdManGetStateMachineError,matching
 sceUmdMan_driver,fun,1FBF6078,sceUmdManGetPower,matching
 sceUmdMan_driver,fun,208089C2,sceUmdManPowerOnOff,matching
 sceUmdMan_driver,fun,23C3C3D6,sceUmdManSPKEndCmd,matching
@@ -18,7 +18,7 @@ sceUmdMan_driver,fun,2CBE959B,sceUmdExecReqSenseCmd,matching
 sceUmdMan_driver,fun,39704B6E,sceUmdManSetEnableReadAhead,matching
 sceUmdMan_driver,fun,3D44BABF,sceUmdExecReadUMDStructureCmd,matching
 sceUmdMan_driver,fun,40BEB9D1,sceUmdManDVDDriveStart,matching
-sceUmdMan_driver,fun,43255AD6,sceUmdMan_driver_43255AD6,
+sceUmdMan_driver,fun,43255AD6,sceUmdManSetStateMachineError,matching
 sceUmdMan_driver,fun,4581E306,sceUmdManGetPowerStat,matching
 sceUmdMan_driver,fun,47E2B6D8,sceUmdManGetUmdDrive,matching
 sceUmdMan_driver,fun,485D4925,sceUmdExecSetStreamingCmd,matching
@@ -45,7 +45,7 @@ sceUmdMan_driver,fun,73966DE9,sceUmdManSPKStartCmd,matching
 sceUmdMan_driver,fun,73E49F8F,sceUmdExecClearCacheInfoCmd,matching
 sceUmdMan_driver,fun,7C3D307C,sceUmdManSPKGetMKI,matching
 sceUmdMan_driver,fun,7DF2A18D,sceUmdManSetAlarm,matching
-sceUmdMan_driver,fun,7E2A680C,sceUmdMan_driver_7E2A680C,
+sceUmdMan_driver,fun,7E2A680C,sceUmdManSetStateMachineStatus,matching
 sceUmdMan_driver,fun,7EBAEA9F,sceUmdManSPKStartStep0,matching
 sceUmdMan_driver,fun,7ED141FE,sceUmdManUMDDriveStart,matching
 sceUmdMan_driver,fun,815AA6D3,sceUmdMan_driver_815AA6D3,
@@ -55,7 +55,7 @@ sceUmdMan_driver,fun,8634FFC7,sceUmdManSetUnCachedRead,matching
 sceUmdMan_driver,fun,8CFED611,sceUmdManStart,matching
 sceUmdMan_driver,fun,92F1CC33,sceUmdExecAdjustDataCmd,matching
 sceUmdMan_driver,fun,93539196,sceUmdManGetPowerOnOffStat,matching
-sceUmdMan_driver,fun,96527E8A,sceUmdManRandTranslationReply,matching
+sceUmdMan_driver,fun,96527E8A,sceUmdCreateUMDMMCCmd,matching
 sceUmdMan_driver,fun,98345381,sceUmdExecReportCacheCmd,matching
 sceUmdMan_driver,fun,A0B257A7,sceUmdManSPKStartStep2,matching
 sceUmdMan_driver,fun,A49E52E8,sceUmdManGpioIntrStart,matching
@@ -75,7 +75,7 @@ sceUmdMan_driver,fun,BEA40117,sceUmdManDeleteStateManThread,matching
 sceUmdMan_driver,fun,BF88476F,sceUmdExecSetCDSpeedCmd,matching
 sceUmdMan_driver,fun,C1D7C860,sceUmdManGetXferStat,matching
 sceUmdMan_driver,fun,C4A99D78,sceUmdManAbort,matching
-sceUmdMan_driver,fun,C634697D,sceUmdMan_driver_C634697D,
+sceUmdMan_driver,fun,C634697D,sceUmdManGetStateMachineStatus,matching
 sceUmdMan_driver,fun,C83EB3E2,sceUmdManGpioIntrStop,matching
 sceUmdMan_driver,fun,C8D45A7B,sceUmdManSetPowerOnOffStat,matching
 sceUmdMan_driver,fun,C984E1CF,sceUmdManSPKStartStep1,matching
@@ -96,7 +96,7 @@ sceUmdMan_driver,fun,E5B7EDC5,sceUmdExecMechaStatCmd,matching
 sceUmdMan_driver,fun,E779ECEF,sceUmdManGetInquiry,matching
 sceUmdMan_driver,fun,ECA9476E,sceUmdManCreateStateManThread,matching
 sceUmdMan_driver,fun,F4AFF62D,sceUmdMan_driver_F4AFF62D,
-sceUmdMan_driver,fun,F6BE91FC,sceUmdMan_driver_F6BE91FC,
+sceUmdMan_driver,fun,F6BE91FC,sceUmdManChangeStateMachineThreadPriority,matching
 sceUmdMan_driver,fun,F7C603A2,sceUmdManSPKAuthentication,matching
 sceUmdMan_driver,fun,F819E17C,sceUmdExecReadMKICmd,matching
 sceUmdMan_driver,fun,FCFEF5FE,sceUmdManValidateUMD,matching
@@ -127,15 +127,15 @@ sceUmdMan_driver,fun,0D14D540,sceUmdManGetBootFrom,matching
 sceUmdMan_driver,fun,2E49311E,sceUmdManGetFmtVersion,matching
 sceUmdMan_driver,fun,405B48A5,sceUmdManSPKCheckAuth,matching
 sceUmdMan_driver,fun,552F671A,sceUmdManSPKRestart,matching
-sceUmdMan_driver,fun,65D0DEC6,sceUmdMan_driver_65D0DEC6,
+sceUmdMan_driver,fun,65D0DEC6,sceUmdManGetVol1StartLBA,matching
 sceUmdMan_driver,fun,EFD566A8,sceUmdManUseUMDInMsUsbWlan,matching
 sceUmdMan_driver,fun,7F482409,sceUmdManLeptonReset,matching
 sceUmdMan_driver,fun,08BD78C1,sceUmdManExecAtaCmd,matching
 sceUmdMan_driver,fun,1DA9276A,sceUmdMan_driver_1DA9276A,
-sceUmdMan_driver,fun,528503B3,sceUmdMan_driver_528503B3,
-sceUmdMan_driver,fun,5FB669CE,sceUmdMan_driver_5FB669CE,
+sceUmdMan_driver,fun,528503B3,sceUmdManGetErrorCodeFromSenseCode,matching
+sceUmdMan_driver,fun,5FB669CE,sceUmdManSetMediaOutTiming,matching
 sceUmdMan_driver,fun,60933ECD,sceUmdManIsDvdDrive,matching
-sceUmdMan_driver,fun,85AEA6C5,sceUmdMan_driver_85AEA6C5,
+sceUmdMan_driver,fun,85AEA6C5,sceUmdManGetMediaOutTiming,matching
 sceUmdMan_driver,fun,B69DFDB1,sceUmdManSoftReset,matching
 sceUmdMan_driver,fun,C25D7212,sceUmdExecGetConfigurationCmd,matching
 sceUmdMan_driver,fun,D7A2F4A2,sceUmdExecReadDiscInfoCmd,matching
