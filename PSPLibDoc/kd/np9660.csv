@@ -16,9 +16,9 @@ sceUmd,fun,C6183D47,sceUmdActivate,matching
 sceUmd,fun,CBE9F02A,sceUmdReplacePermit,matching
 sceUmd,fun,D45D1FE6,sceUmdGetDriveStatus,matching
 sceUmd,fun,E83742BA,sceUmdDeactivate,matching
-sceUmd9660_driver,fun,2C6C3F4C,sceUmd9660_driver_2C6C3F4C,
-sceUmd9660_driver,fun,44EF600C,sceUmd9660_driver_44EF600C,
-sceUmd9660_driver,fun,C7CD9CE8,sceUmd9660_driver_C7CD9CE8,
+sceUmd9660_driver,fun,2C6C3F4C,sceUmd9660GetL0EndSectorOnDVD,matching
+sceUmd9660_driver,fun,44EF600C,sceUmd9660GetUserData0LBA4DVD,matching
+sceUmd9660_driver,fun,C7CD9CE8,sceUmd9660GetUserData1LBA4DVD,matching
 sceUmdMan_driver,fun,2787078E,sceUmdManUnRegisterImposeCallBack,matching
 sceUmdMan_driver,fun,4217E7F5,sceUmdManUnRegisterInsertEjectUMDCallBack,matching
 sceUmdMan_driver,fun,60933ECD,sceUmdManIsDvdDrive,matching
