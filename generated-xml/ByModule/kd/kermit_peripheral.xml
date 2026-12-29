@@ -48,7 +48,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x81335E83</NID>
-              <NAME>sceKermitPeripheral_81335E83</NAME>
+              <NAME>sceKermitPeripheralGetPrefixSsid</NAME>
               <VERSIONS>
                 <VERSION>vita-1.65</VERSION>
                 <VERSION>vita-1.66</VERSION>
@@ -85,7 +85,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xFB78845C</NID>
-              <NAME>sceKermitPeripheral_FB78845C</NAME>
+              <NAME>sceKermitPeripheralSetPsButtonState</NAME>
               <VERSIONS>
                 <VERSION>vita-1.80</VERSION>
                 <VERSION>vita-1.81</VERSION>
@@ -403,7 +403,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7AB9BFE5</NID>
-              <NAME>sceKermitPeripheral_driver_7AB9BFE5</NAME>
+              <NAME>sceKermitPeripheralGetCameraDirection</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -595,7 +595,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x910D9C1A</NID>
-              <NAME>sceKermitPeripheral_driver_910D9C1A</NAME>
+              <NAME>sceKermitPeripheralResumeFinished</NAME>
               <VERSIONS>
                 <VERSION>vita-1.50</VERSION>
                 <VERSION>vita-1.51</VERSION>
@@ -667,7 +667,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF6D7CB15</NID>
-              <NAME>sceKermitPeripheral_driver_F6D7CB15</NAME>
+              <NAME>sceKermitPeripheralIsFirstBoot</NAME>
               <VERSIONS>
                 <VERSION>vita-1.50</VERSION>
                 <VERSION>vita-1.51</VERSION>
@@ -703,7 +703,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x81335E83</NID>
-              <NAME>sceKermitPeripheral_driver_81335E83</NAME>
+              <NAME>sceKermitPeripheralGetPrefixSsid</NAME>
               <VERSIONS>
                 <VERSION>vita-1.65</VERSION>
                 <VERSION>vita-1.66</VERSION>

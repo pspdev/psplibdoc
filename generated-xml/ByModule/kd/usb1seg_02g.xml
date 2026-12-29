@@ -12,7 +12,7 @@
           <FUNCTIONS>
             <FUNCTION>
               <NID>0x03785F6E</NID>
-              <NAME>sceUsb1Seg_03785F6E</NAME>
+              <NAME>sceUsb1SegReadProductArea</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -264,7 +264,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x86E33970</NID>
-              <NAME>sceUsb1Seg_86E33970</NAME>
+              <NAME>sceUsb1SegWriteProductArea</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -438,7 +438,7 @@
           <FUNCTIONS>
             <FUNCTION>
               <NID>0x03785F6E</NID>
-              <NAME>sceUsb1Seg_driver_03785F6E</NAME>
+              <NAME>sceUsb1SegReadProductArea</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -690,7 +690,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x86E33970</NID>
-              <NAME>sceUsb1Seg_driver_86E33970</NAME>
+              <NAME>sceUsb1SegWriteProductArea</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>

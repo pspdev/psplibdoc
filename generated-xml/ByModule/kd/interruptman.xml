@@ -3822,7 +3822,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7AD28215</NID>
-              <NAME>InterruptManagerForKernel_7AD28215</NAME>
+              <NAME>sceKernelIsIntrContextForDebug</NAME>
               <VERSIONS>
                 <VERSION>2.00</VERSION>
                 <VERSION>2.01</VERSION>
@@ -3911,7 +3911,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x05E9D6C4</NID>
-              <NAME>InterruptManagerForKernel_05E9D6C4</NAME>
+              <NAME>RegisterInterruptMonitor</NAME>
               <VERSIONS>
                 <VERSION>2.80</VERSION>
                 <VERSION>2.81</VERSION>
@@ -3936,7 +3936,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x72CE22E8</NID>
-              <NAME>InterruptManagerForKernel_72CE22E8</NAME>
+              <NAME>ReleaseSyscallMonitor</NAME>
               <VERSIONS>
                 <VERSION>2.80</VERSION>
                 <VERSION>2.81</VERSION>
@@ -4011,7 +4011,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8DC2BAEF</NID>
-              <NAME>InterruptManagerForKernel_8DC2BAEF</NAME>
+              <NAME>ReleaseInterruptMonitor</NAME>
               <VERSIONS>
                 <VERSION>2.80</VERSION>
                 <VERSION>2.81</VERSION>
@@ -4036,7 +4036,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD63F3B31</NID>
-              <NAME>InterruptManagerForKernel_D63F3B31</NAME>
+              <NAME>RegisterSyscallMonitor</NAME>
               <VERSIONS>
                 <VERSION>2.80</VERSION>
                 <VERSION>2.81</VERSION>
@@ -4176,7 +4176,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x54543A3D</NID>
-              <NAME>InterruptManagerForKernel_54543A3D</NAME>
+              <NAME>ReleaseSyscallMonitor</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -4185,7 +4185,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x83F649F0</NID>
-              <NAME>InterruptManagerForKernel_83F649F0</NAME>
+              <NAME>ReleaseInterruptMonitor</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -4248,7 +4248,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xAAEB2892</NID>
-              <NAME>InterruptManagerForKernel_AAEB2892</NAME>
+              <NAME>sceKernelIsIntrContextForDebug</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -4257,7 +4257,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xABA55FCF</NID>
-              <NAME>InterruptManagerForKernel_ABA55FCF</NAME>
+              <NAME>RegisterInterruptMonitor</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -4293,7 +4293,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB585CE0B</NID>
-              <NAME>InterruptManagerForKernel_B585CE0B</NAME>
+              <NAME>RegisterSyscallMonitor</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -4466,7 +4466,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x04A98F3E</NID>
-              <NAME>InterruptManagerForKernel_04A98F3E</NAME>
+              <NAME>ReleaseSyscallMonitor</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -4543,7 +4543,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x298DCA53</NID>
-              <NAME>InterruptManagerForKernel_298DCA53</NAME>
+              <NAME>RegisterInterruptMonitor</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -4686,7 +4686,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA818FD49</NID>
-              <NAME>InterruptManagerForKernel_A818FD49</NAME>
+              <NAME>RegisterSyscallMonitor</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -4785,7 +4785,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD1F2492A</NID>
-              <NAME>InterruptManagerForKernel_D1F2492A</NAME>
+              <NAME>sceKernelIsIntrContextForDebug</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -4884,7 +4884,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF91CAE6F</NID>
-              <NAME>InterruptManagerForKernel_F91CAE6F</NAME>
+              <NAME>ReleaseInterruptMonitor</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -4922,7 +4922,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0A6461BE</NID>
-              <NAME>InterruptManagerForKernel_0A6461BE</NAME>
+              <NAME>sceKernelIsIntrContextForDebug</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -4946,7 +4946,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x19490A11</NID>
-              <NAME>InterruptManagerForKernel_19490A11</NAME>
+              <NAME>RegisterSyscallMonitor</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -4962,7 +4962,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1C30FA8F</NID>
-              <NAME>InterruptManagerForKernel_1C30FA8F</NAME>
+              <NAME>RegisterInterruptMonitor</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -5130,7 +5130,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x962CAD7C</NID>
-              <NAME>InterruptManagerForKernel_962CAD7C</NAME>
+              <NAME>ReleaseInterruptMonitor</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -5186,7 +5186,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD48D5654</NID>
-              <NAME>InterruptManagerForKernel_D48D5654</NAME>
+              <NAME>ReleaseSyscallMonitor</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -5304,7 +5304,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x16591CFA</NID>
-              <NAME>InterruptManagerForKernel_16591CFA</NAME>
+              <NAME>ReleaseInterruptMonitor</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -5318,7 +5318,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1C7250CC</NID>
-              <NAME>InterruptManagerForKernel_1C7250CC</NAME>
+              <NAME>sceKernelIsIntrContextForDebug</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -5486,7 +5486,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6246088A</NID>
-              <NAME>InterruptManagerForKernel_6246088A</NAME>
+              <NAME>RegisterInterruptMonitor</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -5752,7 +5752,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE1E1B513</NID>
-              <NAME>InterruptManagerForKernel_E1E1B513</NAME>
+              <NAME>RegisterSyscallMonitor</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -5906,21 +5906,21 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5333E295</NID>
-              <NAME>InterruptManagerForKernel_5333E295</NAME>
+              <NAME>ReleaseInterruptMonitor</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
             </FUNCTION>
             <FUNCTION>
               <NID>0x542A22C7</NID>
-              <NAME>InterruptManagerForKernel_542A22C7</NAME>
+              <NAME>RegisterInterruptMonitor</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
             </FUNCTION>
             <FUNCTION>
               <NID>0x6CE81E49</NID>
-              <NAME>InterruptManagerForKernel_6CE81E49</NAME>
+              <NAME>RegisterSyscallMonitor</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -6093,7 +6093,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x114435E5</NID>
-              <NAME>InterruptManagerForKernel_114435E5</NAME>
+              <NAME>ReleaseInterruptMonitor</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -6177,7 +6177,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x36A721FB</NID>
-              <NAME>InterruptManagerForKernel_36A721FB</NAME>
+              <NAME>RegisterSyscallMonitor</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -6357,7 +6357,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA359F4BA</NID>
-              <NAME>InterruptManagerForKernel_A359F4BA</NAME>
+              <NAME>RegisterInterruptMonitor</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -6901,7 +6901,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9FD93456</NID>
-              <NAME>InterruptManagerForKernel_9FD93456</NAME>
+              <NAME>RegisterInterruptMonitor</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -6981,7 +6981,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC86AD90B</NID>
-              <NAME>InterruptManagerForKernel_C86AD90B</NAME>
+              <NAME>ReleaseInterruptMonitor</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -7077,7 +7077,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD5A13B4E</NID>
-              <NAME>InterruptManagerForKernel_D5A13B4E</NAME>
+              <NAME>RegisterSyscallMonitor</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -7173,7 +7173,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x02AC50D5</NID>
-              <NAME>InterruptManagerForKernel_02AC50D5</NAME>
+              <NAME>ReleaseInterruptMonitor</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -7600,7 +7600,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2F3C4DCD</NID>
-              <NAME>InterruptManagerForKernel_2F3C4DCD</NAME>
+              <NAME>RegisterSyscallMonitor</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -8454,7 +8454,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA6978B70</NID>
-              <NAME>InterruptManagerForKernel_A6978B70</NAME>
+              <NAME>RegisterInterruptMonitor</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>

@@ -799,7 +799,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9FD93456</NID>
-              <NAME>InterruptManagerForKernel_9FD93456</NAME>
+              <NAME>RegisterInterruptMonitor</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xA6A4981E</NID>
@@ -819,7 +819,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC86AD90B</NID>
-              <NAME>InterruptManagerForKernel_C86AD90B</NAME>
+              <NAME>ReleaseInterruptMonitor</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xC8E4FF67</NID>
@@ -843,7 +843,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD5A13B4E</NID>
-              <NAME>InterruptManagerForKernel_D5A13B4E</NAME>
+              <NAME>RegisterSyscallMonitor</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xD88DD3B4</NID>
@@ -2194,7 +2194,7 @@
           <FUNCTIONS>
             <FUNCTION>
               <NID>0x0163AE99</NID>
-              <NAME>sceDisplay_driver_0163AE99</NAME>
+              <NAME>sceDisplayGetVfpRest</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x01F6B0D5</NID>
@@ -6488,7 +6488,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC36DB79E</NID>
-              <NAME>sceUtility_private_C36DB79E</NAME>
+              <NAME>sceUtilityDialogIsAbortRequired</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xC70BBB61</NID>
@@ -7638,7 +7638,7 @@
           <FUNCTIONS>
             <FUNCTION>
               <NID>0x9555D68D</NID>
-              <NAME>sceNwman_driver_9555D68D</NAME>
+              <NAME>sceUpdaterCheckChunkHeader</NAME>
             </FUNCTION>
           </FUNCTIONS>
           <VARIABLES/>
@@ -7649,11 +7649,11 @@
           <FUNCTIONS>
             <FUNCTION>
               <NID>0xF7AA47F6</NID>
-              <NAME>scePauth_F7AA47F6</NAME>
+              <NAME>scePauthDataXDecrypt</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x98B83B5D</NID>
-              <NAME>scePauth_98B83B5D</NAME>
+              <NAME>scePauthDataXXDecrypt</NAME>
             </FUNCTION>
           </FUNCTIONS>
           <VARIABLES/>
@@ -7664,11 +7664,11 @@
           <FUNCTIONS>
             <FUNCTION>
               <NID>0xF7AA47F6</NID>
-              <NAME>scePauth_driver_F7AA47F6</NAME>
+              <NAME>scePauthDataXDecrypt</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x98B83B5D</NID>
-              <NAME>scePauth_driver_98B83B5D</NAME>
+              <NAME>scePauthDataXXDecrypt</NAME>
             </FUNCTION>
           </FUNCTIONS>
           <VARIABLES/>
@@ -7694,7 +7694,7 @@
           <FUNCTIONS>
             <FUNCTION>
               <NID>0x9DC14891</NID>
-              <NAME>sceResmgr_9DC14891</NAME>
+              <NAME>sceVshGetResourceSize</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x8E6C62C8</NID>
@@ -7709,7 +7709,7 @@
           <FUNCTIONS>
             <FUNCTION>
               <NID>0x9DC14891</NID>
-              <NAME>sceResmgr_driver_9DC14891</NAME>
+              <NAME>sceVshGetResourceSize</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x8E6C62C8</NID>
@@ -8653,7 +8653,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8546569E</NID>
-              <NAME>sceOpenPSID_driver_8546569E</NAME>
+              <NAME>sceOpenPSIDGetM1</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x56679D12</NID>
@@ -11039,7 +11039,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD366D35A</NID>
-              <NAME>ThreadManForKernel_D366D35A</NAME>
+              <NAME>sceKernelThreadmanPatch</NAME>
             </FUNCTION>
           </FUNCTIONS>
           <VARIABLES>

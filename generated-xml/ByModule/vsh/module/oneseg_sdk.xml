@@ -86,7 +86,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x02F116A7</NID>
-              <NAME>onesegSdk_02F116A7</NAME>
+              <NAME>IDtvStartRecordingRAW</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -197,7 +197,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x05054099</NID>
-              <NAME>onesegSdk_05054099</NAME>
+              <NAME>IDtvStartRecordingMS</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -234,7 +234,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x06498962</NID>
-              <NAME>onesegSdk_06498962</NAME>
+              <NAME>IDtvSetCaptionBackgroundColor</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -567,7 +567,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x18500E96</NID>
-              <NAME>onesegSdk_18500E96</NAME>
+              <NAME>IDtvOpenStreamSD</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -604,7 +604,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1B982A76</NID>
-              <NAME>onesegSdk_1B982A76</NAME>
+              <NAME>IDtvStopRecordingMS</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -752,7 +752,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1FC8DC38</NID>
-              <NAME>onesegSdk_1FC8DC38</NAME>
+              <NAME>IDtvSetBrowserBasePoint</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -826,7 +826,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x23BE4953</NID>
-              <NAME>onesegSdk_23BE4953</NAME>
+              <NAME>IDtvCreateThumbnailMS</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -937,7 +937,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x266EA4A9</NID>
-              <NAME>onesegSdk_266EA4A9</NAME>
+              <NAME>IDtvWriteI2C</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -1048,7 +1048,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2AC51445</NID>
-              <NAME>onesegSdk_2AC51445</NAME>
+              <NAME>IDtvOpenStreamRAW</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -1085,7 +1085,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2C0780BF</NID>
-              <NAME>onesegSdk_2C0780BF</NAME>
+              <NAME>IDtvCloseStreamRAW</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -1270,7 +1270,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3001FABD</NID>
-              <NAME>onesegSdk_3001FABD</NAME>
+              <NAME>IDtvCloseStreamMS</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -1492,7 +1492,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x38620B83</NID>
-              <NAME>onesegSdk_38620B83</NAME>
+              <NAME>IDtvGetLivePlayerStatus</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -1677,7 +1677,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3CFE21D4</NID>
-              <NAME>onesegSdk_3CFE21D4</NAME>
+              <NAME>IDtvLockI2C</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -1714,7 +1714,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3F2441C5</NID>
-              <NAME>onesegSdk_3F2441C5</NAME>
+              <NAME>IDtvGetEPGGenreName</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -1751,7 +1751,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x41242A06</NID>
-              <NAME>onesegSdk_41242A06</NAME>
+              <NAME>IDtvWriteThumbnailMS</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -1788,7 +1788,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x417FA527</NID>
-              <NAME>onesegSdk_417FA527</NAME>
+              <NAME>IDtvGetCCIInfo</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -1899,7 +1899,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4B36B763</NID>
-              <NAME>onesegSdk_4B36B763</NAME>
+              <NAME>IDtvUnloadAACFile</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -1973,7 +1973,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4F1FC55D</NID>
-              <NAME>onesegSdk_4F1FC55D</NAME>
+              <NAME>IDtvCloseThumbnailMS</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -2047,7 +2047,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x53B5A7A6</NID>
-              <NAME>onesegSdk_53B5A7A6</NAME>
+              <NAME>IDtvReadI2C</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -2158,7 +2158,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5906E108</NID>
-              <NAME>onesegSdk_5906E108</NAME>
+              <NAME>IDtvPrevIDR</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -2195,7 +2195,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5A4B3199</NID>
-              <NAME>onesegSdk_5A4B3199</NAME>
+              <NAME>IDtvActivateModuleCache</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -2232,7 +2232,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5A52BF56</NID>
-              <NAME>onesegSdk_5A52BF56</NAME>
+              <NAME>IDtvUnlockI2C</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -2454,7 +2454,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x61D92C0F</NID>
-              <NAME>onesegSdk_61D92C0F</NAME>
+              <NAME>IDtvStopRecordingSD</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -2565,7 +2565,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x699CF58F</NID>
-              <NAME>onesegSdk_699CF58F</NAME>
+              <NAME>IDtvWriteMetaDataMS</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -2639,7 +2639,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6B1C3A98</NID>
-              <NAME>onesegSdk_6B1C3A98</NAME>
+              <NAME>IDtvGetBrowserBasePoint</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -2824,7 +2824,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x70240322</NID>
-              <NAME>onesegSdk_70240322</NAME>
+              <NAME>IDtvConfigGPIO</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -2898,7 +2898,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x76FA4BB0</NID>
-              <NAME>onesegSdk_76FA4BB0</NAME>
+              <NAME>IDtvCloseMetaDataMS</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -3120,7 +3120,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7FBEE2B5</NID>
-              <NAME>onesegSdk_7FBEE2B5</NAME>
+              <NAME>IDtvSendMouseEvent</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -3268,7 +3268,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8D7B030A</NID>
-              <NAME>onesegSdk_8D7B030A</NAME>
+              <NAME>IDtvGetBroadcastFrequency</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -3416,7 +3416,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x912C1ABF</NID>
-              <NAME>onesegSdk_912C1ABF</NAME>
+              <NAME>IDtvLoadAACFile</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -3601,7 +3601,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9E820A14</NID>
-              <NAME>onesegSdk_9E820A14</NAME>
+              <NAME>IDtvOpenStreamMS</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -3712,7 +3712,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA4943188</NID>
-              <NAME>onesegSdk_A4943188</NAME>
+              <NAME>IDtvCreateMetaDataMS</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -3749,7 +3749,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA4EEC613</NID>
-              <NAME>onesegSdk_A4EEC613</NAME>
+              <NAME>IDtvStartRecordingSD</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -3786,7 +3786,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA5995917</NID>
-              <NAME>onesegSdk_A5995917</NAME>
+              <NAME>IDtvNextIDR</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -4267,7 +4267,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xBC669F97</NID>
-              <NAME>onesegSdk_BC669F97</NAME>
+              <NAME>IDtvGetAACFilePlayStatus</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -4304,7 +4304,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC0B772E1</NID>
-              <NAME>onesegSdk_C0B772E1</NAME>
+              <NAME>IDtvSetDisplayPlayer</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -4415,7 +4415,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC7FC49BE</NID>
-              <NAME>onesegSdk_C7FC49BE</NAME>
+              <NAME>IDtvSetAACFilePlayStatus</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -5044,7 +5044,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF50818E1</NID>
-              <NAME>onesegSdk_F50818E1</NAME>
+              <NAME>IDtvCloseStreamSD</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -5155,7 +5155,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xFE1B78C4</NID>
-              <NAME>onesegSdk_FE1B78C4</NAME>
+              <NAME>IDtvStopRecordingRAW</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>

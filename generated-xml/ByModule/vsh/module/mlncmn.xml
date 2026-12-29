@@ -100,7 +100,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x07BFA10B</NID>
-              <NAME>mlncmn_07BFA10B</NAME>
+              <NAME>np_FinAccountSession</NAME>
               <VERSIONS>
                 <VERSION>5.50</VERSION>
                 <VERSION>5.51</VERSION>
@@ -122,7 +122,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0901FB0B</NID>
-              <NAME>mlncmn_0901FB0B</NAME>
+              <NAME>asn_Encode</NAME>
               <VERSIONS>
                 <VERSION>5.50</VERSION>
                 <VERSION>5.51</VERSION>
@@ -144,7 +144,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0A091926</NID>
-              <NAME>mlncmn_0A091926</NAME>
+              <NAME>rsa_Fin</NAME>
               <VERSIONS>
                 <VERSION>5.50</VERSION>
                 <VERSION>5.51</VERSION>
@@ -188,7 +188,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0BED1297</NID>
-              <NAME>mlncmn_0BED1297</NAME>
+              <NAME>reg_CheckRegistrationStatus</NAME>
               <VERSIONS>
                 <VERSION>5.50</VERSION>
                 <VERSION>5.51</VERSION>
@@ -210,7 +210,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0CADB38F</NID>
-              <NAME>mlncmn_0CADB38F</NAME>
+              <NAME>asn_NewEncoded</NAME>
               <VERSIONS>
                 <VERSION>5.50</VERSION>
                 <VERSION>5.51</VERSION>
@@ -386,7 +386,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x11D6CB05</NID>
-              <NAME>mlncmn_11D6CB05</NAME>
+              <NAME>asn_SetImplicit</NAME>
               <VERSIONS>
                 <VERSION>5.50</VERSION>
                 <VERSION>5.51</VERSION>
@@ -408,7 +408,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x11E803B6</NID>
-              <NAME>mlncmn_11E803B6</NAME>
+              <NAME>asn_Append</NAME>
               <VERSIONS>
                 <VERSION>5.50</VERSION>
                 <VERSION>5.51</VERSION>
@@ -430,7 +430,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x121D408C</NID>
-              <NAME>mlncmn_121D408C</NAME>
+              <NAME>drm_AgentEval</NAME>
               <VERSIONS>
                 <VERSION>5.50</VERSION>
                 <VERSION>5.51</VERSION>
@@ -452,7 +452,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x12FF4316</NID>
-              <NAME>mlncmn_12FF4316</NAME>
+              <NAME>asn_ParseBoolean</NAME>
               <VERSIONS>
                 <VERSION>5.50</VERSION>
                 <VERSION>5.51</VERSION>
@@ -518,7 +518,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x15FEABB6</NID>
-              <NAME>mlncmn_15FEABB6</NAME>
+              <NAME>drm_LicenseFin</NAME>
               <VERSIONS>
                 <VERSION>5.50</VERSION>
                 <VERSION>5.51</VERSION>
@@ -606,7 +606,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x18B4860E</NID>
-              <NAME>mlncmn_18B4860E</NAME>
+              <NAME>asn_ParseInteger</NAME>
               <VERSIONS>
                 <VERSION>5.50</VERSION>
                 <VERSION>5.51</VERSION>
@@ -650,7 +650,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1A6E92C7</NID>
-              <NAME>mlncmn_1A6E92C7</NAME>
+              <NAME>asn_NewBitstring</NAME>
               <VERSIONS>
                 <VERSION>5.50</VERSION>
                 <VERSION>5.51</VERSION>
@@ -826,7 +826,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1EB199F7</NID>
-              <NAME>mlncmn_1EB199F7</NAME>
+              <NAME>asn_EncodeFree</NAME>
               <VERSIONS>
                 <VERSION>5.50</VERSION>
                 <VERSION>5.51</VERSION>
@@ -892,7 +892,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x20FFCF68</NID>
-              <NAME>mlncmn_20FFCF68</NAME>
+              <NAME>drm_LicenseInit</NAME>
               <VERSIONS>
                 <VERSION>5.50</VERSION>
                 <VERSION>5.51</VERSION>
@@ -993,7 +993,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x241D518C</NID>
-              <NAME>mlncmn_241D518C</NAME>
+              <NAME>cert_ParseCertPublicKey</NAME>
               <VERSIONS>
                 <VERSION>5.50</VERSION>
                 <VERSION>5.51</VERSION>
@@ -1037,7 +1037,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2681C068</NID>
-              <NAME>mlncmn_2681C068</NAME>
+              <NAME>rsa_RsaesPkcs1V1_5Decrypt</NAME>
               <VERSIONS>
                 <VERSION>5.50</VERSION>
                 <VERSION>5.51</VERSION>
@@ -1081,7 +1081,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2785DAF3</NID>
-              <NAME>mlncmn_2785DAF3</NAME>
+              <NAME>asn_NewGeneralizedTime</NAME>
               <VERSIONS>
                 <VERSION>5.50</VERSION>
                 <VERSION>5.51</VERSION>
@@ -1138,7 +1138,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x296B6072</NID>
-              <NAME>mlncmn_296B6072</NAME>
+              <NAME>np_ClearRegistrationStatus</NAME>
               <VERSIONS>
                 <VERSION>5.50</VERSION>
                 <VERSION>5.51</VERSION>
@@ -1182,7 +1182,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2AB1A01E</NID>
-              <NAME>mlncmn_2AB1A01E</NAME>
+              <NAME>rsa_FreeKey</NAME>
               <VERSIONS>
                 <VERSION>5.50</VERSION>
                 <VERSION>5.51</VERSION>
@@ -1522,7 +1522,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x33DF11BD</NID>
-              <NAME>mlncmn_33DF11BD</NAME>
+              <NAME>xml_FreeDsig</NAME>
               <VERSIONS>
                 <VERSION>5.50</VERSION>
                 <VERSION>5.51</VERSION>
@@ -1588,7 +1588,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x37D540B2</NID>
-              <NAME>mlncmn_37D540B2</NAME>
+              <NAME>xml_GetSignatureType</NAME>
               <VERSIONS>
                 <VERSION>5.50</VERSION>
                 <VERSION>5.51</VERSION>
@@ -1676,7 +1676,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x39AC3533</NID>
-              <NAME>mlncmn_39AC3533</NAME>
+              <NAME>reg_FinAccountSession</NAME>
               <VERSIONS>
                 <VERSION>5.50</VERSION>
                 <VERSION>5.51</VERSION>
@@ -1764,7 +1764,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x400378A6</NID>
-              <NAME>mlncmn_400378A6</NAME>
+              <NAME>cert_GetCRLNumber</NAME>
               <VERSIONS>
                 <VERSION>5.50</VERSION>
                 <VERSION>5.51</VERSION>
@@ -1852,7 +1852,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x41E13FC8</NID>
-              <NAME>mlncmn_41E13FC8</NAME>
+              <NAME>sha256_MakeDigest</NAME>
               <VERSIONS>
                 <VERSION>5.50</VERSION>
                 <VERSION>5.51</VERSION>
@@ -2094,7 +2094,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4B328E9B</NID>
-              <NAME>mlncmn_4B328E9B</NAME>
+              <NAME>keymng_GetKey</NAME>
               <VERSIONS>
                 <VERSION>5.50</VERSION>
                 <VERSION>5.51</VERSION>
@@ -2182,7 +2182,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4D5ADDB2</NID>
-              <NAME>mlncmn_4D5ADDB2</NAME>
+              <NAME>asn_FindFirst</NAME>
               <VERSIONS>
                 <VERSION>5.50</VERSION>
                 <VERSION>5.51</VERSION>
@@ -2204,7 +2204,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4DB94BF8</NID>
-              <NAME>mlncmn_4DB94BF8</NAME>
+              <NAME>pkcs8_FreeKey</NAME>
               <VERSIONS>
                 <VERSION>5.50</VERSION>
                 <VERSION>5.51</VERSION>
@@ -2270,7 +2270,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x51A99C8F</NID>
-              <NAME>mlncmn_51A99C8F</NAME>
+              <NAME>asn_ParseUTCTime</NAME>
               <VERSIONS>
                 <VERSION>5.50</VERSION>
                 <VERSION>5.51</VERSION>
@@ -2292,7 +2292,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x52F392DC</NID>
-              <NAME>mlncmn_52F392DC</NAME>
+              <NAME>asn_Clone</NAME>
               <VERSIONS>
                 <VERSION>5.50</VERSION>
                 <VERSION>5.51</VERSION>
@@ -2314,7 +2314,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x532A9F04</NID>
-              <NAME>mlncmn_532A9F04</NAME>
+              <NAME>asn_Insert</NAME>
               <VERSIONS>
                 <VERSION>5.50</VERSION>
                 <VERSION>5.51</VERSION>
@@ -2380,7 +2380,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x55A11D76</NID>
-              <NAME>mlncmn_55A11D76</NAME>
+              <NAME>drm_SetLinks</NAME>
               <VERSIONS>
                 <VERSION>5.50</VERSION>
                 <VERSION>5.51</VERSION>
@@ -2402,7 +2402,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x55B3BB44</NID>
-              <NAME>mlncmn_55B3BB44</NAME>
+              <NAME>cert_FreeCert</NAME>
               <VERSIONS>
                 <VERSION>5.50</VERSION>
                 <VERSION>5.51</VERSION>
@@ -2446,7 +2446,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x56949B5A</NID>
-              <NAME>mlncmn_56949B5A</NAME>
+              <NAME>rsa_RsaesOaepEncrypt</NAME>
               <VERSIONS>
                 <VERSION>5.50</VERSION>
                 <VERSION>5.51</VERSION>
@@ -2547,7 +2547,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x583F8A14</NID>
-              <NAME>mlncmn_583F8A14</NAME>
+              <NAME>reg_CheckCRL</NAME>
               <VERSIONS>
                 <VERSION>5.50</VERSION>
                 <VERSION>5.51</VERSION>
@@ -2670,7 +2670,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5A89B14D</NID>
-              <NAME>mlncmn_5A89B14D</NAME>
+              <NAME>asn_ParseUTCTime_Ex</NAME>
               <VERSIONS>
                 <VERSION>5.50</VERSION>
                 <VERSION>5.51</VERSION>
@@ -2758,7 +2758,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5C464BAB</NID>
-              <NAME>mlncmn_5C464BAB</NAME>
+              <NAME>asn_NewEnumerated</NAME>
               <VERSIONS>
                 <VERSION>5.50</VERSION>
                 <VERSION>5.51</VERSION>
@@ -2890,7 +2890,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x61B448A8</NID>
-              <NAME>mlncmn_61B448A8</NAME>
+              <NAME>drm_Fin</NAME>
               <VERSIONS>
                 <VERSION>5.50</VERSION>
                 <VERSION>5.51</VERSION>
@@ -2956,7 +2956,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x637854F7</NID>
-              <NAME>mlncmn_637854F7</NAME>
+              <NAME>sha1_MakeDigest</NAME>
               <VERSIONS>
                 <VERSION>5.50</VERSION>
                 <VERSION>5.51</VERSION>
@@ -2991,7 +2991,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x63D8831E</NID>
-              <NAME>mlncmn_63D8831E</NAME>
+              <NAME>cert_SetCRL</NAME>
               <VERSIONS>
                 <VERSION>5.50</VERSION>
                 <VERSION>5.51</VERSION>
@@ -3101,7 +3101,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x673A64CE</NID>
-              <NAME>mlncmn_673A64CE</NAME>
+              <NAME>asn_ParseGeneralizedTime</NAME>
               <VERSIONS>
                 <VERSION>5.50</VERSION>
                 <VERSION>5.51</VERSION>
@@ -3145,7 +3145,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x68FD419A</NID>
-              <NAME>mlncmn_68FD419A</NAME>
+              <NAME>drm_ActionCheck</NAME>
               <VERSIONS>
                 <VERSION>5.50</VERSION>
                 <VERSION>5.51</VERSION>
@@ -3233,7 +3233,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6D5D630C</NID>
-              <NAME>mlncmn_6D5D630C</NAME>
+              <NAME>pkcs8_GetKey</NAME>
               <VERSIONS>
                 <VERSION>5.50</VERSION>
                 <VERSION>5.51</VERSION>
@@ -3255,7 +3255,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6ED5087D</NID>
-              <NAME>mlncmn_6ED5087D</NAME>
+              <NAME>asn_ParseBitstring</NAME>
               <VERSIONS>
                 <VERSION>5.50</VERSION>
                 <VERSION>5.51</VERSION>
@@ -3299,7 +3299,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6FADAC50</NID>
-              <NAME>mlncmn_6FADAC50</NAME>
+              <NAME>asn_NewSequence</NAME>
               <VERSIONS>
                 <VERSION>5.50</VERSION>
                 <VERSION>5.51</VERSION>
@@ -3431,7 +3431,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x71EAA952</NID>
-              <NAME>mlncmn_71EAA952</NAME>
+              <NAME>np_FreeSecureMem</NAME>
               <VERSIONS>
                 <VERSION>5.50</VERSION>
                 <VERSION>5.51</VERSION>
@@ -3497,7 +3497,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x752C8788</NID>
-              <NAME>mlncmn_752C8788</NAME>
+              <NAME>asn_Attach</NAME>
               <VERSIONS>
                 <VERSION>5.50</VERSION>
                 <VERSION>5.51</VERSION>
@@ -3519,7 +3519,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x753CAEA1</NID>
-              <NAME>mlncmn_753CAEA1</NAME>
+              <NAME>np_UpdateCRL</NAME>
               <VERSIONS>
                 <VERSION>5.50</VERSION>
                 <VERSION>5.51</VERSION>
@@ -3585,7 +3585,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x772DA82F</NID>
-              <NAME>mlncmn_772DA82F</NAME>
+              <NAME>asn_Free</NAME>
               <VERSIONS>
                 <VERSION>5.50</VERSION>
                 <VERSION>5.51</VERSION>
@@ -3607,7 +3607,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x78128CA6</NID>
-              <NAME>mlncmn_78128CA6</NAME>
+              <NAME>reg_GetCRL</NAME>
               <VERSIONS>
                 <VERSION>5.50</VERSION>
                 <VERSION>5.51</VERSION>
@@ -3629,7 +3629,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7ACC12C4</NID>
-              <NAME>mlncmn_7ACC12C4</NAME>
+              <NAME>drm_ActionPerform</NAME>
               <VERSIONS>
                 <VERSION>5.50</VERSION>
                 <VERSION>5.51</VERSION>
@@ -3673,7 +3673,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7B0D95AE</NID>
-              <NAME>mlncmn_7B0D95AE</NAME>
+              <NAME>np_Init</NAME>
               <VERSIONS>
                 <VERSION>5.50</VERSION>
                 <VERSION>5.51</VERSION>
@@ -3739,7 +3739,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7C2E9A55</NID>
-              <NAME>mlncmn_7C2E9A55</NAME>
+              <NAME>asn_Remove</NAME>
               <VERSIONS>
                 <VERSION>5.50</VERSION>
                 <VERSION>5.51</VERSION>
@@ -3783,7 +3783,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7F4D0123</NID>
-              <NAME>mlncmn_7F4D0123</NAME>
+              <NAME>drm_SetAssertion</NAME>
               <VERSIONS>
                 <VERSION>5.50</VERSION>
                 <VERSION>5.51</VERSION>
@@ -3805,7 +3805,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x80A65036</NID>
-              <NAME>mlncmn_80A65036</NAME>
+              <NAME>np_ClearCRL</NAME>
               <VERSIONS>
                 <VERSION>5.50</VERSION>
                 <VERSION>5.51</VERSION>
@@ -3827,7 +3827,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x81C202BB</NID>
-              <NAME>mlncmn_81C202BB</NAME>
+              <NAME>asn_ParseUnsignedInteger</NAME>
               <VERSIONS>
                 <VERSION>5.50</VERSION>
                 <VERSION>5.51</VERSION>
@@ -3937,7 +3937,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x83F771E2</NID>
-              <NAME>mlncmn_83F771E2</NAME>
+              <NAME>cert_ParseCert</NAME>
               <VERSIONS>
                 <VERSION>5.50</VERSION>
                 <VERSION>5.51</VERSION>
@@ -4003,7 +4003,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8480B0C4</NID>
-              <NAME>mlncmn_8480B0C4</NAME>
+              <NAME>keymng_Fin</NAME>
               <VERSIONS>
                 <VERSION>5.50</VERSION>
                 <VERSION>5.51</VERSION>
@@ -4157,7 +4157,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x88ABA059</NID>
-              <NAME>mlncmn_88ABA059</NAME>
+              <NAME>pkcs8_GetCloneKey</NAME>
               <VERSIONS>
                 <VERSION>5.50</VERSION>
                 <VERSION>5.51</VERSION>
@@ -4179,7 +4179,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8A04F16F</NID>
-              <NAME>mlncmn_8A04F16F</NAME>
+              <NAME>reg_GetLink</NAME>
               <VERSIONS>
                 <VERSION>5.50</VERSION>
                 <VERSION>5.51</VERSION>
@@ -4377,7 +4377,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x917ED2F6</NID>
-              <NAME>mlncmn_917ED2F6</NAME>
+              <NAME>asn_ParseGeneralizedTime_Ex</NAME>
               <VERSIONS>
                 <VERSION>5.50</VERSION>
                 <VERSION>5.51</VERSION>
@@ -4509,7 +4509,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9574DA65</NID>
-              <NAME>mlncmn_9574DA65</NAME>
+              <NAME>asn_ParseEnumerated</NAME>
               <VERSIONS>
                 <VERSION>5.50</VERSION>
                 <VERSION>5.51</VERSION>
@@ -4531,7 +4531,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x95CC88D7</NID>
-              <NAME>mlncmn_95CC88D7</NAME>
+              <NAME>rsa_RsaesPkcs1V1_5Encrypt</NAME>
               <VERSIONS>
                 <VERSION>5.50</VERSION>
                 <VERSION>5.51</VERSION>
@@ -4663,7 +4663,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9905F5BE</NID>
-              <NAME>mlncmn_9905F5BE</NAME>
+              <NAME>rsa_RsassaPkcs1V1_5Verify</NAME>
               <VERSIONS>
                 <VERSION>5.50</VERSION>
                 <VERSION>5.51</VERSION>
@@ -4685,7 +4685,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9A48196D</NID>
-              <NAME>mlncmn_9A48196D</NAME>
+              <NAME>rsa_RsassaPkcs1V1_5Sign</NAME>
               <VERSIONS>
                 <VERSION>5.50</VERSION>
                 <VERSION>5.51</VERSION>
@@ -4861,7 +4861,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA310CA5B</NID>
-              <NAME>mlncmn_A310CA5B</NAME>
+              <NAME>xml_CheckSignatureReference</NAME>
               <VERSIONS>
                 <VERSION>5.50</VERSION>
                 <VERSION>5.51</VERSION>
@@ -4918,7 +4918,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA492DC21</NID>
-              <NAME>mlncmn_A492DC21</NAME>
+              <NAME>cert_GetSubjectKeyIdentifier</NAME>
               <VERSIONS>
                 <VERSION>5.50</VERSION>
                 <VERSION>5.51</VERSION>
@@ -4997,7 +4997,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA95271D4</NID>
-              <NAME>mlncmn_A95271D4</NAME>
+              <NAME>xml_CheckSignatureURI</NAME>
               <VERSIONS>
                 <VERSION>5.50</VERSION>
                 <VERSION>5.51</VERSION>
@@ -5041,7 +5041,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA9DBF908</NID>
-              <NAME>mlncmn_A9DBF908</NAME>
+              <NAME>asn_NewInteger</NAME>
               <VERSIONS>
                 <VERSION>5.50</VERSION>
                 <VERSION>5.51</VERSION>
@@ -5217,7 +5217,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xAF533C4A</NID>
-              <NAME>mlncmn_AF533C4A</NAME>
+              <NAME>rsa_Init</NAME>
               <VERSIONS>
                 <VERSION>5.50</VERSION>
                 <VERSION>5.51</VERSION>
@@ -5274,7 +5274,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB472F003</NID>
-              <NAME>mlncmn_B472F003</NAME>
+              <NAME>reg_ClearRegistrationStatus</NAME>
               <VERSIONS>
                 <VERSION>5.50</VERSION>
                 <VERSION>5.51</VERSION>
@@ -5296,7 +5296,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB516671B</NID>
-              <NAME>mlncmn_B516671B</NAME>
+              <NAME>xml_ParseSignature</NAME>
               <VERSIONS>
                 <VERSION>5.50</VERSION>
                 <VERSION>5.51</VERSION>
@@ -5341,7 +5341,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB6ED8031</NID>
-              <NAME>mlncmn_B6ED8031</NAME>
+              <NAME>drm_Init</NAME>
               <VERSIONS>
                 <VERSION>5.50</VERSION>
                 <VERSION>5.51</VERSION>
@@ -5385,7 +5385,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB894F49D</NID>
-              <NAME>mlncmn_B894F49D</NAME>
+              <NAME>reg_InitAccountSession</NAME>
               <VERSIONS>
                 <VERSION>5.50</VERSION>
                 <VERSION>5.51</VERSION>
@@ -5473,7 +5473,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xBC835B94</NID>
-              <NAME>mlncmn_BC835B94</NAME>
+              <NAME>reg_GetLinkCount</NAME>
               <VERSIONS>
                 <VERSION>5.50</VERSION>
                 <VERSION>5.51</VERSION>
@@ -5561,7 +5561,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xBFE95DA4</NID>
-              <NAME>mlncmn_BFE95DA4</NAME>
+              <NAME>drm_ActionDescribe</NAME>
               <VERSIONS>
                 <VERSION>5.50</VERSION>
                 <VERSION>5.51</VERSION>
@@ -5583,7 +5583,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC001A701</NID>
-              <NAME>mlncmn_C001A701</NAME>
+              <NAME>asn_NewExplicit</NAME>
               <VERSIONS>
                 <VERSION>5.50</VERSION>
                 <VERSION>5.51</VERSION>
@@ -5605,7 +5605,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC0882FC7</NID>
-              <NAME>mlncmn_C0882FC7</NAME>
+              <NAME>np_InitAccountSession</NAME>
               <VERSIONS>
                 <VERSION>5.50</VERSION>
                 <VERSION>5.51</VERSION>
@@ -5627,7 +5627,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC157A2AC</NID>
-              <NAME>mlncmn_C157A2AC</NAME>
+              <NAME>asn_ParseString</NAME>
               <VERSIONS>
                 <VERSION>5.50</VERSION>
                 <VERSION>5.51</VERSION>
@@ -5671,7 +5671,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC4E73EAB</NID>
-              <NAME>mlncmn_C4E73EAB</NAME>
+              <NAME>asn_NewString</NAME>
               <VERSIONS>
                 <VERSION>5.50</VERSION>
                 <VERSION>5.51</VERSION>
@@ -5803,7 +5803,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC964B6AD</NID>
-              <NAME>mlncmn_C964B6AD</NAME>
+              <NAME>asn_Dump</NAME>
               <VERSIONS>
                 <VERSION>5.50</VERSION>
                 <VERSION>5.51</VERSION>
@@ -5847,7 +5847,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xCC04D6D4</NID>
-              <NAME>mlncmn_CC04D6D4</NAME>
+              <NAME>reg_RegCRL</NAME>
               <VERSIONS>
                 <VERSION>5.50</VERSION>
                 <VERSION>5.51</VERSION>
@@ -5869,7 +5869,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xCCA86E43</NID>
-              <NAME>mlncmn_CCA86E43</NAME>
+              <NAME>rsa_CreatePrivKey</NAME>
               <VERSIONS>
                 <VERSION>5.50</VERSION>
                 <VERSION>5.51</VERSION>
@@ -5913,7 +5913,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xCE311338</NID>
-              <NAME>mlncmn_CE311338</NAME>
+              <NAME>asn_Detach</NAME>
               <VERSIONS>
                 <VERSION>5.50</VERSION>
                 <VERSION>5.51</VERSION>
@@ -6045,7 +6045,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD1CFDC37</NID>
-              <NAME>mlncmn_D1CFDC37</NAME>
+              <NAME>rsa_RsaesOaepDecrypt</NAME>
               <VERSIONS>
                 <VERSION>5.50</VERSION>
                 <VERSION>5.51</VERSION>
@@ -6212,7 +6212,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xDBD605F8</NID>
-              <NAME>mlncmn_DBD605F8</NAME>
+              <NAME>asn_DecodeCheck</NAME>
               <VERSIONS>
                 <VERSION>5.50</VERSION>
                 <VERSION>5.51</VERSION>
@@ -6278,7 +6278,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE0907A00</NID>
-              <NAME>mlncmn_E0907A00</NAME>
+              <NAME>drm_Callback</NAME>
               <VERSIONS>
                 <VERSION>5.50</VERSION>
                 <VERSION>5.51</VERSION>
@@ -6476,7 +6476,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE860CDE1</NID>
-              <NAME>mlncmn_E860CDE1</NAME>
+              <NAME>rsa_CreatePubKey</NAME>
               <VERSIONS>
                 <VERSION>5.50</VERSION>
                 <VERSION>5.51</VERSION>
@@ -6542,7 +6542,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xEA15A332</NID>
-              <NAME>mlncmn_EA15A332</NAME>
+              <NAME>keymng_Init</NAME>
               <VERSIONS>
                 <VERSION>5.50</VERSION>
                 <VERSION>5.51</VERSION>
@@ -6630,7 +6630,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xEC3C4FAE</NID>
-              <NAME>mlncmn_EC3C4FAE</NAME>
+              <NAME>np_Fin</NAME>
               <VERSIONS>
                 <VERSION>5.50</VERSION>
                 <VERSION>5.51</VERSION>
@@ -6828,7 +6828,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF4658AA7</NID>
-              <NAME>mlncmn_F4658AA7</NAME>
+              <NAME>keymng_RegistKey</NAME>
               <VERSIONS>
                 <VERSION>5.50</VERSION>
                 <VERSION>5.51</VERSION>
@@ -6938,7 +6938,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF8B76F1D</NID>
-              <NAME>mlncmn_F8B76F1D</NAME>
+              <NAME>asn_Decode</NAME>
               <VERSIONS>
                 <VERSION>5.50</VERSION>
                 <VERSION>5.51</VERSION>
@@ -7026,7 +7026,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xFD2A87B3</NID>
-              <NAME>mlncmn_FD2A87B3</NAME>
+              <NAME>cert_GetSubject</NAME>
               <VERSIONS>
                 <VERSION>5.50</VERSION>
                 <VERSION>5.51</VERSION>
@@ -7070,7 +7070,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xFE820756</NID>
-              <NAME>mlncmn_FE820756</NAME>
+              <NAME>asn_NewRaw</NAME>
               <VERSIONS>
                 <VERSION>5.50</VERSION>
                 <VERSION>5.51</VERSION>
@@ -7144,7 +7144,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x11AB5CC9</NID>
-              <NAME>mlncmn_11AB5CC9</NAME>
+              <NAME>nsnp_GetSubscriptionPeriod</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -7159,7 +7159,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2E3043CB</NID>
-              <NAME>mlncmn_2E3043CB</NAME>
+              <NAME>drm_ActionPerformExt</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -7219,7 +7219,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x91E2976E</NID>
-              <NAME>mlncmn_91E2976E</NAME>
+              <NAME>nsnp_SetSubscriptionPeriod</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -7279,7 +7279,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xBF6D1023</NID>
-              <NAME>mlncmn_BF6D1023</NAME>
+              <NAME>drm_LinkConstraintDescribe</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>

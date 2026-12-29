@@ -316,7 +316,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC9A04D0D</NID>
-              <NAME>sceUsb1Seg_C9A04D0D</NAME>
+              <NAME>sceUsb1SegWriteProductArea</NAME>
               <VERSIONS>
                 <VERSION>3.60</VERSION>
                 <VERSION>3.70</VERSION>
@@ -335,7 +335,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xCA800628</NID>
-              <NAME>sceUsb1Seg_CA800628</NAME>
+              <NAME>sceUsb1SegReadProductArea</NAME>
               <VERSIONS>
                 <VERSION>3.60</VERSION>
                 <VERSION>3.70</VERSION>
@@ -557,7 +557,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x05B546FE</NID>
-              <NAME>sceUsb1Seg_05B546FE</NAME>
+              <NAME>sceUsb1SegWriteProductArea</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -697,7 +697,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC18D92FD</NID>
-              <NAME>sceUsb1Seg_C18D92FD</NAME>
+              <NAME>sceUsb1SegReadProductArea</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -776,7 +776,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0A6BDEF6</NID>
-              <NAME>sceUsb1Seg_0A6BDEF6</NAME>
+              <NAME>sceUsb1SegReadProductArea</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -929,7 +929,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC0EBE18E</NID>
-              <NAME>sceUsb1Seg_C0EBE18E</NAME>
+              <NAME>sceUsb1SegWriteProductArea</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -1180,7 +1180,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x79C6EC8D</NID>
-              <NAME>sceUsb1Seg_79C6EC8D</NAME>
+              <NAME>sceUsb1SegWriteProductArea</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -1310,7 +1310,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xAA0C8B45</NID>
-              <NAME>sceUsb1Seg_AA0C8B45</NAME>
+              <NAME>sceUsb1SegReadProductArea</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -1523,7 +1523,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x57475AF7</NID>
-              <NAME>sceUsb1Seg_57475AF7</NAME>
+              <NAME>sceUsb1SegWriteProductArea</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -1611,7 +1611,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD3ED2AFE</NID>
-              <NAME>sceUsb1Seg_D3ED2AFE</NAME>
+              <NAME>sceUsb1SegReadProductArea</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -1977,7 +1977,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC9A04D0D</NID>
-              <NAME>sceUsb1Seg_driver_C9A04D0D</NAME>
+              <NAME>sceUsb1SegWriteProductArea</NAME>
               <VERSIONS>
                 <VERSION>3.60</VERSION>
                 <VERSION>3.70</VERSION>
@@ -1996,7 +1996,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xCA800628</NID>
-              <NAME>sceUsb1Seg_driver_CA800628</NAME>
+              <NAME>sceUsb1SegReadProductArea</NAME>
               <VERSIONS>
                 <VERSION>3.60</VERSION>
                 <VERSION>3.70</VERSION>
@@ -2218,7 +2218,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x05B546FE</NID>
-              <NAME>sceUsb1Seg_driver_05B546FE</NAME>
+              <NAME>sceUsb1SegWriteProductArea</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -2358,7 +2358,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC18D92FD</NID>
-              <NAME>sceUsb1Seg_driver_C18D92FD</NAME>
+              <NAME>sceUsb1SegReadProductArea</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -2437,7 +2437,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0A6BDEF6</NID>
-              <NAME>sceUsb1Seg_driver_0A6BDEF6</NAME>
+              <NAME>sceUsb1SegReadProductArea</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -2590,7 +2590,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC0EBE18E</NID>
-              <NAME>sceUsb1Seg_driver_C0EBE18E</NAME>
+              <NAME>sceUsb1SegWriteProductArea</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -2841,7 +2841,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x79C6EC8D</NID>
-              <NAME>sceUsb1Seg_driver_79C6EC8D</NAME>
+              <NAME>sceUsb1SegWriteProductArea</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -2971,7 +2971,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xAA0C8B45</NID>
-              <NAME>sceUsb1Seg_driver_AA0C8B45</NAME>
+              <NAME>sceUsb1SegReadProductArea</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -3184,7 +3184,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x57475AF7</NID>
-              <NAME>sceUsb1Seg_driver_57475AF7</NAME>
+              <NAME>sceUsb1SegWriteProductArea</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -3272,7 +3272,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD3ED2AFE</NID>
-              <NAME>sceUsb1Seg_driver_D3ED2AFE</NAME>
+              <NAME>sceUsb1SegReadProductArea</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>

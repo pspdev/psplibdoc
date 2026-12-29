@@ -439,7 +439,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x01E7182E</NID>
-              <NAME>sceMlnBridgeHMAC</NAME>
+              <NAME>sceMlnBridgeRsaesPkcs1V15Encrypt</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -461,7 +461,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x09ED826A</NID>
-              <NAME>sceMlnBridge_09ED826A</NAME>
+              <NAME>sceMlnBridgeKeymngGetKey</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -483,7 +483,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x109E9125</NID>
-              <NAME>sceMlnBridge_109E9125</NAME>
+              <NAME>sceMlnBridgeRsassaPkcs1V15Sign</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -505,7 +505,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1115D45D</NID>
-              <NAME>sceMlnBridge_1115D45D</NAME>
+              <NAME>sceMlnBridgeKeymngRegistKey</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -549,7 +549,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x48104A71</NID>
-              <NAME>sceMlnBridge_48104A71</NAME>
+              <NAME>sceMlnBridgeKeymngCkCheckDigest</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -560,7 +560,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4BC57FE4</NID>
-              <NAME>sceMlnBridgeAesEcbDecrypt</NAME>
+              <NAME>sceMlnBridgeRsaesPkcs1V15Decrypt</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -571,7 +571,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6E5545D0</NID>
-              <NAME>sceMlnBridge_6E5545D0</NAME>
+              <NAME>sceMlnBridgeKeymngInit</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -582,7 +582,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7D9DC620</NID>
-              <NAME>sceMlnBridge_7D9DC620</NAME>
+              <NAME>sceMlnBridgeKeymngCkCheckHMAC</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -615,7 +615,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8AAA3162</NID>
-              <NAME>sceMlnBridgeAesCbcEncrypt</NAME>
+              <NAME>sceMlnBridgeRsaesOaepDecrypt</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -637,7 +637,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA53D0979</NID>
-              <NAME>sceMlnBridge_A53D0979</NAME>
+              <NAME>sceMlnBridgeRsassaPkcs1V15Verify</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -648,7 +648,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA5F04A2B</NID>
-              <NAME>sceMlnBridge_A5F04A2B</NAME>
+              <NAME>sceMlnBridgeKeymngCkDecrypt</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -659,7 +659,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA6A89086</NID>
-              <NAME>sceMlnBridge_A6A89086</NAME>
+              <NAME>sceMlnBridgeKeymngFin</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -681,7 +681,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB76EF0A3</NID>
-              <NAME>sceMlnBridgeAesCbcDecrypt</NAME>
+              <NAME>sceMlnBridgeRsaesOaepEncrypt</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>

@@ -707,7 +707,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x02AC50D5</NID>
-              <NAME>InterruptManagerForKernel_02AC50D5</NAME>
+              <NAME>ReleaseInterruptMonitor</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x0C5F7AE3</NID>
@@ -735,7 +735,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2F3C4DCD</NID>
-              <NAME>InterruptManagerForKernel_2F3C4DCD</NAME>
+              <NAME>RegisterSyscallMonitor</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x4023E1A7</NID>
@@ -791,7 +791,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA6978B70</NID>
-              <NAME>InterruptManagerForKernel_A6978B70</NAME>
+              <NAME>RegisterInterruptMonitor</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xAB1FC793</NID>
@@ -2282,7 +2282,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8475E040</NID>
-              <NAME>sceDisplay_driver_8475E040</NAME>
+              <NAME>sceDisplayGetVfpRest</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x996881D2</NID>
@@ -4391,7 +4391,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7AB9BFE5</NID>
-              <NAME>sceKermitPeripheral_driver_7AB9BFE5</NAME>
+              <NAME>sceKermitPeripheralGetCameraDirection</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xC0A9FA80</NID>
@@ -6436,7 +6436,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5DCBD3C0</NID>
-              <NAME>sceUtility_private_5DCBD3C0</NAME>
+              <NAME>sceUtilityDialogIsAbortRequired</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x5ED16EBA</NID>
@@ -7630,7 +7630,7 @@
           <FUNCTIONS>
             <FUNCTION>
               <NID>0x9555D68D</NID>
-              <NAME>sceNwman_driver_9555D68D</NAME>
+              <NAME>sceUpdaterCheckChunkHeader</NAME>
             </FUNCTION>
           </FUNCTIONS>
           <VARIABLES/>
@@ -7641,11 +7641,11 @@
           <FUNCTIONS>
             <FUNCTION>
               <NID>0xF7AA47F6</NID>
-              <NAME>scePauth_F7AA47F6</NAME>
+              <NAME>scePauthDataXDecrypt</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x98B83B5D</NID>
-              <NAME>scePauth_98B83B5D</NAME>
+              <NAME>scePauthDataXXDecrypt</NAME>
             </FUNCTION>
           </FUNCTIONS>
           <VARIABLES/>
@@ -7656,11 +7656,11 @@
           <FUNCTIONS>
             <FUNCTION>
               <NID>0xF7AA47F6</NID>
-              <NAME>scePauth_driver_F7AA47F6</NAME>
+              <NAME>scePauthDataXDecrypt</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x98B83B5D</NID>
-              <NAME>scePauth_driver_98B83B5D</NAME>
+              <NAME>scePauthDataXXDecrypt</NAME>
             </FUNCTION>
           </FUNCTIONS>
           <VARIABLES/>
@@ -7686,7 +7686,7 @@
           <FUNCTIONS>
             <FUNCTION>
               <NID>0x9DC14891</NID>
-              <NAME>sceResmgr_9DC14891</NAME>
+              <NAME>sceVshGetResourceSize</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x8E6C62C8</NID>
@@ -7701,7 +7701,7 @@
           <FUNCTIONS>
             <FUNCTION>
               <NID>0x9DC14891</NID>
-              <NAME>sceResmgr_driver_9DC14891</NAME>
+              <NAME>sceVshGetResourceSize</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x8E6C62C8</NID>
@@ -8653,7 +8653,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8546569E</NID>
-              <NAME>sceOpenPSID_driver_8546569E</NAME>
+              <NAME>sceOpenPSIDGetM1</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xE8316C16</NID>
@@ -11043,7 +11043,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD366D35A</NID>
-              <NAME>ThreadManForKernel_D366D35A</NAME>
+              <NAME>sceKernelThreadmanPatch</NAME>
             </FUNCTION>
           </FUNCTIONS>
           <VARIABLES>
