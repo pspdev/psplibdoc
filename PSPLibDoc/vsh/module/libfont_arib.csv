@@ -1,7 +1,7 @@
 sceLibFont_ARIB,fun,02D7F94B,sceFontFlush,matching
 sceLibFont_ARIB,fun,099EF33C,sceFontFindOptimumFont,matching
 sceLibFont_ARIB,fun,0DA7535E,sceFontGetFontInfo,matching
-sceLibFont_ARIB,fun,26149723,sceLibFont_ARIB_26149723,
+sceLibFont_ARIB,fun,26149723,sceFontGetCharImageRect_forNF,matching
 sceLibFont_ARIB,fun,27F6E642,sceFontGetNumFontList,matching
 sceLibFont_ARIB,fun,2F67356A,sceFontCalcMemorySize,matching
 sceLibFont_ARIB,fun,33FFD07C,sceFontIsElement,matching
@@ -9,7 +9,7 @@ sceLibFont_ARIB,fun,3AEA8CB6,sceFontClose,matching
 sceLibFont_ARIB,fun,3C4B7E82,sceFontPointToPixelV,matching
 sceLibFont_ARIB,fun,472694CD,sceFontPointToPixelH,matching
 sceLibFont_ARIB,fun,48293280,sceFontSetResolution,matching
-sceLibFont_ARIB,fun,48592C48,sceLibFont_ARIB_48592C48,
+sceLibFont_ARIB,fun,48592C48,sceFontGetCharGlyphImage_forNF,matching
 sceLibFont_ARIB,fun,48B06520,sceFontGetShadowImageRect,matching
 sceLibFont_ARIB,fun,5333322D,sceFontGetFontInfoByIndexNumber,matching
 sceLibFont_ARIB,fun,568BE516,sceFontGetShadowGlyphImage,matching
@@ -21,16 +21,16 @@ sceLibFont_ARIB,fun,67F17ED7,sceFontNewLib,matching
 sceLibFont_ARIB,fun,681E61A7,sceFontFindFont,matching
 sceLibFont_ARIB,fun,74B21701,sceFontPixelToPointH,matching
 sceLibFont_ARIB,fun,980F4895,sceFontGetCharGlyphImage,matching
-sceLibFont_ARIB,fun,A4B8DDFE,sceLibFont_ARIB_A4B8DDFE,
+sceLibFont_ARIB,fun,A4B8DDFE,sceFontGetCharGlyphImage_forARIB,matching
 sceLibFont_ARIB,fun,A834319D,sceFontOpen,matching
 sceLibFont_ARIB,fun,AA3DE7B5,sceFontGetShadowInfo,matching
 sceLibFont_ARIB,fun,BB8E7FE6,sceFontOpenUserMemory,matching
 sceLibFont_ARIB,fun,BC75D85B,sceFontGetFontList,matching
 sceLibFont_ARIB,fun,CA1E6945,sceFontGetCharGlyphImage_Clip,matching
 sceLibFont_ARIB,fun,DCC80C2F,sceFontGetCharInfo,matching
-sceLibFont_ARIB,fun,E0DBDE75,sceLibFont_ARIB_E0DBDE75,
+sceLibFont_ARIB,fun,E0DBDE75,sceFontGetFontInfo_forNF,matching
 sceLibFont_ARIB,fun,EE232411,sceFontSetAltCharacterCode,matching
-sceLibFont_ARIB,fun,F0AD0FE7,sceLibFont_ARIB_F0AD0FE7,
+sceLibFont_ARIB,fun,F0AD0FE7,sceFontGetCharInfo_forNF,matching
 sceLibFont_ARIB,fun,F8F0752E,sceFontPixelToPointV,matching
 syslib,fun,D632ACDB,module_start,matching
 syslib,fun,CEE8593C,module_stop,matching
