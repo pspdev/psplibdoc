@@ -1,3 +1,15 @@
+sceDve_driver,fun,00691F6C,sceDveSetOutputMode,matching
+sceDve_driver,fun,07E7C03F,sceDveSetVBIMode,matching
+sceDve_driver,fun,0BCA3E21,sceDveSetCGMSData,matching
+sceDve_driver,fun,0F74DCB0,sceDveGetDisplayMode,matching
+sceDve_driver,fun,194AA1C8,sceDveDisplayOn,matching
+sceDve_driver,fun,1E044968,sceDveResetEnable,matching
+sceDve_driver,fun,74152DE9,sceDveIsReseted,matching
+sceDve_driver,fun,8E249D7F,sceDvePowerOn,matching
+sceDve_driver,fun,B9BD6666,sceDveSetMacrovisionMode,matching
+sceDve_driver,fun,E3C80EF1,sceDveResetDisable,matching
+sceDve_driver,fun,E9110B8F,sceDvePowerOff,matching
+sceDve_driver,fun,F51FABAA,sceDveSetDisplayMode,matching
 syslib,fun,D632ACDB,module_start,matching
 syslib,fun,2F064FA6,module_reboot_before,matching
 syslib,var,F01D73A7,module_info,matching
