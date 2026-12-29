@@ -23,7 +23,7 @@ onesegSdk,fun,239EDAE8,onesegSdk_239EDAE8,
 onesegSdk,fun,23BE4953,onesegSdk_23BE4953,
 onesegSdk,fun,23DB5F6C,IDtvStop,matching
 onesegSdk,fun,242E6BB9,IDtvGetSummerTime,matching
-onesegSdk,fun,266EA4A9,onesegSdk_266EA4A9,
+onesegSdk,fun,266EA4A9,IDtvWriteI2C,matching
 onesegSdk,fun,2678357F,IDtvResumeBrowser,matching
 onesegSdk,fun,282D9324,IDtvGetBookmarkList,matching
 onesegSdk,fun,2AC51445,onesegSdk_2AC51445,
@@ -43,7 +43,7 @@ onesegSdk,fun,3878C59E,IDtvInputString,matching
 onesegSdk,fun,398CCF8E,IDtvPause,matching
 onesegSdk,fun,3A62C651,IDtvSetAudioStereoMode,matching
 onesegSdk,fun,3C860DDB,IDtvTuneToPhysicalChannel,matching
-onesegSdk,fun,3CFE21D4,onesegSdk_3CFE21D4,
+onesegSdk,fun,3CFE21D4,IDtvLockI2C,matching
 onesegSdk,fun,3F2441C5,onesegSdk_3F2441C5,
 onesegSdk,fun,41242A06,onesegSdk_41242A06,
 onesegSdk,fun,417FA527,onesegSdk_417FA527,
@@ -53,12 +53,12 @@ onesegSdk,fun,4B36B763,onesegSdk_4B36B763,
 onesegSdk,fun,4E8C2D48,IDtvSetAudioES,matching
 onesegSdk,fun,4F1FC55D,onesegSdk_4F1FC55D,
 onesegSdk,fun,509E9F89,IDtvGetAffiliationID,matching
-onesegSdk,fun,53B5A7A6,onesegSdk_53B5A7A6,
+onesegSdk,fun,53B5A7A6,IDtvReadI2C,matching
 onesegSdk,fun,53D53D34,IDtvRegisterEventCallback,matching
 onesegSdk,fun,55ABC0E6,IDtvGetCaptionLanguage,matching
 onesegSdk,fun,5906E108,onesegSdk_5906E108,
 onesegSdk,fun,5A4B3199,onesegSdk_5A4B3199,
-onesegSdk,fun,5A52BF56,onesegSdk_5A52BF56,
+onesegSdk,fun,5A52BF56,IDtvUnlockI2C,matching
 onesegSdk,fun,5AFE948A,onesegSdk_5AFE948A,
 onesegSdk,fun,5CB50E49,IDtvPrepareScan,matching
 onesegSdk,fun,5FA6B38E,IDtvGetCaptionInfo,matching
@@ -67,7 +67,7 @@ onesegSdk,fun,61CCD1A2,IDtvGetAudioStereoMode,matching
 onesegSdk,fun,61D92C0F,onesegSdk_61D92C0F,
 onesegSdk,fun,621B9C36,IDtvPlay,matching
 onesegSdk,fun,63709689,IDtvGetPlaybackRate,matching
-onesegSdk,fun,699CF58F,onesegSdk_699CF58F,
+onesegSdk,fun,699CF58F,IDtvWriteMetaDataMS,matching
 onesegSdk,fun,6A9CDC5D,IDtvUninit,matching
 onesegSdk,fun,6B1C3A98,onesegSdk_6B1C3A98,
 onesegSdk,fun,6C496094,IDtvSetBrowserWindowSize,matching
@@ -76,7 +76,7 @@ onesegSdk,fun,6DFAED4E,IDtvSetGPIO,matching
 onesegSdk,fun,6EED104C,IDtvGetGPIO,matching
 onesegSdk,fun,70240322,onesegSdk_70240322,
 onesegSdk,fun,70890BFB,onesegSdk_70890BFB,
-onesegSdk,fun,76FA4BB0,onesegSdk_76FA4BB0,
+onesegSdk,fun,76FA4BB0,IDtvCloseMetaDataMS,matching
 onesegSdk,fun,785121C2,onesegSdk_785121C2,
 onesegSdk,fun,79E2C12D,IDtvGetAudioChannelMode,matching
 onesegSdk,fun,7CBD0C45,IDtvFreeMem,matching
@@ -98,7 +98,7 @@ onesegSdk,fun,9C34E06C,IDtvUnlockEPGInfo,matching
 onesegSdk,fun,9E820A14,onesegSdk_9E820A14,
 onesegSdk,fun,9EA1FB33,IDtvGetEvent2,matching
 onesegSdk,fun,9FF55606,IDtvSendKeyCode,matching
-onesegSdk,fun,A4943188,onesegSdk_A4943188,
+onesegSdk,fun,A4943188,IDtvCreateMetaDataMS,matching
 onesegSdk,fun,A4EEC613,onesegSdk_A4EEC613,
 onesegSdk,fun,A5995917,onesegSdk_A5995917,
 onesegSdk,fun,A5AB5967,IDtvGetVideoMute,matching
