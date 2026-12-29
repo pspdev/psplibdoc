@@ -1,6 +1,6 @@
 onesegSdkCore,fun,00565C73,_ZN9DtvThread6AttachEP11DtvRunnable,matching
 onesegSdkCore,fun,014322DA,_ZN9DtvObject10DeallocateEv,matching
-onesegSdkCore,fun,01CE737A,onesegSdkCore_01CE737A,
+onesegSdkCore,fun,01CE737A,_ZN10DtvElement13IsThreadOwnerEv,matching
 onesegSdkCore,fun,0248CA8B,_ZN8DtvEvent10ToAppEventEP11DtvAppEvent,matching
 onesegSdkCore,fun,0268E652,_ZN8DtvTableC1Ev,matching
 onesegSdkCore,fun,02A82327,_ZN9DtvDlList7IsValidEPv,matching
@@ -204,7 +204,7 @@ onesegSdkCore,fun,5F5992B8,_ZN14DtvObjectQueue5ResetEv,matching
 onesegSdkCore,fun,5FDB64A4,_ZN19DtvEventCaptionInfo6TargetEv,matching
 onesegSdkCore,fun,6012A0B2,_ZN17DtvEventAudioInfoD1Ev,matching
 onesegSdkCore,fun,609E43F2,_ZN15DtvEventIOErrorC1ER20DtvEventIOErrorParam,matching
-onesegSdkCore,fun,623D3A7D,onesegSdkCore_623D3A7D,
+onesegSdkCore,fun,623D3A7D,_ZNK9DtvString5EquivERKS_,matching
 onesegSdkCore,fun,6292041B,_ZN26DtvPESPacketListByteReader14SetUpPESPacketEv,matching
 onesegSdkCore,fun,62C812E9,_ZN13DtvPersistentD1Ev,matching
 onesegSdkCore,fun,62D95121,_ZN6DtvMap4NextEPPv,matching
@@ -338,7 +338,7 @@ onesegSdkCore,fun,A560BBC6,_ZN9DtvTSData4InitEv,matching
 onesegSdkCore,fun,A56FD8B3,_ZN12DtvPESPacketD0Ev,matching
 onesegSdkCore,fun,A5D28AF3,_ZN9DtvStreamrsERc,matching
 onesegSdkCore,fun,A66140B4,_ZN9DtvThread4WaitEj,matching
-onesegSdkCore,fun,A67DA839,onesegSdkCore_A67DA839,
+onesegSdkCore,fun,A67DA839,_ZN10DtvElement13GetEntryPointEPKc,matching
 onesegSdkCore,fun,A747F888,_ZNK8DtvTable5IDExtEv,matching
 onesegSdkCore,fun,A773EC6D,_ZN8DtvArray10GetEntryAtEi,matching
 onesegSdkCore,fun,A7C1AD9D,_ZN19DtvEventCaptionInfo5ParamEv,matching
@@ -431,7 +431,7 @@ onesegSdkCore,fun,CD5CA164,_ZN8DtvArray7MaxSizeEv,matching
 onesegSdkCore,fun,CD5D60C0,_ZN26DtvPESPacketListByteReader7HasNextEv,matching
 onesegSdkCore,fun,CE12925C,_ZN15DtvEventIOErrorD1Ev,matching
 onesegSdkCore,fun,CF663D2E,_ZN9DtvStreamrsER13DtvObjectType,matching
-onesegSdkCore,fun,CF8121E9,onesegSdkCore_CF8121E9,
+onesegSdkCore,fun,CF8121E9,_ZN9DtvStream14GetErrorDetailEP20DtvFileErrorDetail_t,matching
 onesegSdkCore,fun,CF86197D,_ZN26DtvPESPacketListByteReader5FirstEv,matching
 onesegSdkCore,fun,D0715902,_ZN10DtvElement14GetThreadParamEPiS0_,matching
 onesegSdkCore,fun,D2D173C3,_ZN11DtvEventSTCD0Ev,matching
@@ -487,7 +487,7 @@ onesegSdkCore,fun,E7CE1E1F,_ZN15DtvEventTracker4InitEv,matching
 onesegSdkCore,fun,E87D2210,_ZN19DtvEventEndOfStream5CloneEv,matching
 onesegSdkCore,fun,E8A0808B,_ZN14DtvVarSetArrayC1Ev,matching
 onesegSdkCore,fun,E8A83994,_ZN9DtvVarSetC1Ev,matching
-onesegSdkCore,fun,E8DA1A4D,onesegSdkCore_E8DA1A4D,
+onesegSdkCore,fun,E8DA1A4D,_ZNK9DtvString5EquivEPKc,matching
 onesegSdkCore,fun,E9AB9E71,_ZN16DtvMiniPESPacket19IsPESHeaderCompleteEv,matching
 onesegSdkCore,fun,EAC6E7B8,_ZN19DtvSectionBitReader13SetUpTSPacketEi,matching
 onesegSdkCore,fun,EB563476,_ZN15DtvEventTracker4WaitEj,matching
