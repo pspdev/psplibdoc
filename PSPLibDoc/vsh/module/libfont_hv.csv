@@ -1,7 +1,7 @@
 sceLibFont_HV,fun,02D7F94B,sceFontFlush,matching
 sceLibFont_HV,fun,099EF33C,sceFontFindOptimumFont,matching
 sceLibFont_HV,fun,0DA7535E,sceFontGetFontInfo,matching
-sceLibFont_HV,fun,26149723,sceLibFont_HV_26149723,
+sceLibFont_HV,fun,26149723,sceFontGetCharImageRect_forNF,matching
 sceLibFont_HV,fun,27F6E642,sceFontGetNumFontList,matching
 sceLibFont_HV,fun,2F67356A,sceFontCalcMemorySize,matching
 sceLibFont_HV,fun,33FFD07C,sceFontIsElement,matching
@@ -9,7 +9,7 @@ sceLibFont_HV,fun,3AEA8CB6,sceFontClose,matching
 sceLibFont_HV,fun,3C4B7E82,sceFontPointToPixelV,matching
 sceLibFont_HV,fun,472694CD,sceFontPointToPixelH,matching
 sceLibFont_HV,fun,48293280,sceFontSetResolution,matching
-sceLibFont_HV,fun,48592C48,sceLibFont_HV_48592C48,
+sceLibFont_HV,fun,48592C48,sceFontGetCharGlyphImage_forNF,matching
 sceLibFont_HV,fun,48B06520,sceFontGetShadowImageRect,matching
 sceLibFont_HV,fun,5333322D,sceFontGetFontInfoByIndexNumber,matching
 sceLibFont_HV,fun,568BE516,sceFontGetShadowGlyphImage,matching
@@ -27,10 +27,10 @@ sceLibFont_HV,fun,BB8E7FE6,sceFontOpenUserMemory,matching
 sceLibFont_HV,fun,BC75D85B,sceFontGetFontList,matching
 sceLibFont_HV,fun,CA1E6945,sceFontGetCharGlyphImage_Clip,matching
 sceLibFont_HV,fun,DCC80C2F,sceFontGetCharInfo,matching
-sceLibFont_HV,fun,E0DBDE75,sceLibFont_HV_E0DBDE75,
+sceLibFont_HV,fun,E0DBDE75,sceFontGetFontInfo_forNF,matching
 sceLibFont_HV,fun,E4606649,sceFontOpen_ChineseFont,matching
 sceLibFont_HV,fun,EE232411,sceFontSetAltCharacterCode,matching
-sceLibFont_HV,fun,F0AD0FE7,sceLibFont_HV_F0AD0FE7,
+sceLibFont_HV,fun,F0AD0FE7,sceFontGetCharInfo_forNF,matching
 sceLibFont_HV,fun,F8F0752E,sceFontPixelToPointV,matching
 syslib,fun,D632ACDB,module_start,matching
 syslib,fun,CEE8593C,module_stop,matching
