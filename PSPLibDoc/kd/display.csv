@@ -48,13 +48,13 @@ sceDisplay_driver,fun,B4F378FA,sceDisplayIsForeground,matching
 sceDisplay_driver,fun,A83EF139,sceDisplayAdjustAccumulatedHcount,matching
 sceDisplay_driver,fun,21038913,sceDisplayIsVsync,matching
 sceDisplay_driver,fun,BF79F646,sceDisplayGetResumeMode,matching
-sceDisplay_driver,fun,23CE8C51,sceDisplay_driver_23CE8C51,
+sceDisplay_driver,fun,23CE8C51,sceDisplayGetOyumiMode,matching
 sceDisplay_driver,fun,96CFAC38,sceDisplayGetBacklightSel,matching
 sceDisplay_driver,fun,E4E4C018,sceDisplaySetOyumiMode,matching
 sceDisplay_driver,fun,E55F0D50,sceDisplaySetBacklightSel,matching
 sceDisplay_driver,fun,92C8F8B7,sceDisplayIsPseudoField,matching
 sceDisplay_driver,fun,AE0E8972,sceDisplaySetPseudoVsync,matching
-sceDisplay_driver,fun,66961521,sceDisplay_driver_66961521,
+sceDisplay_driver,fun,66961521,sceDisplayGetVfpRest,matching
 syslib,fun,D632ACDB,module_start,matching
 syslib,fun,2F064FA6,module_reboot_before,matching
 syslib,var,F01D73A7,module_info,matching
