@@ -11,9 +11,9 @@ scePauth_driver,fun,F7AA47F6,scePauth_driver_F7AA47F6,
 sceResmap_driver,fun,4434E59F,sceResmapPrepareByPolling,matching
 sceResmap_driver,fun,E5659590,sceResmapPrepare,matching
 sceResmgr,fun,8E6C62C8,sceResmgr_8E6C62C8,
-sceResmgr,fun,9DC14891,sceResmgr_9DC14891,
+sceResmgr,fun,9DC14891,sceVshGetResourceSize,matching
 sceResmgr_driver,fun,8E6C62C8,sceResmgr_driver_8E6C62C8,
-sceResmgr_driver,fun,9DC14891,sceResmgr_driver_9DC14891,
+sceResmgr_driver,fun,9DC14891,sceVshGetResourceSize,matching
 sceWmd_driver,fun,7A0E484C,sceWmdGetWmSize,matching
 sceWmd_driver,fun,B7CE9041,sceWmdGetWmSizeByPolling,matching
 syslib,fun,D632ACDB,module_start,matching
