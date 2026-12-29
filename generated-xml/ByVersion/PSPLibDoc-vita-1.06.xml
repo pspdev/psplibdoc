@@ -861,7 +861,7 @@
             </VARIABLE>
             <VARIABLE>
               <NID>0xFD6B9CAB</NID>
-              <NAME>InterruptManagerForKernel_FD6B9CAB</NAME>
+              <NAME>IntrManCB</NAME>
             </VARIABLE>
           </VARIABLES>
         </LIBRARY>
@@ -2242,7 +2242,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3E17FE8D</NID>
-              <NAME>sceDisplay_driver_3E17FE8D</NAME>
+              <NAME>sceDisplaySetOverlappedFrameBuf</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x401450A6</NID>
@@ -2326,7 +2326,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD94EB277</NID>
-              <NAME>sceDisplay_driver_D94EB277</NAME>
+              <NAME>sceDisplaySetOyumiMode</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xE38CA615</NID>
@@ -2346,7 +2346,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF338AAE0</NID>
-              <NAME>sceDisplay_driver_F338AAE0</NAME>
+              <NAME>sceDisplayGetOverlappedFrameBuf</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xF455917F</NID>
@@ -3037,7 +3037,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2AA39A80</NID>
-              <NAME>sceDdr_driver_2AA39A80</NAME>
+              <NAME>sceDdrGetRowCoulmn</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x397756C0</NID>

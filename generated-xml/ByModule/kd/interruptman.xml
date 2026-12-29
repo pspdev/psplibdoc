@@ -2286,7 +2286,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x53991063</NID>
-              <NAME>InterruptManagerForKernel_53991063</NAME>
+              <NAME>sceKernelGetInterruptHandlerCallCount</NAME>
               <VERSIONS>
                 <VERSION>1.00</VERSION>
                 <VERSION>1.03</VERSION>
@@ -4212,7 +4212,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9801DAFF</NID>
-              <NAME>InterruptManagerForKernel_9801DAFF</NAME>
+              <NAME>sceKernelGetInterruptHandlerCallCount</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -4554,7 +4554,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x36C2D7D0</NID>
-              <NAME>InterruptManagerForKernel_36C2D7D0</NAME>
+              <NAME>sceKernelGetInterruptHandlerCallCount</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -4954,7 +4954,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1BD01DD9</NID>
-              <NAME>InterruptManagerForKernel_1BD01DD9</NAME>
+              <NAME>sceKernelGetInterruptHandlerCallCount</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -5682,7 +5682,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9918DEF9</NID>
-              <NAME>InterruptManagerForKernel_9918DEF9</NAME>
+              <NAME>sceKernelGetInterruptHandlerCallCount</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -9444,7 +9444,7 @@
             </VARIABLE>
             <VARIABLE>
               <NID>0xFABF63C9</NID>
-              <NAME>InterruptManagerForKernel_FABF63C9</NAME>
+              <NAME>IntrManCB</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -9472,7 +9472,7 @@
             </VARIABLE>
             <VARIABLE>
               <NID>0x6F3161F8</NID>
-              <NAME>InterruptManagerForKernel_6F3161F8</NAME>
+              <NAME>IntrManCB</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -9549,7 +9549,7 @@
             </VARIABLE>
             <VARIABLE>
               <NID>0xFD6B9CAB</NID>
-              <NAME>InterruptManagerForKernel_FD6B9CAB</NAME>
+              <NAME>IntrManCB</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -9617,14 +9617,14 @@
             </VARIABLE>
             <VARIABLE>
               <NID>0xA695A302</NID>
-              <NAME>InterruptManagerForKernel_A695A302</NAME>
+              <NAME>IntrManCB</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
             </VARIABLE>
             <VARIABLE>
               <NID>0x4EBF8E13</NID>
-              <NAME>InterruptManagerForKernel_4EBF8E13</NAME>
+              <NAME>IntrManCB</NAME>
               <VERSIONS>
                 <VERSION>1.00</VERSION>
                 <VERSION>1.03</VERSION>
@@ -9670,7 +9670,7 @@
             </VARIABLE>
             <VARIABLE>
               <NID>0x00104449</NID>
-              <NAME>InterruptManagerForKernel_00104449</NAME>
+              <NAME>IntrManCB</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -9699,7 +9699,7 @@
             </VARIABLE>
             <VARIABLE>
               <NID>0x7DFD034C</NID>
-              <NAME>InterruptManagerForKernel_7DFD034C</NAME>
+              <NAME>IntrManCB</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -9718,7 +9718,7 @@
             </VARIABLE>
             <VARIABLE>
               <NID>0xB882D661</NID>
-              <NAME>InterruptManagerForKernel_B882D661</NAME>
+              <NAME>IntrManCB</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -9740,7 +9740,7 @@
             </VARIABLE>
             <VARIABLE>
               <NID>0xD79F9116</NID>
-              <NAME>InterruptManagerForKernel_D79F9116</NAME>
+              <NAME>IntrManCB</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>

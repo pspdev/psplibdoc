@@ -1010,7 +1010,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9C6E1D34</NID>
-              <NAME>sceChkreg_driver_9C6E1D34</NAME>
+              <NAME>sceChkregGetGmshrHash</NAME>
             </FUNCTION>
           </FUNCTIONS>
           <VARIABLES/>
@@ -1586,7 +1586,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7EEFA381</NID>
-              <NAME>sceVshCommonUtil_7EEFA381</NAME>
+              <NAME>_ZN3vsh20MakeErrorcodeMessageERN3paf12basic_stringIwNS0_11char_traitsIwEENS0_9allocatorIwEEEEj</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x98E57F6D</NID>
@@ -1678,7 +1678,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x68EB85B4</NID>
-              <NAME>sceVshCommonUtil_68EB85B4</NAME>
+              <NAME>_ZN3vsh10SetCharSetEiP20SceCccCpAbstractAPIs</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x799DFDC5</NID>
@@ -2174,11 +2174,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5B5AEFAD</NID>
-              <NAME>sceDisplay_driver_5B5AEFAD</NAME>
+              <NAME>sceDisplayGetOverlappedFrameBuf</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x63E22A26</NID>
-              <NAME>sceDisplay_driver_63E22A26</NAME>
+              <NAME>sceDisplaySetOverlappedFrameBuf</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x681EE6A7</NID>
@@ -2262,7 +2262,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE4E4C018</NID>
-              <NAME>sceDisplay_driver_E4E4C018</NAME>
+              <NAME>sceDisplaySetOyumiMode</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xE55F0D50</NID>
@@ -2793,7 +2793,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF23B7983</NID>
-              <NAME>sceDdr_driver_F23B7983</NAME>
+              <NAME>sceDdrGetRowCoulmn</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x888129E8</NID>
@@ -5642,7 +5642,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x53991063</NID>
-              <NAME>InterruptManagerForKernel_53991063</NAME>
+              <NAME>sceKernelGetInterruptHandlerCallCount</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x55242A8B</NID>
@@ -5784,7 +5784,7 @@
           <VARIABLES>
             <VARIABLE>
               <NID>0x4EBF8E13</NID>
-              <NAME>InterruptManagerForKernel_4EBF8E13</NAME>
+              <NAME>IntrManCB</NAME>
             </VARIABLE>
           </VARIABLES>
         </LIBRARY>
@@ -8195,7 +8195,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x27D353B1</NID>
-              <NAME>sceHVSlim_Library_27D353B1</NAME>
+              <NAME>String_NewCS</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x2B629F59</NID>
@@ -8283,7 +8283,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6DDF3D61</NID>
-              <NAME>sceHVSlim_Library_6DDF3D61</NAME>
+              <NAME>CharSet_Convert</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x700625E1</NID>
@@ -8411,7 +8411,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD9FE99F5</NID>
-              <NAME>sceHVSlim_Library_D9FE99F5</NAME>
+              <NAME>String_NewSS</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xDCB5C95C</NID>
@@ -11631,7 +11631,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB434A376</NID>
-              <NAME>sceMgr_driver_B434A376</NAME>
+              <NAME>sceMgrTraceEKB</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xB7F69809</NID>
@@ -11675,7 +11675,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD3A061BE</NID>
-              <NAME>sceMgr_driver_D3A061BE</NAME>
+              <NAME>sceMgrMSAuthPRO</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xD46CF098</NID>
@@ -12534,7 +12534,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB27711A8</NID>
-              <NAME>sceMpeg_B27711A8</NAME>
+              <NAME>sceMpegGetRapi</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xB5F6DC87</NID>
@@ -12710,7 +12710,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB27711A8</NID>
-              <NAME>sceMpeg_B27711A8</NAME>
+              <NAME>sceMpegGetRapi</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xB5F6DC87</NID>
@@ -13068,11 +13068,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x45E1994B</NID>
-              <NAME>sceMSAudio_driver_45E1994B</NAME>
+              <NAME>sceMSAudioInitOMATrack</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x68EF9696</NID>
-              <NAME>sceMSAudio_driver_68EF9696</NAME>
+              <NAME>sceMSAudioGetLicenseEKBVersion</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xA2161ACB</NID>
@@ -14329,7 +14329,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x01524F3D</NID>
-              <NAME>sceHVNetfront_Module_01524F3D</NAME>
+              <NAME>CharSet_Guess</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x015932EE</NID>
@@ -14393,7 +14393,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x07F2F8A0</NID>
-              <NAME>sceHVNetfront_Module_07F2F8A0</NAME>
+              <NAME>JSString_NewUS</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x081DEF97</NID>
@@ -14489,7 +14489,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0FB109D0</NID>
-              <NAME>sceHVNetfront_Module_0FB109D0</NAME>
+              <NAME>HTMLTokenizer_Finalize</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x0FB2D27A</NID>
@@ -14545,7 +14545,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x13C197DB</NID>
-              <NAME>sceHVNetfront_Module_13C197DB</NAME>
+              <NAME>HTTPChannel_Finalize</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x14411643</NID>
@@ -14757,7 +14757,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x27D353B1</NID>
-              <NAME>sceHVNetfront_Module_27D353B1</NAME>
+              <NAME>String_NewCS</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x28FDE037</NID>
@@ -14837,7 +14837,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2E02B3E3</NID>
-              <NAME>sceHVNetfront_Module_2E02B3E3</NAME>
+              <NAME>JSString_NewCS</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x2E045C78</NID>
@@ -14861,7 +14861,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2FA79A94</NID>
-              <NAME>sceHVNetfront_Module_2FA79A94</NAME>
+              <NAME>HTMLTokenizer_Initialize</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x3071BAAE</NID>
@@ -15013,7 +15013,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3D7606EA</NID>
-              <NAME>sceHVNetfront_Module_3D7606EA</NAME>
+              <NAME>HTTPChannel_Initialize</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x3DEAAAB0</NID>
@@ -15093,7 +15093,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x44F0D3D4</NID>
-              <NAME>sceHVNetfront_Module_44F0D3D4</NAME>
+              <NAME>Content_Open</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x451069DF</NID>
@@ -15313,7 +15313,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x58E21566</NID>
-              <NAME>sceHVNetfront_Module_58E21566</NAME>
+              <NAME>HTMLTokenizer_GetCacheControl</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x58F4BEAC</NID>
@@ -15525,7 +15525,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6DDF3D61</NID>
-              <NAME>sceHVNetfront_Module_6DDF3D61</NAME>
+              <NAME>CharSet_Convert</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x6DFAC2F9</NID>
@@ -15941,7 +15941,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x979F5A7B</NID>
-              <NAME>sceHVNetfront_Module_979F5A7B</NAME>
+              <NAME>Content_Progress</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x97CBB02D</NID>
@@ -16213,7 +16213,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xABAE54FF</NID>
-              <NAME>sceHVNetfront_Module_ABAE54FF</NAME>
+              <NAME>JSString_NewSS</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xAD3723FF</NID>
@@ -16429,7 +16429,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xBF1F29EC</NID>
-              <NAME>sceHVNetfront_Module_BF1F29EC</NAME>
+              <NAME>MIMEInfo_GetBoundary</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xBFE8268F</NID>
@@ -16513,11 +16513,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC9729D6E</NID>
-              <NAME>sceHVNetfront_Module_C9729D6E</NAME>
+              <NAME>Content_UnregisterChannel</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xC98899FC</NID>
-              <NAME>sceHVNetfront_Module_C98899FC</NAME>
+              <NAME>Content_Initialize</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xC9903493</NID>
@@ -16685,7 +16685,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD9FE99F5</NID>
-              <NAME>sceHVNetfront_Module_D9FE99F5</NAME>
+              <NAME>String_NewSS</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xDA60A0AF</NID>
@@ -16773,7 +16773,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE330BB9F</NID>
-              <NAME>sceHVNetfront_Module_E330BB9F</NAME>
+              <NAME>Content_Finalize</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xE3D7CBBF</NID>
@@ -16813,11 +16813,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE778D3F3</NID>
-              <NAME>sceHVNetfront_Module_E778D3F3</NAME>
+              <NAME>MIMEInfo_FindSS</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xE7909110</NID>
-              <NAME>sceHVNetfront_Module_E7909110</NAME>
+              <NAME>JSFunctionObject_NewSS</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xE7C67B64</NID>
@@ -16997,7 +16997,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF59C0117</NID>
-              <NAME>sceHVNetfront_Module_F59C0117</NAME>
+              <NAME>CharSetInfo_Find</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xF6604D0C</NID>
@@ -17025,7 +17025,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xFAB16895</NID>
-              <NAME>sceHVNetfront_Module_FAB16895</NAME>
+              <NAME>Content_RegisterChannel</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xFD6F2F09</NID>
@@ -17896,7 +17896,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x16033F84</NID>
-              <NAME>scePaf_16033F84</NAME>
+              <NAME>_ZN3paf7PhClock6CreateERKNS0_10datetime_tEjfRKNS_12basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEEEESB_ii</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x17308FC9</NID>
@@ -18696,7 +18696,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6840D208</NID>
-              <NAME>scePaf_6840D208</NAME>
+              <NAME>_ZN3paf10MessageBox4ShowEPNS_7PhSceneERKNS_12basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEEEENS0_9ButtonSetEiPFviPvEPfPFvSC_ESH_fSC_</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x68569AAC</NID>
@@ -18756,7 +18756,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6DD28F44</NID>
-              <NAME>scePaf_6DD28F44</NAME>
+              <NAME>_ZN3paf7PhMicon15ThreadIsRunningEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x6E1B5B50</NID>
@@ -19032,7 +19032,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x891B7F7F</NID>
-              <NAME>scePaf_891B7F7F</NAME>
+              <NAME>_ZN3paf16SetImageEdgeFadeEPNS_5ImageE</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x89582FD0</NID>
@@ -20620,7 +20620,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x54AB18DD</NID>
-              <NAME>scePaf_54AB18DD</NAME>
+              <NAME>sceCccGetCpAbstractAPI</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x574B6FBC</NID>
@@ -21184,7 +21184,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x17BC4F41</NID>
-              <NAME>scePaf_17BC4F41</NAME>
+              <NAME>InputDevice_PspPad_SetSSamplingModeHandler</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x41F702EA</NID>
@@ -21208,7 +21208,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC2911954</NID>
-              <NAME>scePaf_C2911954</NAME>
+              <NAME>InputDevice_PspPad_SetGSamplingModeHandler</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xD42404D1</NID>
@@ -21316,7 +21316,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x370B3333</NID>
-              <NAME>scePaf_370B3333</NAME>
+              <NAME>_ZN3paf7Surface13FreeDevMemoryEPvj</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x3A4DA05B</NID>
@@ -21344,7 +21344,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x74E81669</NID>
-              <NAME>scePaf_74E81669</NAME>
+              <NAME>_ZN3paf7Surface14AllocDevMemoryEjj</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x82C8F916</NID>
@@ -21356,7 +21356,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC8245E4C</NID>
-              <NAME>scePaf_C8245E4C</NAME>
+              <NAME>_ZN3paf7Surface9TexturizeEffff</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xD8E244A9</NID>
@@ -21384,7 +21384,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2923796F</NID>
-              <NAME>scePaf_2923796F</NAME>
+              <NAME>_ZN3paf13PhApplication14IsBottomBufferEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x3013F566</NID>
@@ -21530,11 +21530,11 @@
             </VARIABLE>
             <VARIABLE>
               <NID>0x09FE5176</NID>
-              <NAME>scePaf_09FE5176</NAME>
+              <NAME>_ZN3paf13PhApplication19curr_display_aspectE</NAME>
             </VARIABLE>
             <VARIABLE>
               <NID>0xA702BE64</NID>
-              <NAME>scePaf_A702BE64</NAME>
+              <NAME>_ZN3paf13PhApplication17curr_display_modeE</NAME>
             </VARIABLE>
             <VARIABLE>
               <NID>0xCA658A01</NID>
@@ -21730,7 +21730,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x16033F84</NID>
-              <NAME>scePaf_16033F84</NAME>
+              <NAME>_ZN3paf7PhClock6CreateERKNS0_10datetime_tEjfRKNS_12basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEEEESB_ii</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x17308FC9</NID>
@@ -22530,7 +22530,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6840D208</NID>
-              <NAME>scePaf_6840D208</NAME>
+              <NAME>_ZN3paf10MessageBox4ShowEPNS_7PhSceneERKNS_12basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEEEENS0_9ButtonSetEiPFviPvEPfPFvSC_ESH_fSC_</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x68569AAC</NID>
@@ -22590,7 +22590,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6DD28F44</NID>
-              <NAME>scePaf_6DD28F44</NAME>
+              <NAME>_ZN3paf7PhMicon15ThreadIsRunningEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x6E1B5B50</NID>
@@ -22866,7 +22866,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x891B7F7F</NID>
-              <NAME>scePaf_891B7F7F</NAME>
+              <NAME>_ZN3paf16SetImageEdgeFadeEPNS_5ImageE</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x89582FD0</NID>
@@ -24454,7 +24454,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x54AB18DD</NID>
-              <NAME>scePaf_54AB18DD</NAME>
+              <NAME>sceCccGetCpAbstractAPI</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x574B6FBC</NID>
@@ -25018,7 +25018,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x17BC4F41</NID>
-              <NAME>scePaf_17BC4F41</NAME>
+              <NAME>InputDevice_PspPad_SetSSamplingModeHandler</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x41F702EA</NID>
@@ -25042,7 +25042,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC2911954</NID>
-              <NAME>scePaf_C2911954</NAME>
+              <NAME>InputDevice_PspPad_SetGSamplingModeHandler</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xD42404D1</NID>
@@ -25150,7 +25150,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x370B3333</NID>
-              <NAME>scePaf_370B3333</NAME>
+              <NAME>_ZN3paf7Surface13FreeDevMemoryEPvj</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x3A4DA05B</NID>
@@ -25178,7 +25178,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x74E81669</NID>
-              <NAME>scePaf_74E81669</NAME>
+              <NAME>_ZN3paf7Surface14AllocDevMemoryEjj</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x82C8F916</NID>
@@ -25190,7 +25190,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC8245E4C</NID>
-              <NAME>scePaf_C8245E4C</NAME>
+              <NAME>_ZN3paf7Surface9TexturizeEffff</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xD8E244A9</NID>
@@ -25218,7 +25218,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2923796F</NID>
-              <NAME>scePaf_2923796F</NAME>
+              <NAME>_ZN3paf13PhApplication14IsBottomBufferEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x3013F566</NID>
@@ -25352,7 +25352,7 @@
             </VARIABLE>
             <VARIABLE>
               <NID>0x09FE5176</NID>
-              <NAME>scePaf_09FE5176</NAME>
+              <NAME>_ZN3paf13PhApplication19curr_display_aspectE</NAME>
             </VARIABLE>
             <VARIABLE>
               <NID>0x3BAE494B</NID>
@@ -25368,7 +25368,7 @@
             </VARIABLE>
             <VARIABLE>
               <NID>0xA702BE64</NID>
-              <NAME>scePaf_A702BE64</NAME>
+              <NAME>_ZN3paf13PhApplication17curr_display_modeE</NAME>
             </VARIABLE>
             <VARIABLE>
               <NID>0xCA658A01</NID>
@@ -27183,11 +27183,11 @@
           <FUNCTIONS>
             <FUNCTION>
               <NID>0x2CA12790</NID>
-              <NAME>sceNetAdhoc_lib_2CA12790</NAME>
+              <NAME>sceNetAdhocPtpGetPerformanceCounter</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x62B875A8</NID>
-              <NAME>sceNetAdhoc_lib_62B875A8</NAME>
+              <NAME>sceNetAdhocPtpResetPerformanceCounter</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x67346A2A</NID>
@@ -27199,11 +27199,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1059683E</NID>
-              <NAME>sceNetAdhoc_lib_1059683E</NAME>
+              <NAME>sceNetAdhocPdpGetPerformanceCounter</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xF9240FBA</NID>
-              <NAME>sceNetAdhoc_lib_F9240FBA</NAME>
+              <NAME>sceNetAdhocPdpResetPerformanceCounter</NAME>
             </FUNCTION>
           </FUNCTIONS>
           <VARIABLES/>
@@ -33661,7 +33661,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF4AFF62D</NID>
-              <NAME>sceUmdMan_driver_F4AFF62D</NAME>
+              <NAME>sceUmdManSetPWCTimer</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xF6BE91FC</NID>
@@ -35738,7 +35738,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xDCC18F25</NID>
-              <NAME>sceVaudio_driver_DCC18F25</NAME>
+              <NAME>sceVaudioGetNumberOfEffect</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xCBD4AC51</NID>
@@ -36063,7 +36063,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1C4C47E5</NID>
-              <NAME>sceVshBridge_1C4C47E5</NAME>
+              <NAME>vshChkregGetGmshrHash</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x21FEB14D</NID>
@@ -36087,7 +36087,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2686B113</NID>
-              <NAME>sceVshBridge_2686B113</NAME>
+              <NAME>vshDveSetMacrovisionMode</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x27998D2C</NID>
@@ -36115,7 +36115,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x35C28163</NID>
-              <NAME>sceVshBridge_35C28163</NAME>
+              <NAME>vshDisplaySetOyumiMode</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x38B9DCB1</NID>
@@ -36159,7 +36159,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4853573E</NID>
-              <NAME>vshMgVideoClearMACList</NAME>
+              <NAME>vshMSAudioInitOMATrack</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x4CA1F6DA</NID>
@@ -36415,19 +36415,19 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD717671A</NID>
-              <NAME>sceVshBridge_D717671A</NAME>
+              <NAME>vshDveSetOutputMode</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xD8CE03B8</NID>
-              <NAME>sceVshBridge_D8CE03B8</NAME>
+              <NAME>vshMSAudioGetLicenseEKBVersion</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xD91D5BB9</NID>
-              <NAME>sceVshBridge_D91D5BB9</NAME>
+              <NAME>vshDveSetCGMSData</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xDAE3A119</NID>
-              <NAME>vshImposeGetParam</NAME>
+              <NAME>vshUmdManChangeStateMachineThreadPriority</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xDFB85AB2</NID>
@@ -36447,7 +36447,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF35CE1C8</NID>
-              <NAME>vshMeBootStart</NAME>
+              <NAME>vshDveSetVBIMode</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xF4BD7905</NID>
@@ -36551,7 +36551,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2695A5B8</NID>
-              <NAME>vsh_2695A5B8</NAME>
+              <NAME>_ZN3vsh13MGAuth_EnableEb</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x34DA1B67</NID>
@@ -36559,11 +36559,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3E00F3B4</NID>
-              <NAME>vsh_3E00F3B4</NAME>
+              <NAME>_ZN3vsh11MGAuth_InitEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x4A619A1D</NID>
-              <NAME>vsh_4A619A1D</NAME>
+              <NAME>_ZN3vsh11MGAuth_ExitEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x5452A47B</NID>
@@ -36691,7 +36691,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2C356EDD</NID>
-              <NAME>vsh_2C356EDD</NAME>
+              <NAME>_ZN3vsh11SysFileUtil11IntToStrVerEPwji</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x3088B748</NID>
@@ -36719,7 +36719,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3ECE26C3</NID>
-              <NAME>vsh_3ECE26C3</NAME>
+              <NAME>_ZN3vsh13ValidateMedia9CheckGameEPcjPKcRiS4_</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x4016357A</NID>
@@ -36787,7 +36787,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x81B52E61</NID>
-              <NAME>vsh_81B52E61</NAME>
+              <NAME>_ZN3vsh11SysFileUtil11StrToIntVerEPKc</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x824EB801</NID>
@@ -36811,7 +36811,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9C91AC59</NID>
-              <NAME>vsh_9C91AC59</NAME>
+              <NAME>_ZN3vsh13ValidateMedia20CompareSystemVersionEPKcS2_RiS3_</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x9E7D761E</NID>
@@ -36911,7 +36911,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA86C387A</NID>
-              <NAME>vsh_A86C387A</NAME>
+              <NAME>_ZN3vsh13ValidateMedia11CheckGameMSEPKcbRiS3_S3_</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xD4854F34</NID>

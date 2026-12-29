@@ -1217,7 +1217,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7C1658F2</NID>
-              <NAME>sceVshBridge_7C1658F2</NAME>
+              <NAME>vshUmdManChangeStateMachineThreadPriority</NAME>
               <VERSIONS>
                 <VERSION>1.00</VERSION>
                 <VERSION>1.03</VERSION>
@@ -2496,7 +2496,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0867931A</NID>
-              <NAME>sceVshBridge_0867931A</NAME>
+              <NAME>vshMSAudioInitOMATrack</NAME>
               <VERSIONS>
                 <VERSION>2.00</VERSION>
                 <VERSION>2.01</VERSION>
@@ -2664,7 +2664,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB21D7515</NID>
-              <NAME>sceVshBridge_B21D7515</NAME>
+              <NAME>vshMSAudioGetLicenseEKBVersion</NAME>
               <VERSIONS>
                 <VERSION>2.00</VERSION>
                 <VERSION>2.01</VERSION>
@@ -2706,7 +2706,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC81D3C54</NID>
-              <NAME>sceVshBridge_C81D3C54</NAME>
+              <NAME>vshChkregGetGmshrHash</NAME>
               <VERSIONS>
                 <VERSION>2.00</VERSION>
                 <VERSION>2.01</VERSION>
@@ -3240,7 +3240,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA84742F0</NID>
-              <NAME>sceVshBridge_A84742F0</NAME>
+              <NAME>vshDisplaySetOyumiMode</NAME>
               <VERSIONS>
                 <VERSION>2.70</VERSION>
                 <VERSION>2.71</VERSION>
@@ -3428,7 +3428,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x27AA80A4</NID>
-              <NAME>sceVshBridge_27AA80A4</NAME>
+              <NAME>vshDveSetVBIMode</NAME>
               <VERSIONS>
                 <VERSION>3.10</VERSION>
                 <VERSION>3.11</VERSION>
@@ -3436,7 +3436,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2BA6DA4D</NID>
-              <NAME>sceVshBridge_2BA6DA4D</NAME>
+              <NAME>vshDveSetCGMSData</NAME>
               <VERSIONS>
                 <VERSION>3.10</VERSION>
                 <VERSION>3.11</VERSION>
@@ -3492,7 +3492,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD5F482CB</NID>
-              <NAME>sceVshBridge_D5F482CB</NAME>
+              <NAME>vshDveSetOutputMode</NAME>
               <VERSIONS>
                 <VERSION>3.10</VERSION>
                 <VERSION>3.11</VERSION>
@@ -3500,7 +3500,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE7872DB9</NID>
-              <NAME>sceVshBridge_E7872DB9</NAME>
+              <NAME>vshDveSetMacrovisionMode</NAME>
               <VERSIONS>
                 <VERSION>3.10</VERSION>
                 <VERSION>3.11</VERSION>
@@ -3612,7 +3612,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1C4C47E5</NID>
-              <NAME>sceVshBridge_1C4C47E5</NAME>
+              <NAME>vshChkregGetGmshrHash</NAME>
               <VERSIONS>
                 <VERSION>3.30</VERSION>
                 <VERSION>3.40</VERSION>
@@ -3708,7 +3708,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2686B113</NID>
-              <NAME>sceVshBridge_2686B113</NAME>
+              <NAME>vshDveSetMacrovisionMode</NAME>
               <VERSIONS>
                 <VERSION>3.30</VERSION>
                 <VERSION>3.40</VERSION>
@@ -3820,7 +3820,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x35C28163</NID>
-              <NAME>sceVshBridge_35C28163</NAME>
+              <NAME>vshDisplaySetOyumiMode</NAME>
               <VERSIONS>
                 <VERSION>3.30</VERSION>
                 <VERSION>3.40</VERSION>
@@ -3996,7 +3996,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4853573E</NID>
-              <NAME>vshMgVideoClearMACList</NAME>
+              <NAME>vshMSAudioInitOMATrack</NAME>
               <VERSIONS>
                 <VERSION>3.30</VERSION>
                 <VERSION>3.40</VERSION>
@@ -5020,7 +5020,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD717671A</NID>
-              <NAME>sceVshBridge_D717671A</NAME>
+              <NAME>vshDveSetOutputMode</NAME>
               <VERSIONS>
                 <VERSION>3.30</VERSION>
                 <VERSION>3.40</VERSION>
@@ -5036,7 +5036,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD8CE03B8</NID>
-              <NAME>sceVshBridge_D8CE03B8</NAME>
+              <NAME>vshMSAudioGetLicenseEKBVersion</NAME>
               <VERSIONS>
                 <VERSION>3.30</VERSION>
                 <VERSION>3.40</VERSION>
@@ -5052,7 +5052,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD91D5BB9</NID>
-              <NAME>sceVshBridge_D91D5BB9</NAME>
+              <NAME>vshDveSetCGMSData</NAME>
               <VERSIONS>
                 <VERSION>3.30</VERSION>
                 <VERSION>3.40</VERSION>
@@ -5068,7 +5068,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xDAE3A119</NID>
-              <NAME>vshImposeGetParam</NAME>
+              <NAME>vshUmdManChangeStateMachineThreadPriority</NAME>
               <VERSIONS>
                 <VERSION>3.30</VERSION>
                 <VERSION>3.40</VERSION>
@@ -5148,7 +5148,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF35CE1C8</NID>
-              <NAME>vshMeBootStart</NAME>
+              <NAME>vshDveSetVBIMode</NAME>
               <VERSIONS>
                 <VERSION>3.30</VERSION>
                 <VERSION>3.40</VERSION>
@@ -5571,7 +5571,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2435F64A</NID>
-              <NAME>sceVshBridge_2435F64A</NAME>
+              <NAME>vshDveSetCGMSData</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -5634,7 +5634,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x338A706E</NID>
-              <NAME>sceVshBridge_338A706E</NAME>
+              <NAME>vshDisplaySetOyumiMode</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -5661,7 +5661,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3D314D33</NID>
-              <NAME>sceVshBridge_3D314D33</NAME>
+              <NAME>vshDveSetMacrovisionMode</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -5715,7 +5715,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4FBD3D0A</NID>
-              <NAME>vshMeBootStart</NAME>
+              <NAME>vshDveSetOutputMode</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -5778,7 +5778,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x64DB210C</NID>
-              <NAME>sceVshBridge_64DB210C</NAME>
+              <NAME>vshDveSetVBIMode</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -6021,7 +6021,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA35506FA</NID>
-              <NAME>vshMgVideoClearMACList</NAME>
+              <NAME>vshMSAudioInitOMATrack</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -6084,7 +6084,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB147E322</NID>
-              <NAME>sceVshBridge_B147E322</NAME>
+              <NAME>vshChkregGetGmshrHash</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -6165,7 +6165,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xBE86673C</NID>
-              <NAME>sceVshBridge_BE86673C</NAME>
+              <NAME>vshMSAudioGetLicenseEKBVersion</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -6354,7 +6354,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xEA627BBB</NID>
-              <NAME>sceVshBridge_EA627BBB</NAME>
+              <NAME>vshUmdManChangeStateMachineThreadPriority</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -6552,7 +6552,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0D6E3AFD</NID>
-              <NAME>vshPowerSetWakeupCondition</NAME>
+              <NAME>vshDveSetOutputMode</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -6596,7 +6596,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x167F86F3</NID>
-              <NAME>sceVshBridge_167F86F3</NAME>
+              <NAME>vshDveSetCGMSData</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -6673,7 +6673,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x27CD0D47</NID>
-              <NAME>vshMSAudioDecryptFringe</NAME>
+              <NAME>vshMSAudioInitOMATrack</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -6706,7 +6706,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2F164579</NID>
-              <NAME>sceVshBridge_2F164579</NAME>
+              <NAME>vshChkregGetGmshrHash</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -6750,7 +6750,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3219A23C</NID>
-              <NAME>sceVshBridge_3219A23C</NAME>
+              <NAME>vshDveSetVBIMode</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -6827,7 +6827,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x417D32C2</NID>
-              <NAME>sceVshBridge_417D32C2</NAME>
+              <NAME>vshDisplaySetOyumiMode</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -7696,7 +7696,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE9CF0AC2</NID>
-              <NAME>vshKernelLoadExecVSHMs1</NAME>
+              <NAME>vshMSAudioGetLicenseEKBVersion</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -7751,7 +7751,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF01B78BB</NID>
-              <NAME>sceVshBridge_F01B78BB</NAME>
+              <NAME>vshUmdManChangeStateMachineThreadPriority</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -7773,7 +7773,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF4DFFBBE</NID>
-              <NAME>vshMeBootStart</NAME>
+              <NAME>vshDveSetMacrovisionMode</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -7886,7 +7886,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x13EA548B</NID>
-              <NAME>sceVshBridge_13EA548B</NAME>
+              <NAME>vshDveSetCGMSData</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -8030,7 +8030,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x38CDBA70</NID>
-              <NAME>sceVshBridge_38CDBA70</NAME>
+              <NAME>vshChkregGetGmshrHash</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -8198,7 +8198,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5DACE2DB</NID>
-              <NAME>sceVshBridge_5DACE2DB</NAME>
+              <NAME>vshUmdManChangeStateMachineThreadPriority</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -8222,7 +8222,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x61847B77</NID>
-              <NAME>vshImposeGetParam</NAME>
+              <NAME>vshDisplaySetOyumiMode</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -8382,7 +8382,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8E20601B</NID>
-              <NAME>vshMgVideoGetDefaultEKB</NAME>
+              <NAME>vshMSAudioGetLicenseEKBVersion</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -8414,7 +8414,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x966950CC</NID>
-              <NAME>vshMeBootStart</NAME>
+              <NAME>vshDveSetOutputMode</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -8422,7 +8422,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x96822F01</NID>
-              <NAME>vshMgVideoClearMACList</NAME>
+              <NAME>vshMSAudioInitOMATrack</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -8622,7 +8622,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC932EEF3</NID>
-              <NAME>sceVshBridge_C932EEF3</NAME>
+              <NAME>vshDveSetMacrovisionMode</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -8654,7 +8654,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD23BDBCA</NID>
-              <NAME>sceVshBridge_D23BDBCA</NAME>
+              <NAME>vshDveSetVBIMode</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -8864,7 +8864,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0186FCC2</NID>
-              <NAME>vshMSAudioDecryptFringe</NAME>
+              <NAME>vshMSAudioInitOMATrack</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -9004,7 +9004,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1D56A14A</NID>
-              <NAME>sceVshBridge_1D56A14A</NAME>
+              <NAME>vshDveSetCGMSData</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -9256,7 +9256,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x394139D4</NID>
-              <NAME>sceVshBridge_394139D4</NAME>
+              <NAME>vshDveSetMacrovisionMode</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -9466,7 +9466,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x520E83C1</NID>
-              <NAME>sceVshBridge_520E83C1</NAME>
+              <NAME>vshDveSetOutputMode</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -9732,7 +9732,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x71AD07FC</NID>
-              <NAME>sceVshBridge_71AD07FC</NAME>
+              <NAME>vshMSAudioGetLicenseEKBVersion</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -9844,7 +9844,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7F80DF5A</NID>
-              <NAME>sceVshBridge_7F80DF5A</NAME>
+              <NAME>vshChkregGetGmshrHash</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -10180,7 +10180,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB58B4CAE</NID>
-              <NAME>sceVshBridge_B58B4CAE</NAME>
+              <NAME>vshDisplaySetOyumiMode</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -10194,7 +10194,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xBA801F21</NID>
-              <NAME>sceVshBridge_BA801F21</NAME>
+              <NAME>vshDveSetVBIMode</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -10222,7 +10222,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xBC766EA0</NID>
-              <NAME>vshImposeGetParam</NAME>
+              <NAME>vshUmdManChangeStateMachineThreadPriority</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -10947,7 +10947,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x50BC2A09</NID>
-              <NAME>vshMgVideoGetDefaultEKB</NAME>
+              <NAME>vshMSAudioGetLicenseEKBVersion</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -10989,7 +10989,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5321122A</NID>
-              <NAME>vshRtcSetCurrentTick</NAME>
+              <NAME>vshDveSetVBIMode</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -11087,7 +11087,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6A42A801</NID>
-              <NAME>vshImposeGetParam</NAME>
+              <NAME>vshDisplaySetOyumiMode</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -11164,7 +11164,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x781481F4</NID>
-              <NAME>vshRtcGetAlarmTick</NAME>
+              <NAME>vshDveSetOutputMode</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -11227,7 +11227,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7F12ABE6</NID>
-              <NAME>vshMgVideoInitMovie</NAME>
+              <NAME>vshMSAudioInitOMATrack</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -11283,7 +11283,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x915A7948</NID>
-              <NAME>sceVshBridge_915A7948</NAME>
+              <NAME>vshUmdManChangeStateMachineThreadPriority</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -11297,7 +11297,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x93EC024C</NID>
-              <NAME>sceVshBridge_93EC024C</NAME>
+              <NAME>vshDveSetCGMSData</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -11479,7 +11479,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC1FEDDD2</NID>
-              <NAME>vshVaudioOutputBlocking</NAME>
+              <NAME>vshChkregGetGmshrHash</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -11556,7 +11556,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD8AF380E</NID>
-              <NAME>sceVshBridge_D8AF380E</NAME>
+              <NAME>vshDveSetMacrovisionMode</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -11960,7 +11960,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2A0C86FA</NID>
-              <NAME>vshVaudioOutputBlocking</NAME>
+              <NAME>vshChkregGetGmshrHash</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -12059,7 +12059,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x376422CA</NID>
-              <NAME>vshRtcGetAlarmTick</NAME>
+              <NAME>vshDveSetMacrovisionMode</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -12185,7 +12185,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x463ACC4E</NID>
-              <NAME>vshMgVideoGetDefaultEKB</NAME>
+              <NAME>vshMSAudioGetLicenseEKBVersion</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -12473,7 +12473,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x760CECE6</NID>
-              <NAME>sceVshBridge_760CECE6</NAME>
+              <NAME>vshMSAudioInitOMATrack</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -12644,7 +12644,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9093C822</NID>
-              <NAME>sceVshBridge_9093C822</NAME>
+              <NAME>vshDveSetVBIMode</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -12788,7 +12788,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xAE5AEFE9</NID>
-              <NAME>sceVshBridge_AE5AEFE9</NAME>
+              <NAME>vshDveSetCGMSData</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -12860,7 +12860,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xBC60E14F</NID>
-              <NAME>sceVshBridge_BC60E14F</NAME>
+              <NAME>vshUmdManChangeStateMachineThreadPriority</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -12887,7 +12887,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC09BE41C</NID>
-              <NAME>vshRtcSetAlarmTick</NAME>
+              <NAME>vshDveSetOutputMode</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -13166,7 +13166,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF8E72DD8</NID>
-              <NAME>vshPowerSetWakeupCondition</NAME>
+              <NAME>vshDisplaySetOyumiMode</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -13926,7 +13926,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x581D6918</NID>
-              <NAME>vshRtcSetAlarmTick</NAME>
+              <NAME>vshDveSetOutputMode</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -14472,7 +14472,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x88E88E04</NID>
-              <NAME>sceVshBridge_88E88E04</NAME>
+              <NAME>vshDveSetCGMSData</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -14550,7 +14550,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9192784C</NID>
-              <NAME>vshRtcGetAlarmTick</NAME>
+              <NAME>vshDveSetVBIMode</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -14615,7 +14615,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9E01E22A</NID>
-              <NAME>vshMgVideoGetDefaultEKB</NAME>
+              <NAME>vshMSAudioGetLicenseEKBVersion</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -14641,7 +14641,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA290FB6B</NID>
-              <NAME>vshVaudioOutputBlocking</NAME>
+              <NAME>vshChkregGetGmshrHash</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -14680,7 +14680,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA5D5AC90</NID>
-              <NAME>sceVshBridge_A5D5AC90</NAME>
+              <NAME>vshUmdManChangeStateMachineThreadPriority</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -14901,7 +14901,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC5EEA964</NID>
-              <NAME>sceVshBridge_C5EEA964</NAME>
+              <NAME>vshMSAudioInitOMATrack</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -15135,7 +15135,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xDFA93B53</NID>
-              <NAME>vshPowerSetWakeupCondition</NAME>
+              <NAME>vshDisplaySetOyumiMode</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -15226,7 +15226,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE7802960</NID>
-              <NAME>sceVshBridge_E7802960</NAME>
+              <NAME>vshDveSetMacrovisionMode</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -15499,7 +15499,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x13299AA5</NID>
-              <NAME>vshRtcSetAlarmTick</NAME>
+              <NAME>vshDveSetOutputMode</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -15515,7 +15515,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x157E2EAF</NID>
-              <NAME>sceVshBridge_157E2EAF</NAME>
+              <NAME>vshDveSetCGMSData</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -15539,7 +15539,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1D5C579F</NID>
-              <NAME>sceVshBridge_1D5C579F</NAME>
+              <NAME>vshDisplaySetOyumiMode</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -15787,7 +15787,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4B687C1C</NID>
-              <NAME>vshMgVideoGetDefaultEKB</NAME>
+              <NAME>vshMSAudioGetLicenseEKBVersion</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -15963,7 +15963,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x734D0F4F</NID>
-              <NAME>sceVshBridge_734D0F4F</NAME>
+              <NAME>vshDveSetMacrovisionMode</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -16091,7 +16091,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x81706DA7</NID>
-              <NAME>vshVaudioOutputBlocking</NAME>
+              <NAME>vshChkregGetGmshrHash</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -16475,7 +16475,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD3A07961</NID>
-              <NAME>sceVshBridge_D3A07961</NAME>
+              <NAME>vshUmdManChangeStateMachineThreadPriority</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -16563,7 +16563,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xDE0BA1F7</NID>
-              <NAME>sceVshBridge_DE0BA1F7</NAME>
+              <NAME>vshMSAudioInitOMATrack</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -16715,7 +16715,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xFCFCAF0C</NID>
-              <NAME>vshRtcGetAlarmTick</NAME>
+              <NAME>vshDveSetVBIMode</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
