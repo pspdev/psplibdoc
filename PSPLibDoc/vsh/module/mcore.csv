@@ -14,7 +14,7 @@ mcore,fun,0FA873D0,mcore_0FA873D0,
 mcore,fun,10CF537A,mcore_10CF537A,
 mcore,fun,14690FE4,mcore_14690FE4,
 mcore,fun,1517D595,mcore_1517D595,
-mcore,fun,1729DDA3,mcore_1729DDA3,
+mcore,fun,1729DDA3,reg_GetNodeByID,matching
 mcore,fun,1D404F00,mcore_1D404F00,
 mcore,fun,2DC5F666,mcore_2DC5F666,
 mcore,fun,30F11760,mcore_30F11760,
@@ -33,7 +33,7 @@ mcore,fun,50B3B0D8,mcore_50B3B0D8,
 mcore,fun,55B3BB44,cert_FreeCert,matching
 mcore,fun,56E4052B,mcore_56E4052B,
 mcore,fun,5A781B3C,nsnp_FinTrack,matching
-mcore,fun,5AA44F1F,mcore_5AA44F1F,
+mcore,fun,5AA44F1F,reg_RegLinkByID,matching
 mcore,fun,5D0A4728,mcore_5D0A4728,
 mcore,fun,5FB587C1,nsnp_SetLicense,matching
 mcore,fun,63D8831E,cert_SetCRL,matching
@@ -51,7 +51,7 @@ mcore,fun,81F67CE7,mcore_81F67CE7,
 mcore,fun,82E15837,mcore_82E15837,
 mcore,fun,83F771E2,cert_ParseCert,matching
 mcore,fun,85B81DDB,mcore_85B81DDB,
-mcore,fun,861C85B0,mcore_861C85B0,
+mcore,fun,861C85B0,reg_GetPersonality,matching
 mcore,fun,967A82BB,nsnp_ActionPerform,matching
 mcore,fun,9CA6D2EB,nsnp_ActionCheck,matching
 mcore,fun,9D5B634B,mcore_9D5B634B,
@@ -67,7 +67,7 @@ mcore,fun,BDAA1375,mcore_BDAA1375,
 mcore,fun,C9FAAE01,nsnp_ActionDescribe,matching
 mcore,fun,CBFC56DD,mcore_CBFC56DD,
 mcore,fun,CC04D6D4,reg_RegCRL,matching
-mcore,fun,D2A96414,mcore_D2A96414,
+mcore,fun,D2A96414,reg_RegNodeByID,matching
 mcore,fun,D613759D,mcore_D613759D,
 mcore,fun,D8F7B241,nsnp_Fin,matching
 mcore,fun,DB9578C6,nsnp_InitSession,matching
