@@ -28,8 +28,8 @@ sceDisplay_driver,fun,36CDFADE,sceDisplayWaitVblank,matching
 sceDisplay_driver,fun,432D133F,sceDisplayEnable,matching
 sceDisplay_driver,fun,46F186C3,sceDisplayWaitVblankStartCB,matching
 sceDisplay_driver,fun,4D4E10EC,sceDisplayIsVblank,matching
-sceDisplay_driver,fun,5B5AEFAD,sceDisplay_driver_5B5AEFAD,
-sceDisplay_driver,fun,63E22A26,sceDisplay_driver_63E22A26,
+sceDisplay_driver,fun,5B5AEFAD,sceDisplayGetOverlappedFrameBuf,matching
+sceDisplay_driver,fun,63E22A26,sceDisplaySetOverlappedFrameBuf,matching
 sceDisplay_driver,fun,681EE6A7,sceDisplayDisable,matching
 sceDisplay_driver,fun,69B53541,sceDisplayGetVblankRest,matching
 sceDisplay_driver,fun,773DD3A3,sceDisplayGetCurrentHcount,matching

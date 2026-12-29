@@ -43,7 +43,7 @@ sceMgr_driver,fun,A01FF50C,sceMgrMSGetLocalEKB,matching
 sceMgr_driver,fun,A85906FC,sceMgrMSWritePoolPage,matching
 sceMgr_driver,fun,A9F72903,sceMgrMSInvalidateICV,matching
 sceMgr_driver,fun,AC136724,sceMgrMSCheckICV,matching
-sceMgr_driver,fun,B434A376,sceMgr_driver_B434A376,
+sceMgr_driver,fun,B434A376,sceMgrTraceEKB,matching
 sceMgr_driver,fun,B7F69809,sceMgrMSSetLeafID,matching
 sceMgr_driver,fun,BB36AD19,sceMgrLock,matching
 sceMgr_driver,fun,BDE09225,sceMgrGenerateMAC1d,matching
@@ -54,7 +54,7 @@ sceMgr_driver,fun,C655D92B,sceMgrMSReadSeqPage,matching
 sceMgr_driver,fun,C8380898,sceMgrMSAuth,matching
 sceMgr_driver,fun,C9B02F91,sceMgrMSEnd,matching
 sceMgr_driver,fun,D1023CC2,sceMgrMSGetMAC1mAndRms,matching
-sceMgr_driver,fun,D3A061BE,sceMgr_driver_D3A061BE,
+sceMgr_driver,fun,D3A061BE,sceMgrMSAuthPRO,matching
 sceMgr_driver,fun,D46CF098,sceMgrMSInit,matching
 sceMgr_driver,fun,DB1160A2,sceMgrEnd,matching
 sceMgr_driver,fun,DBEDF631,sceMgrUnLock,matching
