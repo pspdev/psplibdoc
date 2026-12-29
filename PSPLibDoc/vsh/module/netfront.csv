@@ -19,7 +19,7 @@ sceHVNetfront_Module,fun,07383DE7,NFWrap_NotifyResultAuthentication,matching
 sceHVNetfront_Module,fun,07C7E121,NFWrap_Forward,matching
 sceHVNetfront_Module,fun,07F2F8A0,JSString_NewUS,matching
 sceHVNetfront_Module,fun,081DEF97,sceHVNetfront_Module_081DEF97,
-sceHVNetfront_Module,fun,08549708,sceHVNetfront_Module_08549708,
+sceHVNetfront_Module,fun,08549708,slim_std_vhandle_unlock,matching
 sceHVNetfront_Module,fun,08AC1E83,JSScope_New,matching
 sceHVNetfront_Module,fun,08D6708A,sceHVNetfront_Module_08D6708A,
 sceHVNetfront_Module,fun,092E2C73,TContent_Abort,matching
@@ -32,7 +32,7 @@ sceHVNetfront_Module,fun,0C2B2F3B,TUserContent_ListLength,matching
 sceHVNetfront_Module,fun,0C3F76E2,sceHVNetfront_Module_0C3F76E2,
 sceHVNetfront_Module,fun,0C8E766E,TJSContext_Prototype,matching
 sceHVNetfront_Module,fun,0CC5AB29,sceHVNetfront_Module_0CC5AB29,
-sceHVNetfront_Module,fun,0D525122,sceHVNetfront_Module_0D525122,
+sceHVNetfront_Module,fun,0D525122,slim_std_vhandle_free,matching
 sceHVNetfront_Module,fun,0D966A22,sceHVNetfront_Module_0D966A22,
 sceHVNetfront_Module,fun,0DCCBB6F,TJSObject_Put,matching
 sceHVNetfront_Module,fun,0DDE841E,sceHVNetfront_Module_0DDE841E,
@@ -103,7 +103,7 @@ sceHVNetfront_Module,fun,234F9191,sceHVNetfront_Module_234F9191,
 sceHVNetfront_Module,fun,2408FBF3,TList_BeginVisit,matching
 sceHVNetfront_Module,fun,24196BE2,TContent_ContentLength,matching
 sceHVNetfront_Module,fun,24614BB0,TTree_ZeroNewItem,matching
-sceHVNetfront_Module,fun,24B1FCE6,sceHVNetfront_Module_24B1FCE6,
+sceHVNetfront_Module,fun,24B1FCE6,slim_std_memory_zeroalloc,matching
 sceHVNetfront_Module,fun,258B5150,sceHVNetfront_Module_258B5150,
 sceHVNetfront_Module,fun,2594578F,TTokenHandler_Initialize,matching
 sceHVNetfront_Module,fun,25AEB6E8,TTree_VisitNext,matching
@@ -276,7 +276,7 @@ sceHVNetfront_Module,fun,60ED98CD,sceHVNetfront_Module_60ED98CD,
 sceHVNetfront_Module,fun,6148A422,sceHVNetfront_Module_6148A422,
 sceHVNetfront_Module,fun,62342C9A,TFastArray_EndVisit,matching
 sceHVNetfront_Module,fun,62803759,sceHVNetfront_Module_62803759,
-sceHVNetfront_Module,fun,62C6B537,sceHVNetfront_Module_62C6B537,
+sceHVNetfront_Module,fun,62C6B537,NFWrap_StopSafeProgress,matching
 sceHVNetfront_Module,fun,63086D26,JSGC_Collect,matching
 sceHVNetfront_Module,fun,6375C58E,TString_FormatIntX,matching
 sceHVNetfront_Module,fun,64367903,sceHVNetfront_Module_64367903,
@@ -343,7 +343,7 @@ sceHVNetfront_Module,fun,7C5BAB1D,sceHVNetfront_Module_7C5BAB1D,
 sceHVNetfront_Module,fun,7C762DEC,sceHVNetfront_Module_7C762DEC,
 sceHVNetfront_Module,fun,7C778057,WWWPixelMap_Finalize,matching
 sceHVNetfront_Module,fun,7C86459A,sceHVNetfront_Module_7C86459A,
-sceHVNetfront_Module,fun,7D1421C0,sceHVNetfront_Module_7D1421C0,
+sceHVNetfront_Module,fun,7D1421C0,slim_std_vhandle_size,matching
 sceHVNetfront_Module,fun,7D655E00,TJSObject_SetValue,matching
 sceHVNetfront_Module,fun,7DF3A448,sceHVNetfront_Module_7DF3A448,
 sceHVNetfront_Module,fun,7E1DC98D,NFWrap_Abort,matching
@@ -367,7 +367,7 @@ sceHVNetfront_Module,fun,85311068,sceHVNetfront_Module_85311068,
 sceHVNetfront_Module,fun,863666A0,TReaderInput_Initialize,matching
 sceHVNetfront_Module,fun,865DA205,sceHVNetfront_Module_865DA205,
 sceHVNetfront_Module,fun,8690B158,sceHVNetfront_Module_8690B158,
-sceHVNetfront_Module,fun,86AB5444,sceHVNetfront_Module_86AB5444,
+sceHVNetfront_Module,fun,86AB5444,slim_std_vhandle_realloc,matching
 sceHVNetfront_Module,fun,86F90291,sceHVNetfront_Module_86F90291,
 sceHVNetfront_Module,fun,876375DE,sceHVNetfront_Module_876375DE,
 sceHVNetfront_Module,fun,880239D0,slim_std_handle_free,matching
@@ -438,7 +438,7 @@ sceHVNetfront_Module,fun,A03FCFFE,sceHVNetfront_Module_A03FCFFE,
 sceHVNetfront_Module,fun,A05B7FBC,TRect_SubRect,matching
 sceHVNetfront_Module,fun,A08F42C0,sceHVNetfront_Module_A08F42C0,
 sceHVNetfront_Module,fun,A11D9FB4,sceHVNetfront_Module_A11D9FB4,
-sceHVNetfront_Module,fun,A1EB6B4A,sceHVNetfront_Module_A1EB6B4A,
+sceHVNetfront_Module,fun,A1EB6B4A,NFWrap_SetBrowserPref,matching
 sceHVNetfront_Module,fun,A20CC0BA,TArray_GetOpaque,matching
 sceHVNetfront_Module,fun,A25C60AE,TJSString_EqualCS,matching
 sceHVNetfront_Module,fun,A2F4AC9E,slim_std_memory_free,matching
@@ -470,7 +470,7 @@ sceHVNetfront_Module,fun,A9E1B08D,sceHVNetfront_Module_A9E1B08D,
 sceHVNetfront_Module,fun,AA3634F4,sceHVNetfront_Module_AA3634F4,
 sceHVNetfront_Module,fun,AAF146AE,sceHVNetfront_Module_AAF146AE,
 sceHVNetfront_Module,fun,AAFCCCFA,TJSValue_ToInt32,matching
-sceHVNetfront_Module,fun,AB5986DF,sceHVNetfront_Module_AB5986DF,
+sceHVNetfront_Module,fun,AB5986DF,NFWrap_StartSafeProgress,matching
 sceHVNetfront_Module,fun,AB616A03,sceHVNetfront_Module_AB616A03,
 sceHVNetfront_Module,fun,ABAE54FF,JSString_NewSS,matching
 sceHVNetfront_Module,fun,AD3723FF,TJSObject_DefaultValue,matching
@@ -554,7 +554,7 @@ sceHVNetfront_Module,fun,C9A6CC1B,sceHVNetfront_Module_C9A6CC1B,
 sceHVNetfront_Module,fun,C9B744B4,sceHVNetfront_Module_C9B744B4,
 sceHVNetfront_Module,fun,C9E7CE15,sceHVNetfront_Module_C9E7CE15,
 sceHVNetfront_Module,fun,CA404834,sceHVNetfront_Module_CA404834,
-sceHVNetfront_Module,fun,CA65803E,sceHVNetfront_Module_CA65803E,
+sceHVNetfront_Module,fun,CA65803E,slim_std_vhandle_alloc,matching
 sceHVNetfront_Module,fun,CA6AD0F0,sceHVNetfront_Module_CA6AD0F0,
 sceHVNetfront_Module,fun,CAE363A8,TContent_CloseDocumentWrite,matching
 sceHVNetfront_Module,fun,CB726F9E,sceHVNetfront_Module_CB726F9E,
@@ -576,7 +576,7 @@ sceHVNetfront_Module,fun,D34DCBBE,sceHVNetfront_Module_D34DCBBE,
 sceHVNetfront_Module,fun,D35CA859,TJSString_Use,matching
 sceHVNetfront_Module,fun,D38CE2BC,TRect_IsEmpty,matching
 sceHVNetfront_Module,fun,D392E84A,TStreamContent_LockData,matching
-sceHVNetfront_Module,fun,D39BDE45,sceHVNetfront_Module_D39BDE45,
+sceHVNetfront_Module,fun,D39BDE45,slim_std_handle_zeroalloc,matching
 sceHVNetfront_Module,fun,D42BFA17,sceHVNetfront_Module_D42BFA17,
 sceHVNetfront_Module,fun,D533CF0D,TContent_TextContent,matching
 sceHVNetfront_Module,fun,D537E0DB,NFWrap_NotifyResultSSLCodeError,matching
@@ -616,7 +616,7 @@ sceHVNetfront_Module,fun,E330BB9F,Content_Finalize,matching
 sceHVNetfront_Module,fun,E3D7CBBF,NFWrap_GetCurrentPageInfo,matching
 sceHVNetfront_Module,fun,E3E135CC,sceHVNetfront_Module_E3E135CC,
 sceHVNetfront_Module,fun,E42E1A51,sceHVNetfront_Module_E42E1A51,
-sceHVNetfront_Module,fun,E459881C,sceHVNetfront_Module_E459881C,
+sceHVNetfront_Module,fun,E459881C,slim_std_vhandle_lock,matching
 sceHVNetfront_Module,fun,E4DE49A9,NFWrap_NotifyResultJSConfirm,matching
 sceHVNetfront_Module,fun,E5F5CA1A,TJSThread_InvokeCall,matching
 sceHVNetfront_Module,fun,E653C40E,sceHVNetfront_Module_E653C40E,
@@ -639,7 +639,7 @@ sceHVNetfront_Module,fun,ECD79235,MultiContentChannel_Initialize,matching
 sceHVNetfront_Module,fun,ED23423C,sceHVNetfront_Module_ED23423C,
 sceHVNetfront_Module,fun,ED34D3DF,sceHVNetfront_Module_ED34D3DF,
 sceHVNetfront_Module,fun,ED3A897E,sceHVNetfront_Module_ED3A897E,
-sceHVNetfront_Module,fun,ED6A8557,sceHVNetfront_Module_ED6A8557,
+sceHVNetfront_Module,fun,ED6A8557,NFWrap_GetBrowserPref,matching
 sceHVNetfront_Module,fun,EDB584F2,NFWrap_RequestNetConf,matching
 sceHVNetfront_Module,fun,EDDF1A9E,sceHVNetfront_Module_EDDF1A9E,
 sceHVNetfront_Module,fun,EE1C1283,TTree_Prev,matching
