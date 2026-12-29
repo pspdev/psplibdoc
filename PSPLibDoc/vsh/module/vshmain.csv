@@ -8,10 +8,10 @@ vsh,fun,0E20CEEC,_ZN11PageManager3PopEv,matching
 vsh,fun,0F2F6718,_ZN11PageManager4InitEPN3paf4ViewE,matching
 vsh,fun,182745AF,vvvGetVersion,matching
 vsh,fun,1A62E6EA,_ZN11PageManager7ReplaceEPKc,matching
-vsh,fun,2695A5B8,vsh_2695A5B8,
+vsh,fun,2695A5B8,_ZN3vsh13MGAuth_EnableEb,matching
 vsh,fun,34DA1B67,_ZN3vsh10FixedAlloc8InstanceEv,matching
-vsh,fun,3E00F3B4,vsh_3E00F3B4,
-vsh,fun,4A619A1D,vsh_4A619A1D,
+vsh,fun,3E00F3B4,_ZN3vsh11MGAuth_InitEv,matching
+vsh,fun,4A619A1D,_ZN3vsh11MGAuth_ExitEv,matching
 vsh,fun,5452A47B,_ZN11PageManagerC2Ei,matching
 vsh,fun,58925420,_ZN3vsh20Mebooter_Load_NormalEv,matching
 vsh,fun,5E43E468,_ZN11PageManager4PushEPKc,matching
@@ -26,9 +26,9 @@ vsh,fun,81BBD0D1,_ZN3vsh10FixedAlloc4LockEPKc,matching
 vsh,fun,A3C7DF11,_ZN3vsh14Boot_WLAN_GameEjPvjS0_,matching
 vsh,fun,AA8B9556,_ZN3vsh15RaiseFatalErrorEj,matching
 vsh,fun,B55C095C,_ZN3vsh15Boot_MS_UpdaterEPKc,matching
-vsh,fun,C0CCA5B1,vsh_C0CCA5B1,
+vsh,fun,C0CCA5B1,_ZN3vsh13ValidateMedia11CheckGameMSEPKc,matching
 vsh,fun,D0A3A365,_ZN11PageManager4dumpEv,matching
-vsh,fun,EF3DAF7D,vsh_EF3DAF7D,
+vsh,fun,EF3DAF7D,_ZN3vsh13ValidateMedia9CheckGameEPcPKc,matching
 vsh,fun,F1A72B42,_ZN3vsh12Boot_MS_GameEPKc,matching
 vsh,fun,FDEE4109,_ZN3vsh14Boot_DISC_GameEv,matching
 vsh,fun,2B8B7775,_ZN3vsh16RebootSafeMemory8SetBlockENS0_5BlockEPvj,matching
@@ -36,7 +36,7 @@ vsh,fun,595F8E64,_ZN3vsh6RebootEv,matching
 vsh,fun,741C9BE1,_ZN3vsh16RebootSafeMemory8GetBlockENS0_5BlockEPvj,matching
 vsh,fun,B55DCA45,_ZN3vsh16RebootSafeMemory6GetPtrEv,matching
 vsh,fun,163B90CB,_ZN3vsh12RemoveConfigEi,matching
-vsh,fun,71C15234,vsh_71C15234,
+vsh,fun,71C15234,_ZN3vsh13ValidateMedia11CheckGameMSEPKcb,matching
 vsh,fun,7B9AA4D4,_ZN3vsh11ProductCode14GetProductCodeEv,matching
 vsh,fun,8F76CA2A,_ZN3vsh30Reboot_WithoutRebootSafeMemoryEv,matching
 vsh,fun,A0CBE1FE,_ZN3vsh10MSCodePage13SetFromLocaleE6Locale,matching
@@ -55,10 +55,10 @@ vsh,fun,3088B748,_ZN3vsh11SysFileUtil11GetStrValueEPKcPcj,matching
 vsh,fun,3412B578,vshRegSysconfGetAuthPassword,matching
 vsh,fun,35183A6C,_ZN3vsh11VersionFile3GetEPS0_,matching
 vsh,fun,36BA6A54,vshRegSysconfGetDateTimeFormat,matching
-vsh,fun,37985EBF,vsh_37985EBF,
+vsh,fun,37985EBF,_ZN3vsh13ValidateMedia11CheckGameMSEPKcbRiS3_,matching
 vsh,fun,388428D3,_Z19VolatileMemory_LockPN3vsh14VolatileMemoryE,matching
 vsh,fun,3E95607D,vshRegSysconfCloseRegistry,matching
-vsh,fun,3ECE26C3,vsh_3ECE26C3,
+vsh,fun,3ECE26C3,_ZN3vsh13ValidateMedia9CheckGameEPcjPKcRiS4_,matching
 vsh,fun,4016357A,_ZN3vsh11ContentInfo4HideEff,matching
 vsh,fun,475ABD41,_Z21VolatileMemory_UnlockPN3vsh14VolatileMemoryE,matching
 vsh,fun,53120F49,vshRegSysconfSetRegistry,matching
@@ -82,7 +82,7 @@ vsh,fun,8727574A,vshRegSysconfOpenRegistry,matching
 vsh,fun,9845E69B,vshRegSysconfGetSummerTimeMode,matching
 vsh,fun,9BF26B96,_Z21VolatileMemory_CreatejPFvPN3vsh14VolatileMemoryEES3_,matching
 vsh,fun,9C50A821,_ZN3vsh11ContentInfo6DeleteEff,matching
-vsh,fun,9C91AC59,vsh_9C91AC59,
+vsh,fun,9C91AC59,_ZN3vsh13ValidateMedia20CompareSystemVersionEPKcS2_RiS3_,matching
 vsh,fun,9E7D761E,_ZN3vsh11SysFileUtilC1EPKc,matching
 vsh,fun,B296D591,_ZN3vsh9GetMsInfoEPjS0_S0_S0_,matching
 vsh,fun,BA7237F4,vshRegSysconfGetTimezoneArea,matching
@@ -107,7 +107,7 @@ vsh,fun,01995126,vshRegSysconfSetFlashActivation,matching
 vsh,fun,78F451BB,vshRegSysconfSetFlashPlay,matching
 vsh,fun,9D9DFC1B,vshRegSysconfGetFlashActivation,matching
 vsh,fun,06421E9F,_ZN3vsh16Boot_MS_EmulatorEPKc,matching
-vsh,fun,A86C387A,vsh_A86C387A,
+vsh,fun,A86C387A,_ZN3vsh13ValidateMedia11CheckGameMSEPKcbRiS3_S3_,matching
 vsh,fun,D4854F34,_ZN3vsh22Mebooter_Load_BaselineEv,matching
 vsh,fun,0D7406A5,_ZN3vsh29AlarmTaskManager_GetAlarmTaskEiPi,matching
 vsh,fun,5804498A,_ZN3vsh29AlarmTaskManager_SetAlarmTaskEii,matching

@@ -15,7 +15,7 @@ sceVshBridge_msapp,fun,800BF85D,vshMgVideoClearMACList,matching
 sceVshBridge_msapp,fun,8B6CDA8D,vshMgVideoInitTrack,matching
 sceVshBridge_msapp,fun,9AE8C0AC,vshMSAudioGetICVEKBVersion,matching
 sceVshBridge_msapp,fun,A2470ABD,vshMgVideoCheckICV,matching
-sceVshBridge_msapp,fun,A3193F14,sceVshBridge_msapp_A3193F14,
+sceVshBridge_msapp,fun,A3193F14,vshGetSystemParameter,matching
 sceVshBridge_msapp,fun,B30A7A02,vshMeBootStart,matching
 sceVshBridge_msapp,fun,CA719C34,vshImposeGetStatus,matching
 sceVshBridge_msapp,fun,CE32CBEF,vshMSAudioInit,matching
@@ -24,10 +24,10 @@ sceVshBridge_msapp,fun,E174218C,vshMSAudioCheckICVn,matching
 sceVshBridge_msapp,fun,E5DA5E95,vshMSAudioEnd,matching
 sceVshBridge_msapp,fun,FAAC778F,vshMgVideoUpdateICV,matching
 sceVshBridge_msapp,fun,FC427071,vshMgVideoInit,matching
-sceVshBridge_msapp,fun,0212DA4A,sceVshBridge_msapp_0212DA4A,
-sceVshBridge_msapp,fun,1463101C,sceVshBridge_msapp_1463101C,
+sceVshBridge_msapp,fun,0212DA4A,vshCapabilityHasEFlash,matching
+sceVshBridge_msapp,fun,1463101C,vshCapabilityHasBluetooth,matching
 sceVshBridge_msapp,fun,90E21B74,vshConfirmParentalPassword,matching
-sceVshBridge_msapp,fun,D0F7E7BF,sceVshBridge_msapp_D0F7E7BF,
+sceVshBridge_msapp,fun,D0F7E7BF,vshGetSystemBGTexture,matching
 sceVshBridge_msapp_driver,fun,39B14120,_vshVshBridgeStart,matching
 sceVshBridge_msapp_driver,fun,92A3B940,_vshVshBridgeStop,matching
 syslib,fun,D632ACDB,module_start,matching
