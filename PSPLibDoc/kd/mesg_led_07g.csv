@@ -4,10 +4,10 @@ sceDbsvr_driver,fun,94561901,sceDbsvrGetData,matching
 sceMesgd_driver,fun,102DC8AF,sceMesgd_driver_102DC8AF,
 sceMesgd_driver,fun,ADD0CB66,sceMesgd_driver_ADD0CB66,
 sceNwman_driver,fun,9555D68D,sceNwman_driver_9555D68D,
-scePauth,fun,F7AA47F6,scePauth_F7AA47F6,
-scePauth,fun,98B83B5D,scePauth_98B83B5D,
-scePauth_driver,fun,F7AA47F6,scePauth_driver_F7AA47F6,
-scePauth_driver,fun,98B83B5D,scePauth_driver_98B83B5D,
+scePauth,fun,F7AA47F6,scePauthDataXDecrypt,matching
+scePauth,fun,98B83B5D,scePauthDataXXDecrypt,matching
+scePauth_driver,fun,F7AA47F6,scePauthDataXDecrypt,matching
+scePauth_driver,fun,98B83B5D,scePauthDataXXDecrypt,matching
 sceResmap_driver,fun,4434E59F,sceResmapPrepareByPolling,matching
 sceResmap_driver,fun,E5659590,sceResmapPrepare,matching
 sceResmgr,fun,8E6C62C8,sceResmgr_8E6C62C8,

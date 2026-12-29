@@ -53,8 +53,8 @@ sceNetIfhandle_driver,fun,F8825DC4,sceNetMFree,matching
 sceNetIfhandle_driver,fun,F94BAF52,sceNetSendIfEvent,matching
 sceNetIfhandle_driver,fun,FD8585E1,sceNetSetDropRate,matching
 sceNetIfhandle_driver,fun,07505747,sceNetIfhandle_driver_07505747,
-sceNetIfhandle_driver,fun,0B258B5E,sceNetIfhandle_driver_0B258B5E,
-sceNetIfhandle_driver,fun,35FAB6A2,sceNetIfhandle_driver_35FAB6A2,
+sceNetIfhandle_driver,fun,0B258B5E,sceNetConsistentTerm,matching
+sceNetIfhandle_driver,fun,35FAB6A2,sceNetConsistentInit,matching
 sceNetIfhandle_driver,fun,E9BF5332,sceNetMCopymWithHdr,matching
 sceNetIfhandle_driver,fun,153C5167,sceNetDetachIfhandlePpp,matching
 sceNetIfhandle_driver,fun,2EAF809F,sceNetDestroyIfhandlePpp,matching
@@ -99,8 +99,8 @@ sceNetIfhandle_lib,fun,EAD3A759,sceNetIfhandleIfDown,matching
 sceNetIfhandle_lib,fun,F56FAC82,sceNetMFreem,matching
 sceNetIfhandle_lib,fun,F8825DC4,sceNetMFree,matching
 sceNetIfhandle_lib,fun,07505747,sceNetIfhandle_lib_07505747,
-sceNetIfhandle_lib,fun,0B258B5E,sceNetIfhandle_lib_0B258B5E,
-sceNetIfhandle_lib,fun,35FAB6A2,sceNetIfhandle_lib_35FAB6A2,
+sceNetIfhandle_lib,fun,0B258B5E,sceNetConsistentTerm,matching
+sceNetIfhandle_lib,fun,35FAB6A2,sceNetConsistentInit,matching
 sceNetIfhandle_lib,fun,E9BF5332,sceNetMCopymWithHdr,matching
 sceNetIfhandle_lib,fun,9173FD47,sceNetIfhandleGetDetachPpp,matching
 sceNetIfhandle_lib,fun,B40A882F,sceNetIfhandleGetAttachPpp,matching
