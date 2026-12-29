@@ -2228,7 +2228,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4A14DD18</NID>
-              <NAME>sceMgr_driver_4A14DD18</NAME>
+              <NAME>sceMgrSvrDecryptKc</NAME>
               <VERSIONS>
                 <VERSION>2.50</VERSION>
                 <VERSION>2.60</VERSION>
@@ -2253,7 +2253,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x566D33D3</NID>
-              <NAME>sceMgr_driver_566D33D3</NAME>
+              <NAME>sceMgrSvrGenerateMAC</NAME>
               <VERSIONS>
                 <VERSION>2.50</VERSION>
                 <VERSION>2.60</VERSION>
@@ -2303,7 +2303,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x76CD10BF</NID>
-              <NAME>sceMgr_driver_76CD10BF</NAME>
+              <NAME>sceMgrSvrGenerateKg</NAME>
               <VERSIONS>
                 <VERSION>2.50</VERSION>
                 <VERSION>2.60</VERSION>
@@ -2428,7 +2428,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xBB1E3C1A</NID>
-              <NAME>sceMgr_driver_BB1E3C1A</NAME>
+              <NAME>sceMgrSvrDecryptKicv</NAME>
               <VERSIONS>
                 <VERSION>2.50</VERSION>
                 <VERSION>2.60</VERSION>
@@ -2503,7 +2503,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF1ADC4B9</NID>
-              <NAME>sceMgr_driver_F1ADC4B9</NAME>
+              <NAME>sceMgrSvrEncryptWithKg</NAME>
               <VERSIONS>
                 <VERSION>2.50</VERSION>
                 <VERSION>2.60</VERSION>
@@ -2553,7 +2553,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF98874E9</NID>
-              <NAME>sceMgr_driver_F98874E9</NAME>
+              <NAME>sceMgrSvrEncryptKc</NAME>
               <VERSIONS>
                 <VERSION>2.50</VERSION>
                 <VERSION>2.60</VERSION>
@@ -2578,7 +2578,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xFC627EBF</NID>
-              <NAME>sceMgr_driver_FC627EBF</NAME>
+              <NAME>sceMgrSvrGenerateICV</NAME>
               <VERSIONS>
                 <VERSION>2.50</VERSION>
                 <VERSION>2.60</VERSION>
@@ -2603,7 +2603,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xFCA741DE</NID>
-              <NAME>sceMgr_driver_FCA741DE</NAME>
+              <NAME>sceMgrSvrDecryptWithKg</NAME>
               <VERSIONS>
                 <VERSION>2.50</VERSION>
                 <VERSION>2.60</VERSION>
@@ -2766,7 +2766,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1E4A5B00</NID>
-              <NAME>sceMgr_driver_1E4A5B00</NAME>
+              <NAME>sceMgrSvrDecryptKc</NAME>
               <VERSIONS>
                 <VERSION>3.70</VERSION>
                 <VERSION>3.71</VERSION>
@@ -3266,7 +3266,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x63005B2E</NID>
-              <NAME>sceMgr_driver_63005B2E</NAME>
+              <NAME>sceMgrSvrDecryptKicv</NAME>
               <VERSIONS>
                 <VERSION>3.70</VERSION>
                 <VERSION>3.71</VERSION>
@@ -3426,7 +3426,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x801FFC32</NID>
-              <NAME>sceMgr_driver_801FFC32</NAME>
+              <NAME>sceMgrSvrEncryptKc</NAME>
               <VERSIONS>
                 <VERSION>3.70</VERSION>
                 <VERSION>3.71</VERSION>
@@ -3446,7 +3446,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x802A9B03</NID>
-              <NAME>sceMgr_driver_802A9B03</NAME>
+              <NAME>sceMgrSvrDecryptWithKg</NAME>
               <VERSIONS>
                 <VERSION>3.70</VERSION>
                 <VERSION>3.71</VERSION>
@@ -3506,7 +3506,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x84BD43D1</NID>
-              <NAME>sceMgr_driver_84BD43D1</NAME>
+              <NAME>sceMgrSvrEncryptWithKg</NAME>
               <VERSIONS>
                 <VERSION>3.70</VERSION>
                 <VERSION>3.71</VERSION>
@@ -3626,7 +3626,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x918D3B6B</NID>
-              <NAME>sceMgr_driver_918D3B6B</NAME>
+              <NAME>sceMgrSvrGenerateMAC</NAME>
               <VERSIONS>
                 <VERSION>3.70</VERSION>
                 <VERSION>3.71</VERSION>
@@ -3686,7 +3686,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x95EDBCE3</NID>
-              <NAME>sceMgr_driver_95EDBCE3</NAME>
+              <NAME>sceMgrSvrGenerateICV</NAME>
               <VERSIONS>
                 <VERSION>3.70</VERSION>
                 <VERSION>3.71</VERSION>
@@ -4066,7 +4066,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD4661E09</NID>
-              <NAME>sceMgr_driver_D4661E09</NAME>
+              <NAME>sceMgrSvrGenerateKg</NAME>
               <VERSIONS>
                 <VERSION>3.70</VERSION>
                 <VERSION>3.71</VERSION>
@@ -4430,7 +4430,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0F2F1CC6</NID>
-              <NAME>sceMgr_driver_0F2F1CC6</NAME>
+              <NAME>sceMgrSvrGenerateKg</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -4584,7 +4584,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x464F2E1D</NID>
-              <NAME>sceMgr_driver_464F2E1D</NAME>
+              <NAME>sceMgrSvrDecryptWithKg</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -4836,7 +4836,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7C2F7743</NID>
-              <NAME>sceMgr_driver_7C2F7743</NAME>
+              <NAME>sceMgrSvrDecryptKicv</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -4990,7 +4990,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x97F30628</NID>
-              <NAME>sceMgr_driver_97F30628</NAME>
+              <NAME>sceMgrSvrGenerateMAC</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -5046,7 +5046,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA14FBE92</NID>
-              <NAME>sceMgr_driver_A14FBE92</NAME>
+              <NAME>sceMgrSvrGenerateICV</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -5060,7 +5060,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA43341CB</NID>
-              <NAME>sceMgr_driver_A43341CB</NAME>
+              <NAME>sceMgrSvrEncryptKc</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -5242,7 +5242,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC4AA7461</NID>
-              <NAME>sceMgr_driver_C4AA7461</NAME>
+              <NAME>sceMgrSvrDecryptKc</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -5340,7 +5340,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xDFF163B7</NID>
-              <NAME>sceMgr_driver_DFF163B7</NAME>
+              <NAME>sceMgrSvrEncryptWithKg</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -5753,7 +5753,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x558AE8A2</NID>
-              <NAME>sceMgr_driver_558AE8A2</NAME>
+              <NAME>sceMgrSvrDecryptWithKg</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -5767,7 +5767,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5991B1FE</NID>
-              <NAME>sceMgrNetDecryptKc</NAME>
+              <NAME>sceMgrSvrDecryptKc</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -5872,7 +5872,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7FFA9241</NID>
-              <NAME>sceMgr_driver_7FFA9241</NAME>
+              <NAME>sceMgrSvrGenerateICV</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -6040,7 +6040,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC8103B4F</NID>
-              <NAME>sceMgr_driver_C8103B4F</NAME>
+              <NAME>sceMgrSvrGenerateMAC</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -6131,7 +6131,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xDD516AAA</NID>
-              <NAME>sceMgr_driver_DD516AAA</NAME>
+              <NAME>sceMgrSvrEncryptWithKg</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -6180,7 +6180,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE3CD2763</NID>
-              <NAME>sceMgr_driver_E3CD2763</NAME>
+              <NAME>sceMgrSvrGenerateKg</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -6576,7 +6576,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5C1164D2</NID>
-              <NAME>sceMgr_driver_5C1164D2</NAME>
+              <NAME>sceMgrSvrGenerateMAC</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -6621,7 +6621,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x61500FF6</NID>
-              <NAME>sceMgr_driver_61500FF6</NAME>
+              <NAME>sceMgrSvrEncryptWithKg</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -6693,7 +6693,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x75446108</NID>
-              <NAME>sceMgrNetDecryptKc</NAME>
+              <NAME>sceMgrSvrDecryptKc</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -6810,7 +6810,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x99B3EA65</NID>
-              <NAME>sceMgr_driver_99B3EA65</NAME>
+              <NAME>sceMgrSvrGenerateKg</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -6882,7 +6882,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xAECB4AD6</NID>
-              <NAME>sceMgr_driver_AECB4AD6</NAME>
+              <NAME>sceMgrSvrDecryptWithKg</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -7035,7 +7035,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD8928402</NID>
-              <NAME>sceMgr_driver_D8928402</NAME>
+              <NAME>sceMgrSvrGenerateICV</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -7594,7 +7594,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x582D0D95</NID>
-              <NAME>sceMgr_driver_582D0D95</NAME>
+              <NAME>sceMgrSvrDecryptWithKg</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -7750,7 +7750,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6E4CFF3A</NID>
-              <NAME>sceMgr_driver_6E4CFF3A</NAME>
+              <NAME>sceMgrSvrGenerateKg</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -7776,7 +7776,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x700EB25E</NID>
-              <NAME>sceMgr_driver_700EB25E</NAME>
+              <NAME>sceMgrSvrEncryptWithKg</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -7893,7 +7893,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x83E79BA0</NID>
-              <NAME>sceMgrNetDecryptKc</NAME>
+              <NAME>sceMgrSvrDecryptKc</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -8049,7 +8049,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x93689F70</NID>
-              <NAME>sceMgr_driver_93689F70</NAME>
+              <NAME>sceMgrSvrGenerateICV</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -8114,7 +8114,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9C60F9A3</NID>
-              <NAME>sceMgr_driver_9C60F9A3</NAME>
+              <NAME>sceMgrSvrGenerateMAC</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -8521,7 +8521,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0EBA1587</NID>
-              <NAME>sceMgr_driver_0EBA1587</NAME>
+              <NAME>sceMgrSvrEncryptWithKg</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -8561,7 +8561,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1B4DB19C</NID>
-              <NAME>sceMgr_driver_1B4DB19C</NAME>
+              <NAME>sceMgrSvrGenerateICV</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -8865,7 +8865,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7DB1B0E5</NID>
-              <NAME>sceMgr_driver_7DB1B0E5</NAME>
+              <NAME>sceMgrSvrGenerateKg</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -9009,7 +9009,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9AE6ED58</NID>
-              <NAME>sceMgr_driver_9AE6ED58</NAME>
+              <NAME>sceMgrSvrDecryptWithKg</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -9041,7 +9041,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA3A302CC</NID>
-              <NAME>sceMgrNetDecryptKc</NAME>
+              <NAME>sceMgrSvrDecryptKc</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -9185,7 +9185,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xDA7D8C82</NID>
-              <NAME>sceMgr_driver_DA7D8C82</NAME>
+              <NAME>sceMgrSvrGenerateMAC</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>

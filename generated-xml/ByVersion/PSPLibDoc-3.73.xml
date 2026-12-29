@@ -7356,7 +7356,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x304BB1BA</NID>
-              <NAME>sceVshLftvMw_304BB1BA</NAME>
+              <NAME>LFPSP_Init</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x314810C4</NID>
@@ -7416,7 +7416,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6FE56DA2</NID>
-              <NAME>sceVshLftvMw_6FE56DA2</NAME>
+              <NAME>UiRcomMgrButtonOff</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x70B40FD8</NID>
@@ -7428,7 +7428,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x77C766AF</NID>
-              <NAME>sceVshLftvMw_77C766AF</NAME>
+              <NAME>LFPSP_Stop</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x7C7EE31C</NID>
@@ -7460,7 +7460,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9129CC96</NID>
-              <NAME>sceVshLftvMw_9129CC96</NAME>
+              <NAME>UiRcomMgrButtonOnByCode</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x948EDB31</NID>
@@ -7496,11 +7496,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC758B54C</NID>
-              <NAME>sceVshLftvMw_C758B54C</NAME>
+              <NAME>LFPSP_Start</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xC76755BE</NID>
-              <NAME>sceVshLftvMw_C76755BE</NAME>
+              <NAME>LFPSP_Destroy</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xCDBD700D</NID>
@@ -7556,7 +7556,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x20B8749E</NID>
-              <NAME>sceVshLftvMw_20B8749E</NAME>
+              <NAME>UiRcomMgrButtonOnByRawData</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x3A97BE34</NID>
@@ -7640,7 +7640,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xBF50FCE1</NID>
-              <NAME>sceVshLftvMw_BF50FCE1</NAME>
+              <NAME>EasyRegUtil_registByPassword</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xF2433232</NID>
@@ -9096,11 +9096,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x08549708</NID>
-              <NAME>sceHVSlim_Library_08549708</NAME>
+              <NAME>slim_std_vhandle_unlock</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x0D525122</NID>
-              <NAME>sceHVSlim_Library_0D525122</NAME>
+              <NAME>slim_std_vhandle_free</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x0F61EC8E</NID>
@@ -9124,7 +9124,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1B83D569</NID>
-              <NAME>sceHVSlim_Library_1B83D569</NAME>
+              <NAME>TTree_ChainChildAfter</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x1DF9F3CD</NID>
@@ -9132,7 +9132,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x24B1FCE6</NID>
-              <NAME>sceHVSlim_Library_24B1FCE6</NAME>
+              <NAME>slim_std_memory_zeroalloc</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x27D353B1</NID>
@@ -9164,7 +9164,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x41CEA51D</NID>
-              <NAME>sceHVSlim_Library_41CEA51D</NAME>
+              <NAME>TSpecList_InsertBefore</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x440B8F87</NID>
@@ -9172,7 +9172,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x457A4136</NID>
-              <NAME>sceHVSlim_Library_457A4136</NAME>
+              <NAME>TSpecList_Initialize</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x56988A48</NID>
@@ -9208,7 +9208,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6B15F29F</NID>
-              <NAME>sceHVSlim_Library_6B15F29F</NAME>
+              <NAME>TTree_ChainChildBefore</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x6D4EE418</NID>
@@ -9332,7 +9332,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xCA65803E</NID>
-              <NAME>sceHVSlim_Library_CA65803E</NAME>
+              <NAME>slim_std_vhandle_alloc</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xD2270E78</NID>
@@ -9340,7 +9340,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD39BDE45</NID>
-              <NAME>sceHVSlim_Library_D39BDE45</NAME>
+              <NAME>slim_std_handle_zeroalloc</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xD611E938</NID>
@@ -9364,7 +9364,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE459881C</NID>
-              <NAME>sceHVSlim_Library_E459881C</NAME>
+              <NAME>slim_std_vhandle_lock</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xE875CDC8</NID>
@@ -10261,7 +10261,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2F98218D</NID>
-              <NAME>sceHVWWW_Library_2F98218D</NAME>
+              <NAME>TBrowser_WindowSetDisplayImage</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x317876F7</NID>
@@ -10317,7 +10317,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3DCD854F</NID>
-              <NAME>sceHVWWW_Library_3DCD854F</NAME>
+              <NAME>TBrowserPrefSet_Initialize</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x3F37EDA9</NID>
@@ -10333,7 +10333,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x42D2EF14</NID>
-              <NAME>sceHVWWW_Library_42D2EF14</NAME>
+              <NAME>TBrowser_PaneInternalCharset</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x4511D766</NID>
@@ -10345,7 +10345,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x47A42DCC</NID>
-              <NAME>sceHVWWW_Library_47A42DCC</NAME>
+              <NAME>TBrowserPane_OpenBlankPage</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x47BBC4B5</NID>
@@ -10389,7 +10389,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5C87B68D</NID>
-              <NAME>sceHVWWW_Library_5C87B68D</NAME>
+              <NAME>TBrowser_SetWakeUpCallback</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x5D825B39</NID>
@@ -10437,7 +10437,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6B62A71F</NID>
-              <NAME>sceHVWWW_Library_6B62A71F</NAME>
+              <NAME>TBrowserPrefSet_Finalize</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x6DA7C2B5</NID>
@@ -10445,7 +10445,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6FDFF7AF</NID>
-              <NAME>sceHVWWW_Library_6FDFF7AF</NAME>
+              <NAME>TBrowser_WindowNotifyAccessKey</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x71914D0B</NID>
@@ -10545,7 +10545,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9C463401</NID>
-              <NAME>sceHVWWW_Library_9C463401</NAME>
+              <NAME>TBrowser_WindowNotifyKeyAction</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xA0414A6D</NID>
@@ -10817,7 +10817,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x85ACFB46</NID>
-              <NAME>sceHVWWW_Library_85ACFB46</NAME>
+              <NAME>TBrowser_PaneOriginalCharset</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x88A5B88D</NID>
@@ -14246,7 +14246,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1E4A5B00</NID>
-              <NAME>sceMgr_driver_1E4A5B00</NAME>
+              <NAME>sceMgrSvrDecryptKc</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x206864DF</NID>
@@ -14346,7 +14346,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x63005B2E</NID>
-              <NAME>sceMgr_driver_63005B2E</NAME>
+              <NAME>sceMgrSvrDecryptKicv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x68F4EF70</NID>
@@ -14378,11 +14378,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x801FFC32</NID>
-              <NAME>sceMgr_driver_801FFC32</NAME>
+              <NAME>sceMgrSvrEncryptKc</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x802A9B03</NID>
-              <NAME>sceMgr_driver_802A9B03</NAME>
+              <NAME>sceMgrSvrDecryptWithKg</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x806B58A7</NID>
@@ -14394,7 +14394,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x84BD43D1</NID>
-              <NAME>sceMgr_driver_84BD43D1</NAME>
+              <NAME>sceMgrSvrEncryptWithKg</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x852F2926</NID>
@@ -14418,7 +14418,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x918D3B6B</NID>
-              <NAME>sceMgr_driver_918D3B6B</NAME>
+              <NAME>sceMgrSvrGenerateMAC</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x926F941F</NID>
@@ -14430,7 +14430,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x95EDBCE3</NID>
-              <NAME>sceMgr_driver_95EDBCE3</NAME>
+              <NAME>sceMgrSvrGenerateICV</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x9819F9C9</NID>
@@ -14506,7 +14506,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD4661E09</NID>
-              <NAME>sceMgr_driver_D4661E09</NAME>
+              <NAME>sceMgrSvrGenerateKg</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xDC2A59A1</NID>
@@ -17462,7 +17462,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x050C318E</NID>
-              <NAME>sceHVNetfront_Module_050C318E</NAME>
+              <NAME>XMLTokenizer_ParseXMLDecl</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x055CBAF4</NID>
@@ -17498,7 +17498,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x08549708</NID>
-              <NAME>sceHVNetfront_Module_08549708</NAME>
+              <NAME>slim_std_vhandle_unlock</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x08AC1E83</NID>
@@ -17550,7 +17550,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0D525122</NID>
-              <NAME>sceHVNetfront_Module_0D525122</NAME>
+              <NAME>slim_std_vhandle_free</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x0D966A22</NID>
@@ -17706,7 +17706,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1794F669</NID>
-              <NAME>sceHVNetfront_Module_1794F669</NAME>
+              <NAME>TPackedDataReader_GetDeserializeInput</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x17AD2C3F</NID>
@@ -17746,7 +17746,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1B83D569</NID>
-              <NAME>sceHVNetfront_Module_1B83D569</NAME>
+              <NAME>TTree_ChainChildAfter</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x1BC9B1F0</NID>
@@ -17778,7 +17778,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2045C943</NID>
-              <NAME>sceHVNetfront_Module_2045C943</NAME>
+              <NAME>PackedDataReader_IsPackedData</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x20A7707B</NID>
@@ -17806,7 +17806,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x22C21178</NID>
-              <NAME>sceHVNetfront_Module_22C21178</NAME>
+              <NAME>NFWrap_IsConnectScheme</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x22E35EF2</NID>
@@ -17834,7 +17834,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x24B1FCE6</NID>
-              <NAME>sceHVNetfront_Module_24B1FCE6</NAME>
+              <NAME>slim_std_memory_zeroalloc</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x258B5150</NID>
@@ -17886,7 +17886,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2B20EB10</NID>
-              <NAME>sceHVNetfront_Module_2B20EB10</NAME>
+              <NAME>TDeserializeInput_ReadBool</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x2B314C92</NID>
@@ -17930,7 +17930,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2D98366C</NID>
-              <NAME>sceHVNetfront_Module_2D98366C</NAME>
+              <NAME>TList_ChainAfter</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x2E02B3E3</NID>
@@ -17978,7 +17978,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x310CAD12</NID>
-              <NAME>sceHVNetfront_Module_310CAD12</NAME>
+              <NAME>TSerializeOutput_WriteSS</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x31827CC9</NID>
@@ -17994,7 +17994,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x321CEE51</NID>
-              <NAME>sceHVNetfront_Module_321CEE51</NAME>
+              <NAME>NFWrap_RequestSSLServerCertWarning</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x32E4FDC6</NID>
@@ -18058,7 +18058,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3927422C</NID>
-              <NAME>sceHVNetfront_Module_3927422C</NAME>
+              <NAME>TSerializer_Initialize</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x3990B41B</NID>
@@ -18114,7 +18114,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3DEAAAB0</NID>
-              <NAME>sceHVNetfront_Module_3DEAAAB0</NAME>
+              <NAME>HTTPChannel_SetPostCallback</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x3EDA77E7</NID>
@@ -18138,7 +18138,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x40BDC0A2</NID>
-              <NAME>sceHVNetfront_Module_40BDC0A2</NAME>
+              <NAME>TDeserializer_Progress</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x40EFD93B</NID>
@@ -18150,7 +18150,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x41CEA51D</NID>
-              <NAME>sceHVNetfront_Module_41CEA51D</NAME>
+              <NAME>TSpecList_InsertBefore</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x429782B3</NID>
@@ -18178,7 +18178,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4417421E</NID>
-              <NAME>sceHVNetfront_Module_4417421E</NAME>
+              <NAME>TDeserializer_Initialize</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x44660B53</NID>
@@ -18194,11 +18194,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x451069DF</NID>
-              <NAME>sceHVNetfront_Module_451069DF</NAME>
+              <NAME>NFWrap_NotifyResultSSLServerCertWarning</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x457A4136</NID>
-              <NAME>sceHVNetfront_Module_457A4136</NAME>
+              <NAME>TSpecList_Initialize</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x45AC12ED</NID>
@@ -18226,7 +18226,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x47E2BF36</NID>
-              <NAME>sceHVNetfront_Module_47E2BF36</NAME>
+              <NAME>TSerializer_Progress</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x484C100A</NID>
@@ -18466,7 +18466,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5D4D03A3</NID>
-              <NAME>sceHVNetfront_Module_5D4D03A3</NAME>
+              <NAME>TJSThread_SetMemoryError</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x5D99F11A</NID>
@@ -18482,7 +18482,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5DF595A9</NID>
-              <NAME>sceHVNetfront_Module_5DF595A9</NAME>
+              <NAME>TContentReader_SetReadProc</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x5E20E209</NID>
@@ -18498,7 +18498,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5ECEBC07</NID>
-              <NAME>sceHVNetfront_Module_5ECEBC07</NAME>
+              <NAME>TWWWImage_NewTiledImage</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x5EEBE755</NID>
@@ -18514,7 +18514,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6148A422</NID>
-              <NAME>sceHVNetfront_Module_6148A422</NAME>
+              <NAME>TSerializer_Finalize</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x62342C9A</NID>
@@ -18526,7 +18526,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x62C6B537</NID>
-              <NAME>sceHVNetfront_Module_62C6B537</NAME>
+              <NAME>NFWrap_StopSafeProgress</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x63086D26</NID>
@@ -18598,7 +18598,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6B15F29F</NID>
-              <NAME>sceHVNetfront_Module_6B15F29F</NAME>
+              <NAME>TTree_ChainChildBefore</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x6C319E19</NID>
@@ -18634,7 +18634,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6F26FEF5</NID>
-              <NAME>sceHVNetfront_Module_6F26FEF5</NAME>
+              <NAME>TWWWImage_UnlockPixelMap</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x6F772B18</NID>
@@ -18666,7 +18666,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x70683D75</NID>
-              <NAME>sceHVNetfront_Module_70683D75</NAME>
+              <NAME>TTree_IsChained</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x71125C97</NID>
@@ -18686,7 +18686,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x736A2D50</NID>
-              <NAME>sceHVNetfront_Module_736A2D50</NAME>
+              <NAME>TString_FormatConvertedSS</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x73C70CE6</NID>
@@ -18714,7 +18714,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x754AA115</NID>
-              <NAME>sceHVNetfront_Module_754AA115</NAME>
+              <NAME>TRect_SetXYXY</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x75F9756F</NID>
@@ -18734,7 +18734,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x780CC2E9</NID>
-              <NAME>sceHVNetfront_Module_780CC2E9</NAME>
+              <NAME>TDeserializeInput_ReadSS</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x783814D1</NID>
@@ -18794,7 +18794,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7D1421C0</NID>
-              <NAME>sceHVNetfront_Module_7D1421C0</NAME>
+              <NAME>slim_std_vhandle_size</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x7D655E00</NID>
@@ -18834,7 +18834,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x810ADFBD</NID>
-              <NAME>sceHVNetfront_Module_810ADFBD</NAME>
+              <NAME>TDeserializeInput_ReadInt</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x81130A27</NID>
@@ -18890,7 +18890,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x86AB5444</NID>
-              <NAME>sceHVNetfront_Module_86AB5444</NAME>
+              <NAME>slim_std_vhandle_realloc</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x86F90291</NID>
@@ -18898,7 +18898,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x876375DE</NID>
-              <NAME>sceHVNetfront_Module_876375DE</NAME>
+              <NAME>TUserContent_AddDataX</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x880239D0</NID>
@@ -18986,11 +18986,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x905CB6D7</NID>
-              <NAME>sceHVNetfront_Module_905CB6D7</NAME>
+              <NAME>TPackedDataReader_TotalLength</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x907152F5</NID>
-              <NAME>sceHVNetfront_Module_907152F5</NAME>
+              <NAME>slim_split_url_ss</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x90958874</NID>
@@ -19034,7 +19034,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9716DAAD</NID>
-              <NAME>sceHVNetfront_Module_9716DAAD</NAME>
+              <NAME>TJSThread_SetNativeError</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x979F5A7B</NID>
@@ -19094,7 +19094,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9D05957E</NID>
-              <NAME>sceHVNetfront_Module_9D05957E</NAME>
+              <NAME>TSerializeOutput_WriteBytes</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x9D1EA353</NID>
@@ -19174,7 +19174,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA1EB6B4A</NID>
-              <NAME>sceHVNetfront_Module_A1EB6B4A</NAME>
+              <NAME>NFWrap_SetBrowserPref</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xA20CC0BA</NID>
@@ -19270,7 +19270,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA93E0E9F</NID>
-              <NAME>sceHVNetfront_Module_A93E0E9F</NAME>
+              <NAME>TSerializeOutput_WriteInt</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xA941FF30</NID>
@@ -19282,7 +19282,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA9AB5006</NID>
-              <NAME>sceHVNetfront_Module_A9AB5006</NAME>
+              <NAME>NFWrap_GetBrowserProgressPercent</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xA9E1B08D</NID>
@@ -19302,7 +19302,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xAB5986DF</NID>
-              <NAME>sceHVNetfront_Module_AB5986DF</NAME>
+              <NAME>NFWrap_StartSafeProgress</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xAB616A03</NID>
@@ -19334,7 +19334,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xAE6CB5A5</NID>
-              <NAME>sceHVNetfront_Module_AE6CB5A5</NAME>
+              <NAME>TPackedDataReader_Finalize</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xAE926D7C</NID>
@@ -19342,7 +19342,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xAED8D7BD</NID>
-              <NAME>sceHVNetfront_Module_AED8D7BD</NAME>
+              <NAME>TPackedDataWriter_GetSerializeOutput</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xAEF7B564</NID>
@@ -19386,7 +19386,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB21203FF</NID>
-              <NAME>sceHVNetfront_Module_B21203FF</NAME>
+              <NAME>TSpecList_InsertAfter</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xB23D7F7F</NID>
@@ -19414,7 +19414,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB3AF6022</NID>
-              <NAME>sceHVNetfront_Module_B3AF6022</NAME>
+              <NAME>TSpecList_InitIterator</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xB3E4445A</NID>
@@ -19554,11 +19554,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC2595823</NID>
-              <NAME>sceHVNetfront_Module_C2595823</NAME>
+              <NAME>TWWWPixelMap_InitializePartialPixelMap</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xC382CB05</NID>
-              <NAME>sceHVNetfront_Module_C382CB05</NAME>
+              <NAME>TPackedDataReader_Initialize</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xC3B0CA67</NID>
@@ -19598,7 +19598,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC74A5305</NID>
-              <NAME>sceHVNetfront_Module_C74A5305</NAME>
+              <NAME>TContentRequest_AddHTTPHeaderX</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xC7AA9F45</NID>
@@ -19622,7 +19622,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC9A6CC1B</NID>
-              <NAME>sceHVNetfront_Module_C9A6CC1B</NAME>
+              <NAME>TWWWPixelMap_InitializePixelMap</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xC9B744B4</NID>
@@ -19638,7 +19638,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xCA65803E</NID>
-              <NAME>sceHVNetfront_Module_CA65803E</NAME>
+              <NAME>slim_std_vhandle_alloc</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xCA6AD0F0</NID>
@@ -19678,7 +19678,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD091BFB4</NID>
-              <NAME>sceHVNetfront_Module_D091BFB4</NAME>
+              <NAME>TWWWImage_LockPixelMap</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xD09FD444</NID>
@@ -19710,7 +19710,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD34DCBBE</NID>
-              <NAME>sceHVNetfront_Module_D34DCBBE</NAME>
+              <NAME>TDeserializer_Finalize</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xD35CA859</NID>
@@ -19726,7 +19726,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD39BDE45</NID>
-              <NAME>sceHVNetfront_Module_D39BDE45</NAME>
+              <NAME>slim_std_handle_zeroalloc</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xD42BFA17</NID>
@@ -19818,7 +19818,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xDE0C90FA</NID>
-              <NAME>sceHVNetfront_Module_DE0C90FA</NAME>
+              <NAME>TPackedDataWriter_Initialize</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xDE2F174A</NID>
@@ -19834,7 +19834,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE1280750</NID>
-              <NAME>sceHVNetfront_Module_E1280750</NAME>
+              <NAME>TOpaqueList_InsertBefore</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xE17B3197</NID>
@@ -19850,7 +19850,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE2030681</NID>
-              <NAME>sceHVNetfront_Module_E2030681</NAME>
+              <NAME>TDeserializeInput_ReadBytes</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xE2C269E9</NID>
@@ -19886,7 +19886,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE459881C</NID>
-              <NAME>sceHVNetfront_Module_E459881C</NAME>
+              <NAME>slim_std_vhandle_lock</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xE4DE49A9</NID>
@@ -19898,7 +19898,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE653C40E</NID>
-              <NAME>sceHVNetfront_Module_E653C40E</NAME>
+              <NAME>TJSThread_SetUserErrorObject</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xE6D4D13C</NID>
@@ -19918,7 +19918,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE7C67B64</NID>
-              <NAME>sceHVNetfront_Module_E7C67B64</NAME>
+              <NAME>TMultiContent_OpenContentX</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xE875CDC8</NID>
@@ -19934,7 +19934,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xEA8FFAF4</NID>
-              <NAME>sceHVNetfront_Module_EA8FFAF4</NAME>
+              <NAME>TOpaqueList_Initialize</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xEAA204F0</NID>
@@ -19974,11 +19974,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xED3A897E</NID>
-              <NAME>sceHVNetfront_Module_ED3A897E</NAME>
+              <NAME>TPackedDataWriter_Finalize</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xED6A8557</NID>
-              <NAME>sceHVNetfront_Module_ED6A8557</NAME>
+              <NAME>NFWrap_GetBrowserPref</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xEDB584F2</NID>
@@ -20022,7 +20022,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xEF477CFA</NID>
-              <NAME>sceHVNetfront_Module_EF477CFA</NAME>
+              <NAME>TSerializeOutput_WriteBool</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xEF65C5D2</NID>
@@ -20078,7 +20078,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF45546DA</NID>
-              <NAME>sceHVNetfront_Module_F45546DA</NAME>
+              <NAME>TPackedDataWriter_TotalLength</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xF489E9B4</NID>
@@ -20190,7 +20190,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x19553EDD</NID>
-              <NAME>sceHVNetfront_Module_19553EDD</NAME>
+              <NAME>slim_memory_free_small</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x19BA8C5E</NID>
@@ -20230,7 +20230,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4B6F7563</NID>
-              <NAME>sceHVNetfront_Module_4B6F7563</NAME>
+              <NAME>slim_memory_alloc_small</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x4C5A5066</NID>
@@ -20298,7 +20298,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9AA96525</NID>
-              <NAME>sceHVNetfront_Module_9AA96525</NAME>
+              <NAME>slim_memory_free_large</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x9C897ECC</NID>
@@ -20374,7 +20374,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE5842D1C</NID>
-              <NAME>sceHVNetfront_Module_E5842D1C</NAME>
+              <NAME>slim_memory_alloc_large</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xE7092282</NID>
@@ -20454,7 +20454,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0B27B6F4</NID>
-              <NAME>sceHVNetfront_Module_0B27B6F4</NAME>
+              <NAME>NFWrap_GetEntityTable</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x6823BE76</NID>
@@ -39877,7 +39877,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9C029B16</NID>
-              <NAME>sceUSB_Stor_Ms_driver_9C029B16</NAME>
+              <NAME>sceUsbstorMsSetPspVmcWorkBuf</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x576E7F6F</NID>
@@ -40384,7 +40384,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x83C7ECFA</NID>
-              <NAME>sceUtility_private_83C7ECFA</NAME>
+              <NAME>sceUtilityDialogGetMscmCounter</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x8B29318D</NID>
