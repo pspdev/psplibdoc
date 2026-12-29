@@ -129,7 +129,7 @@ sceNand_driver,fun,0F9BBBBD,sceNandResume,matching
 sceNand_driver,fun,18B78661,sceNandVerifyEcc,matching
 sceNand_driver,fun,2674CFFE,sceNandEraseAllBlock,matching
 sceNand_driver,fun,2FF6081B,sceNandDetectChipMakersBBM,matching
-sceNand_driver,fun,3F76BC21,sceNandDumpWearBBMSize,matching
+sceNand_driver,fun,3F76BC21,sceNandDoChcekAllBlock,matching
 sceNand_driver,fun,41FFA822,sceNandUnlock,matching
 sceNand_driver,fun,5182C394,sceNandReadExtraOnly,matching
 sceNand_driver,fun,5AC02755,sceNandVerifyBlockWithRetry,matching
