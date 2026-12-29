@@ -979,7 +979,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3C7772C5</NID>
-              <NAME>sceSystemFileGetValue</NAME>
+              <NAME>_ZN3vsh19UnloadReadyNotifier20SetPrepareUnloadImplEPS0_PFivE</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x3CA4266A</NID>
@@ -1087,7 +1087,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xBED2C19E</NID>
-              <NAME>sceVshCommonUtil_BED2C19E</NAME>
+              <NAME>_ZN3vsh19UnloadReadyNotifier13PrepareUnloadEPS0_PFviE</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xD15EDEC8</NID>
@@ -2472,7 +2472,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB198BF1D</NID>
-              <NAME>sceHVUI_Module_B198BF1D</NAME>
+              <NAME>NF_TestDispDialog</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xE19596A8</NID>
@@ -2541,43 +2541,43 @@
           <FUNCTIONS>
             <FUNCTION>
               <NID>0x01DEDE85</NID>
-              <NAME>sceHtmlViewerHelper_01DEDE85</NAME>
+              <NAME>HtmlViewerSetHelperInterface</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x04B97678</NID>
-              <NAME>sceHtmlViewerHelper_04B97678</NAME>
+              <NAME>HtmlViewerGetHttpTemplate</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x40B2F370</NID>
-              <NAME>sceHtmlViewerHelper_40B2F370</NAME>
+              <NAME>HtmlViewerFocusHelper</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x4E5A0345</NID>
-              <NAME>sceHtmlViewerHelper_4E5A0345</NAME>
+              <NAME>HtmlViewerExitHelperWithAction</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x53AD18A2</NID>
-              <NAME>sceHtmlViewerHelper_53AD18A2</NAME>
+              <NAME>HtmlViewerExitHelper</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x695DDCF4</NID>
-              <NAME>sceHtmlViewerHelper_695DDCF4</NAME>
+              <NAME>HtmlViewerOpenUrl</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x80C824DF</NID>
-              <NAME>sceHtmlViewerHelper_80C824DF</NAME>
+              <NAME>HtmlViewerGetHelperSysName</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x9838EE42</NID>
-              <NAME>sceHtmlViewerHelper_9838EE42</NAME>
+              <NAME>HtmlViewerSetMethodCallback</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xA8DFA292</NID>
-              <NAME>sceHtmlViewerHelper_A8DFA292</NAME>
+              <NAME>HtmlViewerGetAutoAuthInfo</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xB7E61A3E</NID>
-              <NAME>sceHtmlViewerHelper_B7E61A3E</NAME>
+              <NAME>HtmlViewerGetFromUrl</NAME>
             </FUNCTION>
           </FUNCTIONS>
           <VARIABLES/>
@@ -9449,7 +9449,7 @@
           <FUNCTIONS>
             <FUNCTION>
               <NID>0x0027D953</NID>
-              <NAME>sceUtility_private_0027D953</NAME>
+              <NAME>sceUtilityDialogWaitEventFlag_ShutdownStart</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x031D0944</NID>
@@ -9465,7 +9465,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0D6B23A4</NID>
-              <NAME>sceUtility_private_0D6B23A4</NAME>
+              <NAME>sceUtilityDialogSetEventFlag_InitDone</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x10D1B3FF</NID>
@@ -9473,11 +9473,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x14E94D25</NID>
-              <NAME>sceUtility_private_14E94D25</NAME>
+              <NAME>sceUtilityDialogWaitEventFlag_InitStart</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x186A2C84</NID>
-              <NAME>sceUtility_private_186A2C84</NAME>
+              <NAME>sceUtilityAppletWaitEventFlag_InitStart</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x1E82FB49</NID>
@@ -9489,7 +9489,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x29AFE096</NID>
-              <NAME>sceUtility_private_29AFE096</NAME>
+              <NAME>sceUtilityAppletSetEventFlag_InitDone</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x31516141</NID>
@@ -9561,7 +9561,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7E0D4BCD</NID>
-              <NAME>sceUtility_private_7E0D4BCD</NAME>
+              <NAME>sceUtilityAppletWaitEventFlag_UpdateStart</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x7EBD6208</NID>
@@ -9569,7 +9569,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8024FCA7</NID>
-              <NAME>sceUtility_private_8024FCA7</NAME>
+              <NAME>sceUtilityAppletSetEventFlag_ShutdownDone</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x86AA70BC</NID>
@@ -9577,7 +9577,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8D681EE0</NID>
-              <NAME>sceUtility_private_8D681EE0</NAME>
+              <NAME>sceUtilityDialogSetEventFlag_UpdateDone</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x966912D2</NID>
@@ -9601,7 +9601,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xAC7FD75C</NID>
-              <NAME>sceUtility_private_AC7FD75C</NAME>
+              <NAME>sceUtilityDialogWaitEventFlag_UpdateStart</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xACB67A01</NID>
@@ -9625,7 +9625,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC1916D25</NID>
-              <NAME>sceUtility_private_C1916D25</NAME>
+              <NAME>sceUtilityDialogSetEventFlag_ShutdownDone</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xC7D5983F</NID>
@@ -9633,7 +9633,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xCDEEBEE2</NID>
-              <NAME>sceUtility_private_CDEEBEE2</NAME>
+              <NAME>sceUtilityAppletSetEventFlag_UpdateDone</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xCE484145</NID>
@@ -9645,7 +9645,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE0F5DEC1</NID>
-              <NAME>sceUtility_private_E0F5DEC1</NAME>
+              <NAME>sceUtilityAppletWaitEventFlag_ShutdownStart</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xE8EE4E87</NID>
@@ -10654,7 +10654,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x26149723</NID>
-              <NAME>sceLibFont_HV_26149723</NAME>
+              <NAME>sceFontGetCharImageRect_forNF</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x27F6E642</NID>
@@ -10686,7 +10686,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x48592C48</NID>
-              <NAME>sceLibFont_HV_48592C48</NAME>
+              <NAME>sceFontGetCharGlyphImage_forNF</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x48B06520</NID>
@@ -10758,7 +10758,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE0DBDE75</NID>
-              <NAME>sceLibFont_HV_E0DBDE75</NAME>
+              <NAME>sceFontGetFontInfo_forNF</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xE4606649</NID>
@@ -10770,7 +10770,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF0AD0FE7</NID>
-              <NAME>sceLibFont_HV_F0AD0FE7</NAME>
+              <NAME>sceFontGetCharInfo_forNF</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xF8F0752E</NID>
@@ -12861,7 +12861,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1A67BE04</NID>
-              <NAME>sceHVWWW_Library_1A67BE04</NAME>
+              <NAME>TBrowser_FinalizePageSaveInfo</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x20A4D70C</NID>
@@ -12881,7 +12881,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x28427C36</NID>
-              <NAME>sceHVWWW_Library_28427C36</NAME>
+              <NAME>TBrowser_FocusMoveInfoByLastFocusedTarget</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x29863F54</NID>
@@ -12929,7 +12929,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x38EED407</NID>
-              <NAME>sceHVWWW_Library_38EED407</NAME>
+              <NAME>TBrowser_PaneSetImageSelectMode</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x3A60593D</NID>
@@ -12973,11 +12973,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4511D766</NID>
-              <NAME>sceHVWWW_Library_4511D766</NAME>
+              <NAME>TBrowserPageSaveInfo_Deserialize</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x4541A385</NID>
-              <NAME>sceHVWWW_Library_4541A385</NAME>
+              <NAME>TBrowserPageSaveInfo_Serialize</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x47A42DCC</NID>
@@ -12989,7 +12989,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4881039E</NID>
-              <NAME>sceHVWWW_Library_4881039E</NAME>
+              <NAME>TBrowser_ReplyToCommand</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x48EBB151</NID>
@@ -13089,7 +13089,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x72DFD4F6</NID>
-              <NAME>sceHVWWW_Library_72DFD4F6</NAME>
+              <NAME>TBrowser_NumOfProgressingWindows</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x7318FDE0</NID>
@@ -13105,7 +13105,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7B879E72</NID>
-              <NAME>sceHVWWW_Library_7B879E72</NAME>
+              <NAME>TBrowser_FocusMoveInfoByTarget</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x7DBF3C1E</NID>
@@ -13125,7 +13125,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x81E3D7EB</NID>
-              <NAME>sceHVWWW_Library_81E3D7EB</NAME>
+              <NAME>TBrowser_PostRedirectDialog</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x8731F835</NID>
@@ -13141,7 +13141,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8E12EFBE</NID>
-              <NAME>sceHVWWW_Library_8E12EFBE</NAME>
+              <NAME>TBrowser_WindowNewWithInherit</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x904188DB</NID>
@@ -13169,7 +13169,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9769C39C</NID>
-              <NAME>sceHVWWW_Library_9769C39C</NAME>
+              <NAME>TPageElementInfo_Tidy</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x9A7688A5</NID>
@@ -13205,7 +13205,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA78C073C</NID>
-              <NAME>sceHVWWW_Library_A78C073C</NAME>
+              <NAME>TBrowser_WindowReadPageSaveInfo</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xA8062777</NID>
@@ -13217,7 +13217,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xAAF3C102</NID>
-              <NAME>sceHVWWW_Library_AAF3C102</NAME>
+              <NAME>TBrowser_InitializePageSaveInfo</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xABCB2674</NID>
@@ -13241,7 +13241,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB46B8FD9</NID>
-              <NAME>sceHVWWW_Library_B46B8FD9</NAME>
+              <NAME>TNSPlugin_RegisterSimpleClass</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xB6211E66</NID>
@@ -13293,7 +13293,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC55FC86E</NID>
-              <NAME>sceHVWWW_Library_C55FC86E</NAME>
+              <NAME>TBrowser_EnableRedirectDialog</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xC71B2574</NID>
@@ -13313,7 +13313,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD5FDD772</NID>
-              <NAME>sceHVWWW_Library_D5FDD772</NAME>
+              <NAME>TBrowser_WindowMakePageSaveInfo</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xDAFB2774</NID>
@@ -13333,7 +13333,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE3FEA7A9</NID>
-              <NAME>sceHVWWW_Library_E3FEA7A9</NAME>
+              <NAME>TBrowser_WindowSetTableLayout</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xE56B01EA</NID>
@@ -13345,11 +13345,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE6EC04AB</NID>
-              <NAME>sceHVWWW_Library_E6EC04AB</NAME>
+              <NAME>TBrowser_EnablePostDialog</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xE8C26016</NID>
-              <NAME>sceHVWWW_Library_E8C26016</NAME>
+              <NAME>TBrowser_PanePageElementInfo</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xE950BF11</NID>
@@ -13365,7 +13365,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF056C69C</NID>
-              <NAME>sceHVWWW_Library_F056C69C</NAME>
+              <NAME>TBrowser_PaneSelectedImageData</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xF22D3CC3</NID>
@@ -13389,7 +13389,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xFEE4ECAB</NID>
-              <NAME>sceHVWWW_Library_FEE4ECAB</NAME>
+              <NAME>TBrowser_WindowSetAnimateImage</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x0D438DC5</NID>
@@ -13425,7 +13425,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x359BD6EF</NID>
-              <NAME>sceHVWWW_Library_359BD6EF</NAME>
+              <NAME>TNSPlugin_RegisterPSPClass</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x37A06F08</NID>
@@ -13461,7 +13461,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x88D97A6B</NID>
-              <NAME>sceHVWWW_Library_88D97A6B</NAME>
+              <NAME>TNSPlugin_RegisterClass</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x8E3D33E7</NID>
@@ -13485,7 +13485,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD744103A</NID>
-              <NAME>sceHVWWW_Library_D744103A</NAME>
+              <NAME>TNSPlugin_FindClass</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xE4A7EBE6</NID>
@@ -13509,7 +13509,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9F44CA25</NID>
-              <NAME>sceHVWWW_Library_9F44CA25</NAME>
+              <NAME>TNSPlugin_CheckPSPPluginMIME</NAME>
             </FUNCTION>
           </FUNCTIONS>
           <VARIABLES>
@@ -16403,7 +16403,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x09F69379</NID>
-              <NAME>sceHVNetfront_Module_09F69379</NAME>
+              <NAME>TContentRequest_InitializeByContent</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x0A4203B2</NID>
@@ -16451,11 +16451,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0DDE841E</NID>
-              <NAME>sceHVNetfront_Module_0DDE841E</NAME>
+              <NAME>TJSFunctionObject_AppendArguments</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x0E1F569F</NID>
-              <NAME>sceHVNetfront_Module_0E1F569F</NAME>
+              <NAME>TJSRegArray_UnlockItem</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x0EB196AD</NID>
@@ -16507,7 +16507,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x122F81AF</NID>
-              <NAME>sceHVNetfront_Module_122F81AF</NAME>
+              <NAME>THTTPCookies_SetCookie</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x125D89FA</NID>
@@ -16523,7 +16523,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x12ECDFFD</NID>
-              <NAME>sceHVNetfront_Module_12ECDFFD</NAME>
+              <NAME>URLString_MakeAbsoluteURL</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x131F0AB6</NID>
@@ -16555,7 +16555,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x158E3F31</NID>
-              <NAME>sceHVNetfront_Module_158E3F31</NAME>
+              <NAME>THTTPChannel_AbortRedirectDialog</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x16034D28</NID>
@@ -16675,7 +16675,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x20F2DAA4</NID>
-              <NAME>sceHVNetfront_Module_20F2DAA4</NAME>
+              <NAME>StreamContent_OpenByContent</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x21E620AF</NID>
@@ -16683,7 +16683,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2263AFB9</NID>
-              <NAME>sceHVNetfront_Module_2263AFB9</NAME>
+              <NAME>THTTPChannel_AbortPostDialog</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x2281D96A</NID>
@@ -16727,7 +16727,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x258B5150</NID>
-              <NAME>sceHVNetfront_Module_258B5150</NAME>
+              <NAME>THTTPCookies_SetCookieX</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x2594578F</NID>
@@ -16739,7 +16739,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x25F5CA8C</NID>
-              <NAME>sceHVNetfront_Module_25F5CA8C</NAME>
+              <NAME>TContent_CheckMultiContentClassID</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x27D353B1</NID>
@@ -16747,7 +16747,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x28FDE037</NID>
-              <NAME>sceHVNetfront_Module_28FDE037</NAME>
+              <NAME>slim_ss_skipwhite</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x2907C1F0</NID>
@@ -16851,7 +16851,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3071BAAE</NID>
-              <NAME>sceHVNetfront_Module_3071BAAE</NAME>
+              <NAME>TJSObject_PutSS_SS</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x309FE171</NID>
@@ -16879,7 +16879,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x320FE336</NID>
-              <NAME>sceHVNetfront_Module_320FE336</NAME>
+              <NAME>TJSThread_ReturnSetInt</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x321CEE51</NID>
@@ -16923,7 +16923,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3850E9A6</NID>
-              <NAME>sceHVNetfront_Module_3850E9A6</NAME>
+              <NAME>TContentSpec_SetURL</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x3897ADE7</NID>
@@ -16967,7 +16967,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3AAC0376</NID>
-              <NAME>sceHVNetfront_Module_3AAC0376</NAME>
+              <NAME>TURLString_MakeURLWithoutFragment</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x3AB64B09</NID>
@@ -17159,11 +17159,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4B5823BF</NID>
-              <NAME>sceHVNetfront_Module_4B5823BF</NAME>
+              <NAME>TContent_MakeUnescapedFragment</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x4B5CEB81</NID>
-              <NAME>sceHVNetfront_Module_4B5CEB81</NAME>
+              <NAME>TURLString_CompareUS</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x4C776B9A</NID>
@@ -17179,7 +17179,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4E297BC5</NID>
-              <NAME>sceHVNetfront_Module_4E297BC5</NAME>
+              <NAME>TJSRegArray_LocateItem</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x4E6D9390</NID>
@@ -17255,7 +17255,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x55C75F96</NID>
-              <NAME>sceHVNetfront_Module_55C75F96</NAME>
+              <NAME>THTTPChannel_AbortAuthDialog</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x55CF576E</NID>
@@ -17359,7 +17359,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5D99F11A</NID>
-              <NAME>sceHVNetfront_Module_5D99F11A</NAME>
+              <NAME>TURLString_MakeFragmentString</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x5DBB6513</NID>
@@ -17411,7 +17411,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x62803759</NID>
-              <NAME>sceHVNetfront_Module_62803759</NAME>
+              <NAME>TJSRegArray_UnlocateItem</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x62C6B537</NID>
@@ -17495,7 +17495,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6C78CC40</NID>
-              <NAME>sceHVNetfront_Module_6C78CC40</NAME>
+              <NAME>TContentSpec_SetCacheFlag</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x6CA88BC3</NID>
@@ -17591,7 +17591,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x74A30655</NID>
-              <NAME>sceHVNetfront_Module_74A30655</NAME>
+              <NAME>TContentSpec_SetFlag</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x75166C95</NID>
@@ -17627,7 +17627,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x783814D1</NID>
-              <NAME>sceHVNetfront_Module_783814D1</NAME>
+              <NAME>TURLString_CompareSS</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x78614BE7</NID>
@@ -17639,7 +17639,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x794DB63E</NID>
-              <NAME>sceHVNetfront_Module_794DB63E</NAME>
+              <NAME>Content_NewContentSpec</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x7A41AD6E</NID>
@@ -17763,7 +17763,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x85311068</NID>
-              <NAME>sceHVNetfront_Module_85311068</NAME>
+              <NAME>TJSRegArray_Put</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x863666A0</NID>
@@ -17775,7 +17775,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8690B158</NID>
-              <NAME>sceHVNetfront_Module_8690B158</NAME>
+              <NAME>URLSchemeInfo_Initialize</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x86AB5444</NID>
@@ -17807,7 +17807,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x88A1BF4E</NID>
-              <NAME>sceHVNetfront_Module_88A1BF4E</NAME>
+              <NAME>TJSThread_ReturnSetBool</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x88B043A0</NID>
@@ -17987,7 +17987,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9D1EA353</NID>
-              <NAME>sceHVNetfront_Module_9D1EA353</NAME>
+              <NAME>TJSThread_ReturnSetTS</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x9D2B3653</NID>
@@ -18055,11 +18055,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA08F42C0</NID>
-              <NAME>sceHVNetfront_Module_A08F42C0</NAME>
+              <NAME>TURLString_IsHTTPS</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xA11D9FB4</NID>
-              <NAME>sceHVNetfront_Module_A11D9FB4</NAME>
+              <NAME>TJSRegArray_ToNumber</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xA1EB6B4A</NID>
@@ -18139,11 +18139,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA8078858</NID>
-              <NAME>sceHVNetfront_Module_A8078858</NAME>
+              <NAME>TContentSpec_SetStatusCode</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xA86CAFDE</NID>
-              <NAME>sceHVNetfront_Module_A86CAFDE</NAME>
+              <NAME>TURLString_IsSameScheme</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xA89C5C06</NID>
@@ -18175,7 +18175,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA9E1B08D</NID>
-              <NAME>sceHVNetfront_Module_A9E1B08D</NAME>
+              <NAME>URLSchemeInfo_Finalize</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xAA3634F4</NID>
@@ -18195,7 +18195,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xAB616A03</NID>
-              <NAME>sceHVNetfront_Module_AB616A03</NAME>
+              <NAME>TURLString_IsHTTP</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xABAE54FF</NID>
@@ -18263,7 +18263,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB17C0A53</NID>
-              <NAME>sceHVNetfront_Module_B17C0A53</NAME>
+              <NAME>TContent_SetClearInstanceFlag</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xB1EBD134</NID>
@@ -18279,7 +18279,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB23D7F7F</NID>
-              <NAME>sceHVNetfront_Module_B23D7F7F</NAME>
+              <NAME>TContentSpec_UseX</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xB29BE9CE</NID>
@@ -18307,11 +18307,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB3E4445A</NID>
-              <NAME>sceHVNetfront_Module_B3E4445A</NAME>
+              <NAME>TJSRegArray_LockItem</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xB3E7A28A</NID>
-              <NAME>sceHVNetfront_Module_B3E7A28A</NAME>
+              <NAME>THTTPChannel_ConfirmAuthDialogX</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xB475D7A8</NID>
@@ -18451,7 +18451,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC3B0CA67</NID>
-              <NAME>sceHVNetfront_Module_C3B0CA67</NAME>
+              <NAME>TContentSpec_HeaderCharSet</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xC40D454A</NID>
@@ -18483,7 +18483,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC6EE5561</NID>
-              <NAME>sceHVNetfront_Module_C6EE5561</NAME>
+              <NAME>TJSThread_ReturnSetObj</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xC74A5305</NID>
@@ -18519,7 +18519,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC9E7CE15</NID>
-              <NAME>sceHVNetfront_Module_C9E7CE15</NAME>
+              <NAME>THTTPChannel_ConfirmRedirectDialog</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xCA404834</NID>
@@ -18543,7 +18543,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xCC137D18</NID>
-              <NAME>sceHVNetfront_Module_CC137D18</NAME>
+              <NAME>TJSThread_ReturnSetNull</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xCC51DF45</NID>
@@ -18559,7 +18559,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xCF69A52B</NID>
-              <NAME>sceHVNetfront_Module_CF69A52B</NAME>
+              <NAME>TJSRegArray_ToBoolean</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xD01C1872</NID>
@@ -18703,7 +18703,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xDD454C67</NID>
-              <NAME>sceHVNetfront_Module_DD454C67</NAME>
+              <NAME>TJSRegArray_ToString</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xDE0C90FA</NID>
@@ -18747,7 +18747,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE2C32DF7</NID>
-              <NAME>sceHVNetfront_Module_E2C32DF7</NAME>
+              <NAME>TJSObject_TypeofProc</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xE2C79DAF</NID>
@@ -18859,7 +18859,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xED34D3DF</NID>
-              <NAME>sceHVNetfront_Module_ED34D3DF</NAME>
+              <NAME>TJSString_FormatTJSValue</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xED3A897E</NID>
@@ -18875,7 +18875,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xEDDF1A9E</NID>
-              <NAME>sceHVNetfront_Module_EDDF1A9E</NAME>
+              <NAME>TJSThread_ReturnSetUndefined</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xEE1C1283</NID>
@@ -18919,11 +18919,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xEF96B26D</NID>
-              <NAME>sceHVNetfront_Module_EF96B26D</NAME>
+              <NAME>THTTPCookies_MakeCookiesString</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xEF9A1668</NID>
-              <NAME>sceHVNetfront_Module_EF9A1668</NAME>
+              <NAME>THTTPChannel_ConfirmPostDialog</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xEFDFDF36</NID>
@@ -19367,7 +19367,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1F5ADF63</NID>
-              <NAME>sceHVNetfront_Module_1F5ADF63</NAME>
+              <NAME>NFWrap_UserCodePage</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x4EEF44E4</NID>
@@ -28512,7 +28512,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE9D457B6</NID>
-              <NAME>sceNet_lib_E9D457B6</NAME>
+              <NAME>_sce_pspnet_ifp_ifioctl_wait</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xEB38431E</NID>
@@ -29456,7 +29456,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1A2B6D03</NID>
-              <NAME>sceNetAdhocctl_lib_1A2B6D03</NAME>
+              <NAME>sceNetAdhocctlWoLSuspendStart</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xF6057CC4</NID>

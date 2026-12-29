@@ -7214,7 +7214,7 @@
           <FUNCTIONS>
             <FUNCTION>
               <NID>0x030CF51C</NID>
-              <NAME>sceUtility_private_030CF51C</NAME>
+              <NAME>sceUtilityAppletSetEventFlag_UpdateDone</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -7232,7 +7232,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x19EAC583</NID>
-              <NAME>sceUtility_private_19EAC583</NAME>
+              <NAME>sceUtilityAppletWaitEventFlag_InitStart</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -7250,7 +7250,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x23060F3E</NID>
-              <NAME>sceUtility_private_23060F3E</NAME>
+              <NAME>sceUtilityDialogWaitEventFlag_InitStart</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -7304,7 +7304,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x52D2B17C</NID>
-              <NAME>sceUtility_private_52D2B17C</NAME>
+              <NAME>sceUtilityAppletWaitEventFlag_ShutdownStart</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -7376,7 +7376,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7A27C58E</NID>
-              <NAME>sceUtility_private_7A27C58E</NAME>
+              <NAME>sceUtilityAppletSetEventFlag_ShutdownDone</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -7421,7 +7421,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8E24C9C7</NID>
-              <NAME>sceUtility_private_8E24C9C7</NAME>
+              <NAME>sceUtilityDialogSetEventFlag_ShutdownDone</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -7502,7 +7502,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB9DC5212</NID>
-              <NAME>sceUtility_private_B9DC5212</NAME>
+              <NAME>sceUtilityAppletSetEventFlag_InitDone</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -7583,7 +7583,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD0B11550</NID>
-              <NAME>sceUtility_private_D0B11550</NAME>
+              <NAME>sceUtilityDialogWaitEventFlag_ShutdownStart</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -7619,7 +7619,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xDFDD09BD</NID>
-              <NAME>sceUtility_private_DFDD09BD</NAME>
+              <NAME>sceUtilityDialogWaitEventFlag_UpdateStart</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -7646,7 +7646,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xEEA74DCA</NID>
-              <NAME>sceUtility_private_EEA74DCA</NAME>
+              <NAME>sceUtilityDialogSetEventFlag_InitDone</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -7682,7 +7682,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xFDF00F38</NID>
-              <NAME>sceUtility_private_FDF00F38</NAME>
+              <NAME>sceUtilityAppletWaitEventFlag_UpdateStart</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -7691,7 +7691,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xFF81004A</NID>
-              <NAME>sceUtility_private_FF81004A</NAME>
+              <NAME>sceUtilityDialogSetEventFlag_UpdateDone</NAME>
               <VERSIONS>
                 <VERSION>vita-0.990</VERSION>
                 <VERSION>vita-0.995</VERSION>
@@ -7732,7 +7732,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0027D953</NID>
-              <NAME>sceUtility_private_0027D953</NAME>
+              <NAME>sceUtilityDialogWaitEventFlag_ShutdownStart</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -7968,7 +7968,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0D6B23A4</NID>
-              <NAME>sceUtility_private_0D6B23A4</NAME>
+              <NAME>sceUtilityDialogSetEventFlag_InitDone</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -8126,7 +8126,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x14E94D25</NID>
-              <NAME>sceUtility_private_14E94D25</NAME>
+              <NAME>sceUtilityDialogWaitEventFlag_InitStart</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -8185,7 +8185,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x186A2C84</NID>
-              <NAME>sceUtility_private_186A2C84</NAME>
+              <NAME>sceUtilityAppletWaitEventFlag_InitStart</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -8362,7 +8362,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x29AFE096</NID>
-              <NAME>sceUtility_private_29AFE096</NAME>
+              <NAME>sceUtilityAppletSetEventFlag_InitDone</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -9504,7 +9504,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7E0D4BCD</NID>
-              <NAME>sceUtility_private_7E0D4BCD</NAME>
+              <NAME>sceUtilityAppletWaitEventFlag_UpdateStart</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -9622,7 +9622,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8024FCA7</NID>
-              <NAME>sceUtility_private_8024FCA7</NAME>
+              <NAME>sceUtilityAppletSetEventFlag_ShutdownDone</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -9740,7 +9740,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8D681EE0</NID>
-              <NAME>sceUtility_private_8D681EE0</NAME>
+              <NAME>sceUtilityDialogSetEventFlag_UpdateDone</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -10094,7 +10094,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xAC7FD75C</NID>
-              <NAME>sceUtility_private_AC7FD75C</NAME>
+              <NAME>sceUtilityDialogWaitEventFlag_UpdateStart</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -10448,7 +10448,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC1916D25</NID>
-              <NAME>sceUtility_private_C1916D25</NAME>
+              <NAME>sceUtilityDialogSetEventFlag_ShutdownDone</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -10566,7 +10566,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xCDEEBEE2</NID>
-              <NAME>sceUtility_private_CDEEBEE2</NAME>
+              <NAME>sceUtilityAppletSetEventFlag_UpdateDone</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>
@@ -10743,7 +10743,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE0F5DEC1</NID>
-              <NAME>sceUtility_private_E0F5DEC1</NAME>
+              <NAME>sceUtilityAppletWaitEventFlag_ShutdownStart</NAME>
               <VERSIONS>
                 <VERSION>vita-1.03</VERSION>
                 <VERSION>vita-1.04</VERSION>

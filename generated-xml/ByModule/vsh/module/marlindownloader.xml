@@ -12,7 +12,7 @@
           <FUNCTIONS>
             <FUNCTION>
               <NID>0x1F7676D3</NID>
-              <NAME>marlindownloader_1F7676D3</NAME>
+              <NAME>mlndlpsp_Init</NAME>
               <VERSIONS>
                 <VERSION>5.50</VERSION>
                 <VERSION>5.51</VERSION>
@@ -34,7 +34,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x595C7E53</NID>
-              <NAME>marlindownloader_595C7E53</NAME>
+              <NAME>mlndlpsp_ExecActivation</NAME>
               <VERSIONS>
                 <VERSION>5.50</VERSION>
                 <VERSION>5.51</VERSION>
@@ -56,7 +56,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x598D3F5A</NID>
-              <NAME>marlindownloader_598D3F5A</NAME>
+              <NAME>mlndlpsp_ExecLicenseDownloadSave</NAME>
               <VERSIONS>
                 <VERSION>5.50</VERSION>
                 <VERSION>5.51</VERSION>
@@ -78,7 +78,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6BA908AF</NID>
-              <NAME>marlindownloader_6BA908AF</NAME>
+              <NAME>mlndlpsp_Abort</NAME>
               <VERSIONS>
                 <VERSION>5.50</VERSION>
                 <VERSION>5.51</VERSION>
@@ -100,7 +100,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA95E8644</NID>
-              <NAME>marlindownloader_A95E8644</NAME>
+              <NAME>mlndlpsp_EstimateLicenseSize</NAME>
               <VERSIONS>
                 <VERSION>5.50</VERSION>
                 <VERSION>5.51</VERSION>
@@ -122,7 +122,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xAB9F172C</NID>
-              <NAME>marlindownloader_AB9F172C</NAME>
+              <NAME>mlndlpsp_CheckActivationStatus</NAME>
               <VERSIONS>
                 <VERSION>5.50</VERSION>
                 <VERSION>5.51</VERSION>
@@ -144,7 +144,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xAFDC403F</NID>
-              <NAME>marlindownloader_AFDC403F</NAME>
+              <NAME>mlndlpsp_Fin</NAME>
               <VERSIONS>
                 <VERSION>5.50</VERSION>
                 <VERSION>5.51</VERSION>
@@ -188,7 +188,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC8CBC64F</NID>
-              <NAME>marlindownloader_C8CBC64F</NAME>
+              <NAME>mlndlpsp_ExecDeactivation</NAME>
               <VERSIONS>
                 <VERSION>5.50</VERSION>
                 <VERSION>5.51</VERSION>

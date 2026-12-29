@@ -12,7 +12,7 @@
           <FUNCTIONS>
             <FUNCTION>
               <NID>0x05E0C3D4</NID>
-              <NAME>sceHtmlViewerHelper_05E0C3D4</NAME>
+              <NAME>HtmlViewerFocusHelper</NAME>
               <VERSIONS>
                 <VERSION>2.80</VERSION>
                 <VERSION>2.81</VERSION>
@@ -29,7 +29,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x232F5D22</NID>
-              <NAME>sceHtmlViewerHelper_232F5D22</NAME>
+              <NAME>HtmlViewerSetHelperInterface</NAME>
               <VERSIONS>
                 <VERSION>2.80</VERSION>
                 <VERSION>2.81</VERSION>
@@ -46,7 +46,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x47F988E6</NID>
-              <NAME>sceHtmlViewerHelper_47F988E6</NAME>
+              <NAME>HtmlViewerSetMethodCallback</NAME>
               <VERSIONS>
                 <VERSION>2.80</VERSION>
                 <VERSION>2.81</VERSION>
@@ -63,7 +63,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x55732F91</NID>
-              <NAME>sceHtmlViewerHelper_55732F91</NAME>
+              <NAME>HtmlViewerGetHelperSysName</NAME>
               <VERSIONS>
                 <VERSION>2.80</VERSION>
                 <VERSION>2.81</VERSION>
@@ -80,7 +80,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5F1A7733</NID>
-              <NAME>sceHtmlViewerHelper_5F1A7733</NAME>
+              <NAME>HtmlViewerGetHttpTemplate</NAME>
               <VERSIONS>
                 <VERSION>2.80</VERSION>
                 <VERSION>2.81</VERSION>
@@ -97,7 +97,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC92C71B7</NID>
-              <NAME>sceHtmlViewerHelper_C92C71B7</NAME>
+              <NAME>HtmlViewerExitHelper</NAME>
               <VERSIONS>
                 <VERSION>2.80</VERSION>
                 <VERSION>2.81</VERSION>
@@ -114,7 +114,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE26BCED1</NID>
-              <NAME>sceHtmlViewerHelper_E26BCED1</NAME>
+              <NAME>HtmlViewerGetFromUrl</NAME>
               <VERSIONS>
                 <VERSION>2.80</VERSION>
                 <VERSION>2.81</VERSION>
@@ -131,7 +131,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF27998C2</NID>
-              <NAME>sceHtmlViewerHelper_F27998C2</NAME>
+              <NAME>HtmlViewerOpenUrl</NAME>
               <VERSIONS>
                 <VERSION>2.80</VERSION>
                 <VERSION>2.81</VERSION>
@@ -148,7 +148,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x63715462</NID>
-              <NAME>sceHtmlViewerHelper_63715462</NAME>
+              <NAME>HtmlViewerExitHelperWithAction</NAME>
               <VERSIONS>
                 <VERSION>3.00</VERSION>
                 <VERSION>3.01</VERSION>
@@ -162,7 +162,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB1B946C4</NID>
-              <NAME>sceHtmlViewerHelper_B1B946C4</NAME>
+              <NAME>HtmlViewerGetAutoAuthInfo</NAME>
               <VERSIONS>
                 <VERSION>3.30</VERSION>
                 <VERSION>3.40</VERSION>
@@ -170,7 +170,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2030683A</NID>
-              <NAME>sceHtmlViewerHelper_2030683A</NAME>
+              <NAME>HtmlViewerExitHelper</NAME>
               <VERSIONS>
                 <VERSION>3.50</VERSION>
                 <VERSION>3.51</VERSION>
@@ -180,7 +180,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x30534E9F</NID>
-              <NAME>sceHtmlViewerHelper_30534E9F</NAME>
+              <NAME>HtmlViewerGetHttpTemplate</NAME>
               <VERSIONS>
                 <VERSION>3.50</VERSION>
                 <VERSION>3.51</VERSION>
@@ -190,7 +190,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4FA8ECCA</NID>
-              <NAME>sceHtmlViewerHelper_4FA8ECCA</NAME>
+              <NAME>HtmlViewerGetAutoAuthInfo</NAME>
               <VERSIONS>
                 <VERSION>3.50</VERSION>
                 <VERSION>3.51</VERSION>
@@ -200,7 +200,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x787D9486</NID>
-              <NAME>sceHtmlViewerHelper_787D9486</NAME>
+              <NAME>HtmlViewerGetHelperSysName</NAME>
               <VERSIONS>
                 <VERSION>3.50</VERSION>
                 <VERSION>3.51</VERSION>
@@ -210,7 +210,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8B77E777</NID>
-              <NAME>sceHtmlViewerHelper_8B77E777</NAME>
+              <NAME>HtmlViewerFocusHelper</NAME>
               <VERSIONS>
                 <VERSION>3.50</VERSION>
                 <VERSION>3.51</VERSION>
@@ -220,7 +220,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xAB79D86C</NID>
-              <NAME>sceHtmlViewerHelper_AB79D86C</NAME>
+              <NAME>HtmlViewerSetMethodCallback</NAME>
               <VERSIONS>
                 <VERSION>3.50</VERSION>
                 <VERSION>3.51</VERSION>
@@ -230,7 +230,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xACFA87C1</NID>
-              <NAME>sceHtmlViewerHelper_ACFA87C1</NAME>
+              <NAME>HtmlViewerExitHelperWithAction</NAME>
               <VERSIONS>
                 <VERSION>3.50</VERSION>
                 <VERSION>3.51</VERSION>
@@ -240,7 +240,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB47198C1</NID>
-              <NAME>sceHtmlViewerHelper_B47198C1</NAME>
+              <NAME>HtmlViewerSetHelperInterface</NAME>
               <VERSIONS>
                 <VERSION>3.50</VERSION>
                 <VERSION>3.51</VERSION>
@@ -250,7 +250,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD2FC6A5A</NID>
-              <NAME>sceHtmlViewerHelper_D2FC6A5A</NAME>
+              <NAME>HtmlViewerOpenUrl</NAME>
               <VERSIONS>
                 <VERSION>3.50</VERSION>
                 <VERSION>3.51</VERSION>
@@ -260,7 +260,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xDB68F04B</NID>
-              <NAME>sceHtmlViewerHelper_DB68F04B</NAME>
+              <NAME>HtmlViewerGetFromUrl</NAME>
               <VERSIONS>
                 <VERSION>3.50</VERSION>
                 <VERSION>3.51</VERSION>
@@ -270,7 +270,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0103BB13</NID>
-              <NAME>sceHtmlViewerHelper_0103BB13</NAME>
+              <NAME>HtmlViewerGetAutoAuthInfo</NAME>
               <VERSIONS>
                 <VERSION>3.70</VERSION>
                 <VERSION>3.71</VERSION>
@@ -280,7 +280,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1983724E</NID>
-              <NAME>sceHtmlViewerHelper_1983724E</NAME>
+              <NAME>HtmlViewerFocusHelper</NAME>
               <VERSIONS>
                 <VERSION>3.70</VERSION>
                 <VERSION>3.71</VERSION>
@@ -290,7 +290,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x32246EAD</NID>
-              <NAME>sceHtmlViewerHelper_32246EAD</NAME>
+              <NAME>HtmlViewerSetMethodCallback</NAME>
               <VERSIONS>
                 <VERSION>3.70</VERSION>
                 <VERSION>3.71</VERSION>
@@ -300,7 +300,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x32811279</NID>
-              <NAME>sceHtmlViewerHelper_32811279</NAME>
+              <NAME>HtmlViewerExitHelper</NAME>
               <VERSIONS>
                 <VERSION>3.70</VERSION>
                 <VERSION>3.71</VERSION>
@@ -310,7 +310,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x61A8B4E8</NID>
-              <NAME>sceHtmlViewerHelper_61A8B4E8</NAME>
+              <NAME>HtmlViewerOpenUrl</NAME>
               <VERSIONS>
                 <VERSION>3.70</VERSION>
                 <VERSION>3.71</VERSION>
@@ -320,7 +320,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7BE99524</NID>
-              <NAME>sceHtmlViewerHelper_7BE99524</NAME>
+              <NAME>HtmlViewerGetHttpTemplate</NAME>
               <VERSIONS>
                 <VERSION>3.70</VERSION>
                 <VERSION>3.71</VERSION>
@@ -330,7 +330,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA6575282</NID>
-              <NAME>sceHtmlViewerHelper_A6575282</NAME>
+              <NAME>HtmlViewerSetHelperInterface</NAME>
               <VERSIONS>
                 <VERSION>3.70</VERSION>
                 <VERSION>3.71</VERSION>
@@ -340,7 +340,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB53B8B3A</NID>
-              <NAME>sceHtmlViewerHelper_B53B8B3A</NAME>
+              <NAME>HtmlViewerGetHelperSysName</NAME>
               <VERSIONS>
                 <VERSION>3.70</VERSION>
                 <VERSION>3.71</VERSION>
@@ -350,7 +350,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB5E0A28E</NID>
-              <NAME>sceHtmlViewerHelper_B5E0A28E</NAME>
+              <NAME>HtmlViewerExitHelperWithAction</NAME>
               <VERSIONS>
                 <VERSION>3.70</VERSION>
                 <VERSION>3.71</VERSION>
@@ -360,7 +360,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC3F9C30E</NID>
-              <NAME>sceHtmlViewerHelper_C3F9C30E</NAME>
+              <NAME>HtmlViewerGetFromUrl</NAME>
               <VERSIONS>
                 <VERSION>3.70</VERSION>
                 <VERSION>3.71</VERSION>
@@ -370,7 +370,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x004E76D3</NID>
-              <NAME>sceHtmlViewerHelper_004E76D3</NAME>
+              <NAME>HtmlViewerGetFromUrl</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -379,7 +379,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x24F1852A</NID>
-              <NAME>sceHtmlViewerHelper_24F1852A</NAME>
+              <NAME>HtmlViewerExitHelper</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -388,7 +388,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2EB63DE4</NID>
-              <NAME>sceHtmlViewerHelper_2EB63DE4</NAME>
+              <NAME>HtmlViewerOpenUrl</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -397,7 +397,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x68EEA671</NID>
-              <NAME>sceHtmlViewerHelper_68EEA671</NAME>
+              <NAME>HtmlViewerFocusHelper</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -406,7 +406,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8B0A3952</NID>
-              <NAME>sceHtmlViewerHelper_8B0A3952</NAME>
+              <NAME>HtmlViewerSetMethodCallback</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -415,7 +415,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x944BE48E</NID>
-              <NAME>sceHtmlViewerHelper_944BE48E</NAME>
+              <NAME>HtmlViewerSetHelperInterface</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -424,7 +424,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA593F4D8</NID>
-              <NAME>sceHtmlViewerHelper_A593F4D8</NAME>
+              <NAME>HtmlViewerGetAutoAuthInfo</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -433,7 +433,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xAE2D5CC6</NID>
-              <NAME>sceHtmlViewerHelper_AE2D5CC6</NAME>
+              <NAME>HtmlViewerExitHelperWithAction</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -442,7 +442,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB06A42B3</NID>
-              <NAME>sceHtmlViewerHelper_B06A42B3</NAME>
+              <NAME>HtmlViewerGetHttpTemplate</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -451,7 +451,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF4A751D3</NID>
-              <NAME>sceHtmlViewerHelper_F4A751D3</NAME>
+              <NAME>HtmlViewerGetHelperSysName</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -460,7 +460,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1977E1B3</NID>
-              <NAME>sceHtmlViewerHelper_1977E1B3</NAME>
+              <NAME>HtmlViewerSetHelperInterface</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -471,7 +471,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1F990851</NID>
-              <NAME>sceHtmlViewerHelper_1F990851</NAME>
+              <NAME>HtmlViewerFocusHelper</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -482,7 +482,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x78EEED06</NID>
-              <NAME>sceHtmlViewerHelper_78EEED06</NAME>
+              <NAME>HtmlViewerGetAutoAuthInfo</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -493,7 +493,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x89FB55A8</NID>
-              <NAME>sceHtmlViewerHelper_89FB55A8</NAME>
+              <NAME>HtmlViewerOpenUrl</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -504,7 +504,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA809B4C1</NID>
-              <NAME>sceHtmlViewerHelper_A809B4C1</NAME>
+              <NAME>HtmlViewerGetHelperSysName</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -515,7 +515,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA8837936</NID>
-              <NAME>sceHtmlViewerHelper_A8837936</NAME>
+              <NAME>HtmlViewerSetMethodCallback</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -526,7 +526,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xCC2B6796</NID>
-              <NAME>sceHtmlViewerHelper_CC2B6796</NAME>
+              <NAME>HtmlViewerExitHelper</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -537,7 +537,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xCD85D53A</NID>
-              <NAME>sceHtmlViewerHelper_CD85D53A</NAME>
+              <NAME>HtmlViewerGetHttpTemplate</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -548,7 +548,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE1C83B39</NID>
-              <NAME>sceHtmlViewerHelper_E1C83B39</NAME>
+              <NAME>HtmlViewerExitHelperWithAction</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -559,7 +559,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xEE0EAF29</NID>
-              <NAME>sceHtmlViewerHelper_EE0EAF29</NAME>
+              <NAME>HtmlViewerGetFromUrl</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -570,7 +570,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x07009B5F</NID>
-              <NAME>sceHtmlViewerHelper_07009B5F</NAME>
+              <NAME>HtmlViewerSetHelperInterface</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -578,7 +578,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x10C29E16</NID>
-              <NAME>sceHtmlViewerHelper_10C29E16</NAME>
+              <NAME>HtmlViewerGetFromUrl</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -586,7 +586,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x29F89C0E</NID>
-              <NAME>sceHtmlViewerHelper_29F89C0E</NAME>
+              <NAME>HtmlViewerExitHelper</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -594,7 +594,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2CF9ECE1</NID>
-              <NAME>sceHtmlViewerHelper_2CF9ECE1</NAME>
+              <NAME>HtmlViewerSetMethodCallback</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -602,7 +602,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x43430A1F</NID>
-              <NAME>sceHtmlViewerHelper_43430A1F</NAME>
+              <NAME>HtmlViewerFocusHelper</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -610,7 +610,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x52A4C934</NID>
-              <NAME>sceHtmlViewerHelper_52A4C934</NAME>
+              <NAME>HtmlViewerGetAutoAuthInfo</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -618,7 +618,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5C71E300</NID>
-              <NAME>sceHtmlViewerHelper_5C71E300</NAME>
+              <NAME>HtmlViewerExitHelperWithAction</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -626,7 +626,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7467A903</NID>
-              <NAME>sceHtmlViewerHelper_7467A903</NAME>
+              <NAME>HtmlViewerGetHttpTemplate</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -634,7 +634,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9A0E66CB</NID>
-              <NAME>sceHtmlViewerHelper_9A0E66CB</NAME>
+              <NAME>HtmlViewerGetHelperSysName</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -642,7 +642,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD4691428</NID>
-              <NAME>sceHtmlViewerHelper_D4691428</NAME>
+              <NAME>HtmlViewerOpenUrl</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -650,7 +650,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x00AB0969</NID>
-              <NAME>sceHtmlViewerHelper_00AB0969</NAME>
+              <NAME>HtmlViewerExitHelper</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -664,7 +664,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x17528DBE</NID>
-              <NAME>sceHtmlViewerHelper_17528DBE</NAME>
+              <NAME>HtmlViewerGetFromUrl</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -678,7 +678,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1AE145FB</NID>
-              <NAME>sceHtmlViewerHelper_1AE145FB</NAME>
+              <NAME>HtmlViewerGetHttpTemplate</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -692,7 +692,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x82E28267</NID>
-              <NAME>sceHtmlViewerHelper_82E28267</NAME>
+              <NAME>HtmlViewerGetHelperSysName</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -706,7 +706,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8544CB92</NID>
-              <NAME>sceHtmlViewerHelper_8544CB92</NAME>
+              <NAME>HtmlViewerOpenUrl</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -720,7 +720,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA939089E</NID>
-              <NAME>sceHtmlViewerHelper_A939089E</NAME>
+              <NAME>HtmlViewerSetHelperInterface</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -734,7 +734,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB3DCD046</NID>
-              <NAME>sceHtmlViewerHelper_B3DCD046</NAME>
+              <NAME>HtmlViewerSetMethodCallback</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -748,7 +748,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC56DBE9F</NID>
-              <NAME>sceHtmlViewerHelper_C56DBE9F</NAME>
+              <NAME>HtmlViewerGetAutoAuthInfo</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -762,7 +762,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC66C3ED1</NID>
-              <NAME>sceHtmlViewerHelper_C66C3ED1</NAME>
+              <NAME>HtmlViewerExitHelperWithAction</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -776,7 +776,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xCBB44400</NID>
-              <NAME>sceHtmlViewerHelper_CBB44400</NAME>
+              <NAME>HtmlViewerFocusHelper</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -790,77 +790,77 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x09B79678</NID>
-              <NAME>sceHtmlViewerHelper_09B79678</NAME>
+              <NAME>HtmlViewerSetMethodCallback</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
             </FUNCTION>
             <FUNCTION>
               <NID>0x123FB8DE</NID>
-              <NAME>sceHtmlViewerHelper_123FB8DE</NAME>
+              <NAME>HtmlViewerGetAutoAuthInfo</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
             </FUNCTION>
             <FUNCTION>
               <NID>0x9A3754A3</NID>
-              <NAME>sceHtmlViewerHelper_9A3754A3</NAME>
+              <NAME>HtmlViewerGetHelperSysName</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
             </FUNCTION>
             <FUNCTION>
               <NID>0xBDDC0239</NID>
-              <NAME>sceHtmlViewerHelper_BDDC0239</NAME>
+              <NAME>HtmlViewerGetFromUrl</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
             </FUNCTION>
             <FUNCTION>
               <NID>0xC67271AB</NID>
-              <NAME>sceHtmlViewerHelper_C67271AB</NAME>
+              <NAME>HtmlViewerExitHelper</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
             </FUNCTION>
             <FUNCTION>
               <NID>0xD449F128</NID>
-              <NAME>sceHtmlViewerHelper_D449F128</NAME>
+              <NAME>HtmlViewerExitHelperWithAction</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
             </FUNCTION>
             <FUNCTION>
               <NID>0xDCDC166E</NID>
-              <NAME>sceHtmlViewerHelper_DCDC166E</NAME>
+              <NAME>HtmlViewerSetHelperInterface</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
             </FUNCTION>
             <FUNCTION>
               <NID>0xFBBE6BB5</NID>
-              <NAME>sceHtmlViewerHelper_FBBE6BB5</NAME>
+              <NAME>HtmlViewerGetHttpTemplate</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
             </FUNCTION>
             <FUNCTION>
               <NID>0xFC858E77</NID>
-              <NAME>sceHtmlViewerHelper_FC858E77</NAME>
+              <NAME>HtmlViewerFocusHelper</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
             </FUNCTION>
             <FUNCTION>
               <NID>0xFCBC12F4</NID>
-              <NAME>sceHtmlViewerHelper_FCBC12F4</NAME>
+              <NAME>HtmlViewerOpenUrl</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
             </FUNCTION>
             <FUNCTION>
               <NID>0x0D2E6005</NID>
-              <NAME>sceHtmlViewerHelper_0D2E6005</NAME>
+              <NAME>HtmlViewerOpenUrl</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -869,7 +869,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x46FC4D14</NID>
-              <NAME>sceHtmlViewerHelper_46FC4D14</NAME>
+              <NAME>HtmlViewerGetFromUrl</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -878,7 +878,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5BCCCDF3</NID>
-              <NAME>sceHtmlViewerHelper_5BCCCDF3</NAME>
+              <NAME>HtmlViewerSetHelperInterface</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -887,7 +887,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x67D4ACDB</NID>
-              <NAME>sceHtmlViewerHelper_67D4ACDB</NAME>
+              <NAME>HtmlViewerGetHttpTemplate</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -896,7 +896,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x70BBBEBC</NID>
-              <NAME>sceHtmlViewerHelper_70BBBEBC</NAME>
+              <NAME>HtmlViewerSetMethodCallback</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -905,7 +905,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9480FCC7</NID>
-              <NAME>sceHtmlViewerHelper_9480FCC7</NAME>
+              <NAME>HtmlViewerFocusHelper</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -914,7 +914,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xAF641672</NID>
-              <NAME>sceHtmlViewerHelper_AF641672</NAME>
+              <NAME>HtmlViewerExitHelper</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -923,7 +923,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC5849032</NID>
-              <NAME>sceHtmlViewerHelper_C5849032</NAME>
+              <NAME>HtmlViewerExitHelperWithAction</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -932,7 +932,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD757546D</NID>
-              <NAME>sceHtmlViewerHelper_D757546D</NAME>
+              <NAME>HtmlViewerGetHelperSysName</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -941,7 +941,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xEC5D27B4</NID>
-              <NAME>sceHtmlViewerHelper_EC5D27B4</NAME>
+              <NAME>HtmlViewerGetAutoAuthInfo</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -950,7 +950,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x13EEEAD7</NID>
-              <NAME>sceHtmlViewerHelper_13EEEAD7</NAME>
+              <NAME>HtmlViewerExitHelper</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -963,7 +963,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3D1DF7BA</NID>
-              <NAME>sceHtmlViewerHelper_3D1DF7BA</NAME>
+              <NAME>HtmlViewerOpenUrl</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -976,7 +976,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6761A7B8</NID>
-              <NAME>sceHtmlViewerHelper_6761A7B8</NAME>
+              <NAME>HtmlViewerSetMethodCallback</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -989,7 +989,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x71B5B08D</NID>
-              <NAME>sceHtmlViewerHelper_71B5B08D</NAME>
+              <NAME>HtmlViewerGetFromUrl</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -1002,7 +1002,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA2F588F4</NID>
-              <NAME>sceHtmlViewerHelper_A2F588F4</NAME>
+              <NAME>HtmlViewerGetHelperSysName</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -1015,7 +1015,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xAA0364D8</NID>
-              <NAME>sceHtmlViewerHelper_AA0364D8</NAME>
+              <NAME>HtmlViewerSetHelperInterface</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -1028,7 +1028,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB4B36963</NID>
-              <NAME>sceHtmlViewerHelper_B4B36963</NAME>
+              <NAME>HtmlViewerExitHelperWithAction</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -1041,7 +1041,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xDBEB661D</NID>
-              <NAME>sceHtmlViewerHelper_DBEB661D</NAME>
+              <NAME>HtmlViewerGetAutoAuthInfo</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -1054,7 +1054,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE6A63ECD</NID>
-              <NAME>sceHtmlViewerHelper_E6A63ECD</NAME>
+              <NAME>HtmlViewerFocusHelper</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -1067,7 +1067,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE91405A8</NID>
-              <NAME>sceHtmlViewerHelper_E91405A8</NAME>
+              <NAME>HtmlViewerGetHttpTemplate</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -1080,7 +1080,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x01DEDE85</NID>
-              <NAME>sceHtmlViewerHelper_01DEDE85</NAME>
+              <NAME>HtmlViewerSetHelperInterface</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -1137,7 +1137,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x04B97678</NID>
-              <NAME>sceHtmlViewerHelper_04B97678</NAME>
+              <NAME>HtmlViewerGetHttpTemplate</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -1194,7 +1194,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x40B2F370</NID>
-              <NAME>sceHtmlViewerHelper_40B2F370</NAME>
+              <NAME>HtmlViewerFocusHelper</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -1251,7 +1251,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4E5A0345</NID>
-              <NAME>sceHtmlViewerHelper_4E5A0345</NAME>
+              <NAME>HtmlViewerExitHelperWithAction</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -1308,7 +1308,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x53AD18A2</NID>
-              <NAME>sceHtmlViewerHelper_53AD18A2</NAME>
+              <NAME>HtmlViewerExitHelper</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -1365,7 +1365,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x695DDCF4</NID>
-              <NAME>sceHtmlViewerHelper_695DDCF4</NAME>
+              <NAME>HtmlViewerOpenUrl</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -1422,7 +1422,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x80C824DF</NID>
-              <NAME>sceHtmlViewerHelper_80C824DF</NAME>
+              <NAME>HtmlViewerGetHelperSysName</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -1479,7 +1479,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9838EE42</NID>
-              <NAME>sceHtmlViewerHelper_9838EE42</NAME>
+              <NAME>HtmlViewerSetMethodCallback</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -1536,7 +1536,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA8DFA292</NID>
-              <NAME>sceHtmlViewerHelper_A8DFA292</NAME>
+              <NAME>HtmlViewerGetAutoAuthInfo</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -1593,7 +1593,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB7E61A3E</NID>
-              <NAME>sceHtmlViewerHelper_B7E61A3E</NAME>
+              <NAME>HtmlViewerGetFromUrl</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>

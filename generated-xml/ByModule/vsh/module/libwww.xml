@@ -1580,7 +1580,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1A67BE04</NID>
-              <NAME>sceHVWWW_Library_1A67BE04</NAME>
+              <NAME>TBrowser_FinalizePageSaveInfo</NAME>
               <VERSIONS>
                 <VERSION>1.03</VERSION>
                 <VERSION>2.00</VERSION>
@@ -2140,7 +2140,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x28427C36</NID>
-              <NAME>sceHVWWW_Library_28427C36</NAME>
+              <NAME>TBrowser_FocusMoveInfoByLastFocusedTarget</NAME>
               <VERSIONS>
                 <VERSION>1.03</VERSION>
                 <VERSION>2.00</VERSION>
@@ -3484,7 +3484,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x38EED407</NID>
-              <NAME>sceHVWWW_Library_38EED407</NAME>
+              <NAME>TBrowser_PaneSetImageSelectMode</NAME>
               <VERSIONS>
                 <VERSION>1.03</VERSION>
                 <VERSION>2.00</VERSION>
@@ -4716,7 +4716,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4511D766</NID>
-              <NAME>sceHVWWW_Library_4511D766</NAME>
+              <NAME>TBrowserPageSaveInfo_Deserialize</NAME>
               <VERSIONS>
                 <VERSION>1.03</VERSION>
                 <VERSION>2.00</VERSION>
@@ -4828,7 +4828,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4541A385</NID>
-              <NAME>sceHVWWW_Library_4541A385</NAME>
+              <NAME>TBrowserPageSaveInfo_Serialize</NAME>
               <VERSIONS>
                 <VERSION>1.03</VERSION>
                 <VERSION>2.00</VERSION>
@@ -5164,7 +5164,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4881039E</NID>
-              <NAME>sceHVWWW_Library_4881039E</NAME>
+              <NAME>TBrowser_ReplyToCommand</NAME>
               <VERSIONS>
                 <VERSION>1.03</VERSION>
                 <VERSION>2.00</VERSION>
@@ -7964,7 +7964,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x72DFD4F6</NID>
-              <NAME>sceHVWWW_Library_72DFD4F6</NAME>
+              <NAME>TBrowser_NumOfProgressingWindows</NAME>
               <VERSIONS>
                 <VERSION>1.03</VERSION>
                 <VERSION>2.00</VERSION>
@@ -8412,7 +8412,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7B879E72</NID>
-              <NAME>sceHVWWW_Library_7B879E72</NAME>
+              <NAME>TBrowser_FocusMoveInfoByTarget</NAME>
               <VERSIONS>
                 <VERSION>1.03</VERSION>
                 <VERSION>2.00</VERSION>
@@ -8972,7 +8972,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x81E3D7EB</NID>
-              <NAME>sceHVWWW_Library_81E3D7EB</NAME>
+              <NAME>TBrowser_PostRedirectDialog</NAME>
               <VERSIONS>
                 <VERSION>1.03</VERSION>
                 <VERSION>2.00</VERSION>
@@ -9420,7 +9420,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8E12EFBE</NID>
-              <NAME>sceHVWWW_Library_8E12EFBE</NAME>
+              <NAME>TBrowser_WindowNewWithInherit</NAME>
               <VERSIONS>
                 <VERSION>1.03</VERSION>
                 <VERSION>2.00</VERSION>
@@ -10204,7 +10204,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9769C39C</NID>
-              <NAME>sceHVWWW_Library_9769C39C</NAME>
+              <NAME>TPageElementInfo_Tidy</NAME>
               <VERSIONS>
                 <VERSION>1.03</VERSION>
                 <VERSION>2.00</VERSION>
@@ -11212,7 +11212,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA78C073C</NID>
-              <NAME>sceHVWWW_Library_A78C073C</NAME>
+              <NAME>TBrowser_WindowReadPageSaveInfo</NAME>
               <VERSIONS>
                 <VERSION>1.03</VERSION>
                 <VERSION>2.00</VERSION>
@@ -11548,7 +11548,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xAAF3C102</NID>
-              <NAME>sceHVWWW_Library_AAF3C102</NAME>
+              <NAME>TBrowser_InitializePageSaveInfo</NAME>
               <VERSIONS>
                 <VERSION>1.03</VERSION>
                 <VERSION>2.00</VERSION>
@@ -12220,7 +12220,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB46B8FD9</NID>
-              <NAME>sceHVWWW_Library_B46B8FD9</NAME>
+              <NAME>TNSPlugin_RegisterSimpleClass</NAME>
               <VERSIONS>
                 <VERSION>1.03</VERSION>
                 <VERSION>2.00</VERSION>
@@ -13676,7 +13676,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC55FC86E</NID>
-              <NAME>sceHVWWW_Library_C55FC86E</NAME>
+              <NAME>TBrowser_EnableRedirectDialog</NAME>
               <VERSIONS>
                 <VERSION>1.03</VERSION>
                 <VERSION>2.00</VERSION>
@@ -14236,7 +14236,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD5FDD772</NID>
-              <NAME>sceHVWWW_Library_D5FDD772</NAME>
+              <NAME>TBrowser_WindowMakePageSaveInfo</NAME>
               <VERSIONS>
                 <VERSION>1.03</VERSION>
                 <VERSION>2.00</VERSION>
@@ -14796,7 +14796,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE3FEA7A9</NID>
-              <NAME>sceHVWWW_Library_E3FEA7A9</NAME>
+              <NAME>TBrowser_WindowSetTableLayout</NAME>
               <VERSIONS>
                 <VERSION>1.03</VERSION>
                 <VERSION>2.00</VERSION>
@@ -15132,7 +15132,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE6EC04AB</NID>
-              <NAME>sceHVWWW_Library_E6EC04AB</NAME>
+              <NAME>TBrowser_EnablePostDialog</NAME>
               <VERSIONS>
                 <VERSION>1.03</VERSION>
                 <VERSION>2.00</VERSION>
@@ -15244,7 +15244,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE8C26016</NID>
-              <NAME>sceHVWWW_Library_E8C26016</NAME>
+              <NAME>TBrowser_PanePageElementInfo</NAME>
               <VERSIONS>
                 <VERSION>1.03</VERSION>
                 <VERSION>2.00</VERSION>
@@ -15692,7 +15692,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF056C69C</NID>
-              <NAME>sceHVWWW_Library_F056C69C</NAME>
+              <NAME>TBrowser_PaneSelectedImageData</NAME>
               <VERSIONS>
                 <VERSION>1.03</VERSION>
                 <VERSION>2.00</VERSION>
@@ -16364,7 +16364,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xFEE4ECAB</NID>
-              <NAME>sceHVWWW_Library_FEE4ECAB</NAME>
+              <NAME>TBrowser_WindowSetAnimateImage</NAME>
               <VERSIONS>
                 <VERSION>1.03</VERSION>
                 <VERSION>2.00</VERSION>
@@ -17332,7 +17332,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x359BD6EF</NID>
-              <NAME>sceHVWWW_Library_359BD6EF</NAME>
+              <NAME>TNSPlugin_RegisterPSPClass</NAME>
               <VERSIONS>
                 <VERSION>2.70</VERSION>
                 <VERSION>2.71</VERSION>
@@ -18295,7 +18295,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x88D97A6B</NID>
-              <NAME>sceHVWWW_Library_88D97A6B</NAME>
+              <NAME>TNSPlugin_RegisterClass</NAME>
               <VERSIONS>
                 <VERSION>2.70</VERSION>
                 <VERSION>2.71</VERSION>
@@ -18937,7 +18937,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD744103A</NID>
-              <NAME>sceHVWWW_Library_D744103A</NAME>
+              <NAME>TNSPlugin_FindClass</NAME>
               <VERSIONS>
                 <VERSION>2.70</VERSION>
                 <VERSION>2.71</VERSION>
@@ -19577,7 +19577,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9F44CA25</NID>
-              <NAME>sceHVWWW_Library_9F44CA25</NAME>
+              <NAME>TNSPlugin_CheckPSPPluginMIME</NAME>
               <VERSIONS>
                 <VERSION>3.00</VERSION>
                 <VERSION>3.01</VERSION>

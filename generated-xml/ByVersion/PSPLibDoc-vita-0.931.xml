@@ -11733,7 +11733,7 @@
           <FUNCTIONS>
             <FUNCTION>
               <NID>0x04FD134C</NID>
-              <NAME>sceUtility_private_04FD134C</NAME>
+              <NAME>sceUtilityAppletWaitEventFlag_ShutdownStart</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x0538AD8A</NID>
@@ -11781,7 +11781,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2960A91E</NID>
-              <NAME>sceUtility_private_2960A91E</NAME>
+              <NAME>sceUtilityDialogWaitEventFlag_UpdateStart</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x2B0F0806</NID>
@@ -11805,7 +11805,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4135BFF2</NID>
-              <NAME>sceUtility_private_4135BFF2</NAME>
+              <NAME>sceUtilityAppletWaitEventFlag_UpdateStart</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x4CE3DAC6</NID>
@@ -11825,7 +11825,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6066CD1C</NID>
-              <NAME>sceUtility_private_6066CD1C</NAME>
+              <NAME>sceUtilityDialogSetEventFlag_InitDone</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x6F978C57</NID>
@@ -11841,7 +11841,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x822C8F3F</NID>
-              <NAME>sceUtility_private_822C8F3F</NAME>
+              <NAME>sceUtilityAppletSetEventFlag_InitDone</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x8279ED2F</NID>
@@ -11849,7 +11849,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x82D05B75</NID>
-              <NAME>sceUtility_private_82D05B75</NAME>
+              <NAME>sceUtilityDialogSetEventFlag_UpdateDone</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x8D4102D4</NID>
@@ -11877,15 +11877,15 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA4AA73D6</NID>
-              <NAME>sceUtility_private_A4AA73D6</NAME>
+              <NAME>sceUtilityDialogWaitEventFlag_InitStart</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xB110656B</NID>
-              <NAME>sceUtility_private_B110656B</NAME>
+              <NAME>sceUtilityDialogWaitEventFlag_ShutdownStart</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xB84477F1</NID>
-              <NAME>sceUtility_private_B84477F1</NAME>
+              <NAME>sceUtilityDialogSetEventFlag_ShutdownDone</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xB871F1DC</NID>
@@ -11893,7 +11893,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xBC7AC14D</NID>
-              <NAME>sceUtility_private_BC7AC14D</NAME>
+              <NAME>sceUtilityAppletWaitEventFlag_InitStart</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xCEAF5EBC</NID>
@@ -11913,7 +11913,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD60DEE8C</NID>
-              <NAME>sceUtility_private_D60DEE8C</NAME>
+              <NAME>sceUtilityAppletSetEventFlag_ShutdownDone</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xD6BE1992</NID>
@@ -11929,7 +11929,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF7840938</NID>
-              <NAME>sceUtilityDialogGetGameInfo</NAME>
+              <NAME>sceUtilityAppletSetEventFlag_UpdateDone</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xF9FA28A7</NID>

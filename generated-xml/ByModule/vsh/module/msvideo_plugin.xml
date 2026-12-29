@@ -12,7 +12,7 @@
           <FUNCTIONS>
             <FUNCTION>
               <NID>0xD8E92754</NID>
-              <NAME>sceMsVideo_D8E92754</NAME>
+              <NAME>sce_msvideo_debug_print</NAME>
               <VERSIONS>
                 <VERSION>2.80</VERSION>
                 <VERSION>2.81</VERSION>
@@ -27,7 +27,7 @@
           <FUNCTIONS>
             <FUNCTION>
               <NID>0x66257E0F</NID>
-              <NAME>sceMsVideoPluginHeap_66257E0F</NAME>
+              <NAME>PluginHeapMemAlign</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -64,7 +64,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7687EFB6</NID>
-              <NAME>sceMsVideoPluginHeap_7687EFB6</NAME>
+              <NAME>PluginHeapInfo</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -101,7 +101,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9E4661ED</NID>
-              <NAME>sceMsVideoPluginHeap_9E4661ED</NAME>
+              <NAME>PluginHeapAlloc</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -138,7 +138,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xBE14DF7C</NID>
-              <NAME>sceMsVideoPluginHeap_BE14DF7C</NAME>
+              <NAME>PluginHeapFree</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
