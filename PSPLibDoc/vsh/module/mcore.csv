@@ -1,11 +1,11 @@
-mcore,fun,48C0D599,mcore_48C0D599,
-mcore,fun,4D094AD7,mcore_4D094AD7,
-mcore,fun,56CA3080,mcore_56CA3080,
-mcore,fun,6264E827,mcore_6264E827,
-mcore,fun,6DCEA43E,mcore_6DCEA43E,
-mcore,fun,A8C9C10A,mcore_A8C9C10A,
-mcore,fun,B17B2B4E,mcore_B17B2B4E,
-mcore,fun,EA2E7E4D,mcore_EA2E7E4D,
+mcore,fun,48C0D599,sceMCoreInitMovie,matching
+mcore,fun,4D094AD7,sceMCoreEndMovie,matching
+mcore,fun,56CA3080,sceMCoreEvaluateLicense,matching
+mcore,fun,6264E827,sceMCoreInitTrack,matching
+mcore,fun,6DCEA43E,sceMCoreEnd,matching
+mcore,fun,A8C9C10A,sceMCoreInit,matching
+mcore,fun,B17B2B4E,sceMCoreDecryptSample,matching
+mcore,fun,EA2E7E4D,sceMCoreEndTrack,matching
 mcore,fun,FA30975D,mcore_FA30975D,
 mcore,fun,007E775B,mcore_007E775B,
 mcore,fun,09856510,mcore_09856510,
@@ -28,7 +28,7 @@ mcore,fun,48ABA61F,nsnp_CheckHMAC,matching
 mcore,fun,4C7E6ACB,mcore_4C7E6ACB,
 mcore,fun,4DB94BF8,pkcs8_FreeKey,matching
 mcore,fun,4DE1A338,mcore_4DE1A338,
-mcore,fun,507F65D3,mcore_507F65D3,
+mcore,fun,507F65D3,convert_Atoi,matching
 mcore,fun,50B3B0D8,mcore_50B3B0D8,
 mcore,fun,55B3BB44,cert_FreeCert,matching
 mcore,fun,56E4052B,mcore_56E4052B,
@@ -39,7 +39,7 @@ mcore,fun,5FB587C1,nsnp_SetLicense,matching
 mcore,fun,63D8831E,cert_SetCRL,matching
 mcore,fun,6403D272,mcore_6403D272,
 mcore,fun,68220BB2,mcore_68220BB2,
-mcore,fun,688594DA,mcore_688594DA,
+mcore,fun,688594DA,cert_GetRSAPublicKey,matching
 mcore,fun,71451E8B,mcore_71451E8B,
 mcore,fun,763B13C1,nsnp_FinSession,matching
 mcore,fun,78128CA6,reg_GetCRL,matching
@@ -50,7 +50,7 @@ mcore,fun,7FC23158,mcore_7FC23158,
 mcore,fun,81F67CE7,mcore_81F67CE7,
 mcore,fun,82E15837,mcore_82E15837,
 mcore,fun,83F771E2,cert_ParseCert,matching
-mcore,fun,85B81DDB,mcore_85B81DDB,
+mcore,fun,85B81DDB,convert_ToAscii,matching
 mcore,fun,861C85B0,reg_GetPersonality,matching
 mcore,fun,967A82BB,nsnp_ActionPerform,matching
 mcore,fun,9CA6D2EB,nsnp_ActionCheck,matching

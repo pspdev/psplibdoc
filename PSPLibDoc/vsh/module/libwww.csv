@@ -21,7 +21,7 @@ sceHVWWW_Library,fun,28427C36,sceHVWWW_Library_28427C36,
 sceHVWWW_Library,fun,29863F54,sceHVWWW_Library_29863F54,
 sceHVWWW_Library,fun,2B8002C7,TBrowser_WindowReload,matching
 sceHVWWW_Library,fun,2D3A56C3,sceHVWWW_Library_2D3A56C3,
-sceHVWWW_Library,fun,2F98218D,sceHVWWW_Library_2F98218D,
+sceHVWWW_Library,fun,2F98218D,TBrowser_WindowSetDisplayImage,matching
 sceHVWWW_Library,fun,317876F7,sceHVWWW_Library_317876F7,
 sceHVWWW_Library,fun,3308AAF6,TBrowser_FocusMoveInfo,matching
 sceHVWWW_Library,fun,33DF0E15,sceHVWWW_Library_33DF0E15,
@@ -35,11 +35,11 @@ sceHVWWW_Library,fun,3A7CFF45,TBrowserVisit_Find,matching
 sceHVWWW_Library,fun,3B1AC360,TBrowser_EmbedNotifyKeyPress,matching
 sceHVWWW_Library,fun,3B5C4BD3,TBrowserWindow_CalcProgressInfo,matching
 sceHVWWW_Library,fun,3CAF5AEF,sceHVWWW_Library_3CAF5AEF,
-sceHVWWW_Library,fun,3DCD854F,sceHVWWW_Library_3DCD854F,
+sceHVWWW_Library,fun,3DCD854F,TBrowserPrefSet_Initialize,matching
 sceHVWWW_Library,fun,3F37EDA9,TBrowser_PaneImages,matching
 sceHVWWW_Library,fun,412622F4,TBrowser_RegisterChannel,matching
 sceHVWWW_Library,fun,42A1BA2F,TBrowser_PageInputNotifyKeyRelease,matching
-sceHVWWW_Library,fun,42D2EF14,sceHVWWW_Library_42D2EF14,
+sceHVWWW_Library,fun,42D2EF14,TBrowser_PaneInternalCharset,matching
 sceHVWWW_Library,fun,4511D766,sceHVWWW_Library_4511D766,
 sceHVWWW_Library,fun,4541A385,sceHVWWW_Library_4541A385,
 sceHVWWW_Library,fun,47A42DCC,TBrowserPane_OpenBlankPage,matching
@@ -53,7 +53,7 @@ sceHVWWW_Library,fun,528EFA48,TBrowser_CommandNum,matching
 sceHVWWW_Library,fun,53E892BF,sceHVWWW_Library_53E892BF,
 sceHVWWW_Library,fun,5953B6EB,TBrowser_EmbedNotifyKeyRelease,matching
 sceHVWWW_Library,fun,5C7AD1E0,sceHVWWW_Library_5C7AD1E0,
-sceHVWWW_Library,fun,5C87B68D,sceHVWWW_Library_5C87B68D,
+sceHVWWW_Library,fun,5C87B68D,TBrowser_SetWakeUpCallback,matching
 sceHVWWW_Library,fun,5D825B39,TBrowserPane_StopScript,matching
 sceHVWWW_Library,fun,5F5E3ACB,TBrowserPaneTraverse_Initialize,matching
 sceHVWWW_Library,fun,62FB650D,Slim_Initialize,matching
@@ -65,9 +65,9 @@ sceHVWWW_Library,fun,68055CD1,TBrowserPane_NewWindow,matching
 sceHVWWW_Library,fun,68822481,TBrowser_PaneScrollTo,matching
 sceHVWWW_Library,fun,6A98EE1F,sceHVWWW_Library_6A98EE1F,
 sceHVWWW_Library,fun,6B44D36A,TBrowser_SetFocus,matching
-sceHVWWW_Library,fun,6B62A71F,sceHVWWW_Library_6B62A71F,
+sceHVWWW_Library,fun,6B62A71F,TBrowserPrefSet_Finalize,matching
 sceHVWWW_Library,fun,6DA7C2B5,sceHVWWW_Library_6DA7C2B5,
-sceHVWWW_Library,fun,6FDFF7AF,sceHVWWW_Library_6FDFF7AF,
+sceHVWWW_Library,fun,6FDFF7AF,TBrowser_WindowNotifyAccessKey,matching
 sceHVWWW_Library,fun,71914D0B,TBrowser_VisitDeserialize,matching
 sceHVWWW_Library,fun,72DFD4F6,sceHVWWW_Library_72DFD4F6,
 sceHVWWW_Library,fun,7318FDE0,sceHVWWW_Library_7318FDE0,
@@ -92,7 +92,7 @@ sceHVWWW_Library,fun,964FAA70,TBrowserPane_URL,matching
 sceHVWWW_Library,fun,9769C39C,sceHVWWW_Library_9769C39C,
 sceHVWWW_Library,fun,9A7688A5,sceHVWWW_Library_9A7688A5,
 sceHVWWW_Library,fun,9A92EA0C,sceHVWWW_Library_9A92EA0C,
-sceHVWWW_Library,fun,9C463401,sceHVWWW_Library_9C463401,
+sceHVWWW_Library,fun,9C463401,TBrowser_WindowNotifyKeyAction,matching
 sceHVWWW_Library,fun,A0414A6D,sceHVWWW_Library_A0414A6D,
 sceHVWWW_Library,fun,A1036301,TBrowser_PaneScrollBy,matching
 sceHVWWW_Library,fun,A596909E,Slim_Finalize,matching
@@ -160,7 +160,7 @@ sceHVWWW_Library,fun,53916AC5,NPN_SetTimer,matching
 sceHVWWW_Library,fun,6E00402C,NPN_BrowserPane,matching
 sceHVWWW_Library,fun,6E222D75,sceHVWWW_Library_6E222D75,
 sceHVWWW_Library,fun,853AF853,sceHVWWW_Library_853AF853,
-sceHVWWW_Library,fun,85ACFB46,sceHVWWW_Library_85ACFB46,
+sceHVWWW_Library,fun,85ACFB46,TBrowser_PaneOriginalCharset,matching
 sceHVWWW_Library,fun,88A5B88D,sceHVWWW_Library_88A5B88D,
 sceHVWWW_Library,fun,88D97A6B,sceHVWWW_Library_88D97A6B,
 sceHVWWW_Library,fun,8E3D33E7,sceHVWWW_Library_8E3D33E7,

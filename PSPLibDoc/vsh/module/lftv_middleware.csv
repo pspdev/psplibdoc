@@ -9,7 +9,7 @@ sceVshLftvMw,fun,21257ACD,TvMgr_GetAudioBli,matching
 sceVshLftvMw,fun,27F9052C,sscanf,matching
 sceVshLftvMw,fun,2A7D1F76,EasyRegUtil_Base_getVersion,matching
 sceVshLftvMw,fun,2B27ADF6,EasyRegUtil_BaseInfo_getWepKeyId,matching
-sceVshLftvMw,fun,304BB1BA,sceVshLftvMw_304BB1BA,
+sceVshLftvMw,fun,304BB1BA,LFPSP_Init,matching
 sceVshLftvMw,fun,314810C4,EasyRegUtil_BaseInfo_getWlanCh,matching
 sceVshLftvMw,fun,323FA41B,init_private_stdio,matching
 sceVshLftvMw,fun,38CC4A9B,EasyRegUtil_Base_getNonce,matching
@@ -24,10 +24,10 @@ sceVshLftvMw,fun,651CA450,NetAVMgr_setbitrate,matching
 sceVshLftvMw,fun,657DD3BE,EasyRegUtil_BaseInfo_getPSK,matching
 sceVshLftvMw,fun,6651E279,NetAVMgr_setAudioGain,matching
 sceVshLftvMw,fun,6CE85F4A,EasyRegUtil_BaseInfo_getESSID,matching
-sceVshLftvMw,fun,6FE56DA2,sceVshLftvMw_6FE56DA2,
+sceVshLftvMw,fun,6FE56DA2,UiRcomMgrButtonOff,matching
 sceVshLftvMw,fun,70B40FD8,sceVshLftvMw_70B40FD8,
 sceVshLftvMw,fun,7535F226,eventMgrCallbackAttach,matching
-sceVshLftvMw,fun,77C766AF,sceVshLftvMw_77C766AF,
+sceVshLftvMw,fun,77C766AF,LFPSP_Stop,matching
 sceVshLftvMw,fun,7C7EE31C,TvMgr_ChangeAudioBli,matching
 sceVshLftvMw,fun,7CA858EC,sysInfoWriteUniqueId,matching
 sceVshLftvMw,fun,8C8831B5,NetAVMgr_disconnect_status,matching
@@ -35,7 +35,7 @@ sceVshLftvMw,fun,8E11742C,EasyRegUtil_isBaseStation,matching
 sceVshLftvMw,fun,8EA1D2D5,sceVshLftvMw_8EA1D2D5,
 sceVshLftvMw,fun,8F731E0A,M_lfxRegisterRendererCallback,matching
 sceVshLftvMw,fun,90C5573D,strnlen,matching
-sceVshLftvMw,fun,9129CC96,sceVshLftvMw_9129CC96,
+sceVshLftvMw,fun,9129CC96,UiRcomMgrButtonOnByCode,matching
 sceVshLftvMw,fun,948EDB31,uninit_private_stdio,matching
 sceVshLftvMw,fun,95745BE1,EasyRegUtil_Base_getNetAVPort,matching
 sceVshLftvMw,fun,9B6045FA,sceVshLftvMw_9B6045FA,
@@ -44,8 +44,8 @@ sceVshLftvMw,fun,AEAC8F33,EasyRegUtil_BaseInfo_getWep,matching
 sceVshLftvMw,fun,B45A02C2,NetAVMgr_Cleanup,matching
 sceVshLftvMw,fun,BA716E6D,NetAVMgr_setDest,matching
 sceVshLftvMw,fun,C31DB15F,EasyRegUtil_registration,matching
-sceVshLftvMw,fun,C758B54C,sceVshLftvMw_C758B54C,
-sceVshLftvMw,fun,C76755BE,sceVshLftvMw_C76755BE,
+sceVshLftvMw,fun,C758B54C,LFPSP_Start,matching
+sceVshLftvMw,fun,C76755BE,LFPSP_Destroy,matching
 sceVshLftvMw,fun,CDBD700D,EasyRegUtil_Finalize,matching
 sceVshLftvMw,fun,D60D6F2D,lfxReleaseFrameBuffer,matching
 sceVshLftvMw,fun,D65A6887,TvMgr_SetAudioBli,matching
@@ -60,7 +60,7 @@ sceVshLftvMw,fun,02B90A77,sceVshLftvMw_02B90A77,
 sceVshLftvMw,fun,0F4C7566,EasyRegUtil_LineInfo_getExternalRange,matching
 sceVshLftvMw,fun,1286EC71,EasyRegUtil_LineInfo_getAirRange,matching
 sceVshLftvMw,fun,158A8694,EasyRegUtil_LineInfo_getAir,matching
-sceVshLftvMw,fun,20B8749E,sceVshLftvMw_20B8749E,
+sceVshLftvMw,fun,20B8749E,UiRcomMgrButtonOnByRawData,matching
 sceVshLftvMw,fun,3A97BE34,EasyRegUtil_LineInfo_getExternal,matching
 sceVshLftvMw,fun,52534BFC,EasyRegUtil_LineInfo_getType,matching
 sceVshLftvMw,fun,52B75CA2,EasyRegUtil_LineInfo_getCableRange,matching
@@ -82,7 +82,7 @@ sceVshLftvMw,fun,7C57D005,EasyRegUtil_Base_getModelName,matching
 sceVshLftvMw,fun,8045B618,EasyRegUtil_Base_getURL,matching
 sceVshLftvMw,fun,89DC95D4,sceVshLftvMw_89DC95D4,
 sceVshLftvMw,fun,97E26AB2,EasyRegUtil_Base_getNetInfo,matching
-sceVshLftvMw,fun,BF50FCE1,sceVshLftvMw_BF50FCE1,
+sceVshLftvMw,fun,BF50FCE1,EasyRegUtil_registByPassword,matching
 sceVshLftvMw,fun,F2433232,sceVshLftvMw_F2433232,
 sceVshLftvMw,fun,6349EB0D,sceVshLftvMw_6349EB0D,
 sceVshLftvMw,fun,7B62D7EC,sceVshLftvMw_7B62D7EC,
