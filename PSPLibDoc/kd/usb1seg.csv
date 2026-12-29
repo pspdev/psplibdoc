@@ -14,8 +14,8 @@ sceUsb1Seg,fun,6CC140FE,sceUsb1SegConstruct,matching
 sceUsb1Seg,fun,8306E587,sceUsb1SegGetModule,matching
 sceUsb1Seg,fun,A4867449,sceUsb1SegEEPROMParamChange,matching
 sceUsb1Seg,fun,A68A6C72,sceUsb1SegEEPROMParamWrite,matching
-sceUsb1Seg,fun,C9A04D0D,sceUsb1Seg_C9A04D0D,
-sceUsb1Seg,fun,CA800628,sceUsb1Seg_CA800628,
+sceUsb1Seg,fun,C9A04D0D,sceUsb1SegWriteProductArea,matching
+sceUsb1Seg,fun,CA800628,sceUsb1SegReadProductArea,matching
 sceUsb1Seg,fun,D799104F,sceUsb1SegGetFirmVer,matching
 sceUsb1Seg,fun,E146560E,sceUsb1SegSetBPER,matching
 sceUsb1Seg,fun,E2AFCC23,sceUsb1SegPutPacketBuffer,matching
@@ -44,8 +44,8 @@ sceUsb1Seg_driver,fun,6CC140FE,sceUsb1SegConstruct,matching
 sceUsb1Seg_driver,fun,8306E587,sceUsb1SegGetModule,matching
 sceUsb1Seg_driver,fun,A4867449,sceUsb1SegEEPROMParamChange,matching
 sceUsb1Seg_driver,fun,A68A6C72,sceUsb1SegEEPROMParamWrite,matching
-sceUsb1Seg_driver,fun,C9A04D0D,sceUsb1Seg_driver_C9A04D0D,
-sceUsb1Seg_driver,fun,CA800628,sceUsb1Seg_driver_CA800628,
+sceUsb1Seg_driver,fun,C9A04D0D,sceUsb1SegWriteProductArea,matching
+sceUsb1Seg_driver,fun,CA800628,sceUsb1SegReadProductArea,matching
 sceUsb1Seg_driver,fun,D799104F,sceUsb1SegGetFirmVer,matching
 sceUsb1Seg_driver,fun,E146560E,sceUsb1SegSetBPER,matching
 sceUsb1Seg_driver,fun,E2AFCC23,sceUsb1SegPutPacketBuffer,matching

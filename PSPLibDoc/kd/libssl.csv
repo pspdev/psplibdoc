@@ -38,7 +38,7 @@ sceSsl_lib,fun,2B7BD166,SSLCERT_OID_to_string,matching
 sceSsl_lib,fun,2E2E2B09,SSL_get_rbio,matching
 sceSsl_lib,fun,2FE7BB42,CRYPTO_get_time_cb,matching
 sceSsl_lib,fun,338C8FDD,SSLCERT_NAME_dup,matching
-sceSsl_lib,fun,340F8829,sceSsl_lib_340F8829,
+sceSsl_lib,fun,340F8829,SSL_get_anytime_shutdown,matching
 sceSsl_lib,fun,341843AB,SSLCERT_get_notBefore,matching
 sceSsl_lib,fun,3454E622,BIO_printf,matching
 sceSsl_lib,fun,37C7B76C,SSLCERT_fingerprint,matching
@@ -99,7 +99,7 @@ sceSsl_lib,fun,8A2F6963,BIO_set_retry_read,matching
 sceSsl_lib,fun,8B78A6C0,SSLCERT_PEM_read_bio_SSLCERT,matching
 sceSsl_lib,fun,8D484361,SSLCERT_NAME_ENTRY_get_info,matching
 sceSsl_lib,fun,9052D21A,BIO_should_retry,matching
-sceSsl_lib,fun,909E9D31,sceSsl_lib_909E9D31,
+sceSsl_lib,fun,909E9D31,SSL_CTX_get_anytime_shutdown,matching
 sceSsl_lib,fun,90BCFCE2,SSLCERT_NAME_to_binary,matching
 sceSsl_lib,fun,9266C0D5,e_malloc_mem_max,matching
 sceSsl_lib,fun,9274BFE3,SSL_library_init_custom,matching
@@ -126,7 +126,7 @@ sceSsl_lib,fun,A9191C17,CRYPTO_set_locking_cb,matching
 sceSsl_lib,fun,A920B39E,d2i_PrivateKey,matching
 sceSsl_lib,fun,AA3B27CF,SSL_get_verify_result,matching
 sceSsl_lib,fun,ABCD28B8,BIO_should_io_special,matching
-sceSsl_lib,fun,AE3986D3,sceSsl_lib_AE3986D3,
+sceSsl_lib,fun,AE3986D3,SSL_set_anytime_shutdown,matching
 sceSsl_lib,fun,AEBF278B,SSL_CTX_set_verify,matching
 sceSsl_lib,fun,AFD1D124,BIO_gets,matching
 sceSsl_lib,fun,B0B90785,CRYPTO_get_mem_functions,matching
@@ -157,7 +157,7 @@ sceSsl_lib,fun,CFA2F8EB,SSLCERT_get_basic_constraints_int,matching
 sceSsl_lib,fun,D1205C58,SSL_get_shutdown,matching
 sceSsl_lib,fun,D49A570C,SSL_get_default_timeout,matching
 sceSsl_lib,fun,D579CE04,SSLCERT_NAME_from_binary,matching
-sceSsl_lib,fun,D5ABC603,sceSsl_lib_D5ABC603,
+sceSsl_lib,fun,D5ABC603,SSL_CTX_set_anytime_shutdown,matching
 sceSsl_lib,fun,D84E2411,CRYPTO_lock,matching
 sceSsl_lib,fun,D8C05497,ERR_remove_state,matching
 sceSsl_lib,fun,DEA6EDB2,RAND_seed,matching
