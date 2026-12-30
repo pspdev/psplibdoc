@@ -11,7 +11,7 @@ sceHVNetfront_Module,fun,04894EA0,sceHVNetfront_Module_04894EA0,
 sceHVNetfront_Module,fun,04911EC3,sceHVNetfront_Module_04911EC3,
 sceHVNetfront_Module,fun,04ACFFEA,sceHVNetfront_Module_04ACFFEA,
 sceHVNetfront_Module,fun,050C318E,XMLTokenizer_ParseXMLDecl,matching
-sceHVNetfront_Module,fun,055CBAF4,sceHVNetfront_Module_055CBAF4,
+sceHVNetfront_Module,fun,055CBAF4,TString_FormatSqueezedSS,matching
 sceHVNetfront_Module,fun,05F33A6C,TTree_SetRoot,matching
 sceHVNetfront_Module,fun,06068307,TString_FormatCS,matching
 sceHVNetfront_Module,fun,060EC20F,TReaderInput_Seek,matching
@@ -37,7 +37,7 @@ sceHVNetfront_Module,fun,0D966A22,sceHVNetfront_Module_0D966A22,
 sceHVNetfront_Module,fun,0DCCBB6F,TJSObject_Put,matching
 sceHVNetfront_Module,fun,0DDE841E,TJSFunctionObject_AppendArguments,matching
 sceHVNetfront_Module,fun,0E1F569F,TJSRegArray_UnlockItem,matching
-sceHVNetfront_Module,fun,0EB196AD,sceHVNetfront_Module_0EB196AD,
+sceHVNetfront_Module,fun,0EB196AD,TTreeTraverse_SkipDescendants,matching
 sceHVNetfront_Module,fun,0EF6CBAE,TContentRequest_SetQuery,matching
 sceHVNetfront_Module,fun,0F5AA1D5,TArray_Initialize,matching
 sceHVNetfront_Module,fun,0F61EC8E,TTree_NewItem,matching
@@ -97,7 +97,7 @@ sceHVNetfront_Module,fun,2263AFB9,THTTPChannel_AbortPostDialog,matching
 sceHVNetfront_Module,fun,2281D96A,TStreamContent_UnlockData,matching
 sceHVNetfront_Module,fun,22AF3BA2,sceHVNetfront_Module_22AF3BA2,
 sceHVNetfront_Module,fun,22C21178,NFWrap_IsConnectScheme,matching
-sceHVNetfront_Module,fun,22E35EF2,sceHVNetfront_Module_22E35EF2,
+sceHVNetfront_Module,fun,22E35EF2,NFWrap_MemoryMutexLock,matching
 sceHVNetfront_Module,fun,234B1549,NFWrap_RequestOtherError,matching
 sceHVNetfront_Module,fun,234F9191,sceHVNetfront_Module_234F9191,
 sceHVNetfront_Module,fun,2408FBF3,TList_BeginVisit,matching
@@ -155,7 +155,7 @@ sceHVNetfront_Module,fun,34CDE779,GIFDecoder_Initialize,matching
 sceHVNetfront_Module,fun,350ABDEC,TArray_AppendSpec,matching
 sceHVNetfront_Module,fun,3850E9A6,TContentSpec_SetURL,matching
 sceHVNetfront_Module,fun,3897ADE7,TStreamContent_Close,matching
-sceHVNetfront_Module,fun,389E8450,sceHVNetfront_Module_389E8450,
+sceHVNetfront_Module,fun,389E8450,slim_format_squeeze_white,matching
 sceHVNetfront_Module,fun,38C38C7D,sceHVNetfront_Module_38C38C7D,
 sceHVNetfront_Module,fun,38FB998B,TTokenizer_Tidy,matching
 sceHVNetfront_Module,fun,39054344,TPostData_AppendFileData,matching
@@ -614,7 +614,7 @@ sceHVNetfront_Module,fun,E2C79DAF,sceHVNetfront_Module_E2C79DAF,
 sceHVNetfront_Module,fun,E31B0CF8,sceHVNetfront_Module_E31B0CF8,
 sceHVNetfront_Module,fun,E330BB9F,Content_Finalize,matching
 sceHVNetfront_Module,fun,E3D7CBBF,NFWrap_GetCurrentPageInfo,matching
-sceHVNetfront_Module,fun,E3E135CC,sceHVNetfront_Module_E3E135CC,
+sceHVNetfront_Module,fun,E3E135CC,CharSet_StringChars,matching
 sceHVNetfront_Module,fun,E42E1A51,sceHVNetfront_Module_E42E1A51,
 sceHVNetfront_Module,fun,E459881C,slim_std_vhandle_lock,matching
 sceHVNetfront_Module,fun,E4DE49A9,NFWrap_NotifyResultJSConfirm,matching
@@ -662,7 +662,7 @@ sceHVNetfront_Module,fun,F2BDCADD,NFWrap_NotifyResultSelectTAB,matching
 sceHVNetfront_Module,fun,F2D8CC12,sceHVNetfront_Module_F2D8CC12,
 sceHVNetfront_Module,fun,F2D9F9FD,sceHVNetfront_Module_F2D9F9FD,
 sceHVNetfront_Module,fun,F2F312E8,NFWrap_NotifyResultNetConf,matching
-sceHVNetfront_Module,fun,F2FE2FA3,sceHVNetfront_Module_F2FE2FA3,
+sceHVNetfront_Module,fun,F2FE2FA3,NFWrap_MemoryMutexUnlock,matching
 sceHVNetfront_Module,fun,F3EAE3EF,sceHVNetfront_Module_F3EAE3EF,
 sceHVNetfront_Module,fun,F45546DA,TPackedDataWriter_TotalLength,matching
 sceHVNetfront_Module,fun,F489E9B4,TList_Remove,matching
@@ -767,10 +767,10 @@ sceHVNetfront_Module,fun,63153C14,sceHVNetfront_Module_63153C14,
 sceHVNetfront_Module,fun,06D17D96,sceHVNetfront_Module_06D17D96,
 sceHVNetfront_Module,fun,1F5ADF63,NFWrap_UserCodePage,matching
 sceHVNetfront_Module,fun,4EEF44E4,NFWrap_AppSdkVersion,matching
-sceHVNetfront_Module,fun,51DD030A,sceHVNetfront_Module_51DD030A,
-sceHVNetfront_Module,fun,7DD20F19,sceHVNetfront_Module_7DD20F19,
+sceHVNetfront_Module,fun,51DD030A,NFWrap_CharSet_ConvertUTF8,matching
+sceHVNetfront_Module,fun,7DD20F19,NFWrap_CharSet_CheckMultiByte,matching
 sceHVNetfront_Module,fun,CDC1B59F,sceHVNetfront_Module_CDC1B59F,
-sceHVNetfront_Module,fun,D4A2F7D3,sceHVNetfront_Module_D4A2F7D3,
+sceHVNetfront_Module,fun,D4A2F7D3,NFWrap_CharSet_ConvertUserCodePage,matching
 sceHVNetfront_Module,fun,ABD34647,NFWrap_RequestProtocolHandler,matching
 sceHVNetfront_Module,fun,B9B727E0,NFWrap_NotifyResultProtocolHandler,matching
 sceHVNetfront_Module,fun,CF890BFE,sceHVNetfront_Module_CF890BFE,
