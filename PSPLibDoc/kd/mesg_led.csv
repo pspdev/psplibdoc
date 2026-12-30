@@ -17,8 +17,8 @@ sceMesgLed_driver,fun,9FC926A0,sceUtilsGetLoadModuleNLength,matching
 sceMesgLed_driver,fun,A4547DF1,sceUtilsGetLoadModuleDLength,matching
 sceMesgLed_driver,fun,A86D5005,sceUtilsGetLoadModuleCLengthByPolling,matching
 sceMesgLed_driver,fun,FBC694C7,sceUtilsGetLoadModuleILengthByPolling,matching
-sceMesgd_driver,fun,102DC8AF,sceMesgd_driver_102DC8AF,
-sceMesgd_driver,fun,ADD0CB66,sceMesgd_driver_ADD0CB66,
+sceMesgd_driver,fun,102DC8AF,sceMesgdCutMessageBody,matching
+sceMesgd_driver,fun,ADD0CB66,sceMesgdCutMessageBodyByPolling,matching
 sceNwman_driver,fun,9555D68D,sceUpdaterCheckChunkHeader,matching
 sceResmap_driver,fun,4434E59F,sceResmapPrepareByPolling,matching
 sceResmap_driver,fun,E5659590,sceResmapPrepare,matching
