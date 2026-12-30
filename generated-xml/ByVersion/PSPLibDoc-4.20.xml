@@ -9436,7 +9436,7 @@
           <FUNCTIONS>
             <FUNCTION>
               <NID>0x00A9596D</NID>
-              <NAME>sceHVSlim_Library_00A9596D</NAME>
+              <NAME>slimGetTickCountPeer</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x05F33A6C</NID>
@@ -9540,7 +9540,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5C0C52DD</NID>
-              <NAME>sceHVSlim_Library_5C0C52DD</NAME>
+              <NAME>slimSystemFinalizePeer</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x5CA39435</NID>
@@ -9620,11 +9620,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9D38B11B</NID>
-              <NAME>sceHVSlim_Library_9D38B11B</NAME>
+              <NAME>slim_ss_strcmpX_ss</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x9DAD41C2</NID>
-              <NAME>sceHVSlim_Library_9DAD41C2</NAME>
+              <NAME>slim_ss_safe_strtoi</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xA2F4AC9E</NID>
@@ -9708,7 +9708,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xDCB5C95C</NID>
-              <NAME>sceHVSlim_Library_DCB5C95C</NAME>
+              <NAME>slimSystemInitializePeer</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xDCC1C9E2</NID>
@@ -10893,7 +10893,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9A92EA0C</NID>
-              <NAME>sceHVWWW_Library_9A92EA0C</NAME>
+              <NAME>TPageLayout_ContentWidth</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x9C463401</NID>
@@ -10901,7 +10901,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA0414A6D</NID>
-              <NAME>sceHVWWW_Library_A0414A6D</NAME>
+              <NAME>TPageLayout_ContentHeight</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xA1036301</NID>
@@ -11041,7 +11041,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE2DF92C9</NID>
-              <NAME>sceHVWWW_Library_E2DF92C9</NAME>
+              <NAME>TPageInputValue_Tidy</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xE3F3621E</NID>
@@ -11117,7 +11117,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1C0C5C44</NID>
-              <NAME>sceHVWWW_Library_1C0C5C44</NAME>
+              <NAME>TPageLayout_CalcScrolledPosition</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x24AAD78B</NID>
@@ -17542,7 +17542,7 @@
           <FUNCTIONS>
             <FUNCTION>
               <NID>0x00A9596D</NID>
-              <NAME>sceHVNetfront_Module_00A9596D</NAME>
+              <NAME>slimGetTickCountPeer</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x00CEAD19</NID>
@@ -17594,7 +17594,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x055CBAF4</NID>
-              <NAME>sceHVNetfront_Module_055CBAF4</NAME>
+              <NAME>TString_FormatSqueezedSS</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x05F33A6C</NID>
@@ -17682,7 +17682,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0D966A22</NID>
-              <NAME>sceHVNetfront_Module_0D966A22</NAME>
+              <NAME>NFWrap_NotifyQueryFileSaveDlg</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x0DCCBB6F</NID>
@@ -17698,7 +17698,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0EB196AD</NID>
-              <NAME>sceHVNetfront_Module_0EB196AD</NAME>
+              <NAME>TTreeTraverse_SkipDescendants</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x0EF6CBAE</NID>
@@ -17902,7 +17902,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x20044791</NID>
-              <NAME>sceHVNetfront_Module_20044791</NAME>
+              <NAME>slimFileReadPeer</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x2045C943</NID>
@@ -17938,7 +17938,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x22E35EF2</NID>
-              <NAME>sceHVNetfront_Module_22E35EF2</NAME>
+              <NAME>NFWrap_MemoryMutexLock</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x234B1549</NID>
@@ -18170,7 +18170,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x389E8450</NID>
-              <NAME>sceHVNetfront_Module_389E8450</NAME>
+              <NAME>slim_format_squeeze_white</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x38C38C7D</NID>
@@ -18254,7 +18254,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3F43F04B</NID>
-              <NAME>sceHVNetfront_Module_3F43F04B</NAME>
+              <NAME>NFWrap_PollAbortRequest</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x3F9C6B99</NID>
@@ -18506,7 +18506,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5641BC86</NID>
-              <NAME>sceHVNetfront_Module_5641BC86</NAME>
+              <NAME>slimFileWritePeer</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x56891AC0</NID>
@@ -18638,7 +18638,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x60ED98CD</NID>
-              <NAME>sceHVNetfront_Module_60ED98CD</NAME>
+              <NAME>slimFileDeletePeer</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x6148A422</NID>
@@ -18798,7 +18798,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x71125C97</NID>
-              <NAME>sceHVNetfront_Module_71125C97</NAME>
+              <NAME>slimFileClosePeer</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x7184F810</NID>
@@ -18850,7 +18850,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x76411162</NID>
-              <NAME>sceHVNetfront_Module_76411162</NAME>
+              <NAME>NFWrap_Request_Bookmark</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x77986A50</NID>
@@ -18950,7 +18950,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7F315DEB</NID>
-              <NAME>sceHVNetfront_Module_7F315DEB</NAME>
+              <NAME>NFWrap_NotifyOpenFileSaveDlgX</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x7F9C3EA0</NID>
@@ -19234,7 +19234,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9D38B11B</NID>
-              <NAME>sceHVNetfront_Module_9D38B11B</NAME>
+              <NAME>slim_ss_strcmpX_ss</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x9D42259B</NID>
@@ -19246,7 +19246,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9DAD41C2</NID>
-              <NAME>sceHVNetfront_Module_9DAD41C2</NAME>
+              <NAME>slim_ss_safe_strtoi</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x9DF2A2C5</NID>
@@ -19526,7 +19526,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB2D31636</NID>
-              <NAME>sceHVNetfront_Module_B2D31636</NAME>
+              <NAME>slimFileOpenPeer</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xB3475EA5</NID>
@@ -19698,7 +19698,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC45C352C</NID>
-              <NAME>sceHVNetfront_Module_C45C352C</NAME>
+              <NAME>slim_ss_safe_strtoui32</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xC4BC962C</NID>
@@ -20006,7 +20006,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE3E135CC</NID>
-              <NAME>sceHVNetfront_Module_E3E135CC</NAME>
+              <NAME>CharSet_StringChars</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xE42E1A51</NID>
@@ -20198,7 +20198,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF2FE2FA3</NID>
-              <NAME>sceHVNetfront_Module_F2FE2FA3</NAME>
+              <NAME>NFWrap_MemoryMutexUnlock</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xF3EAE3EF</NID>
@@ -20262,7 +20262,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xFDE5859B</NID>
-              <NAME>sceHVNetfront_Module_FDE5859B</NAME>
+              <NAME>THTTPCookies_MakeEmpty</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xFF428AF7</NID>
@@ -20310,7 +20310,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x16240448</NID>
-              <NAME>sceHVNetfront_Module_16240448</NAME>
+              <NAME>slimPCMWritePeer</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x18CB51AB</NID>
@@ -20322,11 +20322,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x19BA8C5E</NID>
-              <NAME>sceHVNetfront_Module_19BA8C5E</NAME>
+              <NAME>slimPCMResetPeer</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x1C77605A</NID>
-              <NAME>sceHVNetfront_Module_1C77605A</NAME>
+              <NAME>slimPCMSetCallbackPeer</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x1E72A5E9</NID>
@@ -20438,7 +20438,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA04377E3</NID>
-              <NAME>sceHVNetfront_Module_A04377E3</NAME>
+              <NAME>slimPCMOpenPeer</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xA0E6CD64</NID>
@@ -20522,7 +20522,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF55D8699</NID>
-              <NAME>sceHVNetfront_Module_F55D8699</NAME>
+              <NAME>slimPCMClosePeer</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xF6316E3A</NID>
@@ -20586,7 +20586,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6823BE76</NID>
-              <NAME>sceHVNetfront_Module_6823BE76</NAME>
+              <NAME>NFWrap_SetLocationWithTarget</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x6C54431F</NID>
@@ -20614,11 +20614,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x51DD030A</NID>
-              <NAME>sceHVNetfront_Module_51DD030A</NAME>
+              <NAME>NFWrap_CharSet_ConvertUTF8</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x7DD20F19</NID>
-              <NAME>sceHVNetfront_Module_7DD20F19</NAME>
+              <NAME>NFWrap_CharSet_CheckMultiByte</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xCDC1B59F</NID>
@@ -20626,7 +20626,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD4A2F7D3</NID>
-              <NAME>sceHVNetfront_Module_D4A2F7D3</NAME>
+              <NAME>NFWrap_CharSet_ConvertUserCodePage</NAME>
             </FUNCTION>
           </FUNCTIONS>
           <VARIABLES>
@@ -21838,7 +21838,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x12A155DA</NID>
-              <NAME>onesegCore_12A155DA</NAME>
+              <NAME>_ZN18DtvSecureMSEncrypt5SetupEPKc</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x1367815B</NID>
@@ -21854,7 +21854,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x19332984</NID>
-              <NAME>onesegCore_19332984</NAME>
+              <NAME>VideoSetMuteForUI</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x19C693D9</NID>
@@ -21886,7 +21886,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2C480A6E</NID>
-              <NAME>onesegCore_2C480A6E</NAME>
+              <NAME>_ZN18DtvSecureMSDecrypt14WriteThumbnailEjPcjj</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x2E825E27</NID>
@@ -21922,7 +21922,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x40A76362</NID>
-              <NAME>onesegCore_40A76362</NAME>
+              <NAME>_Z25DtvSecureMSInitSharedDatav</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x41DAD1AE</NID>
@@ -21938,7 +21938,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x42C968BD</NID>
-              <NAME>onesegCore_42C968BD</NAME>
+              <NAME>_ZN18DtvSecureMSDecrypt14CloseThumbnailEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x436C75B7</NID>
@@ -21946,7 +21946,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x449F7B91</NID>
-              <NAME>onesegCore_449F7B91</NAME>
+              <NAME>CaptionSetMuteForUI</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x458C9E66</NID>
@@ -21954,7 +21954,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4B824B94</NID>
-              <NAME>onesegCore_4B824B94</NAME>
+              <NAME>_ZN15DtvSecureMSTool12CheckMTDPathEPKc</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x4C4AB11A</NID>
@@ -21986,11 +21986,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5A651096</NID>
-              <NAME>onesegCore_5A651096</NAME>
+              <NAME>_ZN18DtvSecureMSEncryptC1Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x5B78A6D9</NID>
-              <NAME>onesegCore_5B78A6D9</NAME>
+              <NAME>_ZN18DtvSecureMSDecryptC1Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x5BC4D11C</NID>
@@ -22010,7 +22010,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5E203223</NID>
-              <NAME>onesegCore_5E203223</NAME>
+              <NAME>_ZN18DtvSecureMSDecrypt8ShutdownEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x5E49C77E</NID>
@@ -22018,7 +22018,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x643115FB</NID>
-              <NAME>onesegCore_643115FB</NAME>
+              <NAME>_ZN18DtvSecureMSDecrypt15CreateThumbnailEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x65EDA589</NID>
@@ -22034,7 +22034,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6BCB80D7</NID>
-              <NAME>onesegCore_6BCB80D7</NAME>
+              <NAME>_ZN18DtvSecureMSDecrypt13ReadThumbnailEPcPj</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x6C6A13B0</NID>
@@ -22042,7 +22042,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6C74C2C1</NID>
-              <NAME>onesegCore_6C74C2C1</NAME>
+              <NAME>_Z27DtvSecureMSUninitSharedDatav</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x6CD38204</NID>
@@ -22050,7 +22050,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6EFD61E5</NID>
-              <NAME>onesegCore_6EFD61E5</NAME>
+              <NAME>AudioSetMuteForUI</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x7755122A</NID>
@@ -22066,7 +22066,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7E5F333D</NID>
-              <NAME>onesegCore_7E5F333D</NAME>
+              <NAME>_ZN18DtvSecureMSDecrypt13OpenThumbnailEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x807ECC40</NID>
@@ -22106,7 +22106,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x97541756</NID>
-              <NAME>onesegCore_97541756</NAME>
+              <NAME>_ZN15DtvSecureMSTool14CheckDirectoryEPKc</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x9925EA20</NID>
@@ -22134,7 +22134,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA80C7961</NID>
-              <NAME>onesegCore_A80C7961</NAME>
+              <NAME>OnesegCoreGetFP</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xAAA66B27</NID>
@@ -22178,7 +22178,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xBFDBA62B</NID>
-              <NAME>onesegCore_BFDBA62B</NAME>
+              <NAME>_ZN18DtvSecureMSDecrypt5SetupEPKc</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xC19A063F</NID>
@@ -22202,7 +22202,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xDCBD8E67</NID>
-              <NAME>onesegCore_DCBD8E67</NAME>
+              <NAME>_ZN15DtvSecureMSTool12GetContentIDEPh</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xDD225DB6</NID>
@@ -22218,11 +22218,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xED4A7205</NID>
-              <NAME>onesegCore_ED4A7205</NAME>
+              <NAME>_ZN14DtvTunerDevice6CreateEPP9DtvDevicej</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xED56F24C</NID>
-              <NAME>onesegCore_ED56F24C</NAME>
+              <NAME>_ZN15DtvSecureMSToolC1Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xEEE4EB94</NID>
@@ -22234,7 +22234,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF180B994</NID>
-              <NAME>onesegCore_F180B994</NAME>
+              <NAME>_ZN15DtvSecureMSToolD1Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xF31926B3</NID>
@@ -22250,11 +22250,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF5B421BF</NID>
-              <NAME>onesegCore_F5B421BF</NAME>
+              <NAME>_ZN18DtvSecureMSEncrypt8ShutdownEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xF7AAC8FE</NID>
-              <NAME>onesegCore_F7AAC8FE</NAME>
+              <NAME>OnesegCoreSetFP</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xF84EB75C</NID>
@@ -22396,7 +22396,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x16839481</NID>
-              <NAME>onesegHalToolbox_16839481</NAME>
+              <NAME>DtvMiscInflateMemory</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x1F61A379</NID>
@@ -22436,7 +22436,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x38BF2A89</NID>
-              <NAME>onesegHalToolbox_38BF2A89</NAME>
+              <NAME>DtvMiscSetRandomSeed</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x3B71A1CE</NID>
@@ -22492,7 +22492,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6F39F149</NID>
-              <NAME>onesegHalToolbox_6F39F149</NAME>
+              <NAME>_Z21DtvHALFileAllocBufferj</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x772AEBE4</NID>
@@ -22548,7 +22548,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA46677B2</NID>
-              <NAME>onesegHalToolbox_A46677B2</NAME>
+              <NAME>_Z20DtvHALFileFreeBufferPh</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xA527211A</NID>
@@ -22560,7 +22560,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA6508492</NID>
-              <NAME>onesegHalToolbox_A6508492</NAME>
+              <NAME>DtvMiscUpdateCRC32</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xA80164CC</NID>
@@ -22931,7 +22931,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x71AED199</NID>
-              <NAME>onesegSal_71AED199</NAME>
+              <NAME>DtvPafImageClassDelete</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x71C6AB48</NID>
@@ -23011,7 +23011,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA128FEA4</NID>
-              <NAME>onesegSal_A128FEA4</NAME>
+              <NAME>DtvMemSetFP</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xA2D01B96</NID>
@@ -40039,43 +40039,43 @@
           <FUNCTIONS>
             <FUNCTION>
               <NID>0x10AF82FB</NID>
-              <NAME>sceVe_10AF82FB</NAME>
+              <NAME>_ZN20SceSkypeRTPInterface13CustomCommandEPKc</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x11CDBE5A</NID>
-              <NAME>sceVe_11CDBE5A</NAME>
+              <NAME>_ZN20SceSkypeRTPInterface12GetCodecListERi</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x163D2178</NID>
-              <NAME>sceVe_163D2178</NAME>
+              <NAME>SceSkypeAudioGet</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x233A65B9</NID>
-              <NAME>sceVe_233A65B9</NAME>
+              <NAME>_ZN20SceSkypeRTPInterface14StartRecordingEPN17SkypeRTPInterface13SendTransportE</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x3D6EEB8C</NID>
-              <NAME>sceVe_3D6EEB8C</NAME>
+              <NAME>_ZN20SceSkypeRTPInterface12GetLastErrorEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x47A9F289</NID>
-              <NAME>sceVe_47A9F289</NAME>
+              <NAME>_ZN20SceSkypeRTPInterface10GetVersionEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x51C3027C</NID>
-              <NAME>sceVe_51C3027C</NAME>
+              <NAME>_ZN13SceSkypeAudio15GetAudioRoutingEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x54BC2E62</NID>
-              <NAME>sceVe_54BC2E62</NAME>
+              <NAME>_ZN13SceSkypeAudio7FindMicEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x563CBD00</NID>
-              <NAME>sceVe_563CBD00</NAME>
+              <NAME>SkypeRTPInterfaceGet</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x57995E12</NID>
-              <NAME>sceVe_57995E12</NAME>
+              <NAME>_ZN20SceSkypeRTPInterface13StopRecordingEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x5DF1EC22</NID>
@@ -40083,35 +40083,35 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x62582B13</NID>
-              <NAME>sceVe_62582B13</NAME>
+              <NAME>_ZN20SceSkypeRTPInterface4InitEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x645FD2CD</NID>
-              <NAME>sceVe_645FD2CD</NAME>
+              <NAME>_ZN20SceSkypeRTPInterface22SetOutputAmplificationEi</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x6643BA0D</NID>
-              <NAME>sceVe_6643BA0D</NAME>
+              <NAME>_ZN13SceSkypeAudio6PlaySEEi</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x81497C39</NID>
-              <NAME>sceVe_81497C39</NAME>
+              <NAME>_ZN13SceSkypeAudio13PostRecordingEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xA7044257</NID>
-              <NAME>sceVe_A7044257</NAME>
+              <NAME>_ZN20SceSkypeRTPInterface8SendDTMFEii</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xB8FB1481</NID>
-              <NAME>sceVe_B8FB1481</NAME>
+              <NAME>_ZN20SceSkypeRTPInterface8SetCodecEPKci</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xBBC20109</NID>
-              <NAME>sceVe_BBC20109</NAME>
+              <NAME>_ZN13SceSkypeAudio12PreRecordingEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xC2DF3197</NID>
-              <NAME>sceVe_C2DF3197</NAME>
+              <NAME>_ZN20SceSkypeRTPInterface15SubmitRTPPacketEPKvi</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xC5783F38</NID>
@@ -40119,23 +40119,23 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xCFEA874F</NID>
-              <NAME>sceVe_CFEA874F</NAME>
+              <NAME>_ZN13SceSkypeAudio15SetAudioRoutingEi</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xD7535409</NID>
-              <NAME>sceVe_D7535409</NAME>
+              <NAME>_ZN20SceSkypeRTPInterface12StopPlaybackEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xD7A2C40C</NID>
-              <NAME>sceVe_D7A2C40C</NAME>
+              <NAME>_ZN20SceSkypeRTPInterface13StartPlaybackEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xE560A6C4</NID>
-              <NAME>sceVe_E560A6C4</NAME>
+              <NAME>_ZN13SceSkypeAudio6StopSEEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xF4449B75</NID>
-              <NAME>sceVe_F4449B75</NAME>
+              <NAME>_ZN20SceSkypeRTPInterface6UninitEv</NAME>
             </FUNCTION>
           </FUNCTIONS>
           <VARIABLES/>

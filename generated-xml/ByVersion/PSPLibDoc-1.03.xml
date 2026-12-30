@@ -6357,7 +6357,7 @@
           <FUNCTIONS>
             <FUNCTION>
               <NID>0x00A9596D</NID>
-              <NAME>sceHVSlim_Library_00A9596D</NAME>
+              <NAME>slimGetTickCountPeer</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x05F33A6C</NID>
@@ -6461,7 +6461,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5C0C52DD</NID>
-              <NAME>sceHVSlim_Library_5C0C52DD</NAME>
+              <NAME>slimSystemFinalizePeer</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x5CA39435</NID>
@@ -6541,11 +6541,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9D38B11B</NID>
-              <NAME>sceHVSlim_Library_9D38B11B</NAME>
+              <NAME>slim_ss_strcmpX_ss</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x9DAD41C2</NID>
-              <NAME>sceHVSlim_Library_9DAD41C2</NAME>
+              <NAME>slim_ss_safe_strtoi</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xA2F4AC9E</NID>
@@ -6629,7 +6629,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xDCB5C95C</NID>
-              <NAME>sceHVSlim_Library_DCB5C95C</NAME>
+              <NAME>slimSystemInitializePeer</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xDCC1C9E2</NID>
@@ -7875,7 +7875,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9A92EA0C</NID>
-              <NAME>sceHVWWW_Library_9A92EA0C</NAME>
+              <NAME>TPageLayout_ContentWidth</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x9C463401</NID>
@@ -7883,7 +7883,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA0414A6D</NID>
-              <NAME>sceHVWWW_Library_A0414A6D</NAME>
+              <NAME>TPageLayout_ContentHeight</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xA1036301</NID>
@@ -8023,7 +8023,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE2DF92C9</NID>
-              <NAME>sceHVWWW_Library_E2DF92C9</NAME>
+              <NAME>TPageInputValue_Tidy</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xE3F3621E</NID>
@@ -10768,7 +10768,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0964CEB5</NID>
-              <NAME>music_common_0964CEB5</NAME>
+              <NAME>_ZN9MusicUtil14IsFileExistentEPKc</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x0D0F5D23</NID>
@@ -10780,7 +10780,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1BF4D165</NID>
-              <NAME>music_common_1BF4D165</NAME>
+              <NAME>_ZN9MusicUtil19GetUnicodeExtensionEPKt</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x240BD71A</NID>
@@ -10848,15 +10848,15 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4979245D</NID>
-              <NAME>music_common_4979245D</NAME>
+              <NAME>_ZN9MusicUtil14IsFileExistentEPNS_8PathInfoE</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x4C4D49D8</NID>
-              <NAME>music_common_4C4D49D8</NAME>
+              <NAME>_ZN9MusicUtil4OpenEPKNS_8PathInfoEii</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x4D43311C</NID>
-              <NAME>music_common_4D43311C</NAME>
+              <NAME>_ZN9MusicUtil15CopyUnicodeNameEPPtPKt</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x4DA67FC0</NID>
@@ -10864,7 +10864,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4F799715</NID>
-              <NAME>music_common_4F799715</NAME>
+              <NAME>_ZN9MusicUtil6ChStatEPKNS_8PathInfoEP9SceIoStatj</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x53E5691D</NID>
@@ -10880,7 +10880,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x58BD2898</NID>
-              <NAME>music_common_58BD2898</NAME>
+              <NAME>_ZN9MusicUtil18CompareUnicodeNameEPtS0_</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x65CD3924</NID>
@@ -10912,7 +10912,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x780357F2</NID>
-              <NAME>music_common_780357F2</NAME>
+              <NAME>_ZN9MusicUtil18CountUnicodeLengthEPKt</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x7A267F31</NID>
@@ -10976,7 +10976,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9D16129F</NID>
-              <NAME>music_common_9D16129F</NAME>
+              <NAME>_ZN9MusicUtil17CreateUnicodePathEPPPtPPhS1_S3_S0_c</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x9E5A3EE2</NID>
@@ -11004,7 +11004,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xAD4A8D7D</NID>
-              <NAME>music_common_AD4A8D7D</NAME>
+              <NAME>_ZN9MusicUtil15ComparePathInfoEPKNS_8PathInfoES2_</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xAE08C566</NID>
@@ -11012,11 +11012,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xAF19050F</NID>
-              <NAME>music_common_AF19050F</NAME>
+              <NAME>_ZN9MusicUtil6RemoveEPKNS_8PathInfoE</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xB0385F67</NID>
-              <NAME>music_common_B0385F67</NAME>
+              <NAME>_ZN9MusicUtil13IsFolderEmptyEPNS_8PathInfoE</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xB58BD58B</NID>
@@ -11036,7 +11036,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC65931C4</NID>
-              <NAME>music_common_C65931C4</NAME>
+              <NAME>_ZN9MusicUtil12GetMSProtectEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xCC674C55</NID>
@@ -11076,7 +11076,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE09E4F5B</NID>
-              <NAME>music_common_E09E4F5B</NAME>
+              <NAME>_ZN9MusicUtil7GetStatEPKNS_8PathInfoEP9SceIoStat</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xE0EB40AC</NID>
@@ -11319,7 +11319,7 @@
           <FUNCTIONS>
             <FUNCTION>
               <NID>0x00A9596D</NID>
-              <NAME>sceHVNetfront_Module_00A9596D</NAME>
+              <NAME>slimGetTickCountPeer</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x00CEAD19</NID>
@@ -11371,7 +11371,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x055CBAF4</NID>
-              <NAME>sceHVNetfront_Module_055CBAF4</NAME>
+              <NAME>TString_FormatSqueezedSS</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x05F33A6C</NID>
@@ -11459,7 +11459,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0D966A22</NID>
-              <NAME>sceHVNetfront_Module_0D966A22</NAME>
+              <NAME>NFWrap_NotifyQueryFileSaveDlg</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x0DCCBB6F</NID>
@@ -11475,7 +11475,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0EB196AD</NID>
-              <NAME>sceHVNetfront_Module_0EB196AD</NAME>
+              <NAME>TTreeTraverse_SkipDescendants</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x0EF6CBAE</NID>
@@ -11679,7 +11679,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x20044791</NID>
-              <NAME>sceHVNetfront_Module_20044791</NAME>
+              <NAME>slimFileReadPeer</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x2045C943</NID>
@@ -11715,7 +11715,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x22E35EF2</NID>
-              <NAME>sceHVNetfront_Module_22E35EF2</NAME>
+              <NAME>NFWrap_MemoryMutexLock</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x234B1549</NID>
@@ -11947,7 +11947,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x389E8450</NID>
-              <NAME>sceHVNetfront_Module_389E8450</NAME>
+              <NAME>slim_format_squeeze_white</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x38C38C7D</NID>
@@ -12031,7 +12031,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3F43F04B</NID>
-              <NAME>sceHVNetfront_Module_3F43F04B</NAME>
+              <NAME>NFWrap_PollAbortRequest</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x3F9C6B99</NID>
@@ -12283,7 +12283,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5641BC86</NID>
-              <NAME>sceHVNetfront_Module_5641BC86</NAME>
+              <NAME>slimFileWritePeer</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x56891AC0</NID>
@@ -12415,7 +12415,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x60ED98CD</NID>
-              <NAME>sceHVNetfront_Module_60ED98CD</NAME>
+              <NAME>slimFileDeletePeer</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x6148A422</NID>
@@ -12575,7 +12575,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x71125C97</NID>
-              <NAME>sceHVNetfront_Module_71125C97</NAME>
+              <NAME>slimFileClosePeer</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x7184F810</NID>
@@ -12627,7 +12627,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x76411162</NID>
-              <NAME>sceHVNetfront_Module_76411162</NAME>
+              <NAME>NFWrap_Request_Bookmark</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x77986A50</NID>
@@ -12727,7 +12727,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7F315DEB</NID>
-              <NAME>sceHVNetfront_Module_7F315DEB</NAME>
+              <NAME>NFWrap_NotifyOpenFileSaveDlgX</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x7F9C3EA0</NID>
@@ -13011,7 +13011,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9D38B11B</NID>
-              <NAME>sceHVNetfront_Module_9D38B11B</NAME>
+              <NAME>slim_ss_strcmpX_ss</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x9D42259B</NID>
@@ -13023,7 +13023,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9DAD41C2</NID>
-              <NAME>sceHVNetfront_Module_9DAD41C2</NAME>
+              <NAME>slim_ss_safe_strtoi</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x9DF2A2C5</NID>
@@ -13303,7 +13303,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB2D31636</NID>
-              <NAME>sceHVNetfront_Module_B2D31636</NAME>
+              <NAME>slimFileOpenPeer</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xB3475EA5</NID>
@@ -13475,7 +13475,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC45C352C</NID>
-              <NAME>sceHVNetfront_Module_C45C352C</NAME>
+              <NAME>slim_ss_safe_strtoui32</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xC4BC962C</NID>
@@ -13783,7 +13783,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE3E135CC</NID>
-              <NAME>sceHVNetfront_Module_E3E135CC</NAME>
+              <NAME>CharSet_StringChars</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xE42E1A51</NID>
@@ -13975,7 +13975,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF2FE2FA3</NID>
-              <NAME>sceHVNetfront_Module_F2FE2FA3</NAME>
+              <NAME>NFWrap_MemoryMutexUnlock</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xF3EAE3EF</NID>
@@ -14039,7 +14039,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xFDE5859B</NID>
-              <NAME>sceHVNetfront_Module_FDE5859B</NAME>
+              <NAME>THTTPCookies_MakeEmpty</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xFF428AF7</NID>

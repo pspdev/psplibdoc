@@ -6007,7 +6007,7 @@
           <FUNCTIONS>
             <FUNCTION>
               <NID>0x00A9596D</NID>
-              <NAME>sceHVSlim_Library_00A9596D</NAME>
+              <NAME>slimGetTickCountPeer</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x05F33A6C</NID>
@@ -6111,7 +6111,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5C0C52DD</NID>
-              <NAME>sceHVSlim_Library_5C0C52DD</NAME>
+              <NAME>slimSystemFinalizePeer</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x5CA39435</NID>
@@ -6191,11 +6191,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9D38B11B</NID>
-              <NAME>sceHVSlim_Library_9D38B11B</NAME>
+              <NAME>slim_ss_strcmpX_ss</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x9DAD41C2</NID>
-              <NAME>sceHVSlim_Library_9DAD41C2</NAME>
+              <NAME>slim_ss_safe_strtoi</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xA2F4AC9E</NID>
@@ -6279,7 +6279,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xDCB5C95C</NID>
-              <NAME>sceHVSlim_Library_DCB5C95C</NAME>
+              <NAME>slimSystemInitializePeer</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xDCC1C9E2</NID>
@@ -7516,7 +7516,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9A92EA0C</NID>
-              <NAME>sceHVWWW_Library_9A92EA0C</NAME>
+              <NAME>TPageLayout_ContentWidth</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x9C463401</NID>
@@ -7524,7 +7524,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA0414A6D</NID>
-              <NAME>sceHVWWW_Library_A0414A6D</NAME>
+              <NAME>TPageLayout_ContentHeight</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xA1036301</NID>
@@ -7664,7 +7664,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE2DF92C9</NID>
-              <NAME>sceHVWWW_Library_E2DF92C9</NAME>
+              <NAME>TPageInputValue_Tidy</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xE3F3621E</NID>
@@ -10543,7 +10543,7 @@
           <FUNCTIONS>
             <FUNCTION>
               <NID>0x00A9596D</NID>
-              <NAME>sceHVNetfront_Module_00A9596D</NAME>
+              <NAME>slimGetTickCountPeer</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x00CEAD19</NID>
@@ -10595,7 +10595,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x055CBAF4</NID>
-              <NAME>sceHVNetfront_Module_055CBAF4</NAME>
+              <NAME>TString_FormatSqueezedSS</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x05F33A6C</NID>
@@ -10683,7 +10683,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0D966A22</NID>
-              <NAME>sceHVNetfront_Module_0D966A22</NAME>
+              <NAME>NFWrap_NotifyQueryFileSaveDlg</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x0DCCBB6F</NID>
@@ -10699,7 +10699,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0EB196AD</NID>
-              <NAME>sceHVNetfront_Module_0EB196AD</NAME>
+              <NAME>TTreeTraverse_SkipDescendants</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x0EF6CBAE</NID>
@@ -10903,7 +10903,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x20044791</NID>
-              <NAME>sceHVNetfront_Module_20044791</NAME>
+              <NAME>slimFileReadPeer</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x2045C943</NID>
@@ -10935,7 +10935,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x22E35EF2</NID>
-              <NAME>sceHVNetfront_Module_22E35EF2</NAME>
+              <NAME>NFWrap_MemoryMutexLock</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x234B1549</NID>
@@ -11167,7 +11167,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x389E8450</NID>
-              <NAME>sceHVNetfront_Module_389E8450</NAME>
+              <NAME>slim_format_squeeze_white</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x38C38C7D</NID>
@@ -11251,7 +11251,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3F43F04B</NID>
-              <NAME>sceHVNetfront_Module_3F43F04B</NAME>
+              <NAME>NFWrap_PollAbortRequest</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x3F9C6B99</NID>
@@ -11499,7 +11499,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5641BC86</NID>
-              <NAME>sceHVNetfront_Module_5641BC86</NAME>
+              <NAME>slimFileWritePeer</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x56891AC0</NID>
@@ -11631,7 +11631,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x60ED98CD</NID>
-              <NAME>sceHVNetfront_Module_60ED98CD</NAME>
+              <NAME>slimFileDeletePeer</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x6148A422</NID>
@@ -11787,7 +11787,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x71125C97</NID>
-              <NAME>sceHVNetfront_Module_71125C97</NAME>
+              <NAME>slimFileClosePeer</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x7184F810</NID>
@@ -11835,7 +11835,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x76411162</NID>
-              <NAME>sceHVNetfront_Module_76411162</NAME>
+              <NAME>NFWrap_Request_Bookmark</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x77986A50</NID>
@@ -12207,7 +12207,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9D38B11B</NID>
-              <NAME>sceHVNetfront_Module_9D38B11B</NAME>
+              <NAME>slim_ss_strcmpX_ss</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x9D42259B</NID>
@@ -12219,7 +12219,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9DAD41C2</NID>
-              <NAME>sceHVNetfront_Module_9DAD41C2</NAME>
+              <NAME>slim_ss_safe_strtoi</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x9DF2A2C5</NID>
@@ -12499,7 +12499,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB2D31636</NID>
-              <NAME>sceHVNetfront_Module_B2D31636</NAME>
+              <NAME>slimFileOpenPeer</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xB3475EA5</NID>
@@ -12671,7 +12671,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC45C352C</NID>
-              <NAME>sceHVNetfront_Module_C45C352C</NAME>
+              <NAME>slim_ss_safe_strtoui32</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xC4BC962C</NID>
@@ -12979,7 +12979,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE3E135CC</NID>
-              <NAME>sceHVNetfront_Module_E3E135CC</NAME>
+              <NAME>CharSet_StringChars</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xE42E1A51</NID>
@@ -13167,7 +13167,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF2FE2FA3</NID>
-              <NAME>sceHVNetfront_Module_F2FE2FA3</NAME>
+              <NAME>NFWrap_MemoryMutexUnlock</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xF3EAE3EF</NID>
@@ -13231,7 +13231,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xFDE5859B</NID>
-              <NAME>sceHVNetfront_Module_FDE5859B</NAME>
+              <NAME>THTTPCookies_MakeEmpty</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xFF428AF7</NID>
@@ -13255,7 +13255,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xFA013FAA</NID>
-              <NAME>sceHVNetfront_Module_FA013FAA</NAME>
+              <NAME>NFWrap_NotifyOpenFileSaveDlg</NAME>
             </FUNCTION>
           </FUNCTIONS>
           <VARIABLES>

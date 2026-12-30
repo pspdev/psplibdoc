@@ -12,7 +12,7 @@
           <FUNCTIONS>
             <FUNCTION>
               <NID>0x00A9596D</NID>
-              <NAME>sceHVSlim_Library_00A9596D</NAME>
+              <NAME>slimGetTickCountPeer</NAME>
               <VERSIONS>
                 <VERSION>1.03</VERSION>
                 <VERSION>2.00</VERSION>
@@ -2924,7 +2924,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5C0C52DD</NID>
-              <NAME>sceHVSlim_Library_5C0C52DD</NAME>
+              <NAME>slimSystemFinalizePeer</NAME>
               <VERSIONS>
                 <VERSION>1.03</VERSION>
                 <VERSION>2.00</VERSION>
@@ -5164,7 +5164,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9D38B11B</NID>
-              <NAME>sceHVSlim_Library_9D38B11B</NAME>
+              <NAME>slim_ss_strcmpX_ss</NAME>
               <VERSIONS>
                 <VERSION>1.03</VERSION>
                 <VERSION>2.00</VERSION>
@@ -5276,7 +5276,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9DAD41C2</NID>
-              <NAME>sceHVSlim_Library_9DAD41C2</NAME>
+              <NAME>slim_ss_safe_strtoi</NAME>
               <VERSIONS>
                 <VERSION>1.03</VERSION>
                 <VERSION>2.00</VERSION>
@@ -7628,7 +7628,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xDCB5C95C</NID>
-              <NAME>sceHVSlim_Library_DCB5C95C</NAME>
+              <NAME>slimSystemInitializePeer</NAME>
               <VERSIONS>
                 <VERSION>1.03</VERSION>
                 <VERSION>2.00</VERSION>
