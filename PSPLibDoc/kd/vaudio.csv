@@ -4,8 +4,8 @@ sceVaudio,fun,67585DFD,sceVaudioChRelease,matching
 sceVaudio,fun,8986295E,sceVaudioOutputBlocking,matching
 sceVaudio,fun,CBD4AC51,sceVaudioSetAlcMode,matching
 sceVaudio,fun,27ACC20B,sceVaudioChReserveBuffering,matching
-sceVaudio,fun,504E4745,sceVaudio_504E4745,
-sceVaudio,fun,E8E78DC8,sceVaudio_E8E78DC8,
+sceVaudio,fun,504E4745,sceVaudioSetDpcSpeed,matching
+sceVaudio,fun,E8E78DC8,sceVaudioChReserveWithDpc,matching
 sceVaudio_driver,fun,03B6807D,sceVaudioChReserve,matching
 sceVaudio_driver,fun,346FBE94,sceVaudioSetEffectType,matching
 sceVaudio_driver,fun,5A7435B7,sceVaudioInit,matching
