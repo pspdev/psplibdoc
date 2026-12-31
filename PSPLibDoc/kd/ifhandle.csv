@@ -2,7 +2,7 @@ sceNetIfhandle,fun,C80181A2,sceNetGetDropRate,matching
 sceNetIfhandle,fun,FD8585E1,sceNetSetDropRate,matching
 sceNetIfhandle_driver,fun,0296C7D6,sceNetIfhandleIfIoctl,matching
 sceNetIfhandle_driver,fun,0542835F,_sce_pspnet_ifhandle_start_of_adhoc_auth_module_in_ifhandle,matching
-sceNetIfhandle_driver,fun,0C391E9F,sceNetIfhandle_driver_0C391E9F,
+sceNetIfhandle_driver,fun,0C391E9F,_sce_pspnet_arch_malloc_init,matching
 sceNetIfhandle_driver,fun,0FB8AE0D,_sce_pspnet_mbinit,matching
 sceNetIfhandle_driver,fun,1560F143,sceNetMCopyback,matching
 sceNetIfhandle_driver,fun,15CFE3C0,sceNetMallocInternal,matching
@@ -10,7 +10,7 @@ sceNetIfhandle_driver,fun,16042084,sceNetCreateIfhandleEther,matching
 sceNetIfhandle_driver,fun,16246B99,sceNetIfPrepend,matching
 sceNetIfhandle_driver,fun,2162EE67,sceNetIfhandlePollSema,matching
 sceNetIfhandle_driver,fun,263767F6,sceNetFlagIfEvent,matching
-sceNetIfhandle_driver,fun,29ED84C5,sceNetIfhandle_driver_29ED84C5,
+sceNetIfhandle_driver,fun,29ED84C5,_sce_pspnet_arch_malloc_term,matching
 sceNetIfhandle_driver,fun,30602CE9,sceNetIfhandleSignalSema,matching
 sceNetIfhandle_driver,fun,30F69334,sceNetIfhandleInit,matching
 sceNetIfhandle_driver,fun,3E8DD3F8,sceNetMCat,matching
@@ -64,12 +64,12 @@ sceNetIfhandle_driver,fun,9173FD47,sceNetIfhandleGetDetachPpp,matching
 sceNetIfhandle_driver,fun,A5C40C88,sceNetIfEnqueuePpp,matching
 sceNetIfhandle_driver,fun,B40A882F,sceNetIfhandleGetAttachPpp,matching
 sceNetIfhandle_lib,fun,0296C7D6,sceNetIfhandleIfIoctl,matching
-sceNetIfhandle_lib,fun,0C391E9F,sceNetIfhandle_lib_0C391E9F,
+sceNetIfhandle_lib,fun,0C391E9F,_sce_pspnet_arch_malloc_init,matching
 sceNetIfhandle_lib,fun,0FB8AE0D,_sce_pspnet_mbinit,matching
 sceNetIfhandle_lib,fun,1560F143,sceNetMCopyback,matching
 sceNetIfhandle_lib,fun,15CFE3C0,sceNetMallocInternal,matching
 sceNetIfhandle_lib,fun,2162EE67,sceNetIfhandlePollSema,matching
-sceNetIfhandle_lib,fun,29ED84C5,sceNetIfhandle_lib_29ED84C5,
+sceNetIfhandle_lib,fun,29ED84C5,_sce_pspnet_arch_malloc_term,matching
 sceNetIfhandle_lib,fun,30602CE9,sceNetIfhandleSignalSema,matching
 sceNetIfhandle_lib,fun,30F69334,sceNetIfhandleInit,matching
 sceNetIfhandle_lib,fun,3E8DD3F8,sceNetMCat,matching
