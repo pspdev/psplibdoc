@@ -1,8 +1,8 @@
 sceDbman_driver,fun,34B53D46,sceDbmanSelectByPolling,matching
 sceDbman_driver,fun,B2B8C3F9,sceDbmanSelect,matching
 sceDbsvr_driver,fun,94561901,sceDbsvrGetData,matching
-sceMesgd_driver,fun,102DC8AF,sceMesgd_driver_102DC8AF,
-sceMesgd_driver,fun,ADD0CB66,sceMesgd_driver_ADD0CB66,
+sceMesgd_driver,fun,102DC8AF,sceMesgdCutMessageBody,matching
+sceMesgd_driver,fun,ADD0CB66,sceMesgdCutMessageBodyByPolling,matching
 sceNwman_driver,fun,9555D68D,sceUpdaterCheckChunkHeader,matching
 scePauth,fun,98B83B5D,scePauthDataXXDecrypt,matching
 scePauth,fun,F7AA47F6,scePauthDataXDecrypt,matching
