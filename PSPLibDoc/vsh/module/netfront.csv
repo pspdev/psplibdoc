@@ -70,7 +70,7 @@ sceHVNetfront_Module,fun,165CA66D,TFastArray_VisitAt,matching
 sceHVNetfront_Module,fun,1666F7FB,TJSThread_Begin,matching
 sceHVNetfront_Module,fun,1672EC47,TContent_CheckDone,matching
 sceHVNetfront_Module,fun,169508E3,JSString_NewFS,matching
-sceHVNetfront_Module,fun,1702E191,sceHVNetfront_Module_1702E191,
+sceHVNetfront_Module,fun,1702E191,THTTPCookies_SaveEntries,matching
 sceHVNetfront_Module,fun,1794F669,TPackedDataReader_GetDeserializeInput,matching
 sceHVNetfront_Module,fun,17AD2C3F,slim_time_parse,matching
 sceHVNetfront_Module,fun,1805333D,TWWWPixelMap_SetSize,matching
@@ -186,7 +186,7 @@ sceHVNetfront_Module,fun,41CEA51D,TSpecList_InsertBefore,matching
 sceHVNetfront_Module,fun,429782B3,sceHVNetfront_Module_429782B3,
 sceHVNetfront_Module,fun,42E27595,slim_ss_streq_ss,matching
 sceHVNetfront_Module,fun,4329FB08,sceHVNetfront_Module_4329FB08,
-sceHVNetfront_Module,fun,4370F699,sceHVNetfront_Module_4370F699,
+sceHVNetfront_Module,fun,4370F699,MIMEInfo_IDToInfo,matching
 sceHVNetfront_Module,fun,43BDE443,TTokenizer_CurrentToken,matching
 sceHVNetfront_Module,fun,440B8F87,sceHVNetfront_Module_440B8F87,
 sceHVNetfront_Module,fun,4417421E,TDeserializer_Initialize,matching
@@ -205,7 +205,7 @@ sceHVNetfront_Module,fun,47E2BF36,TSerializer_Progress,matching
 sceHVNetfront_Module,fun,484C100A,sceHVNetfront_Module_484C100A,
 sceHVNetfront_Module,fun,488D3C7B,TArray_GetSpec,matching
 sceHVNetfront_Module,fun,48B72D3A,sceHVNetfront_Module_48B72D3A,
-sceHVNetfront_Module,fun,48F86618,sceHVNetfront_Module_48F86618,
+sceHVNetfront_Module,fun,48F86618,MIMEInfo_IDToCS,matching
 sceHVNetfront_Module,fun,495CE47E,NFWrap_RequestJSAlert,matching
 sceHVNetfront_Module,fun,49631038,PostData_New,matching
 sceHVNetfront_Module,fun,49A6D9F9,sceHVNetfront_Module_49A6D9F9,
@@ -368,7 +368,7 @@ sceHVNetfront_Module,fun,863666A0,TReaderInput_Initialize,matching
 sceHVNetfront_Module,fun,865DA205,sceHVNetfront_Module_865DA205,
 sceHVNetfront_Module,fun,8690B158,URLSchemeInfo_Initialize,matching
 sceHVNetfront_Module,fun,86AB5444,slim_std_vhandle_realloc,matching
-sceHVNetfront_Module,fun,86F90291,sceHVNetfront_Module_86F90291,
+sceHVNetfront_Module,fun,86F90291,TContentSpec_SetChannelState,matching
 sceHVNetfront_Module,fun,876375DE,TUserContent_AddDataX,matching
 sceHVNetfront_Module,fun,880239D0,slim_std_handle_free,matching
 sceHVNetfront_Module,fun,882E0127,TTree_VisitFirstChild,matching
@@ -606,7 +606,7 @@ sceHVNetfront_Module,fun,E0C9280E,sceHVNetfront_Module_E0C9280E,
 sceHVNetfront_Module,fun,E1280750,TOpaqueList_InsertBefore,matching
 sceHVNetfront_Module,fun,E17B3197,NFWrap_RequestJSSetLocation,matching
 sceHVNetfront_Module,fun,E1A51715,TContent_FragmentCharSet,matching
-sceHVNetfront_Module,fun,E1B41D47,sceHVNetfront_Module_E1B41D47,
+sceHVNetfront_Module,fun,E1B41D47,MIMEInfo_IDFindByX,matching
 sceHVNetfront_Module,fun,E2030681,TDeserializeInput_ReadBytes,matching
 sceHVNetfront_Module,fun,E2C269E9,NFWrap_NotifyResultNetworkError,matching
 sceHVNetfront_Module,fun,E2C32DF7,TJSObject_TypeofProc,matching
@@ -654,12 +654,12 @@ sceHVNetfront_Module,fun,EF477CFA,TSerializeOutput_WriteBool,matching
 sceHVNetfront_Module,fun,EF65C5D2,sceHVNetfront_Module_EF65C5D2,
 sceHVNetfront_Module,fun,EF96B26D,THTTPCookies_MakeCookiesString,matching
 sceHVNetfront_Module,fun,EF9A1668,THTTPChannel_ConfirmPostDialog,matching
-sceHVNetfront_Module,fun,EFDFDF36,sceHVNetfront_Module_EFDFDF36,
+sceHVNetfront_Module,fun,EFDFDF36,THTTPCookies_LoadEntries,matching
 sceHVNetfront_Module,fun,F0614C11,NFWrap_AbortCurrentRequest,matching
 sceHVNetfront_Module,fun,F1423651,TJSValue_Delete,matching
 sceHVNetfront_Module,fun,F208D3A6,sceHVNetfront_Module_F208D3A6,
 sceHVNetfront_Module,fun,F2BDCADD,NFWrap_NotifyResultSelectTAB,matching
-sceHVNetfront_Module,fun,F2D8CC12,sceHVNetfront_Module_F2D8CC12,
+sceHVNetfront_Module,fun,F2D8CC12,MIMEInfo_IDIsX,matching
 sceHVNetfront_Module,fun,F2D9F9FD,sceHVNetfront_Module_F2D9F9FD,
 sceHVNetfront_Module,fun,F2F312E8,NFWrap_NotifyResultNetConf,matching
 sceHVNetfront_Module,fun,F2FE2FA3,NFWrap_MemoryMutexUnlock,matching

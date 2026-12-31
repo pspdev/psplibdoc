@@ -46,7 +46,7 @@ mlncmn,fun,2396C8B4,mlncmn_2396C8B4,
 mlncmn,fun,241D518C,cert_ParseCertPublicKey,matching
 mlncmn,fun,242786E6,np_GetCRLNumber,matching
 mlncmn,fun,2681C068,rsa_RsaesPkcs1V1_5Decrypt,matching
-mlncmn,fun,26ED5C4B,mlncmn_26ED5C4B,
+mlncmn,fun,26ED5C4B,xml_ExtractEncodedData,matching
 mlncmn,fun,2785DAF3,asn_NewGeneralizedTime,matching
 mlncmn,fun,27E14299,mlncmn_27E14299,
 mlncmn,fun,28B7B911,mlncmn_28B7B911,
@@ -291,7 +291,7 @@ mlncmn,fun,DF7AA071,mlncmn_DF7AA071,
 mlncmn,fun,E0907A00,drm_Callback,matching
 mlncmn,fun,E183C801,cert_EncodePKIPath,matching
 mlncmn,fun,E295315E,cert_GetCRLDistributionPoint,matching
-mlncmn,fun,E36B0D0C,mlncmn_E36B0D0C,
+mlncmn,fun,E36B0D0C,octobj_FreeSL,matching
 mlncmn,fun,E4BFED25,mlncmn_E4BFED25,
 mlncmn,fun,E5E04E16,mlncmn_E5E04E16,
 mlncmn,fun,E5FC5C2D,mlncmn_E5FC5C2D,
@@ -302,7 +302,7 @@ mlncmn,fun,E8A74DD2,mlncmn_E8A74DD2,
 mlncmn,fun,E9B12910,mlncmn_E9B12910,
 mlncmn,fun,EA15A332,keymng_Init,matching
 mlncmn,fun,EB6C5571,mlncmn_EB6C5571,
-mlncmn,fun,EB9D8953,mlncmn_EB9D8953,
+mlncmn,fun,EB9D8953,octobj_SerializeSL,matching
 mlncmn,fun,EBA14F63,xml_VerifyPKISignature,matching
 mlncmn,fun,EC3C4FAE,np_Fin,matching
 mlncmn,fun,EC5ADF4E,mlncmn_EC5ADF4E,
