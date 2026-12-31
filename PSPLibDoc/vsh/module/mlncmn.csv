@@ -60,7 +60,7 @@ mlncmn,fun,2D006340,cert_CompareCRLNumbers,matching
 mlncmn,fun,2D76F3CF,mlncmn_2D76F3CF,
 mlncmn,fun,2D87E367,octobj_FreePairedKey,matching
 mlncmn,fun,2E72266D,keymng_RegistPairedKey,matching
-mlncmn,fun,2F39C20F,mlncmn_2F39C20F,
+mlncmn,fun,2F39C20F,tt_GetTrustedTime,matching
 mlncmn,fun,2F85CBA1,mlncmn_2F85CBA1,
 mlncmn,fun,30D8F71B,mlncmn_30D8F71B,
 mlncmn,fun,318B0D06,octobj_FreeKey,matching
@@ -145,7 +145,7 @@ mlncmn,fun,673A64CE,asn_ParseGeneralizedTime,matching
 mlncmn,fun,688594DA,cert_GetRSAPublicKey,matching
 mlncmn,fun,68FD419A,drm_ActionCheck,matching
 mlncmn,fun,694C0258,mlncmn_694C0258,
-mlncmn,fun,6B1C904F,mlncmn_6B1C904F,
+mlncmn,fun,6B1C904F,keymng_ReencryptCK,matching
 mlncmn,fun,6CB109FD,octobj_FreeReference,matching
 mlncmn,fun,6D5D630C,pkcs8_GetKey,matching
 mlncmn,fun,6ED5087D,asn_ParseBitstring,matching
@@ -254,7 +254,7 @@ mlncmn,fun,BBDC8D54,mlncmn_BBDC8D54,
 mlncmn,fun,BC835B94,reg_GetLinkCount,matching
 mlncmn,fun,BD28BC98,nsnp_Init,matching
 mlncmn,fun,BDAA1375,mlncmn_BDAA1375,
-mlncmn,fun,BDB6642C,mlncmn_BDB6642C,
+mlncmn,fun,BDB6642C,tt_SetTrustedTime,matching
 mlncmn,fun,BFE95DA4,drm_ActionDescribe,matching
 mlncmn,fun,C001A701,asn_NewExplicit,matching
 mlncmn,fun,C0882FC7,np_InitAccountSession,matching
@@ -264,7 +264,7 @@ mlncmn,fun,C4E73EAB,asn_NewString,matching
 mlncmn,fun,C592012A,mlncmn_C592012A,
 mlncmn,fun,C677CDF8,octobj_FreeParamBlock,matching
 mlncmn,fun,C6F4B9A9,mlncmn_C6F4B9A9,
-mlncmn,fun,C7795182,mlncmn_C7795182,
+mlncmn,fun,C7795182,drm_ReencryptCK,matching
 mlncmn,fun,C7FED734,mlncmn_C7FED734,
 mlncmn,fun,C964B6AD,asn_Dump,matching
 mlncmn,fun,CBFC56DD,mlncmn_CBFC56DD,
