@@ -101,13 +101,13 @@ sceUmdMan_driver,fun,F7C603A2,sceUmdManSPKAuthentication,matching
 sceUmdMan_driver,fun,F819E17C,sceUmdExecReadMKICmd,matching
 sceUmdMan_driver,fun,FCFEF5FE,sceUmdManValidateUMD,matching
 sceUmdMan_driver,fun,FD1A113A,sceUmdManSPKStopCmd,matching
-sceUmdMan_driver,fun,10089E13,sceUmdMan_driver_10089E13,
+sceUmdMan_driver,fun,10089E13,sceUmdManSignalSemaCmdSeq,matching
 sceUmdMan_driver,fun,3A437AD7,sceUmdManRetryAdjust,matching
-sceUmdMan_driver,fun,43AA300A,sceUmdMan_driver_43AA300A,
+sceUmdMan_driver,fun,43AA300A,sceUmdManWaitSemaCmdSeq,matching
 sceUmdMan_driver,fun,51A9AC49,sceUmdMan_driver_51A9AC49,
-sceUmdMan_driver,fun,77E6C03A,sceUmdMan_driver_77E6C03A,
+sceUmdMan_driver,fun,77E6C03A,sceUmdManRegisterGetPfiInDVD,matching
 sceUmdMan_driver,fun,94A857C1,sceUmdMan_driver_94A857C1,
-sceUmdMan_driver,fun,A869CAB3,sceUmdMan_driver_A869CAB3,
+sceUmdMan_driver,fun,A869CAB3,sceUmdManUnRegisterGetPfiInDVD,matching
 sceUmdMan_driver,fun,0DC8D26D,sceUmdManWaitSema,matching
 sceUmdMan_driver,fun,1F9AFFF4,sceUmdManMediaPresent,matching
 sceUmdMan_driver,fun,2787078E,sceUmdManUnRegisterImposeCallBack,matching
