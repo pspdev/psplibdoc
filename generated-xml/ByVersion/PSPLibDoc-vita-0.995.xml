@@ -263,7 +263,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6C87F398</NID>
-              <NAME>ExceptionManagerForKernel_6C87F398</NAME>
+              <NAME>ExceptionManagerForKernel_FC26C354</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x7D995AE8</NID>
@@ -4096,11 +4096,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xBB0481ED</NID>
-              <NAME>sceMeCore_driver_BB0481ED</NAME>
+              <NAME>sceMeCore_driver_D1EA3DFD</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xCDE4B1BD</NID>
-              <NAME>sceMeCore_driver_CDE4B1BD</NAME>
+              <NAME>sceMeCore_driver_3D5F109C</NAME>
             </FUNCTION>
           </FUNCTIONS>
           <VARIABLES/>
@@ -4252,11 +4252,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xBB0481ED</NID>
-              <NAME>sceMeWrapper_driver_BB0481ED</NAME>
+              <NAME>sceMeWrapper_driver_D1EA3DFD</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xCDE4B1BD</NID>
-              <NAME>sceMeWrapper_driver_CDE4B1BD</NAME>
+              <NAME>sceMeWrapper_driver_3D5F109C</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xD645A154</NID>
@@ -4504,7 +4504,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x469989AD</NID>
-              <NAME>scePowerSetClockFrequency</NAME>
+              <NAME>scePower_469989AD</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x478FE6F5</NID>
@@ -4568,7 +4568,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA85880D0</NID>
-              <NAME>scePowerCheckWlanCoexistenceClock</NAME>
+              <NAME>scePower_A85880D0</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xA9D22232</NID>
@@ -4759,7 +4759,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x469989AD</NID>
-              <NAME>scePowerSetClockFrequency</NAME>
+              <NAME>scePower_driver_469989AD</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x473DE4F3</NID>
@@ -7206,7 +7206,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4A9446E7</NID>
-              <NAME>LoadExecForKernel_4A9446E7</NAME>
+              <NAME>LoadExecForKernel_6D8D3A3A</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x54303E86</NID>
@@ -7838,7 +7838,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2213275D</NID>
-              <NAME>InitForKernel_2213275D</NAME>
+              <NAME>InitForKernel_48348387</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x587068AF</NID>
@@ -7949,7 +7949,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x455DE851</NID>
-              <NAME>ModuleMgrForKernel_455DE851</NAME>
+              <NAME>ModuleMgrForKernel_2BE4807D</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x4848E645</NID>
@@ -8025,7 +8025,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xCC77F137</NID>
-              <NAME>sceKernelLoadModuleForLoadExecVSHMs3</NAME>
+              <NAME>ModuleMgrForKernel_1B91F6EC</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xD162C43D</NID>
@@ -8140,7 +8140,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8F2DF740</NID>
-              <NAME>sceKernelStopUnloadSelfModule</NAME>
+              <NAME>sceKernelStopUnloadSelfModuleWithStatus</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xFEF27DC1</NID>
@@ -9117,7 +9117,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x24159F2C</NID>
-              <NAME>SysMemForKernel_24159F2C</NAME>
+              <NAME>SysMemForKernel_2269BFA2</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x25A760F0</NID>
@@ -9205,7 +9205,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4ACD4065</NID>
-              <NAME>SysMemForKernel_4ACD4065</NAME>
+              <NAME>SysMemForKernel_BB90D841</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x52B54B93</NID>
@@ -10010,7 +10010,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x39FFB756</NID>
-              <NAME>sceKernelIcacheInvalidateRange</NAME>
+              <NAME>UtilsForKernel_39FFB756</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x485E430A</NID>

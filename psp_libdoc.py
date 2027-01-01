@@ -60,10 +60,6 @@ def updatePSPLibdoc(nidEntries, xmlFile, version=None, obfPairs=None):
 	tree = ET.parse(xmlFile, xmlParser)
 	root = tree.getroot()
 
-	numTotalFunctions = 0
-	numUnkFunctions = 0
-	numUpdatedFunctions = 0
-
 	entries_by_lib = {}
 	entries = {}
 	for entry in nidEntries:
@@ -94,14 +90,8 @@ def updatePSPLibdoc(nidEntries, xmlFile, version=None, obfPairs=None):
 			libraryName = library.find("NAME").text
 			libraryList.append(libraryName)
 			for funvar in library.findall("FUNCTIONS/FUNCTION") + library.findall("VARIABLES/VARIABLE"):
-				numTotalFunctions = numTotalFunctions + 1
 				funvarNID = funvar.find("NID").text.upper().removeprefix('0X')
 				funvarName = funvar.find("NAME").text
-				libDocNidNameUnk = funvarName.upper().endswith(funvarNID)
-				libDocNidHashMatches = (compute_nid(funvarName) == funvarNID)
-
-				if libDocNidNameUnk:
-					numUnkFunctions = numUnkFunctions + 1
 
 				nidEntry = entries_by_lib.get((libraryName, funvarNID))
 				if nidEntry is None and not obfPairs:
@@ -112,17 +102,9 @@ def updatePSPLibdoc(nidEntries, xmlFile, version=None, obfPairs=None):
 					from_obf = (nidEntry is not None)
 
 				if nidEntry is not None:
-					dictNidNameUnk = nidEntry.name.upper().endswith(nidEntry.nid)
-					if not dictNidNameUnk:
-						if libDocNidNameUnk:
-							print("Updating {} -> {}".format(funvarName, nidEntry.name))
-							numUpdatedFunctions = numUpdatedFunctions + 1
-							funvar.find("NAME").text = nidEntry.name
-						elif funvarName != nidEntry.name and not libDocNidHashMatches:
-							# Fix outdated/misaligned guesses (or wrong obfuscated names) without overwriting valid SHA-1 matches
-							if from_obf or compute_nid(nidEntry.name) == funvarNID:
-								print("Fixing {} -> {}".format(funvarName, nidEntry.name))
-								funvar.find("NAME").text = nidEntry.name
+					if funvarName != nidEntry.name:
+						print("Updating {} -> {}".format(funvarName, nidEntry.name))
+						funvar.find("NAME").text = nidEntry.name
 
 				if version is not None and (libraryName, funvarNID) in entries_by_lib:
 					newver = sorted(set([x.text for x in funvar.findall("VERSIONS/VERSION")] + [version]))
@@ -158,15 +140,6 @@ def updatePSPLibdoc(nidEntries, xmlFile, version=None, obfPairs=None):
 					ET.SubElement(funvar, "NAME").text = entries[nid].name
 					versions = ET.SubElement(funvar, "VERSIONS")
 					ET.SubElement(versions, "VERSION").text = version
-
-	functionsKnown = numTotalFunctions - numUnkFunctions + numUpdatedFunctions
-	print("{:#04}/{:#04} unknown NIDs updated".format(numUpdatedFunctions, numUnkFunctions))
-	print("{:#04}/{:#04} total NIDs known".format(functionsKnown, numTotalFunctions))
-
-	if numTotalFunctions > 0:
-		print("{:#03}%".format(int(functionsKnown / numTotalFunctions * 100)))
-	else:
-		print("100%")
 
 	tree.write(xmlFile, encoding='utf-8', method="xml", xml_declaration=True, pretty_print=True)
 

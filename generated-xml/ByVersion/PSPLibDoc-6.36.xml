@@ -660,7 +660,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x59176A0F</NID>
-              <NAME>sceAudiocodecAlcExtendParameter</NAME>
+              <NAME>sceAudiocodecGetMaxOutputByte</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x5B37EB1D</NID>
@@ -756,7 +756,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x59176A0F</NID>
-              <NAME>sceAudiocodecAlcExtendParameter</NAME>
+              <NAME>sceAudiocodecGetMaxOutputByte</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x5B37EB1D</NID>
@@ -7798,7 +7798,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6C87F398</NID>
-              <NAME>ExceptionManagerForKernel_6C87F398</NAME>
+              <NAME>ExceptionManagerForKernel_FC26C354</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x7D995AE8</NID>
@@ -13616,7 +13616,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF1FBA85F</NID>
-              <NAME>sceLfatfsStop</NAME>
+              <NAME>sceLFatFs_driver_F1FBA85F</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x250233F6</NID>
@@ -13624,7 +13624,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xFFD16142</NID>
-              <NAME>sceLFatFs_driver_FFD16142</NAME>
+              <NAME>sceLFatFs_driver_51C7F7AE</NAME>
             </FUNCTION>
           </FUNCTIONS>
           <VARIABLES>
@@ -17970,7 +17970,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4A9446E7</NID>
-              <NAME>LoadExecForKernel_4A9446E7</NAME>
+              <NAME>LoadExecForKernel_6D8D3A3A</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x54303E86</NID>
@@ -18191,7 +18191,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4A9446E7</NID>
-              <NAME>LoadExecForKernel_4A9446E7</NAME>
+              <NAME>LoadExecForKernel_6D8D3A3A</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x54303E86</NID>
@@ -18412,7 +18412,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4A9446E7</NID>
-              <NAME>LoadExecForKernel_4A9446E7</NAME>
+              <NAME>LoadExecForKernel_6D8D3A3A</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x54303E86</NID>
@@ -18633,7 +18633,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4A9446E7</NID>
-              <NAME>LoadExecForKernel_4A9446E7</NAME>
+              <NAME>LoadExecForKernel_6D8D3A3A</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x54303E86</NID>
@@ -18854,7 +18854,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4A9446E7</NID>
-              <NAME>LoadExecForKernel_4A9446E7</NAME>
+              <NAME>LoadExecForKernel_6D8D3A3A</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x54303E86</NID>
@@ -19075,7 +19075,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4A9446E7</NID>
-              <NAME>LoadExecForKernel_4A9446E7</NAME>
+              <NAME>LoadExecForKernel_6D8D3A3A</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x54303E86</NID>
@@ -19642,7 +19642,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3F76BC21</NID>
-              <NAME>sceNandDumpWearBBMSize</NAME>
+              <NAME>sceNandDoChcekAllBlock</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x41FFA822</NID>
@@ -20891,11 +20891,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xBB0481ED</NID>
-              <NAME>sceMeCore_driver_BB0481ED</NAME>
+              <NAME>sceMeCore_driver_D1EA3DFD</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xCDE4B1BD</NID>
-              <NAME>sceMeCore_driver_CDE4B1BD</NAME>
+              <NAME>sceMeCore_driver_3D5F109C</NAME>
             </FUNCTION>
           </FUNCTIONS>
           <VARIABLES/>
@@ -21047,11 +21047,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xBB0481ED</NID>
-              <NAME>sceMeWrapper_driver_BB0481ED</NAME>
+              <NAME>sceMeWrapper_driver_D1EA3DFD</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xCDE4B1BD</NID>
-              <NAME>sceMeWrapper_driver_CDE4B1BD</NAME>
+              <NAME>sceMeWrapper_driver_3D5F109C</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xD645A154</NID>
@@ -26331,7 +26331,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2213275D</NID>
-              <NAME>InitForKernel_2213275D</NAME>
+              <NAME>InitForKernel_48348387</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x587068AF</NID>
@@ -26442,7 +26442,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x455DE851</NID>
-              <NAME>ModuleMgrForKernel_455DE851</NAME>
+              <NAME>ModuleMgrForKernel_2BE4807D</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x4848E645</NID>
@@ -26518,7 +26518,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xCC77F137</NID>
-              <NAME>sceKernelLoadModuleForLoadExecVSHMs3</NAME>
+              <NAME>ModuleMgrForKernel_1B91F6EC</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xD162C43D</NID>
@@ -26633,7 +26633,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8F2DF740</NID>
-              <NAME>sceKernelStopUnloadSelfModule</NAME>
+              <NAME>sceKernelStopUnloadSelfModuleWithStatus</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xFEF27DC1</NID>
@@ -28217,7 +28217,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xCB24D6CC</NID>
-              <NAME>sceMSAudio_driver_CB24D6CC</NAME>
+              <NAME>sceMSAudio_driver_2685C036</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xCEA81A26</NID>
@@ -41534,7 +41534,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2FE94E9E</NID>
-              <NAME>scePaf_2FE94E9E</NAME>
+              <NAME>scePaf_F93D4E1F</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x30036262</NID>
@@ -42066,7 +42066,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4F79471F</NID>
-              <NAME>scePaf_4F79471F</NAME>
+              <NAME>scePaf_1BD0E905</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x4FB58253</NID>
@@ -42354,7 +42354,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5D11B8DD</NID>
-              <NAME>scePaf_5D11B8DD</NAME>
+              <NAME>scePaf_60CBB63F</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x5D8BA285</NID>
@@ -43206,7 +43206,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x91E65540</NID>
-              <NAME>scePaf_91E65540</NAME>
+              <NAME>scePaf_B9383A25</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x91FF8F6A</NID>
@@ -44214,7 +44214,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xCE87E805</NID>
-              <NAME>sce_paf_private_wcslen</NAME>
+              <NAME>scePaf_D6CDB3BB</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xCEEAD71D</NID>
@@ -45984,7 +45984,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2FE94E9E</NID>
-              <NAME>scePaf_2FE94E9E</NAME>
+              <NAME>scePaf_F93D4E1F</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x30036262</NID>
@@ -46516,7 +46516,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4F79471F</NID>
-              <NAME>_ZN3paf7PhXmBar9ShowLabelEiff</NAME>
+              <NAME>scePaf_1BD0E905</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x4FB58253</NID>
@@ -46804,7 +46804,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5D11B8DD</NID>
-              <NAME>scePaf_5D11B8DD</NAME>
+              <NAME>scePaf_60CBB63F</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x5D8BA285</NID>
@@ -47656,7 +47656,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x91E65540</NID>
-              <NAME>scePaf_91E65540</NAME>
+              <NAME>scePaf_B9383A25</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x91FF8F6A</NID>
@@ -48664,7 +48664,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xCE87E805</NID>
-              <NAME>sce_paf_private_wcslen</NAME>
+              <NAME>scePaf_D6CDB3BB</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xCEEAD71D</NID>
@@ -55811,7 +55811,7 @@
           <FUNCTIONS>
             <FUNCTION>
               <NID>0x1593C05D</NID>
-              <NAME>sceNetThreadExitDeleteEventFlag</NAME>
+              <NAME>sceNetAdhocctlJoinEnterGameModeWithDesc</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xEFA6AEAF</NID>
@@ -55819,7 +55819,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1C679240</NID>
-              <NAME>LinkDiscoverSkip</NAME>
+              <NAME>sceNetAdhocctlDelInternalHandler</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xF8BABD85</NID>
@@ -59210,11 +59210,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xBADF1260</NID>
-              <NAME>sceSysconGetBtSwitch</NAME>
+              <NAME>sceSyscon_driver_BADF1260</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x0B51E34D</NID>
-              <NAME>sceSysconIsLowBattery</NAME>
+              <NAME>sceSyscon_driver_0B51E34D</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x035EA6E4</NID>
@@ -59903,7 +59903,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x24159F2C</NID>
-              <NAME>SysMemForKernel_24159F2C</NAME>
+              <NAME>SysMemForKernel_2269BFA2</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x25A760F0</NID>
@@ -59991,7 +59991,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4ACD4065</NID>
-              <NAME>SysMemForKernel_4ACD4065</NAME>
+              <NAME>SysMemForKernel_BB90D841</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x52B54B93</NID>
@@ -60796,7 +60796,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x39FFB756</NID>
-              <NAME>sceKernelIcacheInvalidateRange</NAME>
+              <NAME>UtilsForKernel_39FFB756</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x485E430A</NID>
@@ -62848,7 +62848,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1845DD2B</NID>
-              <NAME>sceUmdMan_driver_1845DD2B</NAME>
+              <NAME>sceUmdMan_driver_1DA9276A</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x1AD707A4</NID>
@@ -63396,7 +63396,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x130C03C7</NID>
-              <NAME>sceUsb1Seg_130C03C7</NAME>
+              <NAME>sceUsb1Seg_25D5563F</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x13B63BAD</NID>
@@ -63404,7 +63404,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2609CD12</NID>
-              <NAME>sceUsb1Seg_2609CD12</NAME>
+              <NAME>sceUsb1Seg_97551142</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x2836C1DA</NID>
@@ -63420,11 +63420,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3D4CC01A</NID>
-              <NAME>sceUsb1Seg_3D4CC01A</NAME>
+              <NAME>sceUsb1Seg_406AE298</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x4F7200BB</NID>
-              <NAME>sceUsb1Seg_4F7200BB</NAME>
+              <NAME>sceUsb1Seg_19AF6734</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x6BE0E022</NID>
@@ -63436,7 +63436,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7CEFCD40</NID>
-              <NAME>sceUsb1Seg_7CEFCD40</NAME>
+              <NAME>sceUsb1Seg_8BEBA10E</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x7EA9256B</NID>
@@ -63456,7 +63456,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8A226DD0</NID>
-              <NAME>sceUsb1Seg_8A226DD0</NAME>
+              <NAME>sceUsb1Seg_1FA7839B</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x927F2DC7</NID>
@@ -63523,7 +63523,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x130C03C7</NID>
-              <NAME>sceUsb1Seg_driver_130C03C7</NAME>
+              <NAME>sceUsb1Seg_driver_25D5563F</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x13B63BAD</NID>
@@ -63531,7 +63531,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2609CD12</NID>
-              <NAME>sceUsb1Seg_driver_2609CD12</NAME>
+              <NAME>sceUsb1Seg_driver_97551142</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x2836C1DA</NID>
@@ -63547,11 +63547,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3D4CC01A</NID>
-              <NAME>sceUsb1Seg_driver_3D4CC01A</NAME>
+              <NAME>sceUsb1Seg_driver_406AE298</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x4F7200BB</NID>
-              <NAME>sceUsb1Seg_driver_4F7200BB</NAME>
+              <NAME>sceUsb1Seg_driver_19AF6734</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x6BE0E022</NID>
@@ -63563,7 +63563,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7CEFCD40</NID>
-              <NAME>sceUsb1Seg_driver_7CEFCD40</NAME>
+              <NAME>sceUsb1Seg_driver_8BEBA10E</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x7EA9256B</NID>
@@ -63583,7 +63583,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8A226DD0</NID>
-              <NAME>sceUsb1Seg_driver_8A226DD0</NAME>
+              <NAME>sceUsb1Seg_driver_1FA7839B</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x927F2DC7</NID>
@@ -65389,19 +65389,19 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x28D35634</NID>
-              <NAME>sceUtilityGetNetParamLatestID</NAME>
+              <NAME>sceUtility_28D35634</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x70267ADF</NID>
-              <NAME>sceUtilityGetNetParamLatestID</NAME>
+              <NAME>sceUtility_70267ADF</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xECE1D3E5</NID>
-              <NAME>sceUtilityGetNetParamLatestID</NAME>
+              <NAME>sceUtility_ECE1D3E5</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xEF3582B2</NID>
-              <NAME>sceUtilityGetNetParamLatestID</NAME>
+              <NAME>sceUtility_EF3582B2</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x0251B134</NID>
@@ -66355,7 +66355,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3567BB98</NID>
-              <NAME>vshMgVideoGetLicenseInfo</NAME>
+              <NAME>sceVshBridge_61DBA9D5</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x36DD1660</NID>
@@ -67459,7 +67459,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7F7BD4BB</NID>
-              <NAME>vsh_7F7BD4BB</NAME>
+              <NAME>vsh_824EB801</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x80B3A83F</NID>
