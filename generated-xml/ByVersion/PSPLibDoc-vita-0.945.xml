@@ -5500,7 +5500,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xFABD21E5</NID>
-              <NAME>LoadExecForKernel_FABD21E5</NAME>
+              <NAME>sceKernelRegisterUmdReplacePermit</NAME>
             </FUNCTION>
           </FUNCTIONS>
           <VARIABLES>
@@ -5838,11 +5838,11 @@
           <FUNCTIONS>
             <FUNCTION>
               <NID>0x102DC8AF</NID>
-              <NAME>sceMesgd_driver_102DC8AF</NAME>
+              <NAME>sceMesgdCutMessageBody</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xADD0CB66</NID>
-              <NAME>sceMesgd_driver_ADD0CB66</NAME>
+              <NAME>sceMesgdCutMessageBodyByPolling</NAME>
             </FUNCTION>
           </FUNCTIONS>
           <VARIABLES/>
@@ -6756,7 +6756,7 @@
           <FUNCTIONS>
             <FUNCTION>
               <NID>0xF013F8BF</NID>
-              <NAME>sceDdrdb_F013F8BF</NAME>
+              <NAME>sceNpDrmPackageSigvry</NAME>
             </FUNCTION>
           </FUNCTIONS>
           <VARIABLES/>

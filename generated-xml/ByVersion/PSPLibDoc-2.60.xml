@@ -3771,7 +3771,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0C391E9F</NID>
-              <NAME>sceNetIfhandle_driver_0C391E9F</NAME>
+              <NAME>_sce_pspnet_arch_malloc_init</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x0FB8AE0D</NID>
@@ -3803,7 +3803,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x29ED84C5</NID>
-              <NAME>sceNetIfhandle_driver_29ED84C5</NAME>
+              <NAME>_sce_pspnet_arch_malloc_term</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x30602CE9</NID>
@@ -3982,7 +3982,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0C391E9F</NID>
-              <NAME>sceNetIfhandle_lib_0C391E9F</NAME>
+              <NAME>_sce_pspnet_arch_malloc_init</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x0FB8AE0D</NID>
@@ -4002,7 +4002,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x29ED84C5</NID>
-              <NAME>sceNetIfhandle_lib_29ED84C5</NAME>
+              <NAME>_sce_pspnet_arch_malloc_term</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x30602CE9</NID>
@@ -5481,7 +5481,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9B6045FA</NID>
-              <NAME>sceVshLftvMw_9B6045FA</NAME>
+              <NAME>EasyRegUtil_essid2wep</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xA39AF99E</NID>
@@ -6416,7 +6416,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA909F2AE</NID>
-              <NAME>sceHttp_A909F2AE</NAME>
+              <NAME>_sceHttpSetTransactionLogCallback</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xB0257723</NID>
@@ -8547,7 +8547,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x11412288</NID>
-              <NAME>LoadExecForKernel_11412288</NAME>
+              <NAME>sceKernelRegisterUmdReplacePermit</NAME>
             </FUNCTION>
           </FUNCTIONS>
           <VARIABLES/>
@@ -8603,27 +8603,27 @@
           <FUNCTIONS>
             <FUNCTION>
               <NID>0x1EDFD6BB</NID>
-              <NAME>sceMcctrl_1EDFD6BB</NAME>
+              <NAME>scePSPDnasBBClientAuth1</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x3EF531DB</NID>
-              <NAME>sceMcctrl_3EF531DB</NAME>
+              <NAME>scePSPDnasBBClientInit</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x61550814</NID>
-              <NAME>sceMcctrl_61550814</NAME>
+              <NAME>scePSPDnasBBClientDecResult</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x7CAC25B2</NID>
-              <NAME>sceMcctrl_7CAC25B2</NAME>
+              <NAME>scePSPDnasBBClientAuth2</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x877CD3A5</NID>
-              <NAME>sceMcctrl_877CD3A5</NAME>
+              <NAME>scePSPDnasBBClientShutdown</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x9618EE57</NID>
-              <NAME>sceMcctrl_9618EE57</NAME>
+              <NAME>scePSPDnasBBClientCalcResultBufferSize</NAME>
             </FUNCTION>
           </FUNCTIONS>
           <VARIABLES/>
@@ -9504,11 +9504,11 @@
           <FUNCTIONS>
             <FUNCTION>
               <NID>0x102DC8AF</NID>
-              <NAME>sceMesgd_driver_102DC8AF</NAME>
+              <NAME>sceMesgdCutMessageBody</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xADD0CB66</NID>
-              <NAME>sceMesgd_driver_ADD0CB66</NAME>
+              <NAME>sceMesgdCutMessageBodyByPolling</NAME>
             </FUNCTION>
           </FUNCTIONS>
           <VARIABLES/>
@@ -9604,7 +9604,7 @@
           <FUNCTIONS>
             <FUNCTION>
               <NID>0x016A843B</NID>
-              <NAME>sceMgr_driver_016A843B</NAME>
+              <NAME>sceMgrMSKeyForPB</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x02F7AB01</NID>
@@ -9660,7 +9660,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3EE1140B</NID>
-              <NAME>sceMgr_driver_3EE1140B</NAME>
+              <NAME>sceMgrMSKeyForREC</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x4985A5A8</NID>
@@ -10638,7 +10638,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5AC68A41</NID>
-              <NAME>sceMpeg_5AC68A41</NAME>
+              <NAME>sceMpegQueryRemainPESpacketNum</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x769BEBB6</NID>
@@ -11231,11 +11231,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0D0F5D23</NID>
-              <NAME>music_common_0D0F5D23</NAME>
+              <NAME>_ZN16MusicCommonMedia17MSMediaPowerSaver3finEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x1BD3F78E</NID>
-              <NAME>music_common_1BD3F78E</NAME>
+              <NAME>_ZN16MusicCommonMedia19Http_FileParserBase11setPathInfoEPKN9MusicUtil8PathInfoE</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x1BF4D165</NID>
@@ -11255,7 +11255,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2650B4C5</NID>
-              <NAME>music_common_2650B4C5</NAME>
+              <NAME>_ZNK16MusicCommonMedia17Ms_FileParserBase8isOpenedEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x266E7951</NID>
@@ -11291,7 +11291,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3B1DDE2B</NID>
-              <NAME>music_common_3B1DDE2B</NAME>
+              <NAME>_ZNK16MusicCommonMedia17Ms_FileParserBase11getFileSizeEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x3E2ED53D</NID>
@@ -11303,7 +11303,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x469373C5</NID>
-              <NAME>music_common_469373C5</NAME>
+              <NAME>_ZN16MusicCommonMedia17Ms_FileParserBase13releaseBufferEPvRNS_20CommonMediaErrorCodeE</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x4979245D</NID>
@@ -11331,7 +11331,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x55F1B860</NID>
-              <NAME>music_common_55F1B860</NAME>
+              <NAME>_ZN16MusicCommonMedia17Ms_FileParserBase8openFileEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x575CEC09</NID>
@@ -11367,7 +11367,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x768D326E</NID>
-              <NAME>music_common_768D326E</NAME>
+              <NAME>_ZN16MusicCommonMedia19Http_FileParserBase9closeFileEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x780357F2</NID>
@@ -11379,15 +11379,15 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7C3D8FE0</NID>
-              <NAME>music_common_7C3D8FE0</NAME>
+              <NAME>_ZN16MusicCommonMedia17Ms_FileParserBaseC1EPKN9MusicUtil8PathInfoEiib</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x7CCAB1CE</NID>
-              <NAME>music_common_7CCAB1CE</NAME>
+              <NAME>_ZN16MusicCommonMedia19Http_FileParserBaseC1EPKN9MusicUtil8PathInfoEiib</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x7DBFD08B</NID>
-              <NAME>music_common_7DBFD08B</NAME>
+              <NAME>_ZN16MusicCommonMedia17Ms_FileParserBaseD2Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x8336BB49</NID>
@@ -11403,7 +11403,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8442A3B0</NID>
-              <NAME>music_common_8442A3B0</NAME>
+              <NAME>_ZN16MusicCommonMedia19Http_FileParserBase8openFileEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x867A32D8</NID>
@@ -11411,7 +11411,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x89CDD289</NID>
-              <NAME>music_common_89CDD289</NAME>
+              <NAME>_ZN16MusicCommonMedia17Ms_FileParserBase9closeFileEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x907343F3</NID>
@@ -11443,7 +11443,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9F1B5B95</NID>
-              <NAME>music_common_9F1B5B95</NAME>
+              <NAME>_ZN7PspCast9RssParserC1EPN16MusicCommonMedia27CommonMediaFileParserBaseIFE</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xA0472F68</NID>
@@ -11455,11 +11455,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA507007E</NID>
-              <NAME>music_common_A507007E</NAME>
+              <NAME>_ZN16MusicCommonMedia17Ms_FileParserBaseC2EPKN9MusicUtil8PathInfoEiibii</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xA5ED9F3D</NID>
-              <NAME>music_common_A5ED9F3D</NAME>
+              <NAME>_ZN16MusicCommonMedia17Ms_FileParserBaseC1EPKN9MusicUtil8PathInfoEiibii</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xAD4A8D7D</NID>
@@ -11467,7 +11467,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xAE08C566</NID>
-              <NAME>music_common_AE08C566</NAME>
+              <NAME>_ZN16MusicCommonMedia17Ms_FileParserBase11setPathInfoEPKN9MusicUtil8PathInfoE</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xAF19050F</NID>
@@ -11491,7 +11491,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xBE06733A</NID>
-              <NAME>music_common_BE06733A</NAME>
+              <NAME>_ZN16MusicCommonMedia19Http_FileParserBaseC1EPKN9MusicUtil8PathInfoEiibii</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xC65931C4</NID>
@@ -11499,7 +11499,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xCC674C55</NID>
-              <NAME>music_common_CC674C55</NAME>
+              <NAME>_ZN16MusicCommonMedia17Ms_FileParserBaseD1Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xD0ED88F8</NID>
@@ -11539,11 +11539,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE0EB40AC</NID>
-              <NAME>music_common_E0EB40AC</NAME>
+              <NAME>_ZNK16MusicCommonMedia17Ms_FileParserBase11getPathInfoEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xE79F4C9B</NID>
-              <NAME>music_common_E79F4C9B</NAME>
+              <NAME>_ZN16MusicCommonMedia17MSMediaPowerSaver11getInstanceEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xE94CD2CD</NID>
@@ -11555,7 +11555,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF1645B63</NID>
-              <NAME>music_common_F1645B63</NAME>
+              <NAME>_ZN16MusicCommonMedia19Http_FileParserBaseD1Ev</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xF1FD2E7C</NID>
@@ -11563,7 +11563,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF6EAB2FA</NID>
-              <NAME>music_common_F6EAB2FA</NAME>
+              <NAME>_ZN16MusicCommonMedia17MSMediaPowerSaver4initEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xF97B96B0</NID>
@@ -12030,7 +12030,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x125D89FA</NID>
-              <NAME>sceHVNetfront_Module_125D89FA</NAME>
+              <NAME>TContentCoreSpec_SetContentLength</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x12AE9009</NID>
@@ -12110,7 +12110,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1702E191</NID>
-              <NAME>sceHVNetfront_Module_1702E191</NAME>
+              <NAME>THTTPCookies_SaveEntries</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x1794F669</NID>
@@ -12330,7 +12330,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2CCCD8B0</NID>
-              <NAME>sceHVNetfront_Module_2CCCD8B0</NAME>
+              <NAME>TContentCoreSpec_SetOriginLength</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x2CEB5C59</NID>
@@ -12514,7 +12514,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3D7406F0</NID>
-              <NAME>sceHVNetfront_Module_3D7406F0</NAME>
+              <NAME>NFWrap_PointedInfo</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x3D7606EA</NID>
@@ -12574,7 +12574,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4370F699</NID>
-              <NAME>sceHVNetfront_Module_4370F699</NAME>
+              <NAME>MIMEInfo_IDToInfo</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x43BDE443</NID>
@@ -12610,7 +12610,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x45AC12ED</NID>
-              <NAME>sceHVNetfront_Module_45AC12ED</NAME>
+              <NAME>TContentCoreSpec_SetContent</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x4681A961</NID>
@@ -12650,7 +12650,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x48F86618</NID>
-              <NAME>sceHVNetfront_Module_48F86618</NAME>
+              <NAME>MIMEInfo_IDToCS</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x495CE47E</NID>
@@ -12734,7 +12734,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x51CAE7B4</NID>
-              <NAME>sceHVNetfront_Module_51CAE7B4</NAME>
+              <NAME>TContentCoreSpec_Copy</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x523DD19F</NID>
@@ -12902,7 +12902,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5E44B688</NID>
-              <NAME>sceHVNetfront_Module_5E44B688</NAME>
+              <NAME>TContentCoreSpec_SetCertList</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x5ECEBC07</NID>
@@ -13018,7 +13018,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6CA88BC3</NID>
-              <NAME>sceHVNetfront_Module_6CA88BC3</NAME>
+              <NAME>TContentSpec_ChangeCoreSpec</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x6D4EE418</NID>
@@ -13154,7 +13154,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x78E29B62</NID>
-              <NAME>sceHVNetfront_Module_78E29B62</NAME>
+              <NAME>TContentSpec_DetermineMIMEType</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x794DB63E</NID>
@@ -13162,7 +13162,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7A41AD6E</NID>
-              <NAME>sceHVNetfront_Module_7A41AD6E</NAME>
+              <NAME>TContentDeterminer_Tidy</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x7A785747</NID>
@@ -13186,7 +13186,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x7C5BAB1D</NID>
-              <NAME>sceHVNetfront_Module_7C5BAB1D</NAME>
+              <NAME>TContentCoreSpec_SetHeader</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x7C762DEC</NID>
@@ -13274,7 +13274,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x84212B7D</NID>
-              <NAME>sceHVNetfront_Module_84212B7D</NAME>
+              <NAME>TContentDeterminer_Progress</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x84BDA560</NID>
@@ -13302,7 +13302,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x86F90291</NID>
-              <NAME>sceHVNetfront_Module_86F90291</NAME>
+              <NAME>TContentSpec_SetChannelState</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x876375DE</NID>
@@ -13374,7 +13374,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8D3E0625</NID>
-              <NAME>sceHVNetfront_Module_8D3E0625</NAME>
+              <NAME>TContentDeterminer_Start</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x8E9CAD4A</NID>
@@ -13698,7 +13698,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xAA3634F4</NID>
-              <NAME>sceHVNetfront_Module_AA3634F4</NAME>
+              <NAME>TContentCoreSpec_SetCurrentLength</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xAAF146AE</NID>
@@ -13858,7 +13858,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB71657D5</NID>
-              <NAME>sceHVNetfront_Module_B71657D5</NAME>
+              <NAME>ContentDeterminer_Initialize</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xB71993AE</NID>
@@ -14034,7 +14034,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC9B744B4</NID>
-              <NAME>sceHVNetfront_Module_C9B744B4</NAME>
+              <NAME>ContentDeterminer_Finalize</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xC9E7CE15</NID>
@@ -14058,7 +14058,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xCB726F9E</NID>
-              <NAME>sceHVNetfront_Module_CB726F9E</NAME>
+              <NAME>TContentCoreSpec_Expires</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xCC137D18</NID>
@@ -14110,7 +14110,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD3206B42</NID>
-              <NAME>sceHVNetfront_Module_D3206B42</NAME>
+              <NAME>NFWrap_GetBrowserHTTPTemplate</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xD33B0FB2</NID>
@@ -14254,7 +14254,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE1B41D47</NID>
-              <NAME>sceHVNetfront_Module_E1B41D47</NAME>
+              <NAME>MIMEInfo_IDFindByX</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xE2030681</NID>
@@ -14274,7 +14274,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE31B0CF8</NID>
-              <NAME>sceHVNetfront_Module_E31B0CF8</NAME>
+              <NAME>TContentCoreSpec_Time</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xE330BB9F</NID>
@@ -14338,7 +14338,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE992C60B</NID>
-              <NAME>sceHVNetfront_Module_E992C60B</NAME>
+              <NAME>TContentCoreSpec_SetExpiresX</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xEA8FFAF4</NID>
@@ -14410,7 +14410,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xEEA26996</NID>
-              <NAME>sceHVNetfront_Module_EEA26996</NAME>
+              <NAME>TContentCoreSpec_SetTime</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xEECC58C1</NID>
@@ -14446,7 +14446,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xEFDFDF36</NID>
-              <NAME>sceHVNetfront_Module_EFDFDF36</NAME>
+              <NAME>THTTPCookies_LoadEntries</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xF0614C11</NID>
@@ -14466,7 +14466,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF2D8CC12</NID>
-              <NAME>sceHVNetfront_Module_F2D8CC12</NAME>
+              <NAME>MIMEInfo_IDIsX</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xF2D9F9FD</NID>
@@ -14482,7 +14482,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF3EAE3EF</NID>
-              <NAME>sceHVNetfront_Module_F3EAE3EF</NAME>
+              <NAME>TContentCoreSpec_SetFlag</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xF45546DA</NID>
@@ -14526,7 +14526,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xFA39DAA2</NID>
-              <NAME>sceHVNetfront_Module_FA39DAA2</NAME>
+              <NAME>Content_NewNullContentSpec</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xFAB16895</NID>
@@ -23384,7 +23384,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8DA79EB0</NID>
-              <NAME>sceNet_lib_8DA79EB0</NAME>
+              <NAME>sceNetConfig80211SetGrpKey</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x8E798A2F</NID>
@@ -23408,7 +23408,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xAB375964</NID>
-              <NAME>sceNet_lib_AB375964</NAME>
+              <NAME>sceNetConfig80211SetPwkKey</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xB5CE388A</NID>
@@ -23452,7 +23452,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xEB38431E</NID>
-              <NAME>sceNet_lib_EB38431E</NAME>
+              <NAME>sceNetConfig80211GetScanJoiningBSS</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xEF097716</NID>
@@ -23679,19 +23679,19 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x015A8A64</NID>
-              <NAME>sceNetAdhocAuth_driver_015A8A64</NAME>
+              <NAME>_sce_pspnet_adhoc_gmcrypt_decrypt</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x312BD812</NID>
-              <NAME>sceNetAdhocAuth_driver_312BD812</NAME>
+              <NAME>_sce_pspnet_adhoc_gmcrypt_create_session_key</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x72AAC6D3</NID>
-              <NAME>sceNetAdhocAuth_driver_72AAC6D3</NAME>
+              <NAME>_sce_pspnet_adhoc_gmcrypt_set_session_key</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xAAB06250</NID>
-              <NAME>sceNetAdhocAuth_driver_AAB06250</NAME>
+              <NAME>_sce_pspnet_adhoc_gmcrypt_encrypt</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xCF4D9BED</NID>
@@ -23742,19 +23742,19 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x015A8A64</NID>
-              <NAME>sceNetAdhocAuth_lib_015A8A64</NAME>
+              <NAME>_sce_pspnet_adhoc_gmcrypt_decrypt</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x312BD812</NID>
-              <NAME>sceNetAdhocAuth_lib_312BD812</NAME>
+              <NAME>_sce_pspnet_adhoc_gmcrypt_create_session_key</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x72AAC6D3</NID>
-              <NAME>sceNetAdhocAuth_lib_72AAC6D3</NAME>
+              <NAME>_sce_pspnet_adhoc_gmcrypt_set_session_key</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xAAB06250</NID>
-              <NAME>sceNetAdhocAuth_lib_AAB06250</NAME>
+              <NAME>_sce_pspnet_adhoc_gmcrypt_encrypt</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xCF4D9BED</NID>
@@ -26460,7 +26460,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2F3B7611</NID>
-              <NAME>SysMemForKernel_2F3B7611</NAME>
+              <NAME>sceKernelGetMemBlocksInfo_Debug</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x3905D956</NID>
@@ -29577,11 +29577,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x77E6C03A</NID>
-              <NAME>sceUmdMan_driver_77E6C03A</NAME>
+              <NAME>sceUmdManRegisterGetPfiInDVD</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xA869CAB3</NID>
-              <NAME>sceUmdMan_driver_A869CAB3</NAME>
+              <NAME>sceUmdManUnRegisterGetPfiInDVD</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x0DC8D26D</NID>

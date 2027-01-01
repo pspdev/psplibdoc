@@ -3342,7 +3342,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0C391E9F</NID>
-              <NAME>sceNetIfhandle_driver_0C391E9F</NAME>
+              <NAME>_sce_pspnet_arch_malloc_init</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x0FB8AE0D</NID>
@@ -3374,7 +3374,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x29ED84C5</NID>
-              <NAME>sceNetIfhandle_driver_29ED84C5</NAME>
+              <NAME>_sce_pspnet_arch_malloc_term</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x30602CE9</NID>
@@ -3553,7 +3553,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0C391E9F</NID>
-              <NAME>sceNetIfhandle_lib_0C391E9F</NAME>
+              <NAME>_sce_pspnet_arch_malloc_init</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x0FB8AE0D</NID>
@@ -3573,7 +3573,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x29ED84C5</NID>
-              <NAME>sceNetIfhandle_lib_29ED84C5</NAME>
+              <NAME>_sce_pspnet_arch_malloc_term</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x30602CE9</NID>
@@ -6320,11 +6320,11 @@
           <FUNCTIONS>
             <FUNCTION>
               <NID>0x102DC8AF</NID>
-              <NAME>sceMesgd_driver_102DC8AF</NAME>
+              <NAME>sceMesgdCutMessageBody</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xADD0CB66</NID>
-              <NAME>sceMesgd_driver_ADD0CB66</NAME>
+              <NAME>sceMesgdCutMessageBodyByPolling</NAME>
             </FUNCTION>
           </FUNCTIONS>
           <VARIABLES/>
@@ -6420,7 +6420,7 @@
           <FUNCTIONS>
             <FUNCTION>
               <NID>0x016A843B</NID>
-              <NAME>sceMgr_driver_016A843B</NAME>
+              <NAME>sceMgrMSKeyForPB</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x02F7AB01</NID>
@@ -6476,7 +6476,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3EE1140B</NID>
-              <NAME>sceMgr_driver_3EE1140B</NAME>
+              <NAME>sceMgrMSKeyForREC</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x4985A5A8</NID>
@@ -16797,7 +16797,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2F3B7611</NID>
-              <NAME>SysMemForKernel_2F3B7611</NAME>
+              <NAME>sceKernelGetMemBlocksInfo_Debug</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x3905D956</NID>

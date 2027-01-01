@@ -7209,7 +7209,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA5ECA6E3</NID>
-              <NAME>LoadExecForKernel_A5ECA6E3</NAME>
+              <NAME>sceKernelRegisterUmdReplacePermit</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xA6658F10</NID>
@@ -7615,11 +7615,11 @@
           <FUNCTIONS>
             <FUNCTION>
               <NID>0x102DC8AF</NID>
-              <NAME>sceMesgd_driver_102DC8AF</NAME>
+              <NAME>sceMesgdCutMessageBody</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xADD0CB66</NID>
-              <NAME>sceMesgd_driver_ADD0CB66</NAME>
+              <NAME>sceMesgdCutMessageBodyByPolling</NAME>
             </FUNCTION>
           </FUNCTIONS>
           <VARIABLES/>
@@ -8557,7 +8557,7 @@
           <FUNCTIONS>
             <FUNCTION>
               <NID>0xF013F8BF</NID>
-              <NAME>sceDdrdb_F013F8BF</NAME>
+              <NAME>sceNpDrmPackageSigvry</NAME>
             </FUNCTION>
           </FUNCTIONS>
           <VARIABLES/>
@@ -8634,7 +8634,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xAE6DD68C</NID>
-              <NAME>sceOpenPSID_AE6DD68C</NAME>
+              <NAME>sceOpenPSIDGetM1WithDiscID</NAME>
             </FUNCTION>
           </FUNCTIONS>
           <VARIABLES/>

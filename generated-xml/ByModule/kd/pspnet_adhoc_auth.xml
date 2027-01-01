@@ -1056,7 +1056,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x015A8A64</NID>
-              <NAME>sceNetAdhocAuth_driver_015A8A64</NAME>
+              <NAME>_sce_pspnet_adhoc_gmcrypt_decrypt</NAME>
               <VERSIONS>
                 <VERSION>1.50</VERSION>
                 <VERSION>1.51</VERSION>
@@ -1170,7 +1170,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x312BD812</NID>
-              <NAME>sceNetAdhocAuth_driver_312BD812</NAME>
+              <NAME>_sce_pspnet_adhoc_gmcrypt_create_session_key</NAME>
               <VERSIONS>
                 <VERSION>1.50</VERSION>
                 <VERSION>1.51</VERSION>
@@ -1284,7 +1284,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x72AAC6D3</NID>
-              <NAME>sceNetAdhocAuth_driver_72AAC6D3</NAME>
+              <NAME>_sce_pspnet_adhoc_gmcrypt_set_session_key</NAME>
               <VERSIONS>
                 <VERSION>1.50</VERSION>
                 <VERSION>1.51</VERSION>
@@ -1398,7 +1398,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xAAB06250</NID>
-              <NAME>sceNetAdhocAuth_driver_AAB06250</NAME>
+              <NAME>_sce_pspnet_adhoc_gmcrypt_encrypt</NAME>
               <VERSIONS>
                 <VERSION>1.50</VERSION>
                 <VERSION>1.51</VERSION>
@@ -2673,7 +2673,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x015A8A64</NID>
-              <NAME>sceNetAdhocAuth_lib_015A8A64</NAME>
+              <NAME>_sce_pspnet_adhoc_gmcrypt_decrypt</NAME>
               <VERSIONS>
                 <VERSION>1.50</VERSION>
                 <VERSION>1.51</VERSION>
@@ -2787,7 +2787,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x312BD812</NID>
-              <NAME>sceNetAdhocAuth_lib_312BD812</NAME>
+              <NAME>_sce_pspnet_adhoc_gmcrypt_create_session_key</NAME>
               <VERSIONS>
                 <VERSION>1.50</VERSION>
                 <VERSION>1.51</VERSION>
@@ -2901,7 +2901,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x72AAC6D3</NID>
-              <NAME>sceNetAdhocAuth_lib_72AAC6D3</NAME>
+              <NAME>_sce_pspnet_adhoc_gmcrypt_set_session_key</NAME>
               <VERSIONS>
                 <VERSION>1.50</VERSION>
                 <VERSION>1.51</VERSION>
@@ -3015,7 +3015,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xAAB06250</NID>
-              <NAME>sceNetAdhocAuth_lib_AAB06250</NAME>
+              <NAME>_sce_pspnet_adhoc_gmcrypt_encrypt</NAME>
               <VERSIONS>
                 <VERSION>1.50</VERSION>
                 <VERSION>1.51</VERSION>

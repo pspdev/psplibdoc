@@ -2390,7 +2390,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x10089E13</NID>
-              <NAME>sceUmdMan_driver_10089E13</NAME>
+              <NAME>sceUmdManSignalSemaCmdSeq</NAME>
               <VERSIONS>
                 <VERSION>1.03</VERSION>
               </VERSIONS>
@@ -2404,7 +2404,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x43AA300A</NID>
-              <NAME>sceUmdMan_driver_43AA300A</NAME>
+              <NAME>sceUmdManWaitSemaCmdSeq</NAME>
               <VERSIONS>
                 <VERSION>1.03</VERSION>
               </VERSIONS>
@@ -2418,7 +2418,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x77E6C03A</NID>
-              <NAME>sceUmdMan_driver_77E6C03A</NAME>
+              <NAME>sceUmdManRegisterGetPfiInDVD</NAME>
               <VERSIONS>
                 <VERSION>1.03</VERSION>
                 <VERSION>1.50</VERSION>
@@ -2456,7 +2456,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA869CAB3</NID>
-              <NAME>sceUmdMan_driver_A869CAB3</NAME>
+              <NAME>sceUmdManUnRegisterGetPfiInDVD</NAME>
               <VERSIONS>
                 <VERSION>1.03</VERSION>
                 <VERSION>1.50</VERSION>
@@ -3557,7 +3557,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x0232D763</NID>
-              <NAME>sceUmdMan_driver_0232D763</NAME>
+              <NAME>sceUmdManRegisterGetPfiInDVD</NAME>
               <VERSIONS>
                 <VERSION>3.70</VERSION>
                 <VERSION>3.71</VERSION>
@@ -4157,7 +4157,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD5946B7A</NID>
-              <NAME>sceUmdMan_driver_D5946B7A</NAME>
+              <NAME>sceUmdManUnRegisterGetPfiInDVD</NAME>
               <VERSIONS>
                 <VERSION>3.70</VERSION>
                 <VERSION>3.71</VERSION>
@@ -4716,7 +4716,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9548FB57</NID>
-              <NAME>sceUmdMan_driver_9548FB57</NAME>
+              <NAME>sceUmdManRegisterGetPfiInDVD</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -4806,7 +4806,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC81E7B49</NID>
-              <NAME>sceUmdMan_driver_C81E7B49</NAME>
+              <NAME>sceUmdManUnRegisterGetPfiInDVD</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -5433,7 +5433,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xAB1599A5</NID>
-              <NAME>sceUmdMan_driver_AB1599A5</NAME>
+              <NAME>sceUmdManUnRegisterGetPfiInDVD</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -5554,7 +5554,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC671918D</NID>
-              <NAME>sceUmdMan_driver_C671918D</NAME>
+              <NAME>sceUmdManRegisterGetPfiInDVD</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -5793,7 +5793,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2A274987</NID>
-              <NAME>sceUmdMan_driver_2A274987</NAME>
+              <NAME>sceUmdManUnRegisterGetPfiInDVD</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -6065,7 +6065,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB27D1C6E</NID>
-              <NAME>sceUmdMan_driver_B27D1C6E</NAME>
+              <NAME>sceUmdManRegisterGetPfiInDVD</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -6651,7 +6651,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6717D515</NID>
-              <NAME>sceUmdMan_driver_6717D515</NAME>
+              <NAME>sceUmdManUnRegisterGetPfiInDVD</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -7239,7 +7239,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF9D56FA5</NID>
-              <NAME>sceUmdMan_driver_F9D56FA5</NAME>
+              <NAME>sceUmdManRegisterGetPfiInDVD</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -7302,7 +7302,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x15454D33</NID>
-              <NAME>sceUmdMan_driver_15454D33</NAME>
+              <NAME>sceUmdManRegisterGetPfiInDVD</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -7407,7 +7407,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x51AA66EB</NID>
-              <NAME>sceUmdMan_driver_51AA66EB</NAME>
+              <NAME>sceUmdManUnRegisterGetPfiInDVD</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -7848,7 +7848,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x282BF013</NID>
-              <NAME>sceUmdMan_driver_282BF013</NAME>
+              <NAME>sceUmdManUnRegisterGetPfiInDVD</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -8298,7 +8298,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xDED2FB98</NID>
-              <NAME>sceUmdMan_driver_DED2FB98</NAME>
+              <NAME>sceUmdManRegisterGetPfiInDVD</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -8578,7 +8578,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x435F2DCB</NID>
-              <NAME>sceUmdMan_driver_435F2DCB</NAME>
+              <NAME>sceUmdManRegisterGetPfiInDVD</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -8773,7 +8773,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6FCF64AF</NID>
-              <NAME>sceUmdMan_driver_6FCF64AF</NAME>
+              <NAME>sceUmdManUnRegisterGetPfiInDVD</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -9319,7 +9319,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3A6DE7D6</NID>
-              <NAME>sceUmdMan_driver_3A6DE7D6</NAME>
+              <NAME>sceUmdManRegisterGetPfiInDVD</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -9383,7 +9383,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x57FDAC38</NID>
-              <NAME>sceUmdMan_driver_57FDAC38</NAME>
+              <NAME>sceUmdManUnRegisterGetPfiInDVD</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>

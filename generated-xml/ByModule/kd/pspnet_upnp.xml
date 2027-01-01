@@ -95,7 +95,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x4403D9E7</NID>
-              <NAME>sceNetStun_4403D9E7</NAME>
+              <NAME>sceNetStunStop</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -344,7 +344,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xEBF3C24D</NID>
-              <NAME>sceNetStun_EBF3C24D</NAME>
+              <NAME>sceNetStunStart</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -516,7 +516,7 @@
           <FUNCTIONS>
             <FUNCTION>
               <NID>0x1038E77A</NID>
-              <NAME>sceNetUpnp_1038E77A</NAME>
+              <NAME>sceNetUpnpGetAllInfo</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -599,7 +599,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x27045362</NID>
-              <NAME>sceNetUpnp_27045362</NAME>
+              <NAME>sceNetUpnpGetNatInfo</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -682,7 +682,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3432B2E5</NID>
-              <NAME>sceNetUpnp_3432B2E5</NAME>
+              <NAME>sceNetUpnpStart</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -765,7 +765,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3E32ED9E</NID>
-              <NAME>sceNetUpnp_3E32ED9E</NAME>
+              <NAME>sceNetUpnpStop</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -848,7 +848,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x540491EF</NID>
-              <NAME>sceNetUpnp_540491EF</NAME>
+              <NAME>sceNetUpnpTerm</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -931,7 +931,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x74A51211</NID>
-              <NAME>sceNetUpnp_74A51211</NAME>
+              <NAME>sceNetUpnpDelHandler</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -1014,7 +1014,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8513C6D1</NID>
-              <NAME>sceNetUpnp_8513C6D1</NAME>
+              <NAME>sceNetUpnpAddHandler</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -1097,7 +1097,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC3A35217</NID>
-              <NAME>sceNetUpnp_C3A35217</NAME>
+              <NAME>sceNetUpnpGetState</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -1180,7 +1180,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xE24220B5</NID>
-              <NAME>sceNetUpnp_E24220B5</NAME>
+              <NAME>sceNetUpnpInit</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -1263,7 +1263,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xEAF1C841</NID>
-              <NAME>sceNetUpnp_EAF1C841</NAME>
+              <NAME>sceNetUpnpIsStarted</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -1346,7 +1346,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xFDA78483</NID>
-              <NAME>sceNetUpnp_FDA78483</NAME>
+              <NAME>sceNetUpnpStartInternal</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
