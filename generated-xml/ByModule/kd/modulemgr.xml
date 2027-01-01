@@ -255,7 +255,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x29DAA63F</NID>
-              <NAME>InitForKernel_48348387</NAME>
+              <NAME>sceKernelInitDiscImage</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -510,7 +510,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8F33FF1B</NID>
-              <NAME>InitForKernel_8F33FF1B</NAME>
+              <NAME>sceKernelInitLptSummary</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -805,7 +805,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2213275D</NID>
-              <NAME>InitForKernel_48348387</NAME>
+              <NAME>sceKernelInitDiscImage</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -837,7 +837,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD27F8E3E</NID>
-              <NAME>InitForKernel_D27F8E3E</NAME>
+              <NAME>sceKernelInitLptSummary</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -1084,7 +1084,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA18A4A8B</NID>
-              <NAME>InitForKernel_48348387</NAME>
+              <NAME>sceKernelInitDiscImage</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -2764,7 +2764,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2BE4807D</NID>
-              <NAME>ModuleMgrForKernel_2BE4807D</NAME>
+              <NAME>sceKernelStopUnloadSelfModuleWithStatus</NAME>
               <VERSIONS>
                 <VERSION>2.70</VERSION>
                 <VERSION>2.71</VERSION>
@@ -2835,7 +2835,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1B91F6EC</NID>
-              <NAME>ModuleMgrForKernel_1B91F6EC</NAME>
+              <NAME>sceKernelLoadModuleForLoadExecVSHDiscEmu</NAME>
               <VERSIONS>
                 <VERSION>3.50</VERSION>
                 <VERSION>3.51</VERSION>
@@ -3038,7 +3038,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x61129E61</NID>
-              <NAME>ModuleMgrForKernel_2BE4807D</NAME>
+              <NAME>sceKernelStopUnloadSelfModuleWithStatus</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -3146,7 +3146,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB4173233</NID>
-              <NAME>ModuleMgrForKernel_1B91F6EC</NAME>
+              <NAME>sceKernelLoadModuleForLoadExecVSHDiscEmu</NAME>
               <VERSIONS>
                 <VERSION>3.80</VERSION>
                 <VERSION>3.90</VERSION>
@@ -3292,7 +3292,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x051682F6</NID>
-              <NAME>ModuleMgrForKernel_1B91F6EC</NAME>
+              <NAME>sceKernelLoadModuleForLoadExecVSHDiscEmu</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -3776,7 +3776,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF89936FD</NID>
-              <NAME>ModuleMgrForKernel_2BE4807D</NAME>
+              <NAME>sceKernelStopUnloadSelfModuleWithStatus</NAME>
               <VERSIONS>
                 <VERSION>3.95</VERSION>
                 <VERSION>3.96</VERSION>
@@ -4057,7 +4057,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x914EFF06</NID>
-              <NAME>ModuleMgrForKernel_2BE4807D</NAME>
+              <NAME>sceKernelStopUnloadSelfModuleWithStatus</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -4161,7 +4161,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xEF73549A</NID>
-              <NAME>ModuleMgrForKernel_1B91F6EC</NAME>
+              <NAME>sceKernelLoadModuleForLoadExecVSHDiscEmu</NAME>
               <VERSIONS>
                 <VERSION>4.20</VERSION>
                 <VERSION>4.21</VERSION>
@@ -4333,7 +4333,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3BBEEE95</NID>
-              <NAME>ModuleMgrForKernel_1B91F6EC</NAME>
+              <NAME>sceKernelLoadModuleForLoadExecVSHDiscEmu</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -4739,7 +4739,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD7DDBD55</NID>
-              <NAME>ModuleMgrForKernel_2BE4807D</NAME>
+              <NAME>sceKernelStopUnloadSelfModuleWithStatus</NAME>
               <VERSIONS>
                 <VERSION>5.00</VERSION>
                 <VERSION>5.01</VERSION>
@@ -4937,7 +4937,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x23DE5C86</NID>
-              <NAME>ModuleMgrForKernel_2BE4807D</NAME>
+              <NAME>sceKernelStopUnloadSelfModuleWithStatus</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -5161,7 +5161,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xDCD2E7D3</NID>
-              <NAME>ModuleMgrForKernel_1B91F6EC</NAME>
+              <NAME>sceKernelLoadModuleForLoadExecVSHDiscEmu</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -5553,7 +5553,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xADAE7610</NID>
-              <NAME>ModuleMgrForKernel_1B91F6EC</NAME>
+              <NAME>sceKernelLoadModuleForLoadExecVSHDiscEmu</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -5649,7 +5649,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xB9FAD518</NID>
-              <NAME>ModuleMgrForKernel_2BE4807D</NAME>
+              <NAME>sceKernelStopUnloadSelfModuleWithStatus</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -6149,7 +6149,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x455DE851</NID>
-              <NAME>ModuleMgrForKernel_2BE4807D</NAME>
+              <NAME>sceKernelStopUnloadSelfModuleWithStatus</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -6453,7 +6453,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xCC77F137</NID>
-              <NAME>ModuleMgrForKernel_1B91F6EC</NAME>
+              <NAME>sceKernelLoadModuleForLoadExecVSHDiscEmu</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -8048,7 +8048,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x853A6C16</NID>
-              <NAME>ModuleMgrForKernel_1B91F6EC</NAME>
+              <NAME>sceKernelLoadModuleForLoadExecVSHDiscEmu</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>
@@ -9512,7 +9512,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xEE6E8F49</NID>
-              <NAME>ModuleMgrForKernel_2BE4807D</NAME>
+              <NAME>sceKernelStopUnloadSelfModuleWithStatus</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>

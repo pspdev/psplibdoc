@@ -21,8 +21,8 @@ LoadExecForUser,fun,2AC9954B,sceKernelExitGameWithStatus,matching
 LoadExecForUser,fun,4AC57943,sceKernelRegisterExitCallback,matching
 LoadExecForUser,fun,BD2F1094,sceKernelLoadExec,matching
 LoadExecForUser,fun,D1FB50DC,LoadExecForUser_D1FB50DC,
-LoadExecForUser,fun,8ADA38D3,LoadExecForUser_8ADA38D3,
-LoadExecForUser,fun,362A956B,LoadExecForUser_362A956B,
+LoadExecForUser,fun,8ADA38D3,sceKernelLoadExecNpDrm,PS3 emulator
+LoadExecForUser,fun,362A956B,sceKernelSafetyCheck1,PS3 emulator
 syslib,fun,D3744BE0,module_bootstart,matching
 syslib,var,F01D73A7,module_info,matching
 syslib,var,11B97506,module_sdk_version,matching

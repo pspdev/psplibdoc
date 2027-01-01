@@ -1114,7 +1114,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x469989AD</NID>
-              <NAME>scePower_469989AD</NAME>
+              <NAME>scePowerSetClockFrequency</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -1129,7 +1129,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA85880D0</NID>
-              <NAME>scePower_A85880D0</NAME>
+              <NAME>scePowerCheckWlanCoexistenceClock</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -1524,7 +1524,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA95F20F3</NID>
-              <NAME>scePower_driver_A95F20F3</NAME>
+              <NAME>scePowerSetPllUseMask</NAME>
               <VERSIONS>
                 <VERSION>5.70</VERSION>
               </VERSIONS>
@@ -2024,7 +2024,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x5996754F</NID>
-              <NAME>scePower_driver_5996754F</NAME>
+              <NAME>scePowerSetPllUseMask</NAME>
               <VERSIONS>
                 <VERSION>6.00</VERSION>
                 <VERSION>6.10</VERSION>
@@ -2775,7 +2775,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x469989AD</NID>
-              <NAME>scePower_driver_469989AD</NAME>
+              <NAME>scePowerSetClockFrequency</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -2907,7 +2907,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x58F9A7C3</NID>
-              <NAME>scePower_driver_58F9A7C3</NAME>
+              <NAME>scePowerSetPllUseMask</NAME>
               <VERSIONS>
                 <VERSION>6.30</VERSION>
                 <VERSION>6.31</VERSION>
@@ -3684,7 +3684,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x13D7CCE4</NID>
-              <NAME>scePower_driver_13D7CCE4</NAME>
+              <NAME>scePowerSetPllUseMask</NAME>
               <VERSIONS>
                 <VERSION>6.60</VERSION>
                 <VERSION>6.61</VERSION>

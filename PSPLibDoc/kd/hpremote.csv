@@ -7,7 +7,7 @@ sceHprm,fun,444ED0B7,sceHprmUnregitserCallback,matching
 sceHprm,fun,7E69EDA4,sceHprmIsHeadphoneExist,matching
 sceHprm,fun,C7154136,sceHprmRegisterCallback,matching
 sceHprm,fun,71B5FB67,sceHprmGetHpDetect,matching
-sceHprm,fun,FD7DE6CD,sceHprm_FD7DE6CD,
+sceHprm,fun,FD7DE6CD,sceHprmUnregisterCallback,PS3 emulator
 sceHprm_driver,fun,1910B327,sceHprmPeekCurrentKey,matching
 sceHprm_driver,fun,1C5BC5A0,sceHprmInit,matching
 sceHprm_driver,fun,208DB1BD,sceHprmIsRemoteExist,matching
@@ -29,7 +29,7 @@ sceHprm_driver,fun,F04591FA,sceHprmSetIdleCancelKey,matching
 sceHprm_driver,fun,71B5FB67,sceHprmGetHpDetect,matching
 sceHprm_driver,fun,C1777D84,sceHprmGetCableType,matching
 sceHprm_driver,fun,8EC787E0,sceHprmUpdateCableType,matching
-sceHprm_driver,fun,FD7DE6CD,sceHprm_driver_FD7DE6CD,
+sceHprm_driver,fun,FD7DE6CD,sceHprmUnregisterCallback,PS3 emulator
 syslib,fun,D632ACDB,module_start,matching
 syslib,fun,2F064FA6,module_reboot_before,matching
 syslib,var,F01D73A7,module_info,matching

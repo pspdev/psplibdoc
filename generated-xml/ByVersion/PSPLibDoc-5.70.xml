@@ -4618,7 +4618,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x46EFE995</NID>
-              <NAME>sceCtrl_driver_46EFE995</NAME>
+              <NAME>sceCtrlUpdateCableTypeReq</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x4DE537E9</NID>
@@ -7199,7 +7199,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xFD7DE6CD</NID>
-              <NAME>sceHprm_FD7DE6CD</NAME>
+              <NAME>sceHprmUnregisterCallback</NAME>
             </FUNCTION>
           </FUNCTIONS>
           <VARIABLES/>
@@ -7415,7 +7415,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xFD7DE6CD</NID>
-              <NAME>sceHprm_FD7DE6CD</NAME>
+              <NAME>sceHprmUnregisterCallback</NAME>
             </FUNCTION>
           </FUNCTIONS>
           <VARIABLES/>
@@ -9188,11 +9188,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x3EAEAF22</NID>
-              <NAME>InitForKernel_48348387</NAME>
+              <NAME>sceKernelInitDiscImage</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x4A0167A5</NID>
-              <NAME>InitForKernel_4A0167A5</NAME>
+              <NAME>sceKernelInitLptSummary</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x6720C29D</NID>
@@ -14610,7 +14610,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x362A956B</NID>
-              <NAME>LoadExecForUser_362A956B</NAME>
+              <NAME>sceKernelSafetyCheck1</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x4AC57943</NID>
@@ -14618,7 +14618,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8ADA38D3</NID>
-              <NAME>LoadExecForUser_8ADA38D3</NAME>
+              <NAME>sceKernelLoadExecNpDrm</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xBD2F1094</NID>
@@ -14795,7 +14795,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x362A956B</NID>
-              <NAME>LoadExecForUser_362A956B</NAME>
+              <NAME>sceKernelSafetyCheck1</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x4AC57943</NID>
@@ -14803,7 +14803,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x8ADA38D3</NID>
-              <NAME>LoadExecForUser_8ADA38D3</NAME>
+              <NAME>sceKernelLoadExecNpDrm</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xBD2F1094</NID>
@@ -20375,7 +20375,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x23DE5C86</NID>
-              <NAME>ModuleMgrForKernel_2BE4807D</NAME>
+              <NAME>sceKernelStopUnloadSelfModuleWithStatus</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x2A9BC5FB</NID>
@@ -20503,7 +20503,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xDCD2E7D3</NID>
-              <NAME>ModuleMgrForKernel_1B91F6EC</NAME>
+              <NAME>sceKernelLoadModuleForLoadExecVSHDiscEmu</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xDDCC9529</NID>
@@ -44354,7 +44354,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA95F20F3</NID>
-              <NAME>scePower_driver_A95F20F3</NAME>
+              <NAME>scePowerSetPllUseMask</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xAA3E3459</NID>
@@ -44974,7 +44974,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA95F20F3</NID>
-              <NAME>scePower_driver_A95F20F3</NAME>
+              <NAME>scePowerSetPllUseMask</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xAA3E3459</NID>
@@ -51154,7 +51154,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x518AC9FB</NID>
-              <NAME>SysMemForKernel_BB90D841</NAME>
+              <NAME>sceKernelPartitionTotalMemSize</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x532617D7</NID>
@@ -51318,7 +51318,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xC71F4676</NID>
-              <NAME>SysMemForKernel_2269BFA2</NAME>
+              <NAME>sceKernelSetUmdCacheOn</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xC8510803</NID>
@@ -51513,7 +51513,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD8DE5C1E</NID>
-              <NAME>SysMemUserForUser_D8DE5C1E</NAME>
+              <NAME>sceKernelSafetyCheck0</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x7893F79A</NID>

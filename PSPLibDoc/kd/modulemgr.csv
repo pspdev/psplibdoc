@@ -53,10 +53,10 @@ ModuleMgrForKernel,fun,EF7A7F02,sceKernelLoadModuleBufferBootInitBtcnf,matching
 ModuleMgrForKernel,fun,F80F3C96,sceKernelLoadModuleBufferBootInitConfig,matching
 ModuleMgrForKernel,fun,3E4FEDDC,sceKernelLoadModuleToBlock,matching
 ModuleMgrForKernel,fun,53CA70EE,sceKernelLoadModuleBufferForRebootKernel,matching
-ModuleMgrForKernel,fun,2BE4807D,ModuleMgrForKernel_2BE4807D,
+ModuleMgrForKernel,fun,2BE4807D,sceKernelStopUnloadSelfModuleWithStatus,5.02 jigkick symbols
 ModuleMgrForKernel,fun,0CE03872,sceKernelLoadModuleForLoadExecVSHMs5,matching
 ModuleMgrForKernel,fun,F07E1A2F,sceKernelLoadModuleForLoadExecVSHMs4,matching
-ModuleMgrForKernel,fun,1B91F6EC,ModuleMgrForKernel_1B91F6EC,
+ModuleMgrForKernel,fun,1B91F6EC,sceKernelLoadModuleForLoadExecVSHDiscEmu,5.02 jigkick symbols
 ModuleMgrForUser,fun,2E0911AA,sceKernelUnloadModule,matching
 ModuleMgrForUser,fun,50F0C1EC,sceKernelStartModule,matching
 ModuleMgrForUser,fun,748CBED9,sceKernelQueryModuleInfo,matching
@@ -73,12 +73,12 @@ ModuleMgrForUser,fun,F0A26395,sceKernelGetModuleId,matching
 ModuleMgrForUser,fun,D2FBC957,sceKernelGetModuleGPByAddress,matching
 ModuleMgrForUser,fun,1196472E,sceKernelLoadModuleBufferMs,unknown
 ModuleMgrForUser,fun,8F2DF740,sceKernelStopUnloadSelfModuleWithStatus,PS3 emulator and 5.02 jigkick symbols
-ModuleMgrForUser,fun,FEF27DC1,sceKernelLoadModuleDNAS,unknown
+ModuleMgrForUser,fun,FEF27DC1,sceKernelLoadModuleDNAS,PS3 emulator
 ModuleMgrForUser,fun,24EC0641,sceKernelLoadModuleBufferApp,unknown
-ModuleMgrForUser,fun,E4C4211C,sceKernelLoadModuleWithBlockOffset,unknown
-ModuleMgrForUser,fun,FBE27467,sceKernelLoadModuleByIDWithBlockOffset,unknown
-ModuleMgrForUser,fun,F2D8D1B4,sceKernelLoadModuleNpDrm,unknown
-ModuleMgrForUser,fun,CDE1C1FE,sceKernelCheckTextSegment,unknown
+ModuleMgrForUser,fun,E4C4211C,sceKernelLoadModuleWithBlockOffset,PS3 emulator
+ModuleMgrForUser,fun,FBE27467,sceKernelLoadModuleByIDWithBlockOffset,PS3 emulator
+ModuleMgrForUser,fun,F2D8D1B4,sceKernelLoadModuleNpDrm,PS3 emulator
+ModuleMgrForUser,fun,CDE1C1FE,sceKernelCheckTextSegment,PS3 emulator
 syslib,fun,ADF12745,module_reboot_phase,matching
 syslib,fun,D3744BE0,module_bootstart,matching
 syslib,fun,2F064FA6,module_reboot_before,matching

@@ -16,7 +16,7 @@ scePower,fun,2B7C7CF4,scePowerRequestStandby,matching
 scePower,fun,34F9C463,scePowerGetPllClockFrequencyInt,matching
 scePower,fun,3951AF53,scePowerWaitRequestCompletion,matching
 scePower,fun,442BFBAC,scePowerGetBacklightMaximum,matching
-scePower,fun,469989AD,scePower_469989AD,
+scePower,fun,469989AD,scePowerSetClockFrequency,PS3 emulator
 scePower,fun,478FE6F5,scePowerGetBusClockFrequency,matching
 scePower,fun,483CE86B,scePowerGetBatteryVolt,matching
 scePower,fun,545A7F3C,scePower_545A7F3C,
@@ -32,7 +32,7 @@ scePower,fun,94F5A53F,scePowerGetBatteryRemainCapacity,matching
 scePower,fun,972CE941,scePowerIdleTimerDisable,matching
 scePower,fun,9BADB3EB,scePowerGetBusClockFrequencyFloat,matching
 scePower,fun,A4E93389,scePower_A4E93389,
-scePower,fun,A85880D0,scePower_A85880D0,
+scePower,fun,A85880D0,scePowerCheckWlanCoexistenceClock,PS3 emulator
 scePower,fun,A9D22232,scePowerSetCallbackMode,matching
 scePower,fun,AC32C9CC,scePowerRequestSuspend,matching
 scePower,fun,B1A52C83,scePowerGetCpuClockFrequencyFloat,matching
@@ -51,7 +51,7 @@ scePower,fun,DB9D28DD,scePowerUnregitserCallback,matching
 scePower,fun,DFA8BAF8,scePowerUnregisterCallback,matching
 scePower,fun,E8E4E204,scePowerGetForceSuspendCapacity,matching
 scePower,fun,EA382A27,scePowerGetPllClockFrequencyFloat,matching
-scePower,fun,EBD177D6,scePower_EBD177D6,
+scePower,fun,EBD177D6,scePowerSetClockFrequency350,PS3 emulator
 scePower,fun,EDC13FE5,scePowerGetIdleTimer,matching
 scePower,fun,EFD3C963,scePowerTick,matching
 scePower,fun,FA97A599,scePowerVolatileMemTryLock,matching
@@ -59,11 +59,11 @@ scePower,fun,FD18A0FF,scePowerGetBatteryFullCapacity,matching
 scePower,fun,FDB5BFE9,scePowerGetCpuClockFrequencyInt,matching
 scePower,fun,FEE03A2F,scePowerGetCpuClockFrequency,matching
 scePower_driver,fun,1BA2FCAE,scePowerSetIdleCallback,matching
-scePower_driver,fun,469989AD,scePower_driver_469989AD,
+scePower_driver,fun,469989AD,scePowerSetClockFrequency,PS3 emulator
 scePower_driver,fun,9CE06934,scePowerInit,matching
 scePower_driver,fun,AD5BB433,scePowerEnd,matching
 scePower_driver,fun,DB62C9CF,scePowerCancelRequest,matching
-scePower_driver,fun,EBD177D6,scePower_driver_EBD177D6,
+scePower_driver,fun,EBD177D6,scePowerSetClockFrequency350,PS3 emulator
 scePower_driver,fun,FDB5BFE9,scePowerGetCpuClockFrequencyInt,matching
 syslib,fun,D632ACDB,module_start,matching
 syslib,fun,ADF12745,module_reboot_phase,matching

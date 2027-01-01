@@ -1947,7 +1947,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xCC70B61E</NID>
-              <NAME>sceCtrl_driver_CC70B61E</NAME>
+              <NAME>sceCtrlUpdateCableTypeReq</NAME>
             </FUNCTION>
           </FUNCTIONS>
           <VARIABLES/>
@@ -2996,7 +2996,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xFD7DE6CD</NID>
-              <NAME>sceHprm_FD7DE6CD</NAME>
+              <NAME>sceHprmUnregisterCallback</NAME>
             </FUNCTION>
           </FUNCTIONS>
           <VARIABLES/>
@@ -3091,7 +3091,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xFD7DE6CD</NID>
-              <NAME>sceHprm_driver_FD7DE6CD</NAME>
+              <NAME>sceHprmUnregisterCallback</NAME>
             </FUNCTION>
           </FUNCTIONS>
           <VARIABLES/>
@@ -4758,7 +4758,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x48348387</NID>
-              <NAME>InitForKernel_48348387</NAME>
+              <NAME>sceKernelInitDiscImage</NAME>
             </FUNCTION>
           </FUNCTIONS>
           <VARIABLES/>
@@ -12869,7 +12869,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2BE4807D</NID>
-              <NAME>ModuleMgrForKernel_2BE4807D</NAME>
+              <NAME>sceKernelStopUnloadSelfModuleWithStatus</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x0CE03872</NID>
@@ -12881,7 +12881,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x1B91F6EC</NID>
-              <NAME>ModuleMgrForKernel_1B91F6EC</NAME>
+              <NAME>sceKernelLoadModuleForLoadExecVSHDiscEmu</NAME>
             </FUNCTION>
           </FUNCTIONS>
           <VARIABLES/>
@@ -27496,7 +27496,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF06B96D4</NID>
-              <NAME>scePower_driver_F06B96D4</NAME>
+              <NAME>scePowerSetPllUseMask</NAME>
             </FUNCTION>
           </FUNCTIONS>
           <VARIABLES/>
@@ -31823,11 +31823,11 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2269BFA2</NID>
-              <NAME>SysMemForKernel_2269BFA2</NAME>
+              <NAME>sceKernelSetUmdCacheOn</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xBB90D841</NID>
-              <NAME>SysMemForKernel_BB90D841</NAME>
+              <NAME>sceKernelPartitionTotalMemSize</NAME>
             </FUNCTION>
           </FUNCTIONS>
           <VARIABLES/>
