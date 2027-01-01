@@ -20,6 +20,8 @@ import prx_parser
 import psp_libdoc
 
 MAJOR_ROUNDS = {
+    ("2.01", "2.50"),
+    ("3.11", "3.30"),
     ("3.40", "3.50"),
     ("3.60", "3.70"),
     ("3.73", "3.80"),
@@ -32,6 +34,23 @@ MAJOR_ROUNDS = {
     ("6.20", "6.30"),
     ("6.39", "6.60"),
 }
+
+ROUND_SLOTS = [
+    ("2.50",),
+    ("3.30",),
+    ("3.50",),
+    ("3.70",),
+    ("3.80",),
+    ("3.95",),
+    ("4.20",),
+    ("5.00",),
+    ("5.70",),
+    ("6.00", "6.10"),
+    ("6.30",),
+    ("6.60",),
+]
+VER_TO_SLOT = {v: i for i, tup in enumerate(ROUND_SLOTS) for v in tup}
+MAJOR_PREV = {v2: v1 for v1, v2 in MAJOR_ROUNDS}
 
 
 def detect_obfuscations(fw_dir=None, xml_root="generated-xml/ByModule", csv_root="PSPLibDoc"):
@@ -202,6 +221,85 @@ def detect_obfuscations(fw_dir=None, xml_root="generated-xml/ByModule", csv_root
             if survivors:
                 tr["new_nids"] -= survivors
     transitions = [tr for tr in transitions if tr["old_nids"] and tr["new_nids"]]
+
+    # Post-pass born-obfuscated debut filter: if an unmatched NID first appeared
+    # in a major obfuscation round (v1 -> v2, where the library already existed in v1)
+    # and immediately rotated at the next obfuscation round (appearing in OLD there)
+    # without surviving unchanged in a sibling library or debuting alongside a
+    # predominantly SHA-1-matched wave in that same library, record it as NEW at (v1, v2).
+    # Build helper: NIDs that survive unchanged from some major round through >= 6.00 in any lib.
+    stable_nids = set()
+    for _lib, vmap in lib_vers.items():
+        for v, nset in vmap.items():
+            if v >= "6.00":
+                for n in nset:
+                    if nid_first_ver.get((_lib, n), "9.99") <= "5.70":
+                        stable_nids.add(n)
+
+    existing_new = defaultdict(set)  # (lib, nid) -> set(v2)
+    existing_tr = {}  # (lib, v1, v2) -> tr
+    by_lib = defaultdict(list)
+    for tr in transitions:
+        by_lib[tr["lib"]].append(tr)
+        existing_tr[(tr["lib"], tr["v1"], tr["v2"])] = tr
+        for n in tr["new_nids"]:
+            existing_new[(tr["lib"], n)].add(tr["v2"])
+
+    born_obf_by_key = defaultdict(set)  # (lib, v1, v2) -> set(nid)
+    for lib, trs in by_lib.items():
+        trs.sort(key=lambda x: (x["v1"], x["v2"]))
+        vmap = lib_vers[lib]
+        for tr in trs:
+            tr_slot = VER_TO_SLOT.get(tr["v2"])
+            if tr_slot is None:
+                continue
+            for nid in tr["old_nids"]:
+                if (lib, nid) in verified_matching:
+                    continue
+                if existing_new.get((lib, nid)):
+                    continue
+                fv = nid_first_ver.get((lib, nid))
+                if fv not in VER_TO_SLOT or VER_TO_SLOT[fv] + 1 != tr_slot:
+                    continue
+                v1 = MAJOR_PREV.get(fv)
+                if not v1 or v1 not in vmap or fv not in vmap:
+                    continue
+                # Exclude NIDs proven non-obfuscated by surviving unchanged in a sibling library
+                # (e.g. sceHprm:FD7DE6CD survives unchanged through 6.61).
+                if nid in stable_nids:
+                    continue
+                # Exclude libraries whose rotating debut wave at fv is predominantly SHA-1 matched
+                # (e.g. music_common at 3.30 has 14/18 SHA-1 matched C++ methods rotating at 3.50).
+                rotating_debuts_at_fv = [
+                    n for n in tr["old_nids"]
+                    if nid_first_ver.get((lib, n)) == fv
+                ]
+                if rotating_debuts_at_fv:
+                    matched_cnt = sum(
+                        1 for n in rotating_debuts_at_fv if (lib, n) in verified_matching
+                    )
+                    if matched_cnt * 2 >= len(rotating_debuts_at_fv):
+                        continue
+                born_obf_by_key[(lib, v1, fv)].add(nid)
+
+    for (lib, v1, v2), nids in sorted(born_obf_by_key.items()):
+        if (lib, v1, v2) in existing_tr:
+            existing_tr[(lib, v1, v2)]["new_nids"] |= nids
+        else:
+            prx_name = sorted(lib_prxs[lib][v2])[0]
+            if fw_idx is not None:
+                prx_pairs = prx_parser.select_prx_pairs(fw_idx, lib, v1, v2)
+                if prx_pairs:
+                    prx_name = prx_pairs[0][2]
+            transitions.append({
+                "lib": lib,
+                "v1": v1,
+                "v2": v2,
+                "prx": prx_name,
+                "old_nids": set(),
+                "new_nids": nids,
+                "is_bulk": False,
+            })
 
     if fw_idx is not None:
         fw_idx.clear_cache()

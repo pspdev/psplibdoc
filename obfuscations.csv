@@ -9731,6 +9731,7 @@ content_browser.prx,content_browser,6.39,6.60,OLD,FF0F4D81
 content_browser.prx,content_browser,6.39,6.60,OLD,FF2E25F9
 content_browser.prx,content_browser,6.39,6.60,OLD,FF9A159F
 content_browser.prx,content_browser,6.39,6.60,OLD,FFC70FFF
+ctrl.prx,sceCtrl_driver,3.40,3.50,NEW,CC70B61E
 ctrl.prx,sceCtrl_driver,3.60,3.70,NEW,0B7AC633
 ctrl.prx,sceCtrl_driver,3.60,3.70,NEW,28E71A16
 ctrl.prx,sceCtrl_driver,3.60,3.70,NEW,312646B8
@@ -15009,6 +15010,7 @@ impose_04g.prx,sceImpose_driver,5.70,6.00,OLD,F890077F
 impose_04g.prx,sceImpose_driver,5.70,6.00,OLD,FBF753DA
 impose_04g.prx,sceImpose_driver,5.70,6.00,OLD,FE95717F
 impose_04g.prx,sceImpose_driver,5.70,6.00,OLD,FF62F893
+init.prx,InitForKernel,3.60,3.70,NEW,05361DEE
 init.prx,InitForKernel,3.73,3.80,NEW,1235D032
 init.prx,InitForKernel,3.73,3.80,NEW,2C7879EA
 init.prx,InitForKernel,3.73,3.80,NEW,34F5366B
@@ -15061,6 +15063,7 @@ init.prx,InitForKernel,5.55,5.70,OLD,23458221
 init.prx,InitForKernel,5.55,5.70,OLD,76D8A44D
 init.prx,InitForKernel,5.55,5.70,OLD,7A5FB0A7
 init.prx,InitForKernel,5.55,5.70,OLD,D4596AB0
+interruptman.prx,InterruptManagerForKernel,3.60,3.70,NEW,B9445A87
 interruptman.prx,InterruptManagerForKernel,3.73,3.80,NEW,00104449
 interruptman.prx,InterruptManagerForKernel,3.73,3.80,NEW,0B907DBC
 interruptman.prx,InterruptManagerForKernel,3.73,3.80,NEW,1234EFF5
@@ -15943,6 +15946,7 @@ lfatfs.prx,sceLFatFs_driver,6.39,6.60,NEW,F28896C0
 lfatfs.prx,sceLFatFs_driver,6.39,6.60,OLD,250233F6
 lfatfs.prx,sceLFatFs_driver,6.39,6.60,OLD,3D1BA01A
 lfatfs.prx,sceLFatFs_driver,6.39,6.60,OLD,FFD16142
+loadcore.prx,LoadCoreForKernel,3.60,3.70,NEW,EC20C661
 loadcore.prx,LoadCoreForKernel,3.73,3.80,NEW,159353D2
 loadcore.prx,LoadCoreForKernel,3.73,3.80,NEW,17388886
 loadcore.prx,LoadCoreForKernel,3.73,3.80,NEW,1B9CDCBF
@@ -16723,6 +16727,8 @@ loadexec_01g.prx,LoadExecForKernel,6.39,6.60,OLD,EF9C9627
 loadexec_01g.prx,LoadExecForKernel,6.39,6.60,OLD,F0F395A1
 loadexec_01g.prx,LoadExecForKernel,6.39,6.60,OLD,FCD765C9
 loadexec_01g.prx,LoadExecForKernel,6.39,6.60,OLD,FE8E1A30
+loadexec_02g.prx,LoadExecForKernel,3.60,3.70,NEW,15EB8575
+loadexec_02g.prx,LoadExecForKernel,3.60,3.70,NEW,D3D13800
 loadexec_02g.prx,LoadExecForKernel,3.73,3.80,NEW,0B4BF2C1
 loadexec_02g.prx,LoadExecForKernel,3.73,3.80,NEW,14DCA661
 loadexec_02g.prx,LoadExecForKernel,3.73,3.80,NEW,234B2B47
@@ -23340,6 +23346,8 @@ memlmd_01g.prx,memlmd,6.39,6.60,OLD,D56F8AEC
 memlmd_01g.prx,memlmd,6.39,6.60,OLD,E42AFE2E
 memlmd_01g.prx,memlmd,6.39,6.60,OLD,E758B379
 memlmd_01g.prx,memlmd,6.39,6.60,OLD,FA661321
+memlmd_02g.prx,memlmd,3.60,3.70,NEW,436FC37A
+memlmd_02g.prx,memlmd,3.60,3.70,NEW,D0071311
 memlmd_02g.prx,memlmd,3.73,3.80,NEW,1C01273D
 memlmd_02g.prx,memlmd,3.73,3.80,NEW,2743DDEF
 memlmd_02g.prx,memlmd,3.73,3.80,NEW,5784ADDA
@@ -33695,6 +33703,7 @@ np_service.prx,sceNpService,3.93,3.95,NEW,61AB2062
 np_service.prx,sceNpService,3.93,3.95,NEW,C5094BE6
 np_service.prx,sceNpService,3.93,3.95,OLD,BA1B12A2
 np_service.prx,sceNpService,3.93,3.95,OLD,D9032730
+openpsid.prx,sceOpenPSID_driver,4.21,5.00,NEW,FD7BFE3B
 openpsid.prx,sceOpenPSID_driver,5.55,5.70,NEW,7D0886D6
 openpsid.prx,sceOpenPSID_driver,5.55,5.70,OLD,FD7BFE3B
 openpsid.prx,sceOpenPSID_driver,5.70,6.00,NEW,E8A338F3
@@ -55468,6 +55477,7 @@ popsman.prx,sceMeAudio,6.39,6.60,OLD,F549A517
 popsman.prx,sceMeAudio,6.39,6.60,OLD,F5F23A7E
 popsman.prx,sceMeAudio,6.39,6.60,OLD,F8FD8B48
 popsman.prx,sceMeAudio,6.39,6.60,OLD,FED9786D
+power.prx,scePower_driver,3.40,3.50,NEW,F06B96D4
 power.prx,scePower_driver,3.60,3.70,NEW,00C45EEF
 power.prx,scePower_driver,3.60,3.70,NEW,073462C1
 power.prx,scePower_driver,3.60,3.70,NEW,09FD9CFC
@@ -59823,6 +59833,7 @@ rss_downloader.prx,rss_downloader,6.39,6.60,OLD,F386B050
 rss_downloader.prx,rss_downloader,6.39,6.60,OLD,F7E351F7
 rss_downloader.prx,rss_downloader,6.39,6.60,OLD,FC1FB2DA
 rss_downloader.prx,rss_downloader,6.39,6.60,OLD,FDD090D3
+rtc.prx,sceRtc,4.21,5.00,NEW,A93CF7D8
 rtc.prx,sceRtc,5.55,5.70,NEW,51F145A5
 rtc.prx,sceRtc,5.55,5.70,OLD,A93CF7D8
 rtc.prx,sceRtc,5.70,6.00,NEW,30A88CBB
@@ -63231,6 +63242,7 @@ sysmem.prx,KDebugForKernel,6.39,6.60,OLD,D888F028
 sysmem.prx,KDebugForKernel,6.39,6.60,OLD,DFB64D25
 sysmem.prx,KDebugForKernel,6.39,6.60,OLD,E7480386
 sysmem.prx,KDebugForKernel,6.39,6.60,OLD,ED1ECA9D
+sysmem.prx,SysMemForKernel,3.60,3.70,NEW,2DC0686C
 sysmem.prx,SysMemForKernel,3.73,3.80,NEW,012071B7
 sysmem.prx,SysMemForKernel,3.73,3.80,NEW,03F11C51
 sysmem.prx,SysMemForKernel,3.73,3.80,NEW,06BB6385
@@ -64972,6 +64984,7 @@ systimer.prx,SysTimerForKernel,6.39,6.60,OLD,964F73FD
 systimer.prx,SysTimerForKernel,6.39,6.60,OLD,CE5A60D8
 systimer.prx,SysTimerForKernel,6.39,6.60,OLD,D01C6E08
 systimer.prx,SysTimerForKernel,6.39,6.60,OLD,F03AE143
+threadman.prx,ThreadManForKernel,4.21,5.00,NEW,3CFBDD51
 threadman.prx,ThreadManForKernel,5.55,5.70,NEW,D8621B67
 threadman.prx,ThreadManForKernel,5.55,5.70,OLD,3CFBDD51
 threadman.prx,ThreadManForKernel,5.70,6.00,NEW,D22EE018
@@ -68939,6 +68952,8 @@ vshbridge.prx,sceVshBridge,3.11,3.30,OLD,FB27F59B
 vshbridge.prx,sceVshBridge,3.11,3.30,OLD,FC427071
 vshbridge.prx,sceVshBridge,3.40,3.50,NEW,7E092ADF
 vshbridge.prx,sceVshBridge,3.40,3.50,OLD,02191D5D
+vshbridge.prx,sceVshBridge,3.60,3.70,NEW,98084F10
+vshbridge.prx,sceVshBridge,3.60,3.70,NEW,AA2B696C
 vshbridge.prx,sceVshBridge,3.73,3.80,NEW,003C3E31
 vshbridge.prx,sceVshBridge,3.73,3.80,NEW,02530C84
 vshbridge.prx,sceVshBridge,3.73,3.80,NEW,0262CFE7
@@ -74530,6 +74545,8 @@ wlan.prx,sceWlanDrv_driver,6.39,6.60,OLD,E7BDF808
 wlan.prx,sceWlanDrv_driver,6.39,6.60,OLD,F529E81C
 wlan.prx,sceWlanDrv_driver,6.39,6.60,OLD,F716121C
 wlan.prx,sceWlanDrv_driver,6.39,6.60,OLD,F9860867
+wlan.prx,sceWlanDrv_lib,5.55,5.70,NEW,9B74EC2F
+wlan.prx,sceWlanDrv_lib,5.55,5.70,NEW,F0E897B9
 wlan.prx,sceWlanDrv_lib,5.70,6.00,NEW,61DFA72D
 wlan.prx,sceWlanDrv_lib,5.70,6.00,NEW,826AC42A
 wlan.prx,sceWlanDrv_lib,5.70,6.00,OLD,9B74EC2F
