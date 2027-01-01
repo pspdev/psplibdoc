@@ -6641,7 +6641,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x440B8F87</NID>
-              <NAME>sceHVSlim_Library_440B8F87</NAME>
+              <NAME>TStdMemNode_Lock</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x457A4136</NID>
@@ -7345,7 +7345,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x9A789D37</NID>
-              <NAME>sceSsl_lib_9A789D37</NAME>
+              <NAME>SSLC_set_memory_area</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x9CB1A62F</NID>
@@ -7762,7 +7762,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x228AC196</NID>
-              <NAME>sceHVWWW_Library_228AC196</NAME>
+              <NAME>TBrowser_WindowSetScriptDisables</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x2782C3AB</NID>
@@ -7798,7 +7798,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x33DF0E15</NID>
-              <NAME>sceHVWWW_Library_33DF0E15</NAME>
+              <NAME>TBrowser_SetNativePixelMapType</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x37901E74</NID>
@@ -7806,7 +7806,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x38274840</NID>
-              <NAME>sceHVWWW_Library_38274840</NAME>
+              <NAME>TBrowser_WindowMakeRootPaneURL</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x38525A40</NID>
@@ -7814,7 +7814,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x38E22008</NID>
-              <NAME>sceHVWWW_Library_38E22008</NAME>
+              <NAME>TBrowser_WindowRenovate</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x38EED407</NID>
@@ -7874,7 +7874,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x47BBC4B5</NID>
-              <NAME>sceHVWWW_Library_47BBC4B5</NAME>
+              <NAME>TBrowser_WindowMakeRootPaneTitle</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x4881039E</NID>
@@ -7902,7 +7902,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x53E892BF</NID>
-              <NAME>sceHVWWW_Library_53E892BF</NAME>
+              <NAME>TBrowser_PanePageElementInfoByEventTarget</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x5953B6EB</NID>
@@ -11259,7 +11259,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x266E7951</NID>
-              <NAME>music_common_266E7951</NAME>
+              <NAME>_ZNK16MusicCommonMedia17Ms_FileParserBase16hasValidResourceEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x28010044</NID>
@@ -11271,7 +11271,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x301D0ED4</NID>
-              <NAME>music_common_301D0ED4</NAME>
+              <NAME>_ZNK16MusicCommonMedia17Ms_FileParserBase13validateMediaEv</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x306A56FF</NID>
@@ -11355,7 +11355,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x73D4788A</NID>
-              <NAME>music_common_73D4788A</NAME>
+              <NAME>_ZN16MusicCommonMedia17MSMediaPowerSaver15setBrowsingFlagEb</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x7420FA64</NID>
@@ -11483,7 +11483,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xBA8D36C8</NID>
-              <NAME>music_common_BA8D36C8</NAME>
+              <NAME>_ZN16MusicCommonMedia17Ms_FileParserBase9getBufferEiibRPvRNS_20CommonMediaErrorCodeEPj</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xBCD1A43A</NID>
@@ -11515,7 +11515,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD4EA4ED1</NID>
-              <NAME>music_common_D4EA4ED1</NAME>
+              <NAME>_ZN16MusicCommonMedia17Ms_FileParserBase14getIndexBufferEjiiRNS_20CommonMediaErrorCodeE</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xD586C284</NID>
@@ -11523,7 +11523,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xD6D8B64F</NID>
-              <NAME>music_common_D6D8B64F</NAME>
+              <NAME>_ZN16MusicCommonMedia19Http_FileParserBase9getBufferEiibRPvRNS_20CommonMediaErrorCodeEPj</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xDD1980DD</NID>
@@ -11531,7 +11531,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xDE737EA4</NID>
-              <NAME>music_common_DE737EA4</NAME>
+              <NAME>_ZN16MusicCommonMedia17Ms_FileParserBase15setPrefetchModeENS_23CommonMediaPrefetchModeEii</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xE09E4F5B</NID>
@@ -11567,7 +11567,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xF97B96B0</NID>
-              <NAME>music_common_F97B96B0</NAME>
+              <NAME>_ZN16MusicCommonMedia17MSMediaPowerSaver25setExclusivePowerSaveFlagEb</NAME>
             </FUNCTION>
           </FUNCTIONS>
           <VARIABLES>
@@ -12066,7 +12066,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x14A6B003</NID>
-              <NAME>sceHVNetfront_Module_14A6B003</NAME>
+              <NAME>TTokenDict_FindSS</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x15875ED4</NID>
@@ -12226,7 +12226,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x234F9191</NID>
-              <NAME>sceHVNetfront_Module_234F9191</NAME>
+              <NAME>TStdMemNode_Locate</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x2408FBF3</NID>
@@ -12326,7 +12326,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2CA48B51</NID>
-              <NAME>sceHVNetfront_Module_2CA48B51</NAME>
+              <NAME>slim_ss_zapwhite</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x2CCCD8B0</NID>
@@ -12350,7 +12350,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x2E5A2E51</NID>
-              <NAME>sceHVNetfront_Module_2E5A2E51</NAME>
+              <NAME>slim_time_difference_sec</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x2ED8B315</NID>
@@ -12582,7 +12582,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x440B8F87</NID>
-              <NAME>sceHVNetfront_Module_440B8F87</NAME>
+              <NAME>TStdMemNode_Lock</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x4417421E</NID>
@@ -13054,7 +13054,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x6F8055CA</NID>
-              <NAME>sceHVNetfront_Module_6F8055CA</NAME>
+              <NAME>slim_std_memory_clear_new_handler</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x6FC750A2</NID>
@@ -13338,7 +13338,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x89C1EDD7</NID>
-              <NAME>sceHVNetfront_Module_89C1EDD7</NAME>
+              <NAME>TTokenDict_FindSS_CaseX</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x89FF7199</NID>
@@ -13434,7 +13434,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0x96BF9A55</NID>
-              <NAME>sceHVNetfront_Module_96BF9A55</NAME>
+              <NAME>TStdMemNode_FreeAll</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x97037761</NID>
@@ -13602,7 +13602,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xA3194FCD</NID>
-              <NAME>sceHVNetfront_Module_A3194FCD</NAME>
+              <NAME>slim_std_memory_set_new_handler</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xA410886F</NID>
@@ -13902,7 +13902,7 @@
             </FUNCTION>
             <FUNCTION>
               <NID>0xBA5A2E8A</NID>
-              <NAME>sceHVNetfront_Module_BA5A2E8A</NAME>
+              <NAME>TTokenDict_CaseFindSS</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0xBB2076F2</NID>
@@ -25546,23 +25546,23 @@
           <FUNCTIONS>
             <FUNCTION>
               <NID>0x4C268535</NID>
-              <NAME>sceSemawm_4C268535</NAME>
+              <NAME>scePspUBAuth2</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x51E51869</NID>
-              <NAME>sceSemawm_51E51869</NAME>
+              <NAME>scePspUBAuthPSPShutdown</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x5B6C204D</NID>
-              <NAME>sceSemawm_5B6C204D</NAME>
+              <NAME>scePspUBAuth4</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x6FEA0A45</NID>
-              <NAME>sceSemawm_6FEA0A45</NAME>
+              <NAME>scePspUBAuthDec</NAME>
             </FUNCTION>
             <FUNCTION>
               <NID>0x77C42467</NID>
-              <NAME>sceSemawm_77C42467</NAME>
+              <NAME>scePspUBAuthPSPInit</NAME>
             </FUNCTION>
           </FUNCTIONS>
           <VARIABLES/>
