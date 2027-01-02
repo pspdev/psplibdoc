@@ -1,16 +1,16 @@
 mlncmn,fun,046D64CC,mlncmn_046D64CC,
 mlncmn,fun,050BDA19,mlncmn_050BDA19,
 mlncmn,fun,054CF9EE,mlncmn_054CF9EE,
-mlncmn,fun,06F49628,mlncmn_06F49628,
+mlncmn,fun,06F49628,reg_GetInternalRoleAssertion,matching
 mlncmn,fun,07BFA10B,np_FinAccountSession,matching
 mlncmn,fun,0901FB0B,asn_Encode,matching
 mlncmn,fun,0A091926,rsa_Fin,matching
 mlncmn,fun,0AABB133,mlncmn_0AABB133,
 mlncmn,fun,0BED1297,reg_CheckRegistrationStatus,matching
 mlncmn,fun,0CADB38F,asn_NewEncoded,matching
-mlncmn,fun,0E5F1662,mlncmn_0E5F1662,
+mlncmn,fun,0E5F1662,tmcxt_GetLocalTimeOffset,matching
 mlncmn,fun,0FA873D0,mlncmn_0FA873D0,
-mlncmn,fun,100C5F53,mlncmn_100C5F53,
+mlncmn,fun,100C5F53,octobj_CBSSerializeLink,matching
 mlncmn,fun,10A16B68,octobj_FreeNode,matching
 mlncmn,fun,10CF537A,mlncmn_10CF537A,
 mlncmn,fun,114BB50C,octobj_FreeAttribute,matching
@@ -20,7 +20,7 @@ mlncmn,fun,11E803B6,asn_Append,matching
 mlncmn,fun,121D408C,drm_AgentEval,matching
 mlncmn,fun,12FF4316,asn_ParseBoolean,matching
 mlncmn,fun,1377394C,asn_NewUnstructured,matching
-mlncmn,fun,1403FC5B,mlncmn_1403FC5B,
+mlncmn,fun,1403FC5B,octobj_CBSSerializeNode,matching
 mlncmn,fun,15FEABB6,drm_LicenseFin,matching
 mlncmn,fun,168C566A,reg_GetActiveAccount,matching
 mlncmn,fun,1729DDA3,reg_GetNodeByID,matching
@@ -28,7 +28,7 @@ mlncmn,fun,1834D535,lil_GarbageCollection,matching
 mlncmn,fun,18B4860E,asn_ParseInteger,matching
 mlncmn,fun,18D2C6B5,mlncmn_18D2C6B5,
 mlncmn,fun,1A6E92C7,asn_NewBitstring,matching
-mlncmn,fun,1AF9B88D,mlncmn_1AF9B88D,
+mlncmn,fun,1AF9B88D,octobj_CBSSerializeExtScubaKeys,matching
 mlncmn,fun,1B16CEAA,octobj_FreeSamlAttribute,matching
 mlncmn,fun,1B614EB7,mlncmn_1B614EB7,
 mlncmn,fun,1C079640,octobj_FreeVec,matching
@@ -42,7 +42,7 @@ mlncmn,fun,20FFCF68,drm_LicenseInit,matching
 mlncmn,fun,211BA24F,mlncmn_211BA24F,
 mlncmn,fun,21DF22D8,mlncmn_21DF22D8,
 mlncmn,fun,23237CF1,octobj_ParseParameterBlock,matching
-mlncmn,fun,2396C8B4,mlncmn_2396C8B4,
+mlncmn,fun,2396C8B4,tmcxt_SetTime,matching
 mlncmn,fun,241D518C,cert_ParseCertPublicKey,matching
 mlncmn,fun,242786E6,np_GetCRLNumber,matching
 mlncmn,fun,2681C068,rsa_RsaesPkcs1V1_5Decrypt,matching
@@ -70,7 +70,7 @@ mlncmn,fun,33A935DF,mlncmn_33A935DF,
 mlncmn,fun,33DD981D,mlncmn_33DD981D,
 mlncmn,fun,33DF11BD,xml_FreeDsig,matching
 mlncmn,fun,354EFE88,mlncmn_354EFE88,
-mlncmn,fun,356326A7,mlncmn_356326A7,
+mlncmn,fun,356326A7,reg_GetInternalNEMOPersonality,matching
 mlncmn,fun,37D540B2,xml_GetSignatureType,matching
 mlncmn,fun,37E42FC3,mlncmn_37E42FC3,
 mlncmn,fun,37F638F7,mlncmn_37F638F7,
@@ -90,7 +90,7 @@ mlncmn,fun,44D999B4,mlncmn_44D999B4,
 mlncmn,fun,44E656D5,octobj_FreeProtector,matching
 mlncmn,fun,4659C4D6,reg_CheckPersonalityStatus,matching
 mlncmn,fun,46ADDDB3,mlncmn_46ADDDB3,
-mlncmn,fun,46BAFA2D,mlncmn_46BAFA2D,
+mlncmn,fun,46BAFA2D,octobj_CBSSerialize,matching
 mlncmn,fun,477D7893,mlncmn_477D7893,
 mlncmn,fun,4B1663DD,octobj_FreeControl,matching
 mlncmn,fun,4B18EDAE,drm_SetSeaShell,matching
@@ -111,7 +111,7 @@ mlncmn,fun,55A11D76,drm_SetLinks,matching
 mlncmn,fun,55B3BB44,cert_FreeCert,matching
 mlncmn,fun,569298DD,asn_NewStructured,matching
 mlncmn,fun,56949B5A,rsa_RsaesOaepEncrypt,matching
-mlncmn,fun,56C0AA72,mlncmn_56C0AA72,
+mlncmn,fun,56C0AA72,np_IsCRLUptodate,matching
 mlncmn,fun,56E4052B,mlncmn_56E4052B,
 mlncmn,fun,5728D4A5,mlncmn_5728D4A5,
 mlncmn,fun,5799B369,octobj_FreeController,matching
@@ -152,7 +152,7 @@ mlncmn,fun,6ED5087D,asn_ParseBitstring,matching
 mlncmn,fun,6FA9A3B5,octobj_FreeParams,matching
 mlncmn,fun,6FADAC50,asn_NewSequence,matching
 mlncmn,fun,6FDDE8D6,mlncmn_6FDDE8D6,
-mlncmn,fun,70CA34DC,mlncmn_70CA34DC,
+mlncmn,fun,70CA34DC,octobj_CBSSerializeContentKey,matching
 mlncmn,fun,71451E8B,mlncmn_71451E8B,
 mlncmn,fun,71882EBF,mlncmn_71882EBF,
 mlncmn,fun,71B91822,mlncmn_71B91822,
@@ -176,7 +176,7 @@ mlncmn,fun,7F4D0123,drm_SetAssertion,matching
 mlncmn,fun,80A65036,np_ClearCRL,matching
 mlncmn,fun,81C202BB,asn_ParseUnsignedInteger,matching
 mlncmn,fun,81F67CE7,mlncmn_81F67CE7,
-mlncmn,fun,82E15837,mlncmn_82E15837,
+mlncmn,fun,82E15837,tmcxt_GetTimeForValidation,matching
 mlncmn,fun,838A435C,nsnp_CopyBuffer,matching
 mlncmn,fun,83DDB0D6,octobj_SetKey,matching
 mlncmn,fun,83F771E2,cert_ParseCert,matching
@@ -192,7 +192,7 @@ mlncmn,fun,87F5F607,mlncmn_87F5F607,
 mlncmn,fun,88ABA059,pkcs8_GetCloneKey,matching
 mlncmn,fun,8A04F16F,reg_GetLink,matching
 mlncmn,fun,8CF33681,keymng_DeregKey,matching
-mlncmn,fun,8D736531,mlncmn_8D736531,
+mlncmn,fun,8D736531,octobj_CBSSerializeControl,matching
 mlncmn,fun,8E7B65AC,octobj_FreeExtension,matching
 mlncmn,fun,8E8B30F2,asn_SetDefinite,matching
 mlncmn,fun,8EA3CE2F,mlncmn_8EA3CE2F,
@@ -200,7 +200,7 @@ mlncmn,fun,8F29A2BF,reg_SetSeaShell,matching
 mlncmn,fun,8FD0B313,mlncmn_8FD0B313,
 mlncmn,fun,907A87ED,mlncmn_907A87ED,
 mlncmn,fun,917ED2F6,asn_ParseGeneralizedTime_Ex,matching
-mlncmn,fun,91AE5A92,mlncmn_91AE5A92,
+mlncmn,fun,91AE5A92,reg_GetInternalOctopusPersonality,matching
 mlncmn,fun,92346FBD,mlncmn_92346FBD,
 mlncmn,fun,927B77D5,mlncmn_927B77D5,
 mlncmn,fun,92D5B99E,mlncmn_92D5B99E,
@@ -208,7 +208,7 @@ mlncmn,fun,92F4ADB0,mlncmn_92F4ADB0,
 mlncmn,fun,9574DA65,asn_ParseEnumerated,matching
 mlncmn,fun,95CC88D7,rsa_RsaesPkcs1V1_5Encrypt,matching
 mlncmn,fun,95F36C42,mlncmn_95F36C42,
-mlncmn,fun,96DF710D,mlncmn_96DF710D,
+mlncmn,fun,96DF710D,tmcxt_GetSystemTime,matching
 mlncmn,fun,975FDF4A,mlncmn_975FDF4A,
 mlncmn,fun,97652B57,mlncmn_97652B57,
 mlncmn,fun,98099990,lil_Append,matching
@@ -216,7 +216,7 @@ mlncmn,fun,9905F5BE,rsa_RsassaPkcs1V1_5Verify,matching
 mlncmn,fun,9A48196D,rsa_RsassaPkcs1V1_5Sign,matching
 mlncmn,fun,9B1488F3,mlncmn_9B1488F3,
 mlncmn,fun,9C1B983C,mlncmn_9C1B983C,
-mlncmn,fun,9C8BCE19,mlncmn_9C8BCE19,
+mlncmn,fun,9C8BCE19,octobj_CBSSerializeController,matching
 mlncmn,fun,9E8BC54A,mlncmn_9E8BC54A,
 mlncmn,fun,9EF90077,asn_EncodeGetSize,matching
 mlncmn,fun,9FF2046D,mlncmn_9FF2046D,
@@ -295,7 +295,7 @@ mlncmn,fun,E36B0D0C,octobj_FreeSL,matching
 mlncmn,fun,E4BFED25,mlncmn_E4BFED25,
 mlncmn,fun,E5E04E16,mlncmn_E5E04E16,
 mlncmn,fun,E5FC5C2D,mlncmn_E5FC5C2D,
-mlncmn,fun,E6415F6A,mlncmn_E6415F6A,
+mlncmn,fun,E6415F6A,tmcxt_GetTrustedTime,matching
 mlncmn,fun,E854E845,reg_GetLinkFromIndex,matching
 mlncmn,fun,E860CDE1,rsa_CreatePubKey,matching
 mlncmn,fun,E8A74DD2,mlncmn_E8A74DD2,
@@ -307,7 +307,7 @@ mlncmn,fun,EBA14F63,xml_VerifyPKISignature,matching
 mlncmn,fun,EC3C4FAE,np_Fin,matching
 mlncmn,fun,EC5ADF4E,mlncmn_EC5ADF4E,
 mlncmn,fun,ED034059,mlncmn_ED034059,
-mlncmn,fun,EE5FF263,mlncmn_EE5FF263,
+mlncmn,fun,EE5FF263,octobj_CBSSerializeExtTorpedoKey,matching
 mlncmn,fun,EEF430B3,octobj_GetSuspensionList,matching
 mlncmn,fun,EF0894D1,reg_GetLIL,matching
 mlncmn,fun,F0DC3C0E,xml_ParseSignature_ext,matching
